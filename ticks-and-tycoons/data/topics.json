@@ -107,10 +107,10 @@
         "Fortune (2 Dec 2026): Enron bankruptcy 25 years later",
         "MoneyWeek: 2 December 2001, Enron files for bankruptcy"
       ],
-      "status": "produced",
+      "status": "published",
       "title": "Enron: from $90 a share to 26 cents #shorts",
-      "url": "",
-      "qc": "APPROVED (2026-12-10): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (4 sources; -99.7% computed from sourced prices) · original script 5/5 · chart examples correct 5/5 (real points only, labelled sourced; ledger labelled illustration) · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (59.4 s, 1080x1920, 5.4 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: narration 69 s -> 59.4 s (cut a line, tightened 5); dead empty frames at the start of the revenue, balance-sheet and Dynegy shots; Nov-2001 price labels colliding with each other and the line (moved to lower-left rows with leaders); -99.7% chip crowding the date axis; 'What investors saw' chip covering a ledger row; 'hidden from view' text over blocks; loss-box lid crossing the figure caption; takeaway text past the safe edges; hook source line off-screen; added 'Third-quarter results' beat so the loss shot isn't empty."
+      "url": "https://www.youtube.com/shorts/BpVZez-i6yA",
+      "qc": "APPROVED (2026-12-10): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (4 sources; -99.7% computed from sourced prices) · original script 5/5 · chart examples correct 5/5 (real points only, labelled sourced; ledger labelled illustration) · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (59.4 s, 1080x1920, 5.4 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: narration 69 s -> 59.4 s (cut a line, tightened 5); dead empty frames at the start of the revenue, balance-sheet and Dynegy shots; Nov-2001 price labels colliding with each other and the line (moved to lower-left rows with leaders); -99.7% chip crowding the date axis; 'What investors saw' chip covering a ledger row; 'hidden from view' text over blocks; loss-box lid crossing the figure caption; takeaway text past the safe edges; hook source line off-screen; added 'Third-quarter results' beat so the loss shot isn't empty. Published public 2026-12-10 20:00 IST (channel UCILnVTiH3EMnmCpPAQz4V5g verified before upload)."
     }
   ]
 }
