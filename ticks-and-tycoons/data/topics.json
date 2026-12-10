@@ -83,9 +83,9 @@
         "Corporate Finance Institute: Shadow (Candlestick Wick)",
         "IG: Candlestick basics, how to read a candlestick chart (2026)"
       ],
-      "status": "produced",
+      "status": "published",
       "title": "A green candle doesn't mean buyers won #shorts",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/-TFPZbCJJVQ",
       "qc": "APPROVED (2026-12-10): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (3 sources) · original script 5/5 · chart examples correct 5/5 · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (51.0 s, 1080x1920, 3.9 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: price chip covering the 104 axis label in the hook; 'High 108.0' colliding with the live price chip; 'sellers active' label crossing the price trace; colour-rule text past the right safe edge; 'What comes next?' label hitting the circle and axis (now 'Next?'); price-tag vs axis-label crowding (engine gap 34->46 px); added underline on 'green' so the hook never sits still."
     }
   ]
