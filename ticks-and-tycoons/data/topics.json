@@ -1,0 +1,26 @@
+{
+  "about": "Ticks & Tycoons permanent topic database. Every Short gets one entry BEFORE production. Before choosing a new topic, read every entry and compare the learning objective and example, not just the title. A related topic is allowed only if its learning objective is genuinely different; write why in 'why_distinct'. status: planned | produced | published | rejected | sample.",
+  "fields": ["id", "date", "category", "topic", "subtopic", "learning_objective", "core_explanation", "hook", "example", "chart_demo", "visual_method", "why_distinct", "sources", "status", "title", "url", "qc"],
+  "categories": ["candlesticks", "price action", "support and resistance", "market structure", "liquidity", "supply and demand", "breakouts and fakeouts", "indicators", "risk management", "position sizing", "risk/reward", "stop-loss", "trading psychology", "volume", "trend analysis", "chart patterns", "common mistakes", "terminology", "company rise", "company fall", "market history"],
+  "topics": [
+    {
+      "id": "tt-0000",
+      "date": "2026-12-10",
+      "category": "market structure",
+      "topic": "Break of structure in an uptrend",
+      "subtopic": "Higher highs, higher lows, and the close below the last higher low",
+      "learning_objective": "Recognise an uptrend as a series of higher highs and higher lows, and understand that a close below the last higher low breaks that structure without predicting what comes next.",
+      "core_explanation": "An uptrend climbs in steps (HH/HL). While buyers defend higher lows the structure is intact; a candle closing below the last higher low breaks the pattern. It is information, not a prediction.",
+      "hook": "Cold open on the break: 'Where did this trend break?'",
+      "example": "Hypothetical 35-candle path 100 -> 121 with HL at 113.5 broken by a close near 111",
+      "chart_demo": "Rewind, straight-line myth vs zigzag, HH/HL labels, structure line, break circle, two dotted possible futures",
+      "visual_method": "cold-open puzzle + rewind + full chart with presenter bubble",
+      "why_distinct": "First entry.",
+      "sources": ["Investopedia: Uptrend", "Murphy, Technical Analysis of the Financial Markets (1999), ch. 4"],
+      "status": "sample",
+      "title": "The one candle that breaks an uptrend",
+      "url": null,
+      "qc": "sample only, not published"
+    }
+  ]
+}

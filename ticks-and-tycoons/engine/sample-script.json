@@ -1,0 +1,33 @@
+{
+  "title": "The one candle that breaks an uptrend",
+  "topic": "Market structure: higher highs, higher lows and a break of structure",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 0.7,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investopedia, 'Uptrend' (an uptrend is a series of higher swing highs and higher swing lows)",
+    "CMT Association / Murphy, Technical Analysis of the Financial Markets (1999), ch. 4: trend defined by successive peaks and troughs; a trend is in force until a reversal is signalled, and signals are probabilities, not certainties",
+    "All prices in this video are a hypothetical example drawn for teaching; no real instrument or data is shown"
+  ],
+  "lines": [
+    { "text": "This uptrend looked unstoppable.", "key": "unstoppable" },
+    { "text": "Then one candle quietly broke it.", "key": "one candle" },
+    { "text": "To see why, you need to read market structure.", "key": "market structure", "gap": 0.2 },
+    { "text": "Let's rewind.", "gap": 0.35 },
+    { "text": "Price rarely moves in a straight line.", "key": "straight line" },
+    { "text": "It climbs in steps.", "key": "steps" },
+    { "text": "Each push makes a higher high,", "key": "higher high" },
+    { "text": "and each pullback stops above the last low. That's a higher low.", "key": "higher low" },
+    { "text": "As long as buyers keep defending those higher lows, the structure stays intact.", "key": "intact" },
+    { "text": "Now watch the last higher low.", "key": "last higher low" },
+    { "text": "Price falls back to it, and this time, a candle closes below.", "key": "closes below" },
+    { "text": "That's a break of structure.", "key": "break of structure", "gap": 0.45 },
+    { "text": "It doesn't promise a crash. Price can still recover.", "key": "still recover" },
+    { "text": "It just tells you the uptrend lost the pattern that defined it.", "key": "lost the pattern" },
+    { "text": "So next time, don't just ask where price is. Ask if the steps are still there.", "key": "steps" }
+  ]
+}
