@@ -87,7 +87,7 @@ export function makeChart(candles, box = { x: 60, y: 300, w: 960, h: 980 }, opts
     for (let p = Math.ceil(v.lo / step) * step; p <= v.hi; p += step) {
       const y = ch.Y(p); if (y < inner.y - 10 || y > inner.y + inner.h + 10) continue;
       if (st.grid !== false) { ctx.strokeStyle = C.grid; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(inner.x, y); ctx.lineTo(inner.x + inner.w, y); ctx.stroke(); }
-      if (st.axis !== false && Math.abs(y - tagY) > 34) { ctx.fillStyle = C.muted; ctx.textAlign = 'left'; ctx.fillText(p.toFixed(ch.decimals), inner.x + inner.w + 22, y); }
+      if (st.axis !== false && Math.abs(y - tagY) > 46) { ctx.fillStyle = C.muted; ctx.textAlign = 'left'; ctx.fillText(p.toFixed(ch.decimals), inner.x + inner.w + 22, y); }
     }
     ctx.restore();
     // candles

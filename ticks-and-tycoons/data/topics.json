@@ -1,7 +1,47 @@
 {
   "about": "Ticks & Tycoons permanent topic database. Every Short gets one entry BEFORE production. Before choosing a new topic, read every entry and compare the learning objective and example, not just the title. A related topic is allowed only if its learning objective is genuinely different; write why in 'why_distinct'. status: planned | produced | published | rejected | sample.",
-  "fields": ["id", "date", "category", "topic", "subtopic", "learning_objective", "core_explanation", "hook", "example", "chart_demo", "visual_method", "why_distinct", "sources", "status", "title", "url", "qc"],
-  "categories": ["candlesticks", "price action", "support and resistance", "market structure", "liquidity", "supply and demand", "breakouts and fakeouts", "indicators", "risk management", "position sizing", "risk/reward", "stop-loss", "trading psychology", "volume", "trend analysis", "chart patterns", "common mistakes", "terminology", "company rise", "company fall", "market history"],
+  "fields": [
+    "id",
+    "date",
+    "category",
+    "topic",
+    "subtopic",
+    "learning_objective",
+    "core_explanation",
+    "hook",
+    "example",
+    "chart_demo",
+    "visual_method",
+    "why_distinct",
+    "sources",
+    "status",
+    "title",
+    "url",
+    "qc"
+  ],
+  "categories": [
+    "candlesticks",
+    "price action",
+    "support and resistance",
+    "market structure",
+    "liquidity",
+    "supply and demand",
+    "breakouts and fakeouts",
+    "indicators",
+    "risk management",
+    "position sizing",
+    "risk/reward",
+    "stop-loss",
+    "trading psychology",
+    "volume",
+    "trend analysis",
+    "chart patterns",
+    "common mistakes",
+    "terminology",
+    "company rise",
+    "company fall",
+    "market history"
+  ],
   "topics": [
     {
       "id": "tt-0000",
@@ -16,11 +56,37 @@
       "chart_demo": "Rewind, straight-line myth vs zigzag, HH/HL labels, structure line, break circle, two dotted possible futures",
       "visual_method": "cold-open puzzle + rewind + full chart with presenter bubble",
       "why_distinct": "First entry.",
-      "sources": ["Investopedia: Uptrend", "Murphy, Technical Analysis of the Financial Markets (1999), ch. 4"],
+      "sources": [
+        "Investopedia: Uptrend",
+        "Murphy, Technical Analysis of the Financial Markets (1999), ch. 4"
+      ],
       "status": "sample",
       "title": "The one candle that breaks an uptrend",
       "url": null,
       "qc": "sample only, not published"
+    },
+    {
+      "id": "tt-0001",
+      "date": "2026-12-10",
+      "category": "candlesticks",
+      "topic": "Reading a candle: body, wicks and colour",
+      "subtopic": "A green candle with a long upper wick: buyers gained ground, then lost most of it",
+      "learning_objective": "Read all four prices in a candlestick (open, high, low, close), understand that colour only compares close with open, and see that a long upper wick shows price was pushed back down from its high, while one candle alone does not predict the next move.",
+      "core_explanation": "The body spans open to close; the wicks mark the high and low. Green only means close above open. A long upper wick on a green candle means buyers pushed price up and sellers pushed it back before the close (often called a rejection). Context and the following candles matter more than one candle.",
+      "hook": "Myth to bust: 'This candle closed green, so buyers won. Right?' (strike-through on the headline)",
+      "example": "One hypothetical candle: open 100.0, high 108.0, low 99.4, close 101.2",
+      "chart_demo": "Giant single candle anatomy with four price labels on leader lines; replay of the intra-candle price trace growing the candle live; zone for ground won then lost; pull-out into a chart with ghost 'next' candles",
+      "visual_method": "single giant candle (no chart) + struck-through myth headline + side-by-side price trace replay + pull-out to context",
+      "why_distinct": "tt-0000 teaches trend structure across many candles (HH/HL and a break); this teaches how to read the inside of ONE candle (OHLC, colour rule, upper wick).",
+      "sources": [
+        "StockCharts ChartSchool: Introduction to Candlesticks",
+        "Corporate Finance Institute: Shadow (Candlestick Wick)",
+        "IG: Candlestick basics, how to read a candlestick chart (2026)"
+      ],
+      "status": "produced",
+      "title": "A green candle doesn't mean buyers won #shorts",
+      "url": null,
+      "qc": "APPROVED (2026-12-10): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (3 sources) · original script 5/5 · chart examples correct 5/5 · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (51.0 s, 1080x1920, 3.9 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: price chip covering the 104 axis label in the hook; 'High 108.0' colliding with the live price chip; 'sellers active' label crossing the price trace; colour-rule text past the right safe edge; 'What comes next?' label hitting the circle and axis (now 'Next?'); price-tag vs axis-label crowding (engine gap 34->46 px); added underline on 'green' so the hook never sits still."
     }
   ]
 }
