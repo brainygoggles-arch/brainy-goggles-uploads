@@ -3,3 +3,4 @@
 - 2026-12-10 | Geminid meteor shower comes from asteroid 3200 Phaethon, not a comet | brainy-goggles | These Shooting Stars Come From a Rock #shorts | https://www.youtube.com/shorts/-s-gyA_RYg0 | windows
 - 2026-12-10 | Why cold weather makes you need to pee (cold diuresis) | brainy-goggles | Why Cold Makes You Need to Pee #shorts | https://www.youtube.com/shorts/VcImeVyQATA | github
 - 2026-12-10 | Why you can see your breath in the cold (condensation, tiny cloud) | brainy-goggles | Why You Can See Your Breath in the Cold #shorts | https://www.youtube.com/shorts/WLFhFgVHaug | github
+- 2026-12-10 | Why scientists are sending wood into space (wooden satellites burn up cleanly; LignoSat, ArboSat ISS test) | brainy-goggles | Why Are Scientists Sending Wood Into Space? #shorts | https://www.youtube.com/shorts/rtF9kRaXsOs | github
