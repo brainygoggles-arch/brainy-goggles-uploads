@@ -87,6 +87,30 @@
       "title": "A green candle doesn't mean buyers won #shorts",
       "url": "https://www.youtube.com/shorts/-TFPZbCJJVQ",
       "qc": "APPROVED (2026-12-10): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (3 sources) · original script 5/5 · chart examples correct 5/5 · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (51.0 s, 1080x1920, 3.9 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: price chip covering the 104 axis label in the hook; 'High 108.0' colliding with the live price chip; 'sellers active' label crossing the price trace; colour-rule text past the right safe edge; 'What comes next?' label hitting the circle and axis (now 'Next?'); price-tag vs axis-label crowding (engine gap 34->46 px); added underline on 'green' so the hook never sits still."
+    },
+    {
+      "id": "tt-0002",
+      "date": "2026-12-10",
+      "category": "company fall",
+      "topic": "Enron's collapse (25 years since the 2 Dec 2001 bankruptcy)",
+      "subtopic": "Debts and losses kept off the balance sheet in side partnerships; $90.75 to $0.26 in about fifteen months",
+      "learning_objective": "Understand what a balance sheet is (what a company owns vs owes), how Enron kept part of its debts and losses off it in side partnerships so it looked healthier than it was, and that a share price reflects belief rather than proof — while complex deals or a falling price alone do not prove fraud.",
+      "core_explanation": "Enron reported $111B revenue in 2000 and ranked No. 7 on the Fortune 500, but hid debts and losses in subsidiary partnerships. A $638M Q3 loss surfaced in Oct 2001, the stock was under $12 by early November, the Dynegy buyout was cancelled, and Enron filed for what was then the biggest US bankruptcy on 2 Dec 2001; some 5,600 jobs were lost and many 401(k)s were tied to the stock.",
+      "hook": "Verified shocking number: 'Ninety dollars, to twenty-six cents.' (counter ticks down while a price bar shrinks; source on screen)",
+      "example": "Real sourced points only: $90.75 (Aug 2000), under $12 (early Nov 2001), $0.26 (30 Nov 2001)",
+      "chart_demo": "Shrinking price bar + counter; 3-point sourced line chart (no invented candles); balance-sheet ledger (owns | owes) whose Debt/Losses blocks slide into a dashed 'side partnerships' box; losses block lifts out as the $638M figure; struck-through Dynegy deal card; timeline + one stamp; honest-limits cards",
+      "visual_method": "no candles: big-number counter + shrinking bar hook, sourced line chart, ledger-blocks device, timeline + stamp, takeaway with centred presenter",
+      "why_distinct": "tt-0000 (market structure) and tt-0001 (one candle's anatomy) are chart-reading lessons with hypothetical candles; this is the first story (company fall) and teaches balance-sheet basics / off-balance-sheet debt with real sourced data.",
+      "sources": [
+        "History.com: Enron files for bankruptcy (This Day in History, Dec 2)",
+        "Encyclopaedia Britannica: Enron scandal, Downfall and bankruptcy",
+        "Fortune (2 Dec 2026): Enron bankruptcy 25 years later",
+        "MoneyWeek: 2 December 2001, Enron files for bankruptcy"
+      ],
+      "status": "produced",
+      "title": "Enron: from $90 a share to 26 cents #shorts",
+      "url": "",
+      "qc": "APPROVED (2026-12-10): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (4 sources; -99.7% computed from sourced prices) · original script 5/5 · chart examples correct 5/5 (real points only, labelled sourced; ledger labelled illustration) · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (59.4 s, 1080x1920, 5.4 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: narration 69 s -> 59.4 s (cut a line, tightened 5); dead empty frames at the start of the revenue, balance-sheet and Dynegy shots; Nov-2001 price labels colliding with each other and the line (moved to lower-left rows with leaders); -99.7% chip crowding the date axis; 'What investors saw' chip covering a ledger row; 'hidden from view' text over blocks; loss-box lid crossing the figure caption; takeaway text past the safe edges; hook source line off-screen; added 'Third-quarter results' beat so the loss shot isn't empty."
     }
   ]
 }
