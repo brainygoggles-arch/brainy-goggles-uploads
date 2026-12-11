@@ -1,0 +1,59 @@
+name: YouTube upload
+
+# Runs when a scheduled run pushes an upload job (outbox/*.json or ticks-and-tycoons/outbox/*.json),
+# or by hand from the Actions tab. Uploads with the channels' own Google API project; no Zapier, no PC.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'outbox/*.json'
+      - 'ticks-and-tycoons/outbox/*.json'
+  workflow_dispatch:
+    inputs:
+      retry_failed:
+        description: 'Retry jobs whose last attempt failed'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3
+      - name: Upload queued Shorts
+        id: up
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_BRAINY: ${{ secrets.YT_REFRESH_TOKEN_BRAINY }}
+          YT_REFRESH_TOKEN_TICKS: ${{ secrets.YT_REFRESH_TOKEN_TICKS }}
+          RETRY_FAILED: ${{ inputs.retry_failed || 'false' }}
+        run: python tools/yt_upload.py
+      - name: Save results to the repo
+        run: |
+          git config user.name "YouTube uploader bot"
+          git config user.email "brainygoggles@gmail.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "YouTube uploader: results for queued Shorts"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+      - name: Mark the run failed if an upload failed
+        if: steps.up.outcome == 'failure'
+        run: exit 1
