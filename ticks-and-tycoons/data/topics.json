@@ -111,6 +111,30 @@
       "title": "Enron: from $90 a share to 26 cents #shorts",
       "url": "https://www.youtube.com/shorts/BpVZez-i6yA",
       "qc": "APPROVED (2026-12-10): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (4 sources; -99.7% computed from sourced prices) · original script 5/5 · chart examples correct 5/5 (real points only, labelled sourced; ledger labelled illustration) · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (59.4 s, 1080x1920, 5.4 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: narration 69 s -> 59.4 s (cut a line, tightened 5); dead empty frames at the start of the revenue, balance-sheet and Dynegy shots; Nov-2001 price labels colliding with each other and the line (moved to lower-left rows with leaders); -99.7% chip crowding the date axis; 'What investors saw' chip covering a ledger row; 'hidden from view' text over blocks; loss-box lid crossing the figure caption; takeaway text past the safe edges; hook source line off-screen; added 'Third-quarter results' beat so the loss shot isn't empty. Published public 2026-12-10 20:00 IST (channel UCILnVTiH3EMnmCpPAQz4V5g verified before upload)."
+    },
+    {
+      "id": "tt-0003",
+      "date": "2026-12-11",
+      "category": "risk management",
+      "topic": "The math of recovering from a loss",
+      "subtopic": "Why a 50% loss needs a 100% gain to break even, and why the gap grows with deeper losses",
+      "learning_objective": "Understand that percentage gains and losses are taken from the current amount, so a loss of X% needs a larger gain of X/(1-X) to recover (-50% needs +100%, -20% needs +25%, -80% needs +400%), and why keeping losses small makes recovery easier, without this predicting any price.",
+      "core_explanation": "After a loss the base is smaller, so the same percentage gain adds fewer dollars: $100 -50% = $50, +50% = $75. Getting back to $100 needs $50 to double (+100%). The required gain rises faster than the loss (curve vs the 'matched' diagonal).",
+      "hook": "Puzzle: 'Down half, then up half. Back to even?' ($100 tower of four $25 blocks loses two, gains one; counter stops at $75)",
+      "example": "Hypothetical $100 in four $25 blocks; arithmetic pairs -20%/+25%, -50%/+100%, -80%/+400% (Motley Fool, Morningstar, Nasdaq, NGPF)",
+      "chart_demo": "Block tower losing/gaining blocks with a counter; horizontal 'what you have now' bar with a 50% bracket that shrinks with the base; tower doubling into ghost blocks; required-gain curve vs a dashed 'gain = loss' diagonal with the gap shaded; two towers (lose 20% vs lose 80%) with climb arrows; honest-limits cards",
+      "visual_method": "no candles: block-tower + counter hook, shrinking-base bar with bracket, recovery curve vs diagonal (math plot, labelled 'arithmetic, not market data'), side-by-side towers, honest-limits cards, takeaway with centred presenter",
+      "why_distinct": "tt-0000 (trend structure) and tt-0001 (one candle's anatomy) are chart-reading lessons; tt-0002 is a company-fall story. This is the first risk-management lesson: the asymmetry of percentage losses and gains. No earlier Short covers percentages, drawdowns or recovery.",
+      "sources": [
+        "The Motley Fool: The Cruel Math of Investing (2009, upd. 2017)",
+        "Morningstar UK: What will it take to earn your money back? (11 Mar 2009)",
+        "Nasdaq.com / StreetAuthority: This Simple Math Lesson Could Make Or Break Your Portfolio (2016)",
+        "Next Gen Personal Finance: If you own a stock that drops 50%... (24 Sep 2014)"
+      ],
+      "status": "produced",
+      "title": "Lose 50%, gain 50%. Why aren't you even? #shorts",
+      "url": "",
+      "qc": "APPROVED (2026-12-11): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (4 sources; pairs -20/+25, -50/+100, -80/+400 sourced and checked with gain = loss/(1-loss)) · original script 5/5 · chart examples correct 5/5 (plot labelled 'Arithmetic, not market data'; limits chart tagged hypothetical; $ amounts hypothetical) · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (52.2 s, 1080x1920, 4.5 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5 (puzzle hook after myth + number hooks; no candles/counter-bar/ledger). Fixed in QA: falling hook blocks sliding through the blocks below (now drift off left); 'you have' label colliding with the $100 line and the $75 circle; red arrow left on screen after the rise (now fades, green arrow for the rise); 3 s with an empty bar at the start of the percent shot (bracket now lands on 'percentage'); bracket label '= $25' made explicit '50% = $25'; doubling blocks rising through the base (now fill the ghost slots in place); $50 label crossing the climb arrow; stamp touching the presenter circle; plot chips -20% and -50% overlapping each other and a point; 'if gains matched losses' label crossing the diagonal and the 'Loss' axis title (label now runs along the line, axis title moved below ticks); 'the gap' touching the curve; '+400%' climb label landing after its line ended."
     }
   ]
 }
