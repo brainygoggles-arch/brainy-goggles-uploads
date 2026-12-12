@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "step": "sign-in",
+  "error": "token refresh failed: HTTP 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+  "failed_at": "2026-12-12T21:48:21Z"
+}
