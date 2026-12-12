@@ -159,6 +159,30 @@
       "title": "Kodak invented digital cameras, then went bankrupt #shorts",
       "url": "https://www.youtube.com/shorts/JqVQrH_GO5Q",
       "qc": "APPROVED (2026-12-11): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (4 sources; every date, price and figure sourced) · original script 5/5 · chart examples correct 5/5 (two sourced share prices only, dashed join labelled 'not the real path'; race lanes labelled 'Illustration, not data') · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (59.8 s, 1080x1920, 5.4 MB) · licensed assets only 5/5 (OFL fonts, code-drawn, local voice) · no advice/hype 5/5 · not repetitive 5/5 (cold-open hook after puzzle + number hooks; no candles/line chart/ledger/towers). Fixed in QA: narration 64.9 s -> 59.8 s (tightened 5 lines); hook frames going dark in a scattered order (now one left-to-right sweep) and a larger strip; twist pixel frame off-centre and too small (strip enlarged, camera settles the frame to centre); 'toaster-sized' chip under the presenter bubble; 2 s of an empty pixel panel before the scan (scan now starts with the line); empty frame before the $1 bar; 'near $80' label crossed by the price line (labels moved above the point); empty 1 s before the first price point; empty start of the honest-limits shot (added subline); cannibalization arrows crossing the 'Digital photos' label (rows re-laid out); 5-word amber caption key on the last line shortened to 'the past'; title shortened to 58 characters. Published public 2026-12-11 20:00 IST (channel UCILnVTiH3EMnmCpPAQz4V5g verified before upload)."
+    },
+    {
+      "id": "tt-0005",
+      "date": "2026-12-12",
+      "category": "support and resistance",
+      "topic": "Support and resistance: when a broken ceiling becomes a floor (role reversal)",
+      "subtopic": "Resistance and support as zones where rises stall / falls stop; a resistance broken upward acting as support when price returns",
+      "learning_objective": "Define resistance (a price area where rises keep stalling as sellers show up) and support (a floor where falls keep stopping as buyers step in), see that they are zones rather than exact prices, and understand role reversal: once resistance breaks, the same area can act as support on a return (one reason: traders who sold there may regret it and buy back), while this is a tendency, not a rule, and breakouts can fail.",
+      "core_explanation": "Price repeatedly stalls at a ceiling zone; it breaks above; on the pullback the old ceiling acts as a floor. Sources describe the role being reversed once a level breaks and explain it with supply/demand shifting and trader regret. Levels do not always hold, are estimates/zones, and false breakouts happen.",
+      "hook": "Before/after: 'This chart looks like random noise. Now draw one line.' (the same chart, before and after one amber line turns its touches into a pattern)",
+      "example": "Hypothetical chart: ceiling zone near 100 touched three times, breakout to ~106, pullback holding at ~100.6; contrasting hypothetical failed breakout that falls back through the zone",
+      "chart_demo": "Plain chart -> one amber line lights up 3 ceiling touches and the floor touch; ink-line bounce diagram between a resistance and a support zone; thin line thickening into a zone with wicks poking through; numbered touches 1-2-3, breakout, label card flipping 'Ceiling' -> 'Floor'; trader-regret notes on the chart; side-by-side 'held' vs 'failed' mini charts",
+      "visual_method": "before/after line-draw hook on a full candle chart (no question headline, no rewind), bounce diagram between two zones, numbered touches + flipping label card (main device), on-chart regret notes, stacked held-vs-failed mini charts, takeaway with centred presenter",
+      "why_distinct": "tt-0000 teaches trend structure (higher highs/lows and a close below the last higher low); tt-0001 one candle's anatomy; tt-0003 loss-recovery math; tt-0002/0004 company stories. No earlier Short defines support/resistance as horizontal zones or teaches role reversal; the objective (horizontal levels changing role after a break) is new.",
+      "sources": [
+        "StockCharts ChartSchool: Support and Resistance",
+        "Fidelity Learning Center: Support and resistance",
+        "IG Academy: Support and resistance",
+        "E*TRADE: Understanding support and resistance (2019)"
+      ],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }
