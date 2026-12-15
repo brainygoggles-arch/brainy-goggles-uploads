@@ -11,3 +11,4 @@ Format: - YYYY-MM-DD | topic id | topic | title | link | QC status
 - 2026-12-12 | tt-x0012 | Bid-ask spread | Why a $50 Stock Trades at $50.02 #shorts | https://www.youtube.com/shorts/Mr4QI7XAM8g | made outside the scheduled runs
 - 2026-12-13 | tt-x0013 | Liquidity sweep of two recent lows | Why Price Sweeps the Liquidity? #shorts | https://www.youtube.com/shorts/QY1u_RANzKQ | made outside the scheduled runs
 - 2026-12-15 | tt-0006 | A stop-loss is a trigger, not a guaranteed exit price (overnight gaps) | Your stop-loss is not a price guarantee #shorts | https://www.youtube.com/shorts/thhLR4Z7XMw | APPROVED
+- 2026-12-15 | tt-0007 | What you really own when you buy a stock (a share is a small piece of a company) | You bought a stock. What do you actually own? #shorts | https://www.youtube.com/shorts/6TgmoFeppIU | APPROVED
