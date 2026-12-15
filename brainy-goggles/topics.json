@@ -216,11 +216,11 @@
     "Royal Society Open Science 2023, pmc.ncbi.nlm.nih.gov/articles/PMC9929504: own voice travels through the skull; we hear it as lower",
     "ETS Montreal, etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect: with ears plugged your voice sounds more booming"
    ],
-   "status": "planned",
+   "status": "review",
    "title": "Why Do You Sound So Weird in Videos? #shorts",
    "url": "",
    "retention_test": true,
-   "note": "NOT published on 2026-12-15: YouTube refused the upload on both routes (uploadLimitExceeded, the channel's upload limit). The finished, checked video is videos/Why-Do-You-Sound-So-Weird-in-Videos.mp4 (md5 1599e0a84f7173939ce88e25bc0494e1) with its job outbox/voice-in-recordings.json (result: failed, not retried by itself)."
+   "note": "Finished and checked; publishes 2026-12-16 at 7:30 PM IST (confirmed by the user). On 2026-12-15 YouTube refused it on both routes (uploadLimitExceeded). Keep until then: videos/Why-Do-You-Sound-So-Weird-in-Videos.mp4 (md5 1599e0a84f7173939ce88e25bc0494e1) and outbox/voice-in-recordings.json with its .result.json."
   }
  ]
 }
