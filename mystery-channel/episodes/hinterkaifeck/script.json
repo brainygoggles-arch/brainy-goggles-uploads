@@ -1,0 +1,131 @@
+{
+ "title": "The Footprints Never Left This House #shorts",
+ "style": "unsolved-shadows",
+ "voice": "am_onyx",
+ "speed": 0.95,
+ "elevenlabs": {
+  "voice": "True - Crime & Horror Narrator",
+  "voice_id": "tZssYepgGaQmegsMEXjK",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.15,
+ "outro": 1.5,
+ "gap": 0.3,
+ "music": "none",
+ "disclosure": "Illustrated reconstruction. Not real footage or photos.",
+ "sources": [
+  "Bavarian State Archives (GDA), exhibition catalogue 'Hinterkaifeck': tracks in the snow to the farm, none away; unknown Munich newspaper; help declined; maid arrived 31 March 1922; smoke seen 1 April; found after four days; presumed the killer stayed several days; unsolved. https://www.gda.bayern.de/mam/vermitteln/lehrausstellungen/ausstellungskatalog_hinterkaifeck.pdf",
+  "German Wikipedia, 'Mordfall Hinterkaifeck': attic steps and search with a light; missing house key; earlier maid left out of fear; 1 April callers got no answer; animals milked, food eaten; six dead. https://de.wikipedia.org/wiki/Mordfall_Hinterkaifeck",
+  "Hinterkaifeck-Wiki, 'Die Spuren im Schnee' (witness statements). https://wiki.hinterkaifeck.net/wiki/Sachverhalte:_Die_Spuren_im_Schnee"
+ ],
+ "lines": [
+  {
+   "text": "Footprints in the snow",
+   "caps": "FOOTPRINTS | IN THE *SNOW"
+  },
+  {
+   "text": "led straight to this farm.",
+   "caps": "LED STRAIGHT | TO THIS *FARM"
+  },
+  {
+   "text": "None led away.",
+   "caps": "*NONE LED AWAY"
+  },
+  {
+   "text": "Germany, 1922.",
+   "caps": "GERMANY, *1922"
+  },
+  {
+   "text": "A lonely farm, out by the forest.",
+   "caps": "A *LONELY FARM | OUT BY THE FOREST"
+  },
+  {
+   "text": "The farmer told his neighbors.",
+   "caps": "THE FARMER | TOLD HIS *NEIGHBORS"
+  },
+  {
+   "text": "He heard steps in the attic.",
+   "caps": "HE HEARD *STEPS | IN THE *ATTIC"
+  },
+  {
+   "text": "He went up with a light.",
+   "caps": "HE WENT UP | WITH A *LIGHT"
+  },
+  {
+   "text": "Nobody was there.",
+   "caps": "*NOBODY WAS THERE"
+  },
+  {
+   "text": "He found a newspaper that no one in the house had bought.",
+   "caps": "HE FOUND | A *NEWSPAPER | THAT NO ONE | IN THE HOUSE | HAD *BOUGHT"
+  },
+  {
+   "text": "Then a house key went missing.",
+   "caps": "THEN A HOUSE *KEY | WENT *MISSING"
+  },
+  {
+   "text": "His neighbors offered to help.",
+   "caps": "HIS NEIGHBORS | OFFERED TO *HELP"
+  },
+  {
+   "text": "He said no.",
+   "caps": "HE SAID *NO"
+  },
+  {
+   "text": "The last maid had already quit.",
+   "caps": "THE LAST MAID | HAD ALREADY *QUIT"
+  },
+  {
+   "text": "She was too scared to stay.",
+   "caps": "SHE WAS | TOO *SCARED | TO STAY"
+  },
+  {
+   "text": "On March 31st, a new maid arrived.",
+   "caps": "ON MARCH 31ST | A *NEW MAID | ARRIVED"
+  },
+  {
+   "text": "It was her first night.",
+   "caps": "IT WAS HER | *FIRST NIGHT"
+  },
+  {
+   "text": "The next day, nobody answered the door.",
+   "caps": "THE NEXT DAY | *NOBODY | ANSWERED THE DOOR"
+  },
+  {
+   "text": "But smoke came from the chimney.",
+   "caps": "BUT *SMOKE | CAME FROM | THE CHIMNEY"
+  },
+  {
+   "text": "The animals were being fed.",
+   "caps": "THE ANIMALS | WERE BEING *FED"
+  },
+  {
+   "text": "Someone was eating their food.",
+   "caps": "*SOMEONE | WAS EATING | THEIR FOOD"
+  },
+  {
+   "text": "Four days later, the neighbors went inside.",
+   "caps": "*FOUR DAYS LATER | THE NEIGHBORS | WENT INSIDE"
+  },
+  {
+   "text": "All six people had been killed.",
+   "caps": "ALL *SIX PEOPLE | HAD BEEN KILLED"
+  },
+  {
+   "text": "Many believe the killer stayed there for days.",
+   "caps": "MANY BELIEVE | THE KILLER *STAYED | THERE FOR DAYS"
+  },
+  {
+   "text": "A hundred years later, it's still not solved.",
+   "caps": "A *HUNDRED YEARS | LATER | IT'S STILL | NOT *SOLVED"
+  },
+  {
+   "text": "So who made those footprints?",
+   "caps": "SO *WHO MADE | THOSE FOOTPRINTS?"
+  },
+  {
+   "text": "And were they already in the attic?",
+   "caps": "AND WERE THEY | *ALREADY | IN THE *ATTIC?"
+  }
+ ]
+}
