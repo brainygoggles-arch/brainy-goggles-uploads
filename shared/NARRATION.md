@@ -7,7 +7,7 @@ Each channel keeps its own style, engine, visuals and steps. This file covers th
 | Brainy Goggles | Mike Mills – Engaging Social Media | `x2Mp3WLNhBEjiIBi4a4f` | curious, playful, dry on the punchline |
 | Ticks & Tycoons | Mike Mills – eLearning & Training | `FGr8QGkaG37Ub1YI8tEG` | clear, engaged instructor |
 
-**Scope: ElevenLabs makes the narration audio and nothing else.** Word alignment, captions, lip sync, visuals, music,
+**Scope: ElevenLabs makes the narration audio (and reports its own word times) and nothing else.** Captions, lip sync, visuals, music,
 effects, mixing, rendering and QC stay in our pipeline. Never use a channel's voice on the other channel.
 Keys stay in the Claude connector: never in this repo, a script or a chat.
 
@@ -27,16 +27,15 @@ Keys stay in the Claude connector: never in this repo, a script or a chat.
    (about 1 per character), and `curl -sS -o /dev/null -w '%{http_code}' https://elevenlabsusercontent.com/` is not `000`.
 2. Ready: `creative_generate_speech` with the channel's voice_id, `model_id: eleven_v4`, `generations_count: 1`. Poll
    `creative_get_flow_run_status` until `all_completed`, then download `download_url` with curl. Never repeat a call to retry.
-   - Whisper installed: ONE full take of the whole script.
-   - No Whisper: one generation per group of lines that ends a sentence (a group closes at a line ending in . ? or !), in order, saved
-     `s01.mp3`, `s02.mp3`, ... This gives exact sentence times.
+   Make ONE full take of the whole script. The finished result lists every word with its start time: save them as
+   `take1.words.txt` ("word seconds" pairs, tags left out) and pass `--times`. This is the normal route; it is exact.
+   (Whisper, when it can download, is the cross-check or the route for a recording that has no times.)
 3. Not ready: use the previous local voice (`voice.py`; Brainy `am_puck` 1.05, Ticks `am_michael` 1.0), carry on, and say in the
    report which check failed.
 
 ## 3. The accepted recording is the timing master
 ```bash
-<scripts>/py shared/tools/import_narration.py <project> --audio take.mp3 --words <faceless-shorts>/scripts/words.py
-<scripts>/py shared/tools/import_narration.py <project> --audio s01.mp3 s02.mp3 ... --words <same>
+<scripts>/py shared/tools/import_narration.py <project> --audio take1.mp3 --times take1.words.txt --words <faceless-shorts>/scripts/words.py
 ```
 It writes `narration.wav`, `lines.json` and `words.json` (do not run voice.py after it). Time every reveal, gesture, chart
 move and caption from those. After ANY replacement take: import again, then lip sync (Ticks), `check`, `cues`, mix and QC again.

@@ -1,0 +1,33 @@
+{
+ "title": "Why Does Metal Feel Colder Than Wood? #shorts",
+ "voice": "Mike Mills – Engaging Social Media", "voice_provider": "ElevenLabs", "voice_id": "x2Mp3WLNhBEjiIBi4a4f", "voice_model": "eleven_v4",
+ "lead": 0.35, "outro": 0.9, "gap": 0.28, "music": "bed",
+ "sources": [
+  "Exploratorium, Cold Metal, annex.exploratorium.edu/xref/exhibits/cold_metal.html: metal and wood are at the same temperature; the hand indicates heat flow better than actual temperature",
+  "American Physical Society, Getting warmer, getting colder, aps.org/learning-resources/getting-warmer-colder: metal feels colder because heat leaves your fingers faster; ice melts more quickly on metal than on wood",
+  "HyperPhysics thermal conductivity table, hyperphysics.gsu.edu/hbase/tables/thrcn.html: aluminum 205 W/mK, wood 0.04-0.12 W/mK (over 1,000 times). The pan in the video is labelled aluminum because steel is lower (50 W/mK)"
+ ],
+ "lines": [
+  {"text": "Why does metal feel colder than wood,"},
+  {"text": "even in the same room?"},
+  {"text": "Put one hand on a metal pan, and one on a wooden board."},
+  {"text": "The pan feels freezing."},
+  {"text": "The board feels fine."},
+  {"text": "Now check them with a thermometer."},
+  {"text": "Same temperature."},
+  {"text": "So is your hand lying to you?"},
+  {"text": "Let's test it."},
+  {"text": "Put an ice cube on each one."},
+  {"text": "You'd bet the warm, cozy board melts it first."},
+  {"text": "Nope. The cold pan wins, and it isn't even close."},
+  {"text": "Here's the trick."},
+  {"text": "Your hand doesn't feel the pan's temperature."},
+  {"text": "It feels how fast heat is leaving."},
+  {"text": "Metal carries heat more than a thousand times better than wood,"},
+  {"text": "so it pulls the warmth out of your fingers,"},
+  {"text": "and pours warmth into the ice."},
+  {"text": "Wood barely moves any."},
+  {"text": "So the pan was never colder."},
+  {"text": "It's just better at stealing your heat."}
+ ]
+}

@@ -80,7 +80,7 @@ Rules that are never broken:
 ```bash
 cd ENG
 # 1) make the ElevenLabs take as REPO/shared/NARRATION.md section 2 says, then import it as the timing master:
-../scripts/py REPO/shared/tools/import_narration.py . --audio <take or sentence files> --words ../scripts/words.py
+../scripts/py REPO/shared/tools/import_narration.py . --audio <take> --times <take>.words.txt --words ../scripts/words.py
 #    fallback voice only if that file's ready check fails:  ../scripts/py ../scripts/voice.py . && ../scripts/py ../scripts/words.py .
 ../scripts/py tools/lipsync.py . WORK/tools/rhubarb/rhubarb   # data/mouth.json + data/level.json (presenter)
 ```
@@ -151,12 +151,14 @@ node tools/capture.mjs cues && ../scripts/py tools/mix.py . && node tools/captur
 Check the file: duration 45–60 s, 1080×1920, under 25 MB (else `ffmpeg -crf 23` re-encode). Extract 3 stills from the final MP4 and look at them.
 
 ## 8. Hand-off (GitHub, works with the PC off)
+**Route: follow `REPO/shared/PUBLISH.md`: GitHub uploads first.** The raw link check below is only needed for the Zapier backup.
+
 File name = title without " #shorts", characters `\ / : * ? " < > |` removed, spaces → "-", plus ".mp4".
 Commit it to `TT/videos/<name>` on `main`, push with `-c push.negotiate=true` (user.name "Ticks & Tycoons bot",
 user.email "brainygoggles@gmail.com"). Check that `https://raw.githubusercontent.com/brainygoggles-arch/brainy-goggles-uploads/main/ticks-and-tycoons/videos/<name>`
 answers with the full content-length. VIDEO = that URL.
 
-## 9. Publish (Zapier, Ticks & Tycoons only)
+## 9. Publish: the Zapier BACKUP (only when `REPO/shared/PUBLISH.md` says so; Ticks & Tycoons only)
 1. **Safety check first:** `youtube_find_channel` (read) with `connection_id: 02676ee2-a3bc-8860-9b7e-66df9b9b0cfd` and no params
    must return channel id **UCILnVTiH3EMnmCpPAQz4V5g** ("Ticks & Tycoons"). If not, STOP: never upload to another channel.
 2. Upload with `execute_zapier_write_action`, selected_api `YouTubeV4CLIAPI`, action `upload_video`, tool_name

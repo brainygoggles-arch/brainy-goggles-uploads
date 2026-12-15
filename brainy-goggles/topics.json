@@ -120,6 +120,20 @@
    "status": "published",
    "title": "This Bird Outlived the Man Who Tagged Her #shorts",
    "url": "https://www.youtube.com/shorts/AivRdxgnQFY"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why metal feels colder than wood",
+   "premise": "Same temperature; your hand feels how fast heat leaves, and metal carries heat far better than wood",
+   "example": "Hand on an aluminum pan and a wooden board; thermometers agree; ice cube race, the pan melts it first; pan as a heat thief",
+   "sources": [
+    "Exploratorium Cold Metal",
+    "APS Getting warmer, getting colder",
+    "HyperPhysics conductivity table"
+   ],
+   "status": "review",
+   "title": "Why Does Metal Feel Colder Than Wood? #shorts",
+   "url": ""
   }
  ]
 }
