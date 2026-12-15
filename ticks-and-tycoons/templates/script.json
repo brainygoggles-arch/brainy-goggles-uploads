@@ -1,0 +1,16 @@
+{
+  "title": "Under 60 characters #shorts",
+  "topic": "One concept, or one company story",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.15, "outro": 0.7, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": ["Publisher, title, URL: the exact fact it supports", "All prices in this video are a hypothetical example"],
+  "lines": [
+    { "text": "What the viewer can see on the chart. Why did it happen?", "key": "" },
+    { "text": "The term, in simple words.", "key": "" },
+    { "text": "The example, step by step.", "key": "" },
+    { "text": "The answer to the opening question.", "key": "" },
+    { "text": "Let's replay it.", "gap": 0.5 },
+    { "text": "What to look for next time?", "key": "" }
+  ]
+}

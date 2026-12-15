@@ -2,11 +2,11 @@
 
 You are making ONE YouTube Short for **Ticks & Tycoons** (@tickstycoons): trading concepts explained simply, plus the
 stories of how companies rose and fell. Everything runs in a cloud workspace; the user's PC is not needed.
-Read `STYLE.md` (art direction) in full too. Quality beats schedule: if anything is not right, do not publish.
+Read `STYLE.md` (art direction) and `REPO/shared/NARRATION.md` (voice, timing, ledger rules) in full too. Quality beats schedule: if anything is not right, do not publish.
 
 Paths below: `REPO` = the clone of brainygoggles-arch/brainy-goggles-uploads, `TT` = `REPO/ticks-and-tycoons`,
 `WORK` = your working folder (e.g. `/home/claude/tt-run`), `ENG` = `WORK/engine`.
-Never touch files outside `TT` (the rest of the repo belongs to the Brainy Goggles channel).
+Never change files outside `TT` (the rest of the repo belongs to the Brainy Goggles channel).
 
 ---
 
@@ -37,9 +37,20 @@ A "Whisper model download FAILED" note is fine: word timing falls back to even s
   never as invented candles. Lessons: use **hypothetical** charts (the engine labels them automatically).
 
 ## 3. Script (`ENG/script.json`)
-Copy the shape of `ENG/examples/market-structure/script.json`. Voice `am_michael`, speed 1.0, music `desk`,
-`fadeIn: false`. **45–60 seconds = about 115–150 words** across 10–16 short lines. Each line can set a `key`
+Copy `TT/templates/script.json` and `TT/templates/VOICE-DIRECTION.md` (save both in `TT/episodes/<slug>/`). Voice: ElevenLabs
+"Mike Mills – eLearning & Training" (`FGr8QGkaG37Ub1YI8tEG`), read like a clear, engaged instructor. Music `desk`, `fadeIn: false`. **45–60 seconds = about 115–150 words** across 10–16 short lines. Each line can set a `key`
 (the term highlighted in amber in the subtitles; must be a phrase that appears in that line).
+
+**Lesson structure (CCL):** start with something specific the viewer can SEE and ask why it happened → define the term in
+simple words → animate the example → answer the opening question → end on an observation they can apply, or ask what they
+would look for or do next. Keep the question tied to the chart. Give the opening question space, and reset before a replay.
+
+**Liquidity topics:** define liquidity first, in the same Short, if it fits naturally. A big institution may be described as a
+*possible* counterparty when it helps. Plain language only: no "SMC" jargon in script or captions. A wick shows a price move. It
+cannot show who placed orders, who took the other side, or whether anyone hunted stops on purpose.
+Approved reference (tt-x0013): a candle dips below two recent lows and closes back above → define liquidity → hypothetical sell
+orders trigger below the lows, and a large buyer could take the other side → name the sweep only after the reclaim is seen →
+replay the same setup with price continuing lower → close: "Did price come back above, or did it keep going?"
 
 Story shape (adapt it, don't force it):
 1. **Hook (0–3 s):** start mid-action, the first frame already moving. Pick ONE hook type from the library below and
@@ -61,17 +72,20 @@ Rules that are never broken:
 - Education only. **No** buy/sell calls, entries, price targets, "this stock will…", guaranteed profits, leverage hype,
   fake urgency, or personal advice. Explain uncertainty where it matters.
 - Original wording. Don't copy any creator's script or catchphrases.
-- Plain English for a global audience; explain each term the first time it appears.
+- Natural, accessible English for a US audience; explain each term the first time it appears.
 - Title: short, curious, accurate, **under 60 characters, ends with " #shorts"**.
 
 ## 4. Voice, timing, lip-sync
 ```bash
 cd ENG
-../scripts/py ../scripts/voice.py .        # data/narration.wav + data/lines.json
-../scripts/py ../scripts/words.py .        # data/words.json
+# 1) make the ElevenLabs take as REPO/shared/NARRATION.md section 2 says, then import it as the timing master:
+../scripts/py REPO/shared/tools/import_narration.py . --audio <take or sentence files> --words ../scripts/words.py
+#    fallback voice only if that file's ready check fails:  ../scripts/py ../scripts/voice.py . && ../scripts/py ../scripts/words.py .
 ../scripts/py tools/lipsync.py . WORK/tools/rhubarb/rhubarb   # data/mouth.json + data/level.json (presenter)
 ```
 If the narration is under 45 s, add one useful sentence (never filler); over 60 s, cut.
+
+After a replacement take, run this whole step again, then `check`, `cues`, mix and QC.
 
 ## 5. Scene plan, then `ENG/src/shots.js`
 Write a short plan first: for every line, the visual, what moves, the camera, and the transition.
@@ -120,6 +134,8 @@ Check every frame for:
 - empty dead frames
 - the same move repeated 3+ times
 - generic "AI slideshow" feel
+- candle moves, stop markers, labels and captions off the accepted narration
+- every item in the Narration QC list (`REPO/shared/NARRATION.md` section 4)
 
 Fix, re-check, repeat. Then score each item and record the result in the topic's `qc` field:
 topic distinct · clear objective · accurate · original script · chart examples correct · visuals explain the idea ·

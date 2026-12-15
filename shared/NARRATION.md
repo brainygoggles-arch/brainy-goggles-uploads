@@ -1,0 +1,54 @@
+# Narration: shared rules for Brainy Goggles and Ticks & Tycoons
+
+Each channel keeps its own style, engine, visuals and steps. This file covers the voice and what is timed to it.
+
+| channel | ElevenLabs voice | voice_id | read |
+|---|---|---|---|
+| Brainy Goggles | Mike Mills – Engaging Social Media | `x2Mp3WLNhBEjiIBi4a4f` | curious, playful, dry on the punchline |
+| Ticks & Tycoons | Mike Mills – eLearning & Training | `FGr8QGkaG37Ub1YI8tEG` | clear, engaged instructor |
+
+**Scope: ElevenLabs makes the narration audio and nothing else.** Word alignment, captions, lip sync, visuals, music,
+effects, mixing, rendering and QC stay in our pipeline. Never use a channel's voice on the other channel.
+Keys stay in the Claude connector: never in this repo, a script or a chat.
+
+## 1. Script
+- US audience, natural, accessible English. Open on a specific visual question, a surprising result or a discrepancy; keep
+  the viewer oriented as evidence builds; answer the opening question; end on a payoff, callback or useful question.
+- Save two things in the channel's `episodes/<slug>/` folder in this repo: `script.json` (only words that are said) and
+  `VOICE-DIRECTION.md` (the performance take). Copy the channel's `templates/`.
+- Direct with punctuation, varied sentence lengths, sparing CAPITALS and deliberate pauses: curiosity, reveal, reset, dry
+  punchline. Tags such as `[curious]` or `[pause]` work only on `eleven_v4` / `eleven_v3`, and live only in VOICE-DIRECTION.md.
+  Captions contain only words the narrator says.
+
+## 2. Generate
+1. Ready check: the `mcp__Elevenlabs_MCP__` tools are present (ToolSearch), `account_get_usage` shows enough credits left
+   (about 1 per character), and `curl -sS -o /dev/null -w '%{http_code}' https://elevenlabsusercontent.com/` is not `000`.
+2. Ready: `creative_generate_speech` with the channel's voice_id, `model_id: eleven_v4`, `generations_count: 1`. Poll
+   `creative_get_flow_run_status` until `all_completed`, then download `download_url` with curl. Never repeat a call to retry.
+   - Whisper installed: ONE full take of the whole script.
+   - No Whisper: one generation per COMPLETE sentence, in order, saved `s01.mp3`, `s02.mp3`, ... This gives exact sentence times.
+3. Not ready: use the previous local voice (`voice.py`; Brainy `am_puck` 1.05, Ticks `am_michael` 1.0), carry on, and say in the
+   report which check failed.
+
+## 3. The accepted recording is the timing master
+```bash
+<scripts>/py shared/tools/import_narration.py <project> --audio take.mp3 --words <faceless-shorts>/scripts/words.py
+<scripts>/py shared/tools/import_narration.py <project> --audio s01.mp3 s02.mp3 ... --words <same>
+```
+It writes `narration.wav`, `lines.json` and `words.json` (do not run voice.py after it). Time every reveal, gesture, chart
+move and caption from those. After ANY replacement take: import again, then lip sync (Ticks), `check`, `cues`, mix and QC again.
+
+## 4. Narration QC (add to the channel's own QC)
+- [ ] right voice_id for this channel (or the report names the fallback)
+- [ ] script.json and captions hold only spoken words; no tags
+- [ ] the take says the approved script: transcribe with Whisper if installed, else compare the take's length and sentence count
+- [ ] pauses in VOICE-DIRECTION.md survive in the timing; no clipped words at cuts
+- [ ] reveals, gestures, chart moves and captions land on their words
+- [ ] timing was rebuilt after the last replacement take
+- [ ] final MP4: audio track present, full length, voice clear over music (loudness check), key frames looked at
+Claude cannot hear audio. Do the measurable checks, and never write that a take was "listened to".
+
+## 5. Topics and publishing
+- Before choosing: read the channel's `topics.json` AND `_published.md`. Compare the learning objective and the example, not
+  just the title. Log topic, premise, example, sources and status right after selection. A review render counts as used.
+- The user's scheduled runs are approved to publish (confirmed 2026-12-15). Anything made outside them needs an explicit yes.

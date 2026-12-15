@@ -1,0 +1,125 @@
+{
+ "about": "Brainy Goggles topic ledger. Read every entry before choosing; compare premise and example, not just the title. Add the entry right after selection. status: planned | review | published | rejected. 'review' counts as used.",
+ "topics": [
+  {
+   "date": "2026-12-10",
+   "topic": "Geminid meteor shower comes from asteroid 3200 Phaethon, not a comet",
+   "premise": "",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "These Shooting Stars Come From a Rock #shorts",
+   "url": "https://www.youtube.com/shorts/-s-gyA_RYg0"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "Why cold weather makes you need to pee",
+   "premise": "cold diuresis",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Cold Makes You Need to Pee #shorts",
+   "url": "https://www.youtube.com/shorts/VcImeVyQATA"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "Why you can see your breath in the cold",
+   "premise": "condensation, tiny cloud",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why You Can See Your Breath in the Cold #shorts",
+   "url": "https://www.youtube.com/shorts/WLFhFgVHaug"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "Why scientists are sending wood into space",
+   "premise": "wooden satellites burn up cleanly; LignoSat, ArboSat ISS test",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Are Scientists Sending Wood Into Space? #shorts",
+   "url": "https://www.youtube.com/shorts/rtF9kRaXsOs"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Why sunsets get later before the shortest day",
+   "premise": "earliest sunset ~2 weeks before the solstice; solar noon slips ~30 s/day in December from Earth's elliptical orbit and tilt",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Sunsets Are Already Getting Later #shorts",
+   "url": "https://www.youtube.com/shorts/ar6gMGW0jCo"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Why Venus is so bright",
+   "premise": "sulfuric acid clouds reflect ~75% of sunlight, closest planet; also hottest planet, ~475 C, hotter than Mercury",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Is Venus So Bright? #shorts",
+   "url": "https://www.youtube.com/shorts/lbnDsujajtY"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "Why cold water on your face slows your heart",
+   "premise": "the diving reflex: heart slows 10-25%, blood shifts to heart and brain, spleen releases red cells; seals 125 to 10 bpm",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Cold Water Slows Your Heart #shorts",
+   "url": "https://www.youtube.com/shorts/BfIolQ3Kt40"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "Why snowflakes have six sides",
+   "premise": "water molecules freeze into hexagonal rings; a flake starts on a dust speck, falls 10 min to over an hour, temperature and humidity shape its arms, ~a quintillion molecules, odds of two identical flakes virtually zero",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Do Snowflakes Have Six Sides? #shorts",
+   "url": "https://www.youtube.com/shorts/kKFRUv-_R64"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "Why ice floats",
+   "premise": "ice cube in a glass, molecule spacing and density, then a pond and the glass callback",
+   "example": "Ice cube in a glass; molecule spacing and density; pond, then glass callback",
+   "sources": [],
+   "status": "published",
+   "title": "Why Does Ice Float? The Clue Is Inside the Cube. #shorts",
+   "url": "https://www.youtube.com/shorts/quDC7th-6eI"
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "Why a spoon flips your face",
+   "premise": "distance-dependent reflection in the spoon's bowl, then the convex back",
+   "example": "Reflection in the spoon's bowl changes with distance; then the convex back",
+   "sources": [],
+   "status": "published",
+   "title": "Why Does a Spoon Flip Your Face? #shorts",
+   "url": "https://www.youtube.com/shorts/KyLZ2zAehyI"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Earth's quasi-moon Kamo'oalewa",
+   "premise": "orbits the Sun alongside Earth so it seems to circle us, companion for over a century, spins every ~28 min, may be a chunk of our Moon; China's Tianwen-2 touched down and sampled it Dec 5, 2026",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Earth Has a Secret Second Moon? #shorts",
+   "url": "https://www.youtube.com/shorts/-tMahffkaHw"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Wisdom the Laysan albatross, world's oldest known wild bird",
+   "premise": "ringed on Midway in 1956 by Chandler Robbins, who found her again decades later and lived to 98; at least 75 now, millions of miles flown, back in Dec 2026 with a new mate",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "This Bird Outlived the Man Who Tagged Her #shorts",
+   "url": "https://www.youtube.com/shorts/AivRdxgnQFY"
+  }
+ ]
+}

@@ -32,6 +32,8 @@ Green/red always mean direction. If something is a warning, it's said in words a
 - Every chart carries a small "Hypothetical example" tag (muted ink, top-left of the panel) unless the data is real,
   verified, and labelled with its source and date.
 
+- Candle-based lessons show price with candlesticks. Bid/ask lessons use an order-book ladder.
+
 ## 4. Motion language
 - **Default is stillness.** A shot holds while the viewer reads the chart; motion starts only when something changes.
 - **Cuts are hard cuts.** No white flash, no automatic punch-in. A transition is chosen per cut and must have a reason:

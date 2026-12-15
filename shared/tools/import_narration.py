@@ -1,8 +1,7 @@
-"""DRAFT, not used by any run yet: the latest line-timing change is untested without Whisper.
+"""Make an accepted narration take the TIMING MASTER of a project. Audio in, timings out; it never changes the words.
 
-Make an accepted narration take the TIMING MASTER of a project. Audio in, timings out; it never changes the words.
-
-  scripts/py import_narration.py <project> --audio take.mp3 [--words <folder>/words.py]
+  scripts/py import_narration.py <project> --audio take.mp3 [--words <folder>/words.py]          one full take
+  scripts/py import_narration.py <project> --audio s01.mp3 s02.mp3 ... [--words ...]              one file per sentence
 
 Writes data/narration.wav (24 kHz mono, trimmed, with the script's lead and outro silence) + data/lines.json, then runs
 words.py for data/words.json. Re-run it after EVERY replacement take, then re-run lip sync, check, cues and QC.
@@ -115,7 +114,7 @@ def whisper_ok():
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('project'); ap.add_argument('--audio', required=True)
+    ap = argparse.ArgumentParser(); ap.add_argument('project'); ap.add_argument('--audio', required=True, nargs='+')
     ap.add_argument('--words', help='path to words.py (default: next to this file, or <project>/../scripts)')
     ap.add_argument('--no-whisper', action='store_true'); a = ap.parse_args()
     P = Path(a.project).resolve(); S = json.loads((P / 'script.json').read_text())
@@ -125,27 +124,36 @@ def main():
     words = next((p for p in [Path(a.words)] if p.exists()), None) if a.words else \
         next((p for p in [here / 'words.py', P.parent / 'scripts/words.py'] if p.exists()), None)
     if not words: sys.exit('words.py not found: pass --words <faceless-shorts>/scripts/words.py')
-    x = load(a.audio); q = quiet_mask(x); on = np.where(~q)[0]
-    x = x[max(0, on[0] * HOP - HOP):min(len(x), (on[-1] + 1) * HOP + 3 * HOP)]
-    clipped = float(np.mean(np.abs(x) > 0.995)); x = x / np.abs(x).max() * 0.9
-    lead = float(S.get('lead', 0.35)); outro = float(S.get('outro', 0.9))
-    y = np.concatenate([np.zeros(int(lead * SR)), x, np.zeros(int(outro * SR))])
+    L = S['lines']; groups, cur = [], []                              # whole sentences
+    for i, l in enumerate(L):
+        cur.append(i)
+        if re.search(r'[.?!]["\')]*$', l['text'].strip()) or i == len(L) - 1: groups.append(cur); cur = []
+    if len(a.audio) == 1: groups = [list(range(len(L)))]
+    elif len(a.audio) != len(groups): sys.exit(f'{len(a.audio)} files for {len(groups)} sentences (or give one full take)')
+    lead = float(S.get('lead', 0.35)); outro = float(S.get('outro', 0.9)); W = line_weights([l['text'] for l in L], words)
+    parts, t, times, loose, off, clip = [np.zeros(int(lead * SR))], lead, [], [], 0.0, 0.0
+    for n, (f, g) in enumerate(zip(a.audio, groups)):
+        x = load(f); on = np.where(~quiet_mask(x))[0]; x = x[max(0, on[0] * HOP - HOP):min(len(x), (on[-1] + 4) * HOP)]
+        clip = max(clip, float(np.mean(np.abs(x) > 0.995)))
+        tt, lo, of = line_times(x, {'lines': [L[i] for i in g]}, W[g]) if len(g) > 1 else ([(0.0, len(x) / SR)], [], 0.0)
+        times += [(t + u, t + v) for u, v in tt]; loose += [g[k] for k in lo]; off = max(off, of); parts.append(x); t += len(x) / SR
+        if n < len(groups) - 1: gap = float(L[g[-1]].get('gap', S.get('gap', 0.3))); parts.append(np.zeros(int(gap * SR))); t += int(gap * SR) / SR
+    parts.append(np.zeros(int(outro * SR))); y = np.concatenate(parts); y = y / np.abs(y).max() * 0.9
     (P / 'data').mkdir(exist_ok=True); wav = P / 'data/narration.wav'
     wavfile.write(wav, SR, (y * 32767).astype(np.int16)); dur = len(y) / SR
     use_w = not a.no_whisper and whisper_ok()
-    times, loose, off = line_times(x, S, line_weights([l['text'] for l in S['lines']], words))
-    meta = {'duration': round(dur, 3), 'voice': S.get('voice'), 'timing': 'whisper' if use_w else 'pauses', 'audio': Path(a.audio).name,
-            'lines': [{'i': i, 'text': S['lines'][i]['text'], 'start': round(lead + s, 3), 'end': round(lead + e, 3)} for i, (s, e) in enumerate(times)]}
+    meta = {'duration': round(dur, 3), 'voice': S.get('voice'), 'timing': 'whisper' if use_w else 'pauses', 'audio': [Path(f).name for f in a.audio],
+            'lines': [{'i': i, 'text': S['lines'][i]['text'], 'start': round(s, 3), 'end': round(e, 3)} for i, (s, e) in enumerate(times)]}
     (P / 'data/lines.json').write_text(json.dumps(meta, indent=1))
     for stale in ('words.json', 'mouth.json', 'level.json', 'cues.json', 'mix.wav'): (P / 'data' / stale).unlink(missing_ok=True)
     cmd = [sys.executable, str(words), str(P)]
     if use_w: (P / 'data/_take.wav').write_bytes(wav.read_bytes()); cmd += ['--audio', str(P / 'data/_take.wav')]
     subprocess.run(cmd, check=True); (P / 'data/_take.wav').unlink(missing_ok=True)
     if use_w:
-        m = json.loads((P / 'data/lines.json').read_text()); m.update(timing='whisper', voice=S.get('voice'), audio=Path(a.audio).name)
+        m = json.loads((P / 'data/lines.json').read_text()); m.update(timing='whisper', voice=S.get('voice'), audio=[Path(f).name for f in a.audio])
         (P / 'data/lines.json').write_text(json.dumps(m, indent=1))
     for l in json.loads((P / 'data/lines.json').read_text())['lines']: print(f"{l['i']:2d} {l['start']:6.2f}-{l['end']:6.2f}  {l['text']}")
-    print(f"narration {dur:.2f} s · timing: {meta['timing']} · clipped samples {clipped:.4%}")
+    print(f"narration {dur:.2f} s · timing: {meta['timing']} · clipped samples {clip:.4%}")
     if not use_w:
         print(f'largest pause drift {off:.2f} s · cuts with no pause (placed by length): {loose or "none"}')
         if off > 1.2: print('CHECK: a line end is far from where its text should fall. Confirm the take says this exact script.')

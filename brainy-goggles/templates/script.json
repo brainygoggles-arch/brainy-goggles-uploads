@@ -1,0 +1,15 @@
+{
+  "title": "Under 60 characters #shorts",
+  "voice": "am_puck", "speed": 1.05,
+  "elevenlabs": { "voice": "Mike Mills – Engaging Social Media", "voice_id": "x2Mp3WLNhBEjiIBi4a4f", "model_id": "eleven_v4" },
+  "lead": 0.35, "outro": 0.9, "gap": 0.28, "music": "bed",
+  "sources": ["Publisher, title, URL: the exact fact it supports"],
+  "lines": [
+    { "text": "The everyday puzzle, as a question?" },
+    { "text": "First thing the viewer sees change," },
+    { "text": "then it escalates." },
+    { "text": "The cause." },
+    { "text": "The proof or consequence." },
+    { "text": "Back to the opening image, for the payoff." }
+  ]
+}
