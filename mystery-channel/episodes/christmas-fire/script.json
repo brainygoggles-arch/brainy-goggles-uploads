@@ -1,0 +1,168 @@
+{
+ "title": "Five Children Vanished on Christmas Eve #shorts",
+ "voice": "am_onyx",
+ "speed": 0.95,
+ "elevenlabs": {
+  "voice": "True - Crime & Horror Narrator",
+  "voice_id": "tZssYepgGaQmegsMEXjK",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.12,
+ "outro": 1.9,
+ "music": "none",
+ "disclosure": "Illustrated reconstruction. Not real footage or photos.",
+ "sources": [
+  "Smithsonian Magazine, 'What Happened to the Sodder Children' https://www.smithsonianmag.com/history/what-happened-sodder-children-siblings-who-went-up-in-smoke-west-virginia-house-fire-172429802/",
+  "Wikipedia, 'Sodder children disappearance' https://en.wikipedia.org/wiki/Sodder_children_disappearance"
+ ],
+ "lines": [
+  {
+   "text": "On Christmas Eve, 1945,",
+   "caps": "ON *CHRISTMAS EVE | *1945"
+  },
+  {
+   "text": "nine children went to sleep in this house.",
+   "caps": "*NINE CHILDREN | WENT TO SLEEP | IN THIS *HOUSE"
+  },
+  {
+   "text": "By morning, five of them had vanished.",
+   "caps": "BY MORNING | *FIVE OF THEM | HAD *VANISHED"
+  },
+  {
+   "text": "In the middle of the night,",
+   "caps": "IN THE MIDDLE | OF THE *NIGHT"
+  },
+  {
+   "text": "their mother, Jennie, woke up.",
+   "caps": "THEIR MOTHER | *JENNIE | WOKE UP"
+  },
+  {
+   "text": "Something had hit the roof.",
+   "caps": "*SOMETHING | HAD HIT | THE *ROOF"
+  },
+  {
+   "text": "She heard it roll...",
+   "caps": "SHE HEARD | IT *ROLL"
+  },
+  {
+   "text": "and then, silence.",
+   "caps": "AND THEN | *SILENCE"
+  },
+  {
+   "text": "So she went back to sleep.",
+   "caps": "SO SHE WENT | BACK TO *SLEEP"
+  },
+  {
+   "text": "Half an hour later, she woke up again.",
+   "caps": "*HALF AN HOUR LATER | SHE WOKE UP | *AGAIN"
+  },
+  {
+   "text": "This time, it was the smoke.",
+   "caps": "THIS TIME | IT WAS | THE *SMOKE"
+  },
+  {
+   "text": "She made it out with her husband, George, and four of the children.",
+   "caps": "SHE *MADE IT OUT | WITH HER HUSBAND | *GEORGE | AND *FOUR | OF THE CHILDREN"
+  },
+  {
+   "text": "The other five were trapped upstairs.",
+   "caps": "THE OTHER *FIVE | WERE TRAPPED | *UPSTAIRS"
+  },
+  {
+   "text": "At least, that's what everyone thought.",
+   "caps": "AT LEAST | THAT'S WHAT | *EVERYONE THOUGHT"
+  },
+  {
+   "text": "George ran for his ladder.",
+   "caps": "GEORGE RAN | FOR HIS *LADDER"
+  },
+  {
+   "text": "It always stood against the house.",
+   "caps": "IT *ALWAYS STOOD | AGAINST THE HOUSE"
+  },
+  {
+   "text": "But not tonight.",
+   "caps": "BUT *NOT TONIGHT"
+  },
+  {
+   "text": "He ran to his trucks.",
+   "caps": "HE RAN | TO HIS *TRUCKS"
+  },
+  {
+   "text": "Both had worked the day before.",
+   "caps": "BOTH HAD *WORKED | THE DAY BEFORE"
+  },
+  {
+   "text": "Now, neither one would start.",
+   "caps": "NOW | *NEITHER ONE | WOULD START"
+  },
+  {
+   "text": "He even tried the rain barrel.",
+   "caps": "HE EVEN TRIED | THE RAIN *BARREL"
+  },
+  {
+   "text": "The water was frozen solid.",
+   "caps": "THE WATER | WAS *FROZEN SOLID"
+  },
+  {
+   "text": "So the house burned to the ground.",
+   "caps": "SO THE HOUSE | *BURNED | TO THE GROUND"
+  },
+  {
+   "text": "But when they searched the ashes,",
+   "caps": "BUT WHEN THEY | SEARCHED THE *ASHES"
+  },
+  {
+   "text": "the five children weren't there.",
+   "caps": "THE *FIVE CHILDREN | *WEREN'T THERE"
+  },
+  {
+   "text": "The police blamed bad wiring.",
+   "caps": "THE POLICE BLAMED | BAD *WIRING"
+  },
+  {
+   "text": "Jennie never believed it.",
+   "caps": "JENNIE | *NEVER BELIEVED IT"
+  },
+  {
+   "text": "She wore black for the rest of her life,",
+   "caps": "SHE WORE *BLACK | FOR THE REST | OF HER LIFE"
+  },
+  {
+   "text": "and the family never stopped looking.",
+   "caps": "AND THE FAMILY | *NEVER STOPPED | LOOKING"
+  },
+  {
+   "text": "Then, more than twenty years later,",
+   "caps": "THEN | MORE THAN | *TWENTY YEARS LATER"
+  },
+  {
+   "text": "a letter came.",
+   "caps": "A *LETTER CAME"
+  },
+  {
+   "text": "Inside was a photo of a young man.",
+   "caps": "INSIDE WAS | A *PHOTO | OF A YOUNG MAN"
+  },
+  {
+   "text": "And on the back, someone had written a name.",
+   "caps": "AND ON THE *BACK | SOMEONE HAD WRITTEN | A *NAME"
+  },
+  {
+   "text": "Louis.",
+   "caps": "*LOUIS"
+  },
+  {
+   "text": "One of the five.",
+   "caps": "ONE OF | THE *FIVE"
+  },
+  {
+   "text": "So if the fire didn't take them...",
+   "caps": "SO IF | THE *FIRE | DIDN'T TAKE THEM"
+  },
+  {
+   "text": "who did?",
+   "caps": "*WHO DID?"
+  }
+ ]
+}
