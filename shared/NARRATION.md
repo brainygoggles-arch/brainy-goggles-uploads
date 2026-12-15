@@ -12,13 +12,21 @@ effects, mixing, rendering and QC stay in our pipeline. Never use a channel's vo
 Keys stay in the Claude connector: never in this repo, a script or a chat.
 
 ## 1. Script
-- US audience, natural, accessible English. Open on a specific visual question, a surprising result or a discrepancy; keep
+- US audience, simple spoken English (see "Simple English" below). Open on a specific visual question, a surprising result or a discrepancy; keep
   the viewer oriented as evidence builds; answer the opening question; end on a payoff, callback or useful question.
 - Save two things in the channel's `episodes/<slug>/` folder in this repo: `script.json` (only words that are said) and
   `VOICE-DIRECTION.md` (the performance take). Copy the channel's `templates/`.
 - Direct with punctuation, varied sentence lengths, sparing CAPITALS and deliberate pauses: curiosity, reveal, reset, dry
   punchline. Tags such as `[curious]` or `[pause]` work only on `eleven_v4` / `eleven_v3`, and live only in VOICE-DIRECTION.md.
   Captions contain only words the narrator says.
+
+### Simple English (from the user, 15 Dec 2026; both channels)
+- Use words a 10-year-old knows. Short sentences: about 10 words or less, one idea each.
+- Talk to "you" and "your". Say it the way you would tell a friend.
+- No science, finance or textbook words when an everyday word works: "tiny blood tubes get tight", not "blood vessels constrict".
+  If a lesson is ABOUT a term (Ticks & Tycoons: "stop loss"), say the term once and explain it at once in plain words.
+- Simple must still be true. Never drop a "may", "often" or "one idea is" that the facts need.
+- Before generating the voice, read every line and mark any word a 10-year-old may not know, and any sentence over about 12 words. Rewrite them.
 
 ## 2. Generate
 0. Run setup and words.py with the network guard, in the SAME command: `source shared/tools/net.sh; bash <setup.sh> ...`

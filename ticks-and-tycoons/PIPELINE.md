@@ -73,7 +73,7 @@ Rules that are never broken:
 - Education only. **No** buy/sell calls, entries, price targets, "this stock will…", guaranteed profits, leverage hype,
   fake urgency, or personal advice. Explain uncertainty where it matters.
 - Original wording. Don't copy any creator's script or catchphrases.
-- Natural, accessible English for a US audience; explain each term the first time it appears.
+- Simple English for a US audience: follow "Simple English" in `shared/NARRATION.md`. Explain each trading term in plain words the first time it appears.
 - Title: short, curious, accurate, **under 60 characters, ends with " #shorts"**.
 
 ## 4. Voice, timing, lip-sync

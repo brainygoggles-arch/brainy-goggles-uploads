@@ -27,9 +27,21 @@ leave when a diagram explanation starts. Those who stay watch to the end. So:
 5. **Frame close.** In the first 8 s the hero's head or the key prop fills at least a third of the frame width. No wide shots with empty walls.
    New picture every 1-2 s for the first 8 s, then every 1.5-2.5 s.
 6. **Loop.** The last line leads back into the first, with no dead air. Often end on a short question people can answer in a comment.
-7. **Topics:** prefer a strange true fact or a result that feels wrong over a textbook "why".
+7. **Topics:** things from the viewer's own daily life; see "Topic rule".
 CCL still applies, compressed: result -> twist -> cause -> proof -> callback.
 
 Check before rendering: read line 1 and look at frames 0.0, 1.0, 4.5 and 8.0 s at full size. If any could be cut, or does not add something new,
 rewrite it. Log `"retention_test": true` in the topics.json entry.
 **Test:** the next 6-8 Shorts. After 48 h compare engaged views / views (goal 60%, was about 52%) and average percentage viewed (goal 80%).
+
+## Topic rule (from the user, 15 Dec 2026; wins over any habit of picking trending news)
+The viewer must think "that happens to me". Use `brainy-goggles/TOPIC-QUEUE.md` first, from the top. For a new topic, all four must be YES:
+1. Has it happened to most people recently (body, home, food, sleep, phone, weather)?
+2. Can you understand it in 1 second with the sound off?
+3. Is the real reason different from what most people guess?
+4. Would someone send it to a friend and say "this is you"?
+No space news, rare animals or far-away records. Research on the web (science sites, universities, hospitals, journals), not by browsing
+YouTube Shorts. An existing reel may inspire; never copy its script, idea order or visuals.
+
+## Simple words (from the user)
+Follow "Simple English" in `shared/NARRATION.md`. If a line needs a science word to work, show the thing and use the everyday word instead.
