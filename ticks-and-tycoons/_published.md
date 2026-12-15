@@ -8,3 +8,4 @@ Format: - YYYY-MM-DD | topic id | topic | title | link | QC status
 - 2026-12-11 | tt-0003 | The math of recovering from a loss | Lose 50%, gain 50%. Why aren't you even? #shorts | https://www.youtube.com/shorts/8Bn8iym4dS0 | APPROVED
 - 2026-12-11 | tt-0004 | Kodak: invented the digital camera, then went bankrupt | Kodak invented digital cameras, then went bankrupt #shorts | https://www.youtube.com/shorts/JqVQrH_GO5Q | APPROVED
 - 2026-12-12 | tt-0005 | Support and resistance: when a broken ceiling becomes a floor (role reversal) | When a price ceiling turns into a floor #shorts | https://www.youtube.com/shorts/R65rNi4B54I | APPROVED
+- 2026-12-15 | tt-0006 | A stop-loss is a trigger, not a guaranteed exit price (overnight gaps) | Your stop-loss is not a price guarantee #shorts | https://www.youtube.com/shorts/thhLR4Z7XMw | APPROVED
