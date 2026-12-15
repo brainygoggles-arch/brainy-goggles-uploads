@@ -256,16 +256,23 @@
       "subtopic": "A share is a small piece of a company: what comes with it (a say, maybe some profit) and what does not (its things, a promise)",
       "learning_objective": "Understand that a share is a tiny piece of ownership in a company, that it usually comes with a vote and may bring a part of the profit, and that it does not let you take the company's things or promise any value: a share can fall to zero.",
       "core_explanation": "Cut a company into equal pieces; each piece is one share. Owning one share of 100 makes you a 1-in-100 owner. Shares usually give a vote, and the company may pay out part of its profit (a dividend), but does not have to. The company itself owns its things. If it does badly the piece can be worth less, even nothing.",
-      "hook": "Beginner question, guess game: 'You just bought a stock. So what do you actually own?'",
+      "hook": "Beginner question + guess: 'You just bought a stock. So what do you actually own?'",
       "example": "Hypothetical pizza shop cut into 100 equal slices; one slice is yours",
-      "chart_demo": "",
-      "visual_method": "planned",
+      "chart_demo": "Code-drawn pizza shop (oven, pizza, awning, door); guess board with countdown ring; pen cuts 9 down + 9 across into 100 pieces; one piece (awning + door top) lifts out as 'your share, 1 of 100'; the piece walks in on legs and a glass lid drops over the pizza, 'The shop's' labels; ballot slip drops in a VOTE box ('Usually'); coins shared to ten sample pieces ('Sometimes, part of the profit'); hypothetical candles 10 -> 15 with the shop open, then 15 -> 0 with its lights out; lone price number struck through, pieces fly in and rebuild the shop, yours circled; three guess cards",
+      "visual_method": "illustrated shop sliced into a 10 x 10 puzzle (main device); hook = swinging '1 stock' tag on the awning that flips to '?' (no chart, ticket, tower or film strip); guess board with timer; walking share character; ballot + shared coins; small candle panel under an open/closed shop; pieces rebuild the shop; teacher centred with three answer cards",
       "why_distinct": "Earlier Shorts teach chart reading, order types, loss math and company stories; none defines what a share is or what an owner does and does not get.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "Investor.gov glossary: Stock (ownership position; most stocks provide voting rights)",
+        "The Motley Fool: What is a stock share (a piece of ownership; IF a dividend is paid it is split by shares)",
+        "LegalZoom: Who owns a corporation (shareholders typically cannot access the company's assets)",
+        "Saylor Academy, Legal and Ethical Environment of Business 11.3 (the company owns the property)",
+        "Corporate Finance Institute: What is a stock (no guarantee a price will rise; holders may receive nothing)",
+        "Investor.gov Investor Bulletin 84 (common stock in a bankrupt company is likely to be worthless)"
+      ],
+      "status": "produced",
+      "title": "You bought a stock. What do you actually own? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-15): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (6 sources) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take; Whisper unavailable so no transcript cross-check (take word list matches the script, 109/109) · subtitles readable 5/5 · technically valid 5/5 (35.6 s, 1080x1920, 6.2 MB, -14.1 LUFS) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: two fonts not preloaded (wrong typeface on first frames; fixed in the engine for all later Shorts); your piece looked like a bank card (new crop, awning redrawn); tag cut off by the camera push; 'The shop's' label touching the walking piece; uneven candles in the rise and fall; vote slip sticking out of the box; price number ghosting over the chart in the fade; shop base under the subtitles."
     }
   ]
 }

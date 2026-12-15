@@ -1,0 +1,27 @@
+{
+  "title": "You bought a stock. What do you actually own? #shorts",
+  "topic": "What you really own when you buy a stock (a share is a small piece of a company)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.15, "outro": 0.7, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), Glossary: Stock, https://www.investor.gov/glossary/glossary_terms/stock: a share 'signifies an ownership position (called equity) in a corporation'; 'most stocks also provide voting rights'",
+    "The Motley Fool, What is a stock share, https://www.fool.com/investing/how-to-invest/stocks/what-is-a-stock-share: 'a piece of ownership in a corporation'; IF a company chooses to pay a dividend it is divided by the number of shares",
+    "LegalZoom, Who owns a corporation, https://www.legalzoom.com/articles/who-owns-a-corporation: shareholders typically have no right to run the company or access its assets",
+    "Saylor Academy, The Legal and Ethical Environment of Business 11.3, https://saylordotorg.github.io/text_the-legal-and-ethical-environment-of-business/s14-03-corporations.html: 'as a separate legal entity, the company owns the property'",
+    "Corporate Finance Institute, What is a stock, https://corporatefinanceinstitute.com/learn/resources/equities/what-is-a-stock: no guarantee a price will rise; the company decides on dividends; equity holders may receive nothing",
+    "Investor.gov, Investor Bulletin 84 (bankruptcy), https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-84: common stock in a bankrupt company is likely to be worthless",
+    "The pizza shop, its 100 pieces and all prices in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "You just bought a stock. So what do you actually own?", "key": "actually own" },
+    { "text": "Say it's a pizza shop. The pizza? The oven? Take a guess.", "key": "Take a guess" },
+    { "text": "Cut the whole shop into one hundred equal pieces.", "key": "one hundred equal pieces" },
+    { "text": "Each piece is called a share. One is yours.", "key": "share" },
+    { "text": "But you can't walk in and take a free pizza. The shop owns those.", "key": "The shop owns those" },
+    { "text": "You usually get a vote. And if the shop hands out extra money, you get some.", "key": "vote" },
+    { "text": "Shop does well? Your piece can be worth more. Shop goes broke? It can fall to zero.", "key": "fall to zero" },
+    { "text": "So a stock isn't just a number. It's a tiny piece of a real company.", "key": "tiny piece of a real company" },
+    { "text": "Be honest: what did you guess?", "key": "what did you guess" }
+  ]
+}

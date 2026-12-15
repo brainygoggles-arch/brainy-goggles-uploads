@@ -39,7 +39,7 @@ function draw(t) {
 
 (async () => {
   try {
-    await Promise.all(['900 60px Fraunces', 'italic 700 60px Fraunces', '800 60px Archivo', '700 60px Archivo', '600 60px "IBM Plex Mono"', '700 60px "IBM Plex Mono"', '500 60px "IBM Plex Mono"'].map((f) => document.fonts.load(f)));
+    await Promise.all(['900 60px Fraunces', '700 60px Fraunces', 'italic 700 60px Fraunces', 'italic 900 60px Fraunces', '900 60px Archivo', '800 60px Archivo', '700 60px Archivo', '600 60px "IBM Plex Mono"', '700 60px "IBM Plex Mono"', '500 60px "IBM Plex Mono"'].map((f) => document.fonts.load(f)));
     const script = await (await fetch('script.json', { cache: 'no-store' })).json();
     await loadTiming();
     await loadPresenter();
