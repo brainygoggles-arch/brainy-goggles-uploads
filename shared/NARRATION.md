@@ -28,6 +28,25 @@ Keys stay in the Claude connector: never in this repo, a script or a chat.
 - Simple must still be true. Never drop a "may", "often" or "one idea is" that the facts need.
 - Before generating the voice, read every line and mark any word a 10-year-old may not know, and any sentence over about 12 words. Rewrite them.
 
+### Go-viral rules (from the user, 15 Dec 2026; the same for BOTH channels, every Short)
+Our Shorts teach a fact and people swipe on: 12 Brainy Goggles Shorts had 0 comments. The one that made people FEEL something (the old bird) got about
+four times the likes per view. So every script must have all of these:
+1. **Feel.** Pick ONE feeling before writing: "wow", "aww", "ha, that's me" or "wait, what?". Write it in VOICE-DIRECTION.md. Line 1 and the
+   face on screen must already give it. Talk about the viewer's own life, or someone they love, not about "people" or "scientists".
+2. **Do.** Give the viewer one tiny thing to do while watching: a test, a guess, a bet ("I bet you yawn before this video ends").
+   It must be safe, take 3 seconds and really work. If nothing fits, use a guess with the answer later in the Short.
+3. **Send.** One line people would send to a friend: short, true, about "you", and clear even with no context.
+4. **Answer.** End on a question people can answer in a few words ("Which one are you?"). It can be the loop line. Never beg for likes, shares or subscribes.
+5. **Follow up on winners.** Before taking the next topic, read this channel's last 10 Shorts (Zapier YouTube read; Ticks & Tycoons needs its own
+   connection_id). A winner is at least 48 hours old with 3 times the channel's middle (median) views, or 3 times its middle likes per view with
+   1,000+ views. If there is a NEW winner, add 2 follow-ups under "Winner follow-ups" at the top of this channel's queue: same FEELING, new topic,
+   new example, new look, and still inside the channel's topic rule. Take those first, at most one a day. No winner, or the read fails: just use the queue.
+
+Limits: line 1 must be true, never a trick. No fear about health, no fake urgency. Ticks & Tycoons: the feeling comes from everyday life and curiosity,
+never from profits, getting rich, or fear of losing money.
+**Check before the voice:** point to the feeling, the thing to do, the line to send and the question. If one is missing, rewrite.
+Use the "First line" written in the topic queue unless the fact check shows it is wrong; then fix it and say so in the report.
+
 ## 2. Generate
 0. Run setup and words.py with the network guard, in the SAME command: `source shared/tools/net.sh; bash <setup.sh> ...`
    Without it a half-blocked Whisper download can hang the run.

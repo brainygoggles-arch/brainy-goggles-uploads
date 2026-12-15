@@ -14,6 +14,8 @@ Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill'
 - **Topic ledger:** `brainy-goggles/topics.json` (status planned | review | published | rejected) plus `_published.md`.
 - **References:** `brainy-goggles/references/` (spoon script + voice take for curiosity-to-reveal pacing; ice script for the visual payoff and callback). Learn from them, never reuse their topics.
 
+**Go-viral rules:** follow them in `shared/NARRATION.md` for every Short (feel, do, send, answer, follow up on winners).
+
 ## Retention rules (from the channel's own YouTube data, 15 Dec 2026; these win over everything above)
 What the first 10 Shorts showed: about half the viewers leave at once, most of the rest leave at 4-5 s when the setup starts, and more
 leave when a diagram explanation starts. Those who stay watch to the end. So:

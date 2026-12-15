@@ -40,6 +40,8 @@ Copy `TT/templates/script.json` and `TT/templates/VOICE-DIRECTION.md` (save both
 "Mike Mills – eLearning & Training" (`FGr8QGkaG37Ub1YI8tEG`), read like a clear, engaged instructor. Music `desk`, `fadeIn: false`. **30–40 seconds = about 75–105 words** across 8–12 short lines. Each line can set a `key`
 (the term highlighted in amber in the subtitles; must be a phrase that appears in that line).
 
+**Go-viral rules:** follow them in `shared/NARRATION.md` for every Short (feel, do, send, answer, follow up on winners).
+
 **Opening (most viewers swipe here):** line 1 is a question a real beginner has, in everyday words, and the everyday object is already on screen
 and moving in frame 0. No fade from black, no greeting, no trading term in line 1. Something new by 4-5 s.
 
