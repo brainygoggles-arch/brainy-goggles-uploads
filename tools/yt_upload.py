@@ -11,6 +11,8 @@ A job is a JSON file in outbox/ (Brainy Goggles) or ticks-and-tycoons/outbox/ (T
   "made_for_kids": false, "notify_subscribers": true, "embeddable": true,
   "default_language": "en", "default_audio_language": "en", "license": "youtube"
 }
+A job {"channel": "...", "check_only": true} only signs in and checks the channel id: nothing is uploaded; the result
+says {"status": "checked"}.
 For each job without a result, this script checks the file's md5, signs in as that channel, checks the signed-in
 channel id, uploads, then writes <job>.result.json next to the job:
   {"status": "uploaded", "id", "url", "privacy_status", "upload_status", "channel_id", "uploaded_at"}
@@ -39,6 +41,10 @@ class Fail(Exception):
     def __init__(self, step, msg):
         super().__init__(msg)
         self.step = step
+
+
+class Checked(Exception):
+    """a check_only job finished: signed in as the right channel"""
 
 
 def now():
@@ -128,7 +134,7 @@ def process(job_path, retry_failed):
     res_path = job_path[:-5] + ".result.json"
     if os.path.exists(res_path):
         prev = json.load(open(res_path))
-        if prev.get("status") == "uploaded" or not retry_failed:
+        if prev.get("status") in ("uploaded", "checked") or not retry_failed:
             return None
     job = json.load(open(job_path))
     print(f"== {job_path}: {job.get('title')}")
@@ -138,6 +144,9 @@ def process(job_path, retry_failed):
             raise Fail("job", f"unknown channel {job.get('channel')!r}")
         if not os.path.normpath(job_path).startswith(os.path.normpath(ch["outbox"]) + os.sep):
             raise Fail("job", f"a {job['channel']} job must sit in {ch['outbox']}/")
+        if job.get("check_only") is True:            # sign-in test: no file, no upload
+            check_channel(access_token(os.environ.get(ch["token_env"], "")), ch["channel_id"], ch["title"])
+            raise Checked()
         for k in ("video", "md5", "title"):
             if not job.get(k):
                 raise Fail("job", f"missing field {k!r}")
@@ -158,6 +167,9 @@ def process(job_path, retry_failed):
                   "md5": got, "uploaded_at": now()}
         os.remove(path)
         print(f"   uploaded {result['url']} ({result['privacy_status']})")
+    except Checked:
+        result = {"status": "checked", "channel_id": ch["channel_id"], "title": ch["title"], "checked_at": now()}
+        print(f"   sign-in OK for {ch['title']} (nothing uploaded)")
     except Fail as e:
         result = {"status": "failed", "step": e.step, "error": str(e), "failed_at": now()}
         print(f"   FAILED at {e.step}: {e}")
