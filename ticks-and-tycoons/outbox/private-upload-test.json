@@ -1,0 +1,18 @@
+{
+ "channel": "ticks-and-tycoons",
+ "video": "ticks-and-tycoons/videos/private-upload-test.mp4",
+ "md5": "48d36b5afe670e3c40c45231e7669301",
+ "title": "PRIVATE TEST: GitHub upload",
+ "description": "Private test of the GitHub uploader. Safe to delete.",
+ "tags": [
+  "test"
+ ],
+ "category_id": "27",
+ "privacy_status": "private",
+ "made_for_kids": false,
+ "notify_subscribers": false,
+ "embeddable": true,
+ "default_language": "en",
+ "default_audio_language": "en",
+ "license": "youtube"
+}
