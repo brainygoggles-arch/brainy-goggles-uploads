@@ -3,7 +3,7 @@
 Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill's `brainy-goggles` style (its STYLE.md).
 
 - **Voice:** ElevenLabs "Mike Mills – Engaging Social Media", `x2Mp3WLNhBEjiIBi4a4f`.
-- **Length:** up to 60 seconds when the story earns it. Shorter is fine; never pad. Pacing and shot density follow STYLE.md.
+- **Length:** 22-32 seconds (60-85 spoken words) during the retention test below. The 60-second allowance returns only if the data supports it.
 - **Story (CCL):** open on a concrete everyday science puzzle → an escalating demonstration the viewer can follow → the cause →
   proof or a consequence → back to the opening image or idea for the payoff. Show what changes at each step.
 - **Visuals:** always the traced `gog()` rig, pastel rooms, facial acting, one-word Montserrat captions.
@@ -13,3 +13,23 @@ Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill'
   to upright breathe, pauses before "The distance," reads the ray explanation clearly, lands the soup joke dry.
 - **Topic ledger:** `brainy-goggles/topics.json` (status planned | review | published | rejected) plus `_published.md`.
 - **References:** `brainy-goggles/references/` (spoon script + voice take for curiosity-to-reveal pacing; ice script for the visual payoff and callback). Learn from them, never reuse their topics.
+
+## Retention rules (from the channel's own YouTube data, 15 Dec 2026; these win over everything above)
+What the first 10 Shorts showed: about half the viewers leave at once, most of the rest leave at 4-5 s when the setup starts, and more
+leave when a diagram explanation starts. Those who stay watch to the end. So:
+1. **Surprise first.** Line 1 states or shows the surprising RESULT, not the plain question. The result is already happening in frame 0.
+   Not "Why does metal feel colder?" but "This pan feels freezing. So why is it melting ice faster than wood?"
+2. **No fade from black, no empty lead-in.** Run `python3 brainy-goggles/tools/prep_project.py <project>` right after new_video.sh. Use
+   `"lead": 0.1, "outro": 0.25`. Frame 0 must work as a thumbnail: big subject, face reacting, a 2-5 word label readable without sound.
+3. **Second surprise by 4-5 s.** Never a setup line there ("grab a...", "to see why...", "let's...", "here's the trick").
+4. **Explain the cause in under 8 s** in total, on the real object while it keeps moving. No cutaway diagrams, molecules or bar charts unless
+   the object itself is on screen.
+5. **Frame close.** In the first 8 s the hero's head or the key prop fills at least a third of the frame width. No wide shots with empty walls.
+   New picture every 1-2 s for the first 8 s, then every 1.5-2.5 s.
+6. **Loop.** The last line leads back into the first, with no dead air. Often end on a short question people can answer in a comment.
+7. **Topics:** prefer a strange true fact or a result that feels wrong over a textbook "why".
+CCL still applies, compressed: result -> twist -> cause -> proof -> callback.
+
+Check before rendering: read line 1 and look at frames 0.0, 1.0, 4.5 and 8.0 s at full size. If any could be cut, or does not add something new,
+rewrite it. Log `"retention_test": true` in the topics.json entry.
+**Test:** the next 6-8 Shorts. After 48 h compare engaged views / views (goal 60%, was about 52%) and average percentage viewed (goal 80%).
