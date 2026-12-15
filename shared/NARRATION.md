@@ -26,7 +26,8 @@ Keys stay in the Claude connector: never in this repo, a script or a chat.
 2. Ready: `creative_generate_speech` with the channel's voice_id, `model_id: eleven_v4`, `generations_count: 1`. Poll
    `creative_get_flow_run_status` until `all_completed`, then download `download_url` with curl. Never repeat a call to retry.
    - Whisper installed: ONE full take of the whole script.
-   - No Whisper: one generation per COMPLETE sentence, in order, saved `s01.mp3`, `s02.mp3`, ... This gives exact sentence times.
+   - No Whisper: one generation per group of lines that ends a sentence (a group closes at a line ending in . ? or !), in order, saved
+     `s01.mp3`, `s02.mp3`, ... This gives exact sentence times.
 3. Not ready: use the previous local voice (`voice.py`; Brainy `am_puck` 1.05, Ticks `am_michael` 1.0), carry on, and say in the
    report which check failed.
 
