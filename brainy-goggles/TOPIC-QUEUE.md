@@ -8,7 +8,7 @@ Queue empty? Find a new topic with the topic rule in `CHANNEL.md`, and add 5 mor
 ## Winner follow-ups (take these first; see "Go-viral rules" in shared/NARRATION.md)
 
 ## Queue
-1. [ ] **Your voice sounds weird in recordings.** **First line:** "Your mom has never heard the voice you hear." Surprise: the recording is close to what everyone else hears; the voice in your head is
+1. [x] (2026-12-15) **Your voice sounds weird in recordings.** **First line:** "Your mom has never heard the voice you hear." Surprise: the recording is close to what everyone else hears; the voice in your head is
    the odd one. Cause: you hear yourself through the air AND through your skull bones, and bone makes your voice sound deeper.
    The recording has only the air part, so it sounds higher and thinner. Careful: phone mics and speakers change the sound too, so say "closer to", not "exactly".
    Sources: en.wikipedia.org/wiki/Bone_conduction, fysiobasen.no (why your voice feels different on recordings). Find one stronger source (university or journal).

@@ -201,6 +201,17 @@
    "title": "Why Do Fingers Wrinkle in the Shower?",
    "url": "",
    "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why your voice sounds weird in recordings",
+   "premise": "you hear yourself through the air and through your skull bones; bone adds deep sound; a recording has only the air part, so it is closer to what others hear",
+   "example": "Phone voice message played back; plug-your-ears hum test; Mom hears the phone voice",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "retention_test": true
   }
  ]
 }
