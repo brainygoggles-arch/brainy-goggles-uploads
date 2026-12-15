@@ -37,6 +37,7 @@ A "Whisper model download FAILED" note is fine: word timing falls back to even s
   never as invented candles. Lessons: use **hypothetical** charts (the engine labels them automatically).
 
 ## 3. Script (`ENG/script.json`)
+Reference scripts and voice takes: `TT/references/` (bid-ask spread, liquidity sweep); learn from them, never reuse their topics.
 Copy `TT/templates/script.json` and `TT/templates/VOICE-DIRECTION.md` (save both in `TT/episodes/<slug>/`). Voice: ElevenLabs
 "Mike Mills – eLearning & Training" (`FGr8QGkaG37Ub1YI8tEG`), read like a clear, engaged instructor. Music `desk`, `fadeIn: false`. **45–60 seconds = about 115–150 words** across 10–16 short lines. Each line can set a `key`
 (the term highlighted in amber in the subtitles; must be a phrase that appears in that line).

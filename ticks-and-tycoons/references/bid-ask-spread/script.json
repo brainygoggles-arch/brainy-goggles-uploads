@@ -1,0 +1,69 @@
+{
+  "title": "Why a $50 stock trades at $50.02 #shorts",
+  "topic": "Bid–ask spread and last trade price",
+  "voice": "Mike Mills - eLearning & Training",
+  "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+  "voice_provider": "ElevenLabs",
+  "voice_model": "eleven_v4",
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/ask-price",
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-14",
+    "https://www.chase.com/personal/investments/learning-and-insights/article/bid-ask-spread-insights-for-investors"
+  ],
+  "lines": [
+    {
+      "text": "Your screen says fifty dollars. The next buyer pays fifty dollars and two cents.",
+      "key": "fifty dollars and two cents"
+    },
+    {
+      "text": "Where did those two cents come from?",
+      "key": "two cents"
+    },
+    {
+      "text": "That big fifty is the last price: what someone already paid.",
+      "key": "last price"
+    },
+    {
+      "text": "Now look at the live quote. There are two prices sitting side by side.",
+      "key": "live quote"
+    },
+    {
+      "text": "On this screen, the highest offer from a buyer is forty-nine ninety-eight.",
+      "key": "highest offer"
+    },
+    {
+      "text": "That's the bid. It's what a buyer is offering.",
+      "key": "bid"
+    },
+    {
+      "text": "The cheapest seller is asking fifty oh two. That's the ask.",
+      "key": "ask"
+    },
+    {
+      "text": "The gap between those prices is four cents. That's the spread.",
+      "key": "spread"
+    },
+    {
+      "text": "So if one share trades right at the ask in this snapshot,",
+      "key": "one share"
+    },
+    {
+      "text": "the new buyer pays fifty oh two, even though the last trade was fifty.",
+      "key": "last trade"
+    },
+    {
+      "text": "Quotes can move before an order arrives. That price can change.",
+      "key": "can change"
+    },
+    {
+      "text": "So when you see one big number, remember: that's the last trade.",
+      "key": "last trade"
+    },
+    {
+      "text": "The bid and ask tell you what's available right now.",
+      "key": "bid and ask"
+    }
+  ]
+}

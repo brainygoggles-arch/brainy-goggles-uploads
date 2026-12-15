@@ -12,3 +12,4 @@ Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill'
 - **Performance reference (the spoon episode):** opens with real curiosity, smiles on the upside-down joke, lets the change back
   to upright breathe, pauses before "The distance," reads the ray explanation clearly, lands the soup joke dry.
 - **Topic ledger:** `brainy-goggles/topics.json` (status planned | review | published | rejected) plus `_published.md`.
+- **References:** `brainy-goggles/references/` (spoon script + voice take for curiosity-to-reveal pacing; ice script for the visual payoff and callback). Learn from them, never reuse their topics.

@@ -1,0 +1,20 @@
+{
+  "title": "Why Does Ice Float?",
+  "voice": "am_puck", "speed": 1.05, "lead": 0.35, "outro": 0.9, "gap": 0.24, "music": "bed",
+  "sources": ["https://www.usgs.gov/water-science-school/science/water-density", "https://iapws.org/faqs/faq1"],
+  "lines": [
+    {"text": "Why does ice float in your drink?"},
+    {"text": "Drop a cube into the glass and watch."},
+    {"text": "It dips, then bobs right back up."},
+    {"text": "To see why, zoom in on the water."},
+    {"text": "In the liquid, the molecules crowd together,"},
+    {"text": "but when that same water freezes solid,"},
+    {"text": "they lock into a pattern with bigger gaps."},
+    {"text": "Same amount of water, more room."},
+    {"text": "That makes ice less dense than liquid water,"},
+    {"text": "so the cube floats right at the surface."},
+    {"text": "And that is why a pond freezes from the top."},
+    {"text": "Your glass is doing the same trick."}
+  ]
+}
+

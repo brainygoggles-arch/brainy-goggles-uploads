@@ -1,0 +1,69 @@
+{
+  "title": "Why Price Sweeps the Lows #shorts",
+  "topic": "Liquidity sweeps below two recent lows",
+  "voice": "Mike Mills - eLearning & Training",
+  "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+  "voice_provider": "ElevenLabs",
+  "voice_model": "eleven_v4",
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "https://www.sec.gov/files/access-to-capital-and-market-liquidity-study-dera-2017.pdf#page=70",
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order",
+    "https://www.newyorkfed.org/research/staff_reports/sr125"
+  ],
+  "lines": [
+    {
+      "text": "Watch this candle. It drops below two recent lows… then closes right back above them.",
+      "key": "two recent lows"
+    },
+    {
+      "text": "What happened down there?",
+      "key": "What happened"
+    },
+    {
+      "text": "Liquidity is how easily you can buy or sell without moving the price much.",
+      "key": "Liquidity"
+    },
+    {
+      "text": "Think about a big institution trying to buy thousands of shares. It needs enough people willing to sell.",
+      "key": "big institution"
+    },
+    {
+      "text": "Now look just below those two lows.",
+      "key": "two lows"
+    },
+    {
+      "text": "In this example, that’s where several traders have orders set to sell automatically if price drops there.",
+      "key": "sell automatically"
+    },
+    {
+      "text": "The candle dips. Those orders kick in.",
+      "key": "orders kick in"
+    },
+    {
+      "text": "A big buyer could take the other side.",
+      "key": "take the other side"
+    },
+    {
+      "text": "When price comes back above the lows like this, traders call it a liquidity sweep.",
+      "key": "liquidity sweep"
+    },
+    {
+      "text": "Now watch the same setup again.",
+      "key": "same setup"
+    },
+    {
+      "text": "This time, price breaks below the lows and keeps falling. Same level, different outcome.",
+      "key": "keeps falling"
+    },
+    {
+      "text": "So here’s the question to ask when that line breaks:",
+      "key": "line breaks"
+    },
+    {
+      "text": "Did price come back above, or did it keep going?",
+      "key": "come back above"
+    }
+  ]
+}

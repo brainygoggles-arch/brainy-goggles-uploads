@@ -1,0 +1,71 @@
+{
+  "title": "Why Does a Spoon Flip Your Face?",
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_provider": "ElevenLabs",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "voice_model": "eleven_v4",
+  "lead": 0.35,
+  "outro": 0.9,
+  "music": "bed",
+  "sources": [
+    "https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors",
+    "https://micro.magnet.fsu.edu/primer/java/mirrors/concavemirrors/",
+    "https://www.physics.wisc.edu/instructional/LabManuals/Archive/UWPhysics202Fall22LabManual.pdf#page=62"
+  ],
+  "lines": [
+    {
+      "text": "Why does a spoon flip your face upside down?"
+    },
+    {
+      "text": "Grab a shiny spoon and look into the scooped side."
+    },
+    {
+      "text": "Yep. That's you, hanging from the ceiling."
+    },
+    {
+      "text": "Now try something weird. Bring the same spoon closer."
+    },
+    {
+      "text": "Keep going until you can see just one eye."
+    },
+    {
+      "text": "And there it is. Right side up again."
+    },
+    {
+      "text": "So what changed? The distance."
+    },
+    {
+      "text": "The bowl curves inward, so the light from your face"
+    },
+    {
+      "text": "bounces back at different angles."
+    },
+    {
+      "text": "When you're far enough away, those reflected rays cross."
+    },
+    {
+      "text": "Light from the top ends up at the bottom,"
+    },
+    {
+      "text": "and light from the bottom ends up at the top."
+    },
+    {
+      "text": "Up close, the rays spread out instead,"
+    },
+    {
+      "text": "so your reflection looks upright and bigger."
+    },
+    {
+      "text": "Now turn the spoon over."
+    },
+    {
+      "text": "The back curves outward, so the rays spread out"
+    },
+    {
+      "text": "and you get a tiny, upright you."
+    },
+    {
+      "text": "Two mirrors. One spoon. Still bad at soup."
+    }
+  ]
+}
