@@ -10,7 +10,7 @@ Line times: with Whisper available, words.py aligns the spoken words and line ti
 line ends are matched to the real pauses in the take (speech-time position + pause length), and words are spread
 inside each line as words.py already does. That is close, not exact: data/lines.json says which method was used.
 """
-import argparse, json, re, subprocess, sys
+import argparse, json, os, re, subprocess, sys
 from pathlib import Path
 import numpy as np
 from scipy.io import wavfile
@@ -106,6 +106,13 @@ def line_times(x, S, w):
     return [(cuts[i][1], cuts[i + 1][0]) for i in range(len(texts))], loose, max(off, default=0.0)
 
 
+def whisper_host():
+    """Whisper's file host must be reachable, or its download hangs on retries: then run offline (fails at once)"""
+    os.environ['HF_HUB_DISABLE_XET'] = '1'
+    r = subprocess.run(['curl', '-sS', '-o', '/dev/null', '-m', '10', 'https://us.aws.cdn.hf.co/'], capture_output=True)
+    if r.returncode: os.environ['HF_HUB_OFFLINE'] = '1'
+
+
 def whisper_ok():
     try:
         from faster_whisper import WhisperModel
@@ -141,7 +148,7 @@ def main():
     parts.append(np.zeros(int(outro * SR))); y = np.concatenate(parts); y = y / np.abs(y).max() * 0.9
     (P / 'data').mkdir(exist_ok=True); wav = P / 'data/narration.wav'
     wavfile.write(wav, SR, (y * 32767).astype(np.int16)); dur = len(y) / SR
-    use_w = not a.no_whisper and whisper_ok()
+    whisper_host(); use_w = not a.no_whisper and whisper_ok()
     meta = {'duration': round(dur, 3), 'voice': S.get('voice'), 'timing': 'whisper' if use_w else 'pauses', 'audio': [Path(f).name for f in a.audio],
             'lines': [{'i': i, 'text': S['lines'][i]['text'], 'start': round(s, 3), 'end': round(e, 3)} for i, (s, e) in enumerate(times)]}
     (P / 'data/lines.json').write_text(json.dumps(meta, indent=1))

@@ -21,6 +21,8 @@ Keys stay in the Claude connector: never in this repo, a script or a chat.
   Captions contain only words the narrator says.
 
 ## 2. Generate
+0. Run setup and words.py with the network guard, in the SAME command: `source shared/tools/net.sh; bash <setup.sh> ...`
+   Without it a half-blocked Whisper download can hang the run.
 1. Ready check: the `mcp__Elevenlabs_MCP__` tools are present (ToolSearch), `account_get_usage` shows enough credits left
    (about 1 per character), and `curl -sS -o /dev/null -w '%{http_code}' https://elevenlabsusercontent.com/` is not `000`.
 2. Ready: `creative_generate_speech` with the channel's voice_id, `model_id: eleven_v4`, `generations_count: 1`. Poll

@@ -4,6 +4,7 @@
 # Shared tools (AI voice, word timing, page capture, mixer) are taken from the faceless-shorts skill at run time,
 # so this public repo only holds Ticks & Tycoons' own files. Nothing here touches the Brainy Goggles files.
 set -euo pipefail
+NET="$(cd "$(dirname "$0")/../../.." && pwd)/shared/tools/net.sh"; [ -f "$NET" ] && source "$NET"   # Whisper: download or fail fast, never hang
 SKILL="${1:?path to the faceless-shorts skill folder}"; WORK="${2:?work dir}"
 HERE="$(cd "$(dirname "$0")/.." && pwd)"           # .../ticks-and-tycoons/engine
 mkdir -p "$WORK/scripts" "$WORK/engine"
