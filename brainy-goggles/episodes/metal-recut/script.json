@@ -1,0 +1,17 @@
+{
+ "title": "Why Does This Cold Pan Melt Ice Faster? #shorts",
+ "voice": "Mike Mills – Engaging Social Media", "voice_provider": "ElevenLabs", "voice_id": "x2Mp3WLNhBEjiIBi4a4f", "voice_model": "eleven_v4",
+ "lead": 0.1, "outro": 0.25, "gap": 0.15, "music": "bed",
+ "sources": [
+  "American Physical Society, aps.org/learning-resources/getting-warmer-colder: metal feels colder because heat leaves your fingers faster; ice melts more quickly on metal than on wood",
+  "Exploratorium, annex.exploratorium.edu/xref/exhibits/cold_metal.html: same temperature; the hand indicates heat flow better than actual temperature",
+  "HyperPhysics, hyperphysics.gsu.edu/hbase/tables/thrcn.html: aluminum 205 W/mK, wood 0.04-0.12 W/mK (over 1,000 times)"
+ ],
+ "lines": [
+  {"text": "This pan feels freezing."}, {"text": "So why is it melting ice"}, {"text": "faster than this cozy wood?"},
+  {"text": "And they're the exact same temperature!"}, {"text": "Your hand got fooled."}, {"text": "It doesn't feel how cold the pan is."},
+  {"text": "It feels heat leaving."}, {"text": "And aluminum carries heat"}, {"text": "over a thousand times better than wood."},
+  {"text": "So it grabs heat from your fingers,"}, {"text": "and dumps it into the ice."}, {"text": "Wood? Barely moves any."},
+  {"text": "That pan was never colder."}, {"text": "It's just a heat thief."}, {"text": "So what else in your house"}, {"text": "feels colder than it really is?"}
+ ]
+}
