@@ -43,5 +43,9 @@ The viewer must think "that happens to me". Use `brainy-goggles/TOPIC-QUEUE.md` 
 No space news, rare animals or far-away records. Research on the web (science sites, universities, hospitals, journals), not by browsing
 YouTube Shorts. An existing reel may inspire; never copy its script, idea order or visuals.
 
+## Must look hand-made, not templated
+YouTube does not pay for videos that look made from one template. Every Short needs its own setting, opening picture, example and way of
+showing the cause. The host, colors and captions may stay the same; the story and shots may not.
+
 ## Simple words (from the user)
 Follow "Simple English" in `shared/NARRATION.md`. If a line needs a science word to work, show the thing and use the everyday word instead.

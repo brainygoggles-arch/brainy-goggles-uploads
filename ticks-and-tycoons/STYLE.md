@@ -1,7 +1,7 @@
 # Trading Shorts: art direction ("Night Desk")
 
-The channel looks like a calm, precise trader's desk at night. The charts are the instrument. The presenter is the
-person who has used it for years. Everything on screen should look *placed by someone*, never spat out by a template.
+The channel looks like a calm, precise trader's desk at night. The charts are the instrument. The presenter is a
+friendly cartoon teacher, never a claimed expert or real trader. Everything on screen should look *placed by someone*, never spat out by a template.
 
 ## 1. Palette (only these on screen)
 | role | hex | rule |

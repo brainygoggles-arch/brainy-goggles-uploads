@@ -19,11 +19,9 @@ A "Whisper model download FAILED" note is fine: word timing falls back to even s
 
 ## 1. Pick the topic (no repeats, real learning value)
 1. Read `TT/data/topics.json` **every entry** and `TT/_published.md`.
-2. Alternate the two pillars over the week, roughly 2 lessons : 1 story:
-   - **Lesson:** one trading concept (categories list in topics.json). Beginner-friendly, one idea only.
-   - **Story:** how a real company rose, or the event that sank its stock (e.g. a fraud, a failed product, a crash).
-3. Search the web for what people are asking about right now (trading questions, a company in the news, an
-   anniversary of a famous crash), then choose the single topic with the strongest hook AND a clear lesson.
+2. **Take the next lesson from `TT/TOPIC-QUEUE.md`** (approved by the user; teach the basics in order). Company stories are paused.
+3. Only if the queue is empty: search the web for a basic question beginners ask, one idea only. It must make sense to someone who has never
+   bought a stock. Start from an everyday thing (pizza shop, concert tickets, auction), then go to the chart.
 4. **Duplicate check:** compare the *learning objective* and the *example*, not the title. Reject the topic if a
    viewer of an earlier Short would learn nothing new. A related topic is fine only with a genuinely different
    objective; write the reason in `why_distinct`.
@@ -39,8 +37,17 @@ A "Whisper model download FAILED" note is fine: word timing falls back to even s
 ## 3. Script (`ENG/script.json`)
 Reference scripts and voice takes: `TT/references/` (bid-ask spread, liquidity sweep); learn from them, never reuse their topics.
 Copy `TT/templates/script.json` and `TT/templates/VOICE-DIRECTION.md` (save both in `TT/episodes/<slug>/`). Voice: ElevenLabs
-"Mike Mills – eLearning & Training" (`FGr8QGkaG37Ub1YI8tEG`), read like a clear, engaged instructor. Music `desk`, `fadeIn: false`. **45–60 seconds = about 115–150 words** across 10–16 short lines. Each line can set a `key`
+"Mike Mills – eLearning & Training" (`FGr8QGkaG37Ub1YI8tEG`), read like a clear, engaged instructor. Music `desk`, `fadeIn: false`. **30–40 seconds = about 75–105 words** across 8–12 short lines. Each line can set a `key`
 (the term highlighted in amber in the subtitles; must be a phrase that appears in that line).
+
+**Opening (most viewers swipe here):** line 1 is a question a real beginner has, in everyday words, and the everyday object is already on screen
+and moving in frame 0. No fade from black, no greeting, no trading term in line 1. Something new by 4-5 s.
+
+**Who is talking:** a friendly cartoon teacher who explains how things work. Never present it as a real person, trader, advisor or expert, and never
+give advice. YouTube's monetization policy blocks AI personas that pose as human experts giving financial advice.
+
+**Every Short must be clearly different:** new example, new setting, new opening picture and a new way to show the idea. YouTube does not pay for videos that look
+made from one template.
 
 **Lesson structure (CCL):** start with something specific the viewer can SEE and ask why it happened → define the term in
 simple words → animate the example → answer the opening question → end on an observation they can apply, or ask what they
@@ -84,7 +91,7 @@ cd ENG
 #    fallback voice only if that file's ready check fails:  ../scripts/py ../scripts/voice.py . && ../scripts/py ../scripts/words.py .
 ../scripts/py tools/lipsync.py . WORK/tools/rhubarb/rhubarb   # data/mouth.json + data/level.json (presenter)
 ```
-If the narration is under 45 s, add one useful sentence (never filler); over 60 s, cut.
+If the narration is under 28 s, add one useful sentence (never filler); over 42 s, cut.
 
 After a replacement take, run this whole step again, then `check`, `cues`, mix and QC.
 
@@ -148,7 +155,7 @@ narration clear · subtitles readable · technically valid · licensed assets on
 ```bash
 node tools/capture.mjs cues && ../scripts/py tools/mix.py . && node tools/capture.mjs video renders/final.mp4
 ```
-Check the file: duration 45–60 s, 1080×1920, under 25 MB (else `ffmpeg -crf 23` re-encode). Extract 3 stills from the final MP4 and look at them.
+Check the file: duration 28–42 s, 1080×1920, under 25 MB (else `ffmpeg -crf 23` re-encode). Extract 3 stills from the final MP4 and look at them.
 
 ## 8. Hand-off (GitHub, works with the PC off)
 **Route: follow `REPO/shared/PUBLISH.md`: GitHub uploads first.** The raw link check below is only needed for the Zapier backup.
