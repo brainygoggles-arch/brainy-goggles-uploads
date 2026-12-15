@@ -206,12 +206,21 @@
    "date": "2026-12-15",
    "topic": "Why your voice sounds weird in recordings",
    "premise": "you hear yourself through the air and through your skull bones; bone adds deep sound; a recording has only the air part, so it is closer to what others hear",
-   "example": "Phone voice message played back; plug-your-ears hum test; Mom hears the phone voice",
-   "sources": [],
+   "example": "Deep HELLO (in your head) against thin hello (on video); plug-your-ears hello test; see-through head; phone without the bone part; Mom loves the thin one",
+   "sources": [
+    "University of Tokyo, Why does your own voice sound strange when you hear it played back?, u-tokyo.ac.jp/focus/en/features/z1304_00237.html: you hear yourself through air and bone; a recording is air sound only, which is what other people hear; you still hear yourself through bone with ears covered",
+    "Scientific American, scientificamerican.com/article/why-does-my-voice-sound-different: the head enhances deeper, lower vibrations; a recording drops the bone path",
+    "WHYY / physicist William Hartmann, whyy.org/segments/why-do-our-recorded-voices-sound-strange-to-us: boost in low frequencies that only you get when you listen to yourself",
+    "The Conversation in Popular Science, popsci.com/science/why-your-voice-sounds-weird-on-recordings: recorded voice can sound thinner and higher; we may sound more like the recording to others",
+    "Frontiers for Young Minds 2025, kids.frontiersin.org/articles/10.3389/frym.2025.1480846: only the air part is recorded; microphones and speakers also change it a little (so the script says 'closer to' and 'pretty much')",
+    "Royal Society Open Science 2023, pmc.ncbi.nlm.nih.gov/articles/PMC9929504: own voice travels through the skull; we hear it as lower",
+    "ETS Montreal, etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect: with ears plugged your voice sounds more booming"
+   ],
    "status": "planned",
-   "title": "",
+   "title": "Why Do You Sound So Weird in Videos? #shorts",
    "url": "",
-   "retention_test": true
+   "retention_test": true,
+   "note": "NOT published on 2026-12-15: YouTube refused the upload on both routes (uploadLimitExceeded, the channel's upload limit). The finished, checked video is videos/Why-Do-You-Sound-So-Weird-in-Videos.mp4 (md5 1599e0a84f7173939ce88e25bc0494e1) with its job outbox/voice-in-recordings.json (result: failed, not retried by itself)."
   }
  ]
 }
