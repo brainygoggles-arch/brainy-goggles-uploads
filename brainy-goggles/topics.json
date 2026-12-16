@@ -227,10 +227,17 @@
    "topic": "Why yawns spread (contagious yawning)",
    "premise": "trying to hold a yawn in can make you want it more (one study, 36 adults); chimps and maybe dogs catch yawns; nobody knows for sure why",
    "example": "The yawn is a sleepy lavender puff that hops from face to face on a couch at night; hero tries to hold it in; the word YAWN yawns",
-   "sources": [],
-   "status": "planned",
-   "title": "",
-   "url": "",
+   "sources": [
+    "University of Nottingham press release, 31 Aug 2017, nottingham.ac.uk/news/pressreleases/2017/august/yawning-why-is-it-so-contagious-and-why-should-it-matter.aspx (study in Current Biology): 36 adults; 'our urge to yawn is increased if we are instructed to resist yawning'; chimpanzees and dogs do it too; suggests an automatic reflex in the brain's movement area (so the script says 'one idea')",
+    "TIME, time.com/4923855/resisting-urge-to-yawn: same study; people told to resist had fewer full yawns, more stifled yawns and stronger urges (so the script says 'want it more', not 'yawn more')",
+    "Robert Provine, Yawning, American Scientist 2005, americanscientist.org/sites/americanscientist.org/files/200510314450_646.pdf: 55% yawned while watching yawn videos; 30% of people who read about yawning for 5 minutes yawned, against 11% who read about hiccups",
+    "National Geographic, nationalgeographic.com/science/article/dogs-catch-yawns-from-humans: 21 of 29 dogs yawned after a person yawned; chimps catch yawns too",
+    "Scientific American, scientificamerican.com/blog/thoughtful-animal/searching-for-the-social-in-contagious-yawning: not every dog study found it (so the script says 'may'); the reason is still debated",
+    "University of Washington, faculty.washington.edu/chudler/yawnc.html: 'the reason why yawns are catching is unknown'"
+   ],
+   "status": "published",
+   "title": "Try Not to Yawn Before This Ends #shorts",
+   "url": "https://www.youtube.com/shorts/BBa2VtMZieo",
    "retention_test": true
   }
  ]
