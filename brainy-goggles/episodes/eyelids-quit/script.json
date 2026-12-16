@@ -1,0 +1,136 @@
+{
+ "title": "Your Eyelids Just Quit. Now What? #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "sources": [
+  "Cleveland Clinic, Blinking: my.clevelandclinic.org/health/articles/blinking - 14 to 17 blinks a minute, about 13,440 to 16,320 a day awake",
+  "EyeWiki (American Academy of Ophthalmology), Exposure Keratopathy: eyewiki.aao.org/Exposure_Keratopathy - ulcers, infection and scarring when eyes can't close",
+  "StatPearls, Assessment of the Watery Eye: reflex tearing from corneal exposure",
+  "British Journal of Ophthalmology 2002, 10.1136/bjo.86.4.479: between blinks the tear film thins and may break up; a blink restores it"
+ ],
+ "lines": [
+  {
+   "text": "Your eyelids just quit."
+  },
+  {
+   "text": "You can't blink."
+  },
+  {
+   "text": "Five seconds."
+  },
+  {
+   "text": "Easy."
+  },
+  {
+   "text": "Ten seconds."
+  },
+  {
+   "text": "It starts to sting."
+  },
+  {
+   "text": "The thin layer of tears on your eyes"
+  },
+  {
+   "text": "is breaking up."
+  },
+  {
+   "text": "So your eyes make more tears."
+  },
+  {
+   "text": "But nothing spreads them."
+  },
+  {
+   "text": "They just run down your face."
+  },
+  {
+   "text": "Your friend asks why you're crying."
+  },
+  {
+   "text": "You're not."
+  },
+  {
+   "text": "You're leaking."
+  },
+  {
+   "text": "One minute."
+  },
+  {
+   "text": "You've missed about fifteen blinks."
+  },
+  {
+   "text": "Everything looks blurry."
+  },
+  {
+   "text": "Then a bit of dust lands."
+  },
+  {
+   "text": "Normally, one blink and it's gone."
+  },
+  {
+   "text": "Now it stays."
+  },
+  {
+   "text": "You step outside."
+  },
+  {
+   "text": "Wind."
+  },
+  {
+   "text": "Straight into both eyes."
+  },
+  {
+   "text": "You try a shower."
+  },
+  {
+   "text": "Shampoo."
+  },
+  {
+   "text": "Huge mistake."
+  },
+  {
+   "text": "Night comes."
+  },
+  {
+   "text": "You try to sleep,"
+  },
+  {
+   "text": "with your eyes wide open."
+  },
+  {
+   "text": "You just watch the ceiling."
+  },
+  {
+   "text": "By morning,"
+  },
+  {
+   "text": "the clear front of your eye is drying out."
+  },
+  {
+   "text": "It can get infected."
+  },
+  {
+   "text": "It can even scar."
+  },
+  {
+   "text": "You blink about fifteen thousand times a day,"
+  },
+  {
+   "text": "and never notice."
+  },
+  {
+   "text": "Every blink is a tiny car wash for your eyes."
+  },
+  {
+   "text": "Quick question."
+  },
+  {
+   "text": "How many times did you blink just now?"
+  }
+ ]
+}

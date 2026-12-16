@@ -239,6 +239,53 @@
    "title": "Try Not to Yawn Before This Ends #shorts",
    "url": "https://www.youtube.com/shorts/BBa2VtMZieo",
    "retention_test": true
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "What if your brain stopped filtering out boring signals",
+   "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
+   "example": "nose, socks, tongue, noise, eye-movement blur, the eye's own blood vessels, a friend's voice, a text; brain as a cleaner; callback to the nose",
+   "sources": [
+    "Live Science, Why don't you usually see your nose? (Michael Webster, Univ. of Nevada, Reno): livescience.com/health/why-dont-you-usually-see-your-nose - you can see your nose, you are just not aware of it; your eye's own blood vessels are cancelled out, 'like seeing the world through dead branches'",
+    "Indiana Public Media, A Moment of Science, Saccadic suppression: indianapublicmedia.org/amomentofscience/saccadic-suppression - vision is suppressed before and during fast eye movements, so the world looks steady",
+    "PBS, Why You Can't Smell Yourself (sensory adaptation, clothes on skin): pbs.org/video/why-you-cant-smell-yourself-r2pmcm"
+   ],
+   "status": "review",
+   "title": "Your Brain Just Stopped Ignoring Things #shorts",
+   "url": "",
+   "format_test": "it-just-stopped"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "What if you could not blink",
+   "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
+   "example": "sting, tears that run, missed blinks, dust, wind, shampoo, night, dry cornea; blink counter 15,000 a day; car wash",
+   "sources": [
+    "Cleveland Clinic, Blinking: my.clevelandclinic.org/health/articles/blinking - 14 to 17 blinks a minute, about 13,440 to 16,320 a day awake",
+    "EyeWiki (American Academy of Ophthalmology), Exposure Keratopathy: eyewiki.aao.org/Exposure_Keratopathy - ulcers, infection and scarring when eyes can't close",
+    "StatPearls, Assessment of the Watery Eye: reflex tearing from corneal exposure",
+    "British Journal of Ophthalmology 2002, 10.1136/bjo.86.4.479: between blinks the tear film thins and may break up; a blink restores it"
+   ],
+   "status": "review",
+   "title": "Your Eyelids Just Quit. Now What? #shorts",
+   "url": "",
+   "format_test": "it-just-stopped"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "What if your mouth stopped making saliva",
+   "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
+   "example": "cracker dust, stuck food, no taste, stuck tongue, water loop, breath, 3 a.m. lips, teeth; six cups a day",
+   "sources": [
+    "Cleveland Clinic, Saliva: my.clevelandclinic.org/health/body/saliva - 0.5 to 1.5 liters (2 to 6.3 cups) a day; swallowing would be almost impossible without moisture",
+    "EUFIC, Saliva: eufic.org/en/healthy-living/article/saliva-more-than-just-water-in-your-mouth - taste needs food dissolved in saliva",
+    "NIH News in Health, Spit Happens: newsinhealth.nih.gov/2024/01/spit-happens - blocks germs, protects teeth, talking needs moisture",
+    "BDJ Team 2015 (Nature), dry mouth: trouble speaking, tasting, swallowing, progressing to tooth decay"
+   ],
+   "status": "review",
+   "title": "Your Spit Just Stopped. Big Problem. #shorts",
+   "url": "",
+   "format_test": "it-just-stopped"
   }
  ]
 }
