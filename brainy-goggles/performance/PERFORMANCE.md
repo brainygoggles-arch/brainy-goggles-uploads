@@ -43,6 +43,19 @@ Follow "First second" and "Current test" below. Write in the script.json of ever
 - [ ] Something clearly moves or changes within the first 0.5 s, and the picture changes by 2 s.
 - [ ] Small-screen test: look at frames 0.0, 0.5 and 1.0 at 270 px wide. If you must read to get it, redo it.
 
+### First second, the SOUND (from the user, 16 Dec 2026: it matters as much as the picture)
+The voice must sound most alive in line 1, not at second 8.
+- [ ] Direct it: put the feeling in the tag and make it strong ([shocked], [laughing], [whispering a secret], [excited]), never a calm or "explaining"
+      start. CAPITALS on the one word that carries the feeling, and that word is among the first 3 or 4.
+- [ ] No dramatic pause inside line 1. The pause, if any, comes after it.
+- [ ] One real sound from the picture in the first 0.3 s (a gasp, a chop, a ring, a "hello"), not just a whoosh. It must not cover a word.
+- [ ] Music stays low under line 1. Never an intro sound or music before the voice.
+- [ ] Ear and eye say the same thing: the feeling word lands on the face or action that shows it.
+- [ ] After importing the take run `<scripts>/py brainy-goggles/tools/open_check.py <project>`, and after the final render again with `--video renders/<name>.mp4`.
+      It checks start, words, pauses, pitch and loudness. Pitch is a hint, not a law: a whispered or deep opening may be low on purpose; say so in VOICE-DIRECTION.md.
+- [ ] If it says FIX: first shorten line 1 or change the tag. At most ONE new take per Short, and only if ElevenLabs has more than 5,000 credits left.
+Claude cannot hear. These are measurements; never write that the opening "sounds good".
+
 ### Seconds 5-10 (the second leak)
 The two Shorts measured so far lost about a third of their remaining viewers here. Put a new surprise or a visible change at about 5 s and again at about 8 s.
 Never start the explanation there with a calm picture.
@@ -52,6 +65,7 @@ The next 8 Shorts made by the two scheduled runs all follow "First second" above
 - **face**: one big face with a strong feeling + the line people feel ("That voice you hate? Your mom loves it.")
 - **object**: one big everyday thing already doing the surprising thing
 Give each `"test": "simple-first-second"` and `"opening": "face"/"object"` in shorts.json. Take the style used less so far. Change nothing else on purpose.
+The picture and the sound change together, so this test cannot say which of the two helped. If it wins, test them apart next.
 Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use its turn's style, use the other one and say so.
 
 ## 5. What a run may change by itself
@@ -65,6 +79,8 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 16 Dec 2026: the voice Short opened flat. Line 1 had 9 words and took about 2.8 s, its strong word came at 1.2 s, and its voice was lower than the rest
+  (about 122 Hz against 157). The liveliest lines (about 210 Hz) came at 7-13 s, after half the viewers had gone. One Short, measured, not proven as the cause.
 - 16 Dec 2026: views rise for about 1-2 hours, then nearly stop. The first four Shorts got 1-4 views each from day 3 on. So the first hours decide.
 - 16 Dec 2026: two leaks. About half leave before it counts as an engaged view; in the two Shorts measured, a third or so of the rest leave at 5-10 s.
 - 16 Dec 2026, a hint only: a warm ending about someone you love may bring likes (the bird 3.1 and the voice 2.4 likes per 100 views, usual 1.3).
