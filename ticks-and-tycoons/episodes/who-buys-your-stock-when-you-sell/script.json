@@ -1,0 +1,30 @@
+{
+  "title": "You hit sell. Who just bought your stock? #shorts",
+  "topic": "Who buys your stock when you sell (another investor or a trading firm, normally not the company)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.15, "outro": 0.55, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "The Motley Fool, Secondary market, https://www.fool.com/terms/s/secondary-market: 'A secondary market is where traders buy and sell securities with each other rather than trading with the initial issuer' (the company is usually not in the deal)",
+    "Corporate Finance Institute, Secondary market, https://corporatefinanceinstitute.com/resources/capital_markets/secondary-market/: 'The secondary market is where investors buy and sell securities from other investors'; example: 'Apple would not be involved in the transaction'",
+    "NYSE, paper on market making (Sept 2021), https://www.nyse.com/publicdocs/nyse/NYSE_Paper_on_Market_Making_Sept_2021.pdf: quotes the SEC, a market maker is 'a firm that stands ready to buy or sell a stock at public quoted prices' (a trading firm can be your buyer)",
+    "Kiplinger, What is a market maker, https://www.kiplinger.com/investing/stocks/what-is-a-market-maker: 'Their role is to be the buyer to your seller, or the seller to your buyer' (every trade has two sides)",
+    "FINRA, Understanding market liquidity (Aug 2026), https://www.finra.org/investors/insights/market-liquidity-risk: 'you might not be able to sell at all if no one is willing to buy' (no buyer, no sale)",
+    "The bike, the people, the trading firm and the chart in this video are a hypothetical example. 'Usually' because a company can sometimes buy back its own shares"
+  ],
+  "lines": [
+    { "text": "You hit sell. So who just bought it from you?", "key": "who just bought it" },
+    { "text": "Quick, point at your guess.", "key": "your guess" },
+    { "text": "The company? A stranger? A big trading firm?", "key": "" },
+    { "text": "You sell your old bike. Does the bike factory buy it back? Nope.", "key": "Nope" },
+    { "text": "The kid down the street does.", "key": "kid down the street" },
+    { "text": "Stocks work the same way. The company usually isn't in the deal.", "key": "usually isn't in the deal" },
+    { "text": "Your buyer can be a person, just like you.", "key": "just like you" },
+    { "text": "Or a trading firm. Buying and selling all day is its job.", "key": "trading firm" },
+    { "text": "Look at a chart. Every trade has two sides.", "key": "two sides" },
+    { "text": "One sells. One buys.", "key": "" },
+    { "text": "No buyer? No sale.", "key": "No sale" },
+    { "text": "That stock you couldn't wait to sell? Somebody wanted to buy it.", "key": "wanted to buy it" },
+    { "text": "So, what's the last thing you sold? And who got it?", "key": "who got it" }
+  ]
+}
