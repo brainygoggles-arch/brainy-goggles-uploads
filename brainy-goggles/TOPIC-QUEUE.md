@@ -12,7 +12,7 @@ Queue empty? Find a new topic with the topic rule in `CHANNEL.md`, and add 5 mor
    the odd one. Cause: you hear yourself through the air AND through your skull bones, and bone makes your voice sound deeper.
    The recording has only the air part, so it sounds higher and thinner. Careful: phone mics and speakers change the sound too, so say "closer to", not "exactly".
    Sources: en.wikipedia.org/wiki/Bone_conduction, fysiobasen.no (why your voice feels different on recordings). Find one stronger source (university or journal).
-2. [ ] **Yawns spread.** **First line:** "I bet you yawn before this video ends." Surprise: trying to hold a yawn in makes the urge stronger (one study, 36 adults, Univ. of Nottingham). Dogs and chimps catch yawns too.
+2. [x] (2026-12-16) **Yawns spread.** **First line:** "I bet you yawn before this video ends." Surprise: trying to hold a yawn in makes the urge stronger (one study, 36 adults, Univ. of Nottingham). Dogs and chimps catch yawns too.
    Careful: nobody knows for sure why yawns spread. Say so; that is a good line. Never present "copying" or "brain cooling" as proven.
    Sources: livescience.com/60288-why-are-yawns-so-contagious.html, pbs.org/newshour/science/why-are-yawns-contagious-we-asked-a-scientist
 3. [ ] **A song gets stuck in your head.** **First line:** "There's a song stuck in your head. And it's only a tiny piece of it." Surprise: it is usually just 15-30 seconds of the song; about 9 in 10 people get one every week; chewing gum can help (studies).

@@ -221,6 +221,17 @@
    "url": "",
    "retention_test": true,
    "note": "Finished and checked; publishes 2026-12-16 at 7:30 PM IST (confirmed by the user). On 2026-12-15 YouTube refused it on both routes (uploadLimitExceeded). Keep until then: videos/Why-Do-You-Sound-So-Weird-in-Videos.mp4 (md5 1599e0a84f7173939ce88e25bc0494e1) and outbox/voice-in-recordings.json with its .result.json."
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "Why yawns spread (contagious yawning)",
+   "premise": "trying to hold a yawn in can make you want it more (one study, 36 adults); chimps and maybe dogs catch yawns; nobody knows for sure why",
+   "example": "The yawn is a sleepy lavender puff that hops from face to face on a couch at night; hero tries to hold it in; the word YAWN yawns",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "retention_test": true
   }
  ]
 }
