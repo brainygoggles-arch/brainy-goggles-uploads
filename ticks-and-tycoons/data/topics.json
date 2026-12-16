@@ -282,16 +282,23 @@
       "subtopic": "Eager buyers push a price up, eager sellers push it down; no single person sets it",
       "learning_objective": "Understand that a stock price on the market is simply the price of the latest trade: when buyers want in more than sellers want out, they offer more and price rises; when sellers are keener, they accept less and it falls; no one person sets it.",
       "core_explanation": "One ticket, ten people: they outbid each other and the price goes up. Flip it: ten tickets, one person: sellers undercut each other and it goes down. Shares work the same way, trade by trade. Why people get keen can change any time, so this does not predict anything.",
-      "hook": "Beginner question + guess: 'One ticket left. Ten people want it. What happens to the price?'",
-      "example": "Hypothetical concert ticket: one ticket and ten buyers, then ten tickets and one buyer",
-      "chart_demo": "planned",
-      "visual_method": "planned",
+      "hook": "Beginner question, said over a crowd: 'One ticket left. Ten people want it. What happens to the price?' then 'Say it out loud'",
+      "example": "Hypothetical concert ticket $50 bid up to $90 by ten buyers, then flipped: ten tickets, one buyer, cut to $20; hypothetical share 50 > 59 > 45",
+      "chart_demo": "Ten people reach for one ticket; up/down arrows with a listening microphone; three bidding paddles lift the ticket up a price scale; the whole picture flips over to ten sellers cutting prices for one buyer; ticket spins into '1 share'; empty 'Price boss' chair; buyer and seller shake hands and the deal prints as the last price on a trade tape; vertical tug of war whose rope carries the price block level with live candles; people swap sides and shirts; '?' candle slot",
+      "visual_method": "code-drawn crowd (buyers blue, sellers sand) + concert ticket; main device = vertical tug of war tied to candles; full-picture flip transition; microphone 'say it out loud' prompt; empty chair under a spotlight; trade tape + handshake; 'You' alone vs in the crowd; teacher centred with a blank price to fill in",
       "why_distinct": "tt-x0012 teaches the gap between bid and ask at one moment; tt-0007 teaches what a share is; tt-0005 teaches zones on a chart. None explains why a price changes at all.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "Desjardins Online Brokerage (Disnat), What causes stock prices to change, https://www.disnat.com/en/learning/trading-basics/stock-basics/what-causes-stock-prices-to-change: 'If more people want to buy a stock (demand) than sell it (supply), then the price moves up'; the reverse makes it fall; on why prices change, 'nobody really knows for sure'",
+        "The Motley Fool, Why stocks go up and down, https://www.fool.com/investing/how-to-invest/stocks/why-stocks-go-up-and-down/: 'The current stock price is nothing more than the price at which the last transaction took place'; buyers who miss out raise their offer; 'it's this buying and selling that sets stock prices'",
+        "IG, What causes share prices to change, https://www.ig.com/uk/trading-strategies/what-causes-share-prices-to-change--190128: 'if more people want to buy a share than sell it, the price will rise'; 'if supply is greater than demand, then the price will fall'; 'the market decides what it's worth'",
+        "Nasdaq, What makes stock prices move, https://nasdaq.com/articles/what-makes-stock-prices-move: 'the quoted price of a stock represents only the last price at which a buyer and a seller were both happy to trade'; judging news 'is not an exact science'",
+        "Iowa State University, Ask an Economist (2018), https://www.econ.iastate.edu/node/656: 'stock prices are indeed determined by supply and demand'",
+        "Investing.com, The fallacy of more buyers than sellers (2017), https://www.investing.com/analysis/the-fallacy-of-more-buyers-than-sellers-200272379: every share sold is also bought; what matters is how keen each side is (so the script says 'really want', never 'more buyers than sellers')"
+      ],
+      "status": "produced",
+      "title": "1 ticket, 10 buyers: why stock prices move #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-16): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (6 sources; 'really want' used instead of 'more buyers than sellers' because every trade has both sides) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take (114/114 words match the script); Whisper unavailable so no transcript cross-check · subtitles readable 5/5 · technically valid 5/5 (39.97 s, 1080x1920, 9.5 MB, -14.5 LUFS) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: bodies looked like long aprons (now shirts, trousers, shoes); paddles floated above the hands; 'I'll pay more!' bubble covered the price; handshake arms did not meet; price block covered the buyers' ledge and the 'Buyers' label covered faces; '?' slot sat on the last candle; people sticking out of the chart panel; empty beat in the middle of the flip; one-word last lines and phrases ending on 'a' in subtitles (fixed in the engine for later Shorts)."
     }
   ]
 }

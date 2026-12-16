@@ -11,6 +11,11 @@ function wrap(words) {
   ctx.save(); ctx.font = font(FONT.sans(800), SUB.size);
   const lines = [[]]; let w = 0; const sp = ctx.measureText(' ').width;
   for (const t of words) { const tw = ctx.measureText(t).width; if (w + tw > SUB.maxW && lines[lines.length - 1].length) { lines.push([]); w = 0; } lines[lines.length - 1].push(t); w += tw + sp; }
+  if (lines.length === 2) {                                            // balance the two lines: no single word left on line 2; prefer a break after punctuation
+    const wd = (a) => ctx.measureText(a.join(' ')).width; let best = null;
+    for (let k = 1; k < words.length; k++) { const a = wd(words.slice(0, k)), b = wd(words.slice(k)); if (Math.max(a, b) > SUB.maxW) continue; const c = Math.max(a, b) - (/[.?!,]$/.test(words[k - 1]) ? 160 : 0); if (!best || c < best.c) best = { c, k }; }
+    if (best) { lines[0] = words.slice(0, best.k); lines[1] = words.slice(best.k); }
+  }
   ctx.restore(); return lines;
 }
 
@@ -35,6 +40,7 @@ export function buildCaptions(script) {
       for (let c = 1; c < n; c++) {
         let b = sa + Math.round(c * len / n);
         for (const dlt of [0, 1, -1, 2, -2, 3, -3]) { const k = b + dlt; if (k > cuts[cuts.length - 1] + 2 && k < sb - 2 && /[,;:]$/.test(shown[k - 1]) && fits(cuts[cuts.length - 1], k)) { b = k; break; } }
+        if (/^(a|an|the|of|to|and|you'd|i'll)$/i.test(shown[b - 1]) && b - 1 > cuts[cuts.length - 1] + 2 && fits(b - 1, sb)) b -= 1;   // never end a phrase on "a", "the"...
         cuts.push(b);
       }
       cuts.push(sb);

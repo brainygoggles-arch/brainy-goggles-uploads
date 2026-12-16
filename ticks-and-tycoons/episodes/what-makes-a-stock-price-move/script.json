@@ -1,0 +1,29 @@
+{
+  "title": "1 ticket, 10 buyers: why stock prices move #shorts",
+  "topic": "What makes a stock price move (keen buyers push it up, keen sellers push it down; nobody sets it)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.15, "outro": 0.55, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "Desjardins Online Brokerage (Disnat), What causes stock prices to change, https://www.disnat.com/en/learning/trading-basics/stock-basics/what-causes-stock-prices-to-change: 'If more people want to buy a stock (demand) than sell it (supply), then the price moves up'; the reverse makes it fall; on why prices change, 'nobody really knows for sure'",
+    "The Motley Fool, Why stocks go up and down, https://www.fool.com/investing/how-to-invest/stocks/why-stocks-go-up-and-down/: 'The current stock price is nothing more than the price at which the last transaction took place'; buyers who miss out raise their offer; 'it's this buying and selling that sets stock prices'",
+    "IG, What causes share prices to change, https://www.ig.com/uk/trading-strategies/what-causes-share-prices-to-change--190128: 'if more people want to buy a share than sell it, the price will rise'; 'if supply is greater than demand, then the price will fall'; 'the market decides what it's worth'",
+    "Nasdaq, What makes stock prices move, https://nasdaq.com/articles/what-makes-stock-prices-move: 'the quoted price of a stock represents only the last price at which a buyer and a seller were both happy to trade'; judging news 'is not an exact science'",
+    "Iowa State University, Ask an Economist (2018), https://www.econ.iastate.edu/node/656: 'stock prices are indeed determined by supply and demand'",
+    "Investing.com, The fallacy of more buyers than sellers (2017), https://www.investing.com/analysis/the-fallacy-of-more-buyers-than-sellers-200272379: every share sold is also bought; what matters is how keen each side is (so the script says 'really want', never 'more buyers than sellers')",
+    "The tickets, people and all prices in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "One ticket left. Ten people want it. What happens to the price?", "key": "the price" },
+    { "text": "Up or down? Say it out loud.", "key": "Say it out loud" },
+    { "text": "Up! Someone says, I'll pay more! Then someone else does.", "key": "I'll pay more" },
+    { "text": "Now flip it. Ten tickets, but only one buyer.", "key": "only one buyer" },
+    { "text": "Sellers say, I'll take less! So the price goes down.", "key": "I'll take less" },
+    { "text": "A stock works the same way. No boss sets the price.", "key": "No boss" },
+    { "text": "It's just the last price a buyer and a seller agreed on.", "key": "last price" },
+    { "text": "Buyers really want it? It climbs. Sellers really want out? It drops.", "key": "really want" },
+    { "text": "But people change their minds. So nobody knows the next move.", "key": "nobody knows" },
+    { "text": "You often pay more when everyone else wants it too.", "key": "everyone else wants it too" },
+    { "text": "So, what's the most you'd pay for that last ticket?", "key": "the most you'd pay" }
+  ]
+}
