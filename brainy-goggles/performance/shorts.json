@@ -1,0 +1,215 @@
+{
+ "about": "One entry per public Short of Brainy Goggles. How to fill it in: PERFORMANCE.md. test 'baseline' = the 10 Shorts before any change.",
+ "shorts": [
+  {
+   "id": "-s-gyA_RYg0",
+   "title": "These Shooting Stars Come From a Rock",
+   "published": "2026-12-09T20:51:38Z",
+   "seconds": 34,
+   "test": "baseline",
+   "final": {
+    "views": 1426,
+    "engaged": 747,
+    "avg_pct": 83.2,
+    "likes": 18,
+    "comments": 0,
+    "shares": 5
+   }
+  },
+  {
+   "id": "VcImeVyQATA",
+   "title": "Why Cold Makes You Need to Pee",
+   "published": "2026-12-10T02:30:43Z",
+   "seconds": 32,
+   "test": "baseline",
+   "final": {
+    "views": 1392,
+    "engaged": 745,
+    "avg_pct": 68.0,
+    "likes": 13,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "WLFhFgVHaug",
+   "title": "Why You Can See Your Breath in the Cold",
+   "published": "2026-12-10T08:41:10Z",
+   "seconds": 33,
+   "test": "baseline",
+   "final": {
+    "views": 1228,
+    "engaged": 643,
+    "avg_pct": 62.5,
+    "likes": 17,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "rtF9kRaXsOs",
+   "title": "Why Are Scientists Sending Wood Into Space?",
+   "published": "2026-12-10T14:30:36Z",
+   "seconds": 35,
+   "test": "baseline",
+   "final": {
+    "views": 1258,
+    "engaged": 623,
+    "avg_pct": 75.8,
+    "likes": 19,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "ar6gMGW0jCo",
+   "title": "Why Sunsets Are Already Getting Later",
+   "published": "2026-12-11T05:20:47Z",
+   "seconds": 34,
+   "test": "baseline",
+   "final": {
+    "views": 1420,
+    "engaged": 762,
+    "avg_pct": 51.0,
+    "likes": 12,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "lbnDsujajtY",
+   "title": "Why Is Venus So Bright?",
+   "published": "2026-12-11T15:23:40Z",
+   "seconds": 31,
+   "test": "baseline",
+   "final": {
+    "views": 1208,
+    "engaged": 596,
+    "avg_pct": 50.7,
+    "likes": 16,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "BfIolQ3Kt40",
+   "title": "Why Cold Water Slows Your Heart",
+   "published": "2026-12-12T04:51:02Z",
+   "seconds": 38,
+   "test": "baseline",
+   "final": {
+    "views": 1204,
+    "engaged": 689,
+    "avg_pct": 71.4,
+    "likes": 17,
+    "comments": 0,
+    "shares": 0
+   },
+   "hold": {
+    "1s": 0.97,
+    "3s": 0.95,
+    "5s": 0.88,
+    "8s": 0.63,
+    "half": 0.47,
+    "end": 0.31
+   },
+   "biggest_drop": "5-8 s"
+  },
+  {
+   "id": "kKFRUv-_R64",
+   "title": "Why Do Snowflakes Have Six Sides?",
+   "published": "2026-12-12T06:14:10Z",
+   "seconds": 37,
+   "test": "baseline",
+   "final": {
+    "views": 1241,
+    "engaged": 634,
+    "avg_pct": 75.0,
+    "likes": 12,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "quDC7th-6eI",
+   "title": "Why Does Ice Float? The Clue Is Inside the Cube.",
+   "published": "2026-12-12T18:01:19Z",
+   "seconds": 26,
+   "test": "baseline",
+   "final": {
+    "views": 1214,
+    "engaged": 528,
+    "avg_pct": 64.3,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0
+   },
+   "hold": {
+    "1s": 0.99,
+    "3s": 0.95,
+    "5s": 0.89,
+    "8s": 0.69,
+    "half": 0.41,
+    "end": 0.26
+   },
+   "biggest_drop": "8-11 s"
+  },
+  {
+   "id": "KyLZ2zAehyI",
+   "title": "Why Does a Spoon Flip Your Face?",
+   "published": "2026-12-13T02:00:09Z",
+   "seconds": 50,
+   "test": "baseline",
+   "final": {
+    "views": 1331,
+    "engaged": 721,
+    "avg_pct": 40.8,
+    "likes": 13,
+    "comments": 0,
+    "shares": 1
+   }
+  },
+  {
+   "id": "-tMahffkaHw",
+   "title": "Earth Has a Secret Second Moon?",
+   "published": "2026-12-15T02:00:42Z",
+   "seconds": 32,
+   "early": {
+    "age_h": 11.0,
+    "views": 1175,
+    "likes": 13
+   }
+  },
+  {
+   "id": "AivRdxgnQFY",
+   "title": "This Bird Outlived the Man Who Tagged Her",
+   "published": "2026-12-15T08:19:17Z",
+   "seconds": 36
+  },
+  {
+   "id": "0c_3uNmusac",
+   "title": "Why Does Your Arm Go Dead in Bed? (the user's own reel)",
+   "published": "2026-12-15T20:00:15Z",
+   "seconds": 26
+  },
+  {
+   "id": "BBa2VtMZieo",
+   "title": "Try Not to Yawn Before This Ends",
+   "published": "2026-12-16T02:00:44Z",
+   "seconds": 26
+  },
+  {
+   "id": "fRwFktzdllU",
+   "title": "Why Do You Sound So Weird in Videos?",
+   "published": "2026-12-16T14:01:49Z",
+   "seconds": 28,
+   "note": "at 2.8 h YouTube Studio showed 1,553 views and 813 engaged (52%), stayed to watch 69.7%; public count 1,157 views, 37 likes"
+  },
+  {
+   "id": "hyApXDqtJRk",
+   "title": "Your Brain Just Stopped Ignoring Things (series It Just Stopped)",
+   "published": "2026-12-16T15:30:22Z",
+   "seconds": 58
+  }
+ ]
+}

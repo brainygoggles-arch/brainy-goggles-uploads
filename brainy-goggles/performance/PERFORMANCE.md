@@ -1,0 +1,70 @@
+# Performance loop (asked for by the user, 16 Dec 2026)
+
+Every run, morning and evening, does this BEFORE choosing the topic: **check old Shorts -> learn -> make the next one better.**
+At most 10 minutes. If a read fails, note it in the report and carry on: a failed review never stops the new Short.
+Numbers live in `shorts.json`; `python3 brainy-goggles/tools/perf.py` does all the arithmetic. Never work out medians by hand.
+
+## 1. Check (Zapier YouTube read, default connection = Brainy Goggles)
+Use `_zap_raw_request` / `youtube_make_api_get_request` with method GET and fail_on_errors "false".
+Two checks per Short, because YouTube's numbers arrive at two speeds:
+
+| check | when | read | write in shorts.json |
+|---|---|---|---|
+| early | 9-13 hours old. Each run normally finds the previous run's Short here (about 11 h), so it is like for like | youtube/v3/videos, part=snippet,statistics | `early`: {age_h, views, likes} |
+| final | 4+ days old and the numbers exist (YouTube Analytics is about 3 days behind) | youtubeanalytics v2/reports, dimensions=video, metrics=views,engagedViews,averageViewPercentage,likes,comments,shares | `final`: {...} |
+
+With the final check, also read where people leave: same reports URL, dimensions=elapsedVideoTimeRatio, metrics=audienceWatchRatio,
+filters=video==ID. Divide by the first value and save `hold`: {"1s","3s","5s","8s","half","end"}. Save `biggest_drop`: the steepest
+stretch of about 2-3 s, in seconds, and what was on screen then (use the episode's script.json).
+Add every new public Short to `shorts.json`, the user's own reels too. Public view counts can be lower than YouTube Studio's.
+
+## 2. Learn (perf.py prints this)
+- **Main number: engaged % = engaged views / views.** It shows whether the first second works. Usual 52%, goal 60%.
+- **Second number: average % viewed.** Usual 66%, goal 80%. With `biggest_drop` it shows where the middle fails.
+- **Likes per 100 engaged views:** whether the story works for the people who stay. Usual 2.2.
+- "Stayed to watch" in the Studio app is a DIFFERENT number (higher). Never compare it with engaged %.
+
+**One Short proves nothing.** Normal Shorts here swing from 44% to 57% for no clear reason. So:
+- Never change a rule because of one Short, or because of early numbers.
+- A test ends after 8 Shorts with final numbers. Keep the change if their middle engaged % is 5 or more points above the old one; drop it
+  if it is 5 or more below; otherwise write "no clear difference" and test something else.
+- Between the two styles inside a test (4 Shorts each), 7 points or more is a real hint; less is noise.
+- The same kind of moment is the biggest drop in 3 of the last 5 final checks: the next Shorts must change that moment.
+
+## 3. Use it in the next Short
+Follow "First second" and "Current test" below. Write in the script.json of every new Short:
+`"opening": {"style": "face" or "object", "first_line": "...", "rejected": ["...", "..."], "learned_from": "one line: what old Shorts changed here"}`
+
+### First second (the biggest leak: about half the viewers are gone)
+- [ ] Before the voice, write 3 different openings and pick the strongest. The queue's "First line" is one of the three and may be shortened.
+- [ ] Line 1: 8 words or fewer, finished within about 2 seconds. Say the thing people FEEL first; the explanation comes later.
+- [ ] Frame 0 has ONE subject, at least half the frame wide, with one clear emotion or action.
+- [ ] 3 words or fewer on screen in frame 0 (the caption not counted). Never a label AND a speech bubble together.
+- [ ] Something clearly moves or changes within the first 0.5 s, and the picture changes by 2 s.
+- [ ] Small-screen test: look at frames 0.0, 0.5 and 1.0 at 270 px wide. If you must read to get it, redo it.
+
+### Seconds 5-10 (the second leak)
+The two Shorts measured so far lost about a third of their remaining viewers here. Put a new surprise or a visible change at about 5 s and again at about 8 s.
+Never start the explanation there with a calm picture.
+
+## 4. Current test: "Simple first second" (started 16 Dec 2026)
+The next 8 Shorts made by the two scheduled runs all follow "First second" above and take turns, whatever the time of day:
+- **face**: one big face with a strong feeling + the line people feel ("That voice you hate? Your mom loves it.")
+- **object**: one big everyday thing already doing the surprising thing
+Give each `"test": "simple-first-second"` and `"opening": "face"/"object"` in shorts.json. Take the style used less so far. Change nothing else on purpose.
+Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use its turn's style, use the other one and say so.
+
+## 5. What a run may change by itself
+- Yes: `shorts.json`, and in this file "Current test" (when it has ended by the rules above) and "What we know".
+- No, only suggest it in the report: topics and their order, length, voice, posting times, titles already live, and the rules in CHANNEL.md or shared/.
+- Never loosen: true facts with sources, simple English, no fear, no begging for likes, no copying, hand-made look.
+- Never delete and re-upload a Short to give it a second chance: YouTube says that can look like spam.
+
+## 6. Report (add to the run's normal message, at most 4 short lines)
+1. The last Short's early number against the usual. 2. Any new final number. 3. What was changed in today's Short because of it.
+4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
+
+## What we know (newest first; each line needs numbers)
+- 16 Dec 2026: views rise for about 1-2 hours, then nearly stop. The first four Shorts got 1-4 views each from day 3 on. So the first hours decide.
+- 16 Dec 2026: two leaks. About half leave before it counts as an engaged view; in the two Shorts measured, a third or so of the rest leave at 5-10 s.
+- 16 Dec 2026, a hint only: a warm ending about someone you love may bring likes (the bird 3.1 and the voice 2.4 likes per 100 views, usual 1.3).
