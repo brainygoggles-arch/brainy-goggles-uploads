@@ -79,8 +79,8 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
-- 16 Dec 2026: the voice Short opened flat. Line 1 had 9 words and took about 2.8 s, its strong word came at 1.2 s, and its voice was lower than the rest
-  (about 122 Hz against 157). The liveliest lines (about 210 Hz) came at 7-13 s, after half the viewers had gone. One Short, measured, not proven as the cause.
+- 16 Dec 2026: the voice Short opened flat. Line 1 had 9 words and ended at 2.6 s, its strong word came at 1.2 s, and its voice was lower than the rest
+  (124 Hz against 156). The liveliest lines (about 210 Hz) came at 7-13 s, after half the viewers had gone. One Short, measured, not proven as the cause.
 - 16 Dec 2026: views rise for about 1-2 hours, then nearly stop. The first four Shorts got 1-4 views each from day 3 on. So the first hours decide.
 - 16 Dec 2026: two leaks. About half leave before it counts as an engaged view; in the two Shorts measured, a third or so of the rest leave at 5-10 s.
 - 16 Dec 2026, a hint only: a warm ending about someone you love may bring likes (the bird 3.1 and the voice 2.4 likes per 100 views, usual 1.3).
