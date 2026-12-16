@@ -13,5 +13,4 @@ Format: - YYYY-MM-DD | topic id | topic | title | link | QC status
 - 2026-12-15 | tt-0006 | A stop-loss is a trigger, not a guaranteed exit price (overnight gaps) | Your stop-loss is not a price guarantee #shorts | https://www.youtube.com/shorts/thhLR4Z7XMw | APPROVED
 - 2026-12-15 | tt-0007 | What you really own when you buy a stock (a share is a small piece of a company) | You bought a stock. What do you actually own? #shorts | https://www.youtube.com/shorts/6TgmoFeppIU | APPROVED
 - 2026-12-16 | tt-0008 | What makes a stock price move (keen buyers push it up, keen sellers push it down) | 1 ticket, 10 buyers: why stock prices move #shorts | https://www.youtube.com/shorts/wkJ66t2p6ag | APPROVED
-
 - 2026-12-16 | tt-0009 | Who buys your stock when you sell (another investor or a trading firm, usually not the company) | You hit sell. Who just bought your stock? #shorts | https://www.youtube.com/shorts/qcpVrrBiz1Q | APPROVED
