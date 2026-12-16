@@ -273,6 +273,25 @@
       "title": "You bought a stock. What do you actually own? #shorts",
       "url": "https://www.youtube.com/shorts/6TgmoFeppIU",
       "qc": "APPROVED (2026-12-15): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (6 sources) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take; Whisper unavailable so no transcript cross-check (take word list matches the script, 109/109) · subtitles readable 5/5 · technically valid 5/5 (35.6 s, 1080x1920, 6.2 MB, -14.1 LUFS) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: two fonts not preloaded (wrong typeface on first frames; fixed in the engine for all later Shorts); your piece looked like a bank card (new crop, awning redrawn); tag cut off by the camera push; 'The shop's' label touching the walking piece; uneven candles in the rise and fall; vote slip sticking out of the box; price number ghosting over the chart in the fade; shop base under the subtitles."
+    },
+    {
+      "id": "tt-0008",
+      "date": "2026-12-16",
+      "category": "supply and demand",
+      "topic": "What makes a stock price move",
+      "subtopic": "Eager buyers push a price up, eager sellers push it down; no single person sets it",
+      "learning_objective": "Understand that a stock price on the market is simply the price of the latest trade: when buyers want in more than sellers want out, they offer more and price rises; when sellers are keener, they accept less and it falls; no one person sets it.",
+      "core_explanation": "One ticket, ten people: they outbid each other and the price goes up. Flip it: ten tickets, one person: sellers undercut each other and it goes down. Shares work the same way, trade by trade. Why people get keen can change any time, so this does not predict anything.",
+      "hook": "Beginner question + guess: 'One ticket left. Ten people want it. What happens to the price?'",
+      "example": "Hypothetical concert ticket: one ticket and ten buyers, then ten tickets and one buyer",
+      "chart_demo": "planned",
+      "visual_method": "planned",
+      "why_distinct": "tt-x0012 teaches the gap between bid and ask at one moment; tt-0007 teaches what a share is; tt-0005 teaches zones on a chart. None explains why a price changes at all.",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }

@@ -12,7 +12,7 @@ Company stories are PAUSED until the user says so.
 ## Queue
 1. [x] 2026-12-15 **What do you really own when you buy a stock?** **First line:** "You just bought a stock. So what do you actually own?" A tiny piece of a company. Example: a pizza shop cut into 100 slices. Careful: owning a share does not
    mean you can walk in and take a pizza; a share can fall to zero.
-2. [ ] **What makes a stock price move?** **First line:** "One ticket left. Ten people want it. What happens to the price?" Nobody sets it: eager buyers push it up, eager sellers push it down. Example: one concert ticket, ten buyers; then flip it.
+2. [x] 2026-12-16 **What makes a stock price move?** **First line:** "One ticket left. Ten people want it. What happens to the price?" Nobody sets it: eager buyers push it up, eager sellers push it down. Example: one concert ticket, ten buyers; then flip it.
 3. [ ] **Who buys your stock when you sell?** **First line:** "You hit sell. So who just bought it from you?" Someone on the other side of the trade: another investor or a trading firm. Not the company (normally). Distinct from tt-x0012 (the spread).
 4. [ ] **Why you may not get the price on your screen.** **First line:** "Your screen said $50. Why did you pay $51?" Market order: fast, price not promised. Limit order: your price or better, but it may never fill.
    Source: investor.gov "Understanding Order Types" (checked 15 Dec 2026). Distinct from tt-0006 (stop-loss gaps).
