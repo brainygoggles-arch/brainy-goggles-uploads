@@ -203,7 +203,7 @@
    "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "topic": "Why your voice sounds weird in recordings",
    "premise": "you hear yourself through the air and through your skull bones; bone adds deep sound; a recording has only the air part, so it is closer to what others hear",
    "example": "Deep HELLO (in your head) against thin hello (on video); plug-your-ears hello test; see-through head; phone without the bone part; Mom loves the thin one",
@@ -216,11 +216,10 @@
     "Royal Society Open Science 2023, pmc.ncbi.nlm.nih.gov/articles/PMC9929504: own voice travels through the skull; we hear it as lower",
     "ETS Montreal, etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect: with ears plugged your voice sounds more booming"
    ],
-   "status": "review",
+   "status": "published",
    "title": "Why Do You Sound So Weird in Videos? #shorts",
-   "url": "",
-   "retention_test": true,
-   "note": "Finished and checked; publishes 2026-12-16 at 7:30 PM IST (confirmed by the user). On 2026-12-15 YouTube refused it on both routes (uploadLimitExceeded). Keep until then: videos/Why-Do-You-Sound-So-Weird-in-Videos.mp4 (md5 1599e0a84f7173939ce88e25bc0494e1) and outbox/voice-in-recordings.json with its .result.json."
+   "url": "https://www.youtube.com/shorts/fRwFktzdllU",
+   "retention_test": true
   },
   {
    "date": "2026-12-16",
