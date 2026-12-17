@@ -15,7 +15,7 @@ Queue empty? Find a new topic with the topic rule in `CHANNEL.md`, and add 5 mor
 2. [x] (2026-12-16) **Yawns spread.** **First line:** "I bet you yawn before this video ends." Surprise: trying to hold a yawn in makes the urge stronger (one study, 36 adults, Univ. of Nottingham). Dogs and chimps catch yawns too.
    Careful: nobody knows for sure why yawns spread. Say so; that is a good line. Never present "copying" or "brain cooling" as proven.
    Sources: livescience.com/60288-why-are-yawns-so-contagious.html, pbs.org/newshour/science/why-are-yawns-contagious-we-asked-a-scientist
-3. [ ] **A song gets stuck in your head.** **First line:** "There's a song stuck in your head. And it's only a tiny piece of it." Surprise: it is usually just 15-30 seconds of the song; about 9 in 10 people get one every week; chewing gum can help (studies).
+3. [x] (2026-12-17) **A song gets stuck in your head.** **First line:** "There's a song stuck in your head. And it's only a tiny piece of it." Surprise: it is usually just 15-30 seconds of the song; about 9 in 10 people get one every week; chewing gum can help (studies).
    Careful: sources disagree on whether playing the whole song helps, so leave it out or say so. Use NO real lyrics, melody, song or artist; invent a silly tune.
    Sources: health.clevelandclinic.org/songs-get-stuck-head, sciencealert.com/why-do-songs-get-stuck-in-your-head-a-psychologist-explains-earworms
 4. [ ] **Onions make you cry.** **First line:** "This onion is shooting at your eyes." Surprise: the onion sprays you. Pressing the knife builds pressure, then tiny drops shoot out much faster than the knife moves

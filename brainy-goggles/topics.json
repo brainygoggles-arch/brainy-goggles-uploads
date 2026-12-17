@@ -288,6 +288,15 @@
    "url": "https://www.youtube.com/shorts/F1irviDS6M4",
    "format_test": "it-just-stopped",
    "note": "scheduled in YouTube: public at 12:00 AM IST 17 Dec. New 55-58 s format test, series \"It Just Stopped\"."
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "Why a song gets stuck in your head (earworms)",
+   "premise": "only a tiny piece of a song loops in your head; chewing gum can help",
+   "example": "invented silly tune, no real song",
+   "sources": [],
+   "status": "planned",
+   "retention_test": true
   }
  ]
 }
