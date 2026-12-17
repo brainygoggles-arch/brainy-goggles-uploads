@@ -6,11 +6,12 @@ Numbers live in `shorts.json`; `python3 brainy-goggles/tools/perf.py` does all t
 
 ## 1. Check (Zapier YouTube read, default connection = Brainy Goggles)
 Use `_zap_raw_request` / `youtube_make_api_get_request` with method GET and fail_on_errors "false".
-Two checks per Short, because YouTube's numbers arrive at two speeds:
+Three checks per Short, because views come in waves and YouTube's numbers arrive at two speeds:
 
 | check | when | read | write in shorts.json |
 |---|---|---|---|
 | early | 9-13 hours old. Each run normally finds the previous run's Short here (about 11 h), so it is like for like | youtube/v3/videos, part=snippet,statistics | `early`: {age_h, views, likes} |
+| day 1 | 14-30 hours old (the Short from the same slot yesterday) | same as early | `day1`: {age_h, views, likes}. A second wave often starts 5-15 hours after publishing, so an early number never means "it died" |
 | final | 4+ days old and the numbers exist (YouTube Analytics is about 3 days behind) | youtubeanalytics v2/reports, dimensions=video, metrics=views,engagedViews,averageViewPercentage,likes,comments,shares | `final`: {...} |
 
 With the final check, also read where people leave: same reports URL, dimensions=elapsedVideoTimeRatio, metrics=audienceWatchRatio,
@@ -88,11 +89,18 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 17 Dec 2026: the two best Shorts so far are Spit (14,400 views, 88.4 % stayed to watch) and Voice (5,500, 78.7 %). Likes per 100 views are ordinary (1.2 and 1.6),
+  so likes do not explain it; staying does. Both are about your own mouth or voice, give you something you can feel or try at once, and hold the explanation
+  until about 10 s. Spit: "You bite a cracker. It turns to dust." by 3 s.
+- 17 Dec 2026: the format alone is not the reason. Spit's two sister Shorts (same series, same evening, same length) had about 1,600 views each after a day.
+  Their first 5 s are a countdown (eyelids) and a list (brain): nothing happens to an object you can picture.
+- 17 Dec 2026: the first comments ever came on these Shorts. "What food would you miss most?" got real answers. Ask for ONE easy thing people like to name.
 - 17 Dec 2026, from the transcripts: ALL ten old Shorts opened with a question, mostly "Why...?", and most answered with an explanation by 3-4 s.
   In both Shorts measured, the biggest drop is the moment the explanation starts. So: no plain "Why" question as line 1, no explanation before a second surprise.
 - 17 Dec 2026, a hint only (4 Shorts against 6): topics about your own body or face kept more people, 54.3 % engaged against 49.9 %.
 - 16 Dec 2026: the voice Short opened flat. Line 1 had 9 words and ended at 2.6 s, its strong word came at 1.2 s, and its voice was lower than the rest
   (124 Hz against 156). The liveliest lines (about 210 Hz) came at 7-13 s, after half the viewers had gone. One Short, measured, not proven as the cause.
-- 16 Dec 2026: views rise for about 1-2 hours, then nearly stop. The first four Shorts got 1-4 views each from day 3 on. So the first hours decide.
+- 17 Dec 2026, CORRECTED: the first hours do NOT always decide. "Your Spit Just Stopped" sat near 2,000 views, then climbed from about hour 5 to 14,400 at hour 14;
+  the voice Short went from 1,500 to 5,500 after about hour 8; the yawn Short from 346 at 15 h to 1,203. The first four old Shorts had no such second wave.
 - 16 Dec 2026: two leaks. About half leave before it counts as an engaged view; in the two Shorts measured, a third or so of the rest leave at 5-10 s.
 - 16 Dec 2026, a hint only: a warm ending about someone you love may bring likes (the bird 3.1 and the voice 2.4 likes per 100 views, usual 1.3).

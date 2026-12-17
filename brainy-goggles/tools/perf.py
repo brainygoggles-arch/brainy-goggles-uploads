@@ -16,6 +16,8 @@ print('\nFINAL          engaged %  avg viewed %  likes/100 engaged  biggest drop
 for s in F[-12:]: print(f"{s['id']:<13} {eng(s):8.1f} {s['final']['avg_pct']:12.1f} {lpe(s):16.1f}     {s.get('biggest_drop', '-')}   {s['title'][:44]}")
 print(f"old Shorts, middle: engaged {mid([eng(s) for s in base])} % | viewed {mid([s['final']['avg_pct'] for s in base])} % | likes/100 engaged {mid([lpe(s) for s in base])}")
 if E: print('\nEARLY (9-13 h): middle views', mid([s['early']['views'] for s in E]), '| newest:', E[-1]['title'], E[-1]['early'])
+G = [s for s in D if s.get('day1')]
+if G: print('\nDAY 1 (14-30 h): middle views', mid([s['day1']['views'] for s in G]), '| best:', max(G, key=lambda s: s['day1']['views'])['title'], max(s['day1']['views'] for s in G))
 T = sorted({s['test'] for s in D if s.get('test') not in (None, 'baseline')})
 for t in T:
     al = [s for s in D if s.get('test') == t]; fi = [s for s in al if s.get('final')]
