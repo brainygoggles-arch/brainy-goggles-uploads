@@ -1,0 +1,26 @@
+{
+  "title": "Two shops, same price. Why is one empty? #shorts",
+  "topic": "What is volume (how many shares were traded)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.12, "outro": 0.55, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "Nasdaq glossary, Trading volume, https://www.nasdaq.com/glossary/t/trading-volume: 'The number of shares transacted every day'; 'if A sells 100 shares to B, the volume is 100 shares'",
+    "FINRA, Understanding Market Liquidity and Your Investments, https://www.finra.org/investors/insights/market-liquidity-risk: 'Generally, securities with higher trading volume are more liquid'; with low liquidity 'finding a buyer when you want to sell might be difficult'",
+    "The Motley Fool, What Is Volume in Stocks?, https://www.fool.com/knowledge-center/what-is-volume-in-stock-trading.aspx: volume is 'the number of shares traded during a defined period, typically a day'; 'just one of many tools'",
+    "The juice shops, cups and all prices, charts and volume bars in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "Two shops, same price. Why is one packed and one empty?", "key": "same price" },
+    { "text": "Quick, point at the one you'd pick.", "key": "point" },
+    { "text": "Both tags say $5. So count the cups.", "key": "count the cups" },
+    { "text": "90 sold here. 3 sold there.", "key": "90" },
+    { "text": "Stocks have that count too. It's called volume.", "key": "volume" },
+    { "text": "A share is a tiny piece of a company. Volume is how many were sold that day.", "key": "how many" },
+    { "text": "See the bars under a chart? Tall means busy. Short means quiet.", "key": "bars" },
+    { "text": "On busy days, it's often easier to find a buyer.", "key": "easier" },
+    { "text": "Does a tall bar mean price goes up next? No. Crowds show up for falls, too.", "key": "No" },
+    { "text": "Price says how much. Volume says how many.", "key": "how many" },
+    { "text": "Be honest: did you point at the busy one?", "key": "busy one" }
+  ]
+}

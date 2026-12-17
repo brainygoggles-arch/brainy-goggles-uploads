@@ -360,8 +360,8 @@
       "core_explanation": "Two juice stands charge the same $5. The price tag cannot show that one sold 90 cups and the other 3; you have to count the cups. Stocks have the same count: volume, how many shares were sold that day. Price says how much, volume says how many.",
       "hook": "Side-by-side mismatch, said as a question: 'Two shops, same price. Why is one packed and one empty?' then 'point at the one you'd pick'",
       "example": "Hypothetical: two juice stands, both $5 a cup, 90 cups sold versus 3; then a hypothetical share chart with volume bars",
-      "chart_demo": "planned",
-      "visual_method": "planned: stacked split screen of two juice stands; main device = paper-cup stacks that become the volume bars under a chart",
+      "chart_demo": "Two juice shops one above the other, both $5; sellers side by side with a timer bar; identical tags with '='; 90 cups pile up 5 wide, 3 cups beside them; both piles shrink into volume bars under a candle chart; office tower with one window popping out as '1 share'; click counter runs to 90 while the sun crosses; tall bar packed with people, short bar with one person; busy square with one buyer ringed; tall last bar and a '?'; same tall bar with price up and price down",
+      "visual_method": "split-screen mirrored shops (hook and loop); 'Pick me?' sign with a timer bar; main device = piles of sold cups that become volume bars; window pops out of a tower; hand click counter; people inside a bar; two-endings chart; teacher ends as the empty shop's first customer; one fade, no wipe",
       "why_distinct": "No earlier Short teaches volume. tt-0007 is ownership, tt-0008 why price moves, tt-0009 who is on the other side, tt-x0012 the bid-ask gap, tt-0010 order types. This one adds a second number next to price: how many shares were traded.",
       "sources": [
         "Nasdaq glossary, Trading volume, https://www.nasdaq.com/glossary/t/trading-volume: 'The number of shares transacted every day'; 'if A sells 100 shares to B, the volume is 100 shares'",
@@ -369,10 +369,10 @@
         "The Motley Fool, What Is Volume in Stocks?, https://www.fool.com/knowledge-center/what-is-volume-in-stock-trading.aspx: volume is 'the number of shares traded during a defined period, typically a day'; it is 'just one of many tools'",
         "The juice stands, cups and all prices, charts and volume bars in this video are a hypothetical example"
       ],
-      "status": "planned",
-      "title": "",
+      "status": "produced",
+      "title": "Two shops, same price. Why is one empty? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-17): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (3 sources: Nasdaq, FINRA, Motley Fool; 'often easier' kept, volume does not predict price) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take, every script word matched; Whisper unavailable so no transcript cross-check; take sped up 5%, pause added after 'pick' · subtitles readable 5/5 · technically valid 5/5 (39.15 s, 1080x1920, 6.6 MB, about -14 LUFS) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: title over its small label; 'Pick me?' too wide for the sign; falling cups crossing the number; empty moment before the cups; piles crossing on the way to the chart; '1 share' over the tower; '?' box over the price scale; small candles and a label over them in the two-endings charts; teacher covering the sign and a price tag at the end; line 1 quieter than the rest."
     }
   ]
 }
