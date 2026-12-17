@@ -309,12 +309,20 @@
    "date": "2026-12-17",
    "topic": "What if you could not burp",
    "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse; gas wants out of your throat and can't, so it gurgles and leaves by the other door",
-   "example": "soda, gurgling neck and chest, belly balloon, the other door",
-   "sources": [],
-   "status": "planned",
-   "title": "",
-   "url": "",
-   "format_test": "it-just-stopped"
+   "example": "a burp dies behind a CLOSED sign; soda gas as green buddies banging on a grumpy throat gate; frog in the throat; BLORP in a quiet meeting, blames the chair; burger, balloon belly, flying button; BACK DOOR, elevator with six people; the dog moves out; one can fills three cans",
+   "sources": [
+    "Yale Medicine, R-CPD / No-Burp Syndrome: yalemedicine.org/conditions/retrograde-cricopharyngeus-dysfunction-r-cpdno-burp-syndrome - a muscle at the top of the food pipe 'does not open to allow air to exit'; 'loud gurgling noises from the neck and chest'; 'with each bite of food and sip of a beverage, some air also gets swallowed'; doctors and researchers don't know the cause",
+    "Cleveland Clinic, RCPD: health.clevelandclinic.org/rcpd-retrograde-cricopharyngeus-dysfunction - loud gurgling from chest and lower neck, swollen belly, farting a lot; exact cause unknown",
+    "Johns Hopkins Medicine (Jan 2025), No-Burp Syndrome: hopkinsmedicine.org/news/articles/2025/01/no-burp-syndrome-bringing-back-the-burp - patients embarrassed because other people could hear the noises",
+    "Harvard Health, Letting the air out: health.harvard.edu/staying-healthy/letting-the-air-out - the trapped gas leaves the other way, often a lot; eating fast makes you gulp more air",
+    "Live Science on a 199-person survey (Neurogastroenterology & Motility 2023): livescience.com/health/viruses-infections-disease/no-burp-syndrome-causes-causes-flatulence-awkward-gurgling - around 90% report gurgling or a lot of gas",
+    "University of Florida IFAS, FS379: ask.ifas.ufl.edu/publication/FS379 - most soft drinks hold 3 to 3.5 times their own volume of gas; a Coca-Cola letter quoted at hypertextbook.com/facts/2000/SeemaMeraj.shtml says 3.7 (so the script says 'about three cans')"
+   ],
+   "status": "published",
+   "title": "Your Burps Just Quit. Uh-Oh. #shorts",
+   "url": "https://www.youtube.com/shorts/Z0uZiCHRDFo",
+   "format_test": "it-just-stopped",
+   "retention_test": true
   }
  ]
 }
