@@ -14,7 +14,7 @@ Company stories are PAUSED until the user says so.
    mean you can walk in and take a pizza; a share can fall to zero.
 2. [x] 2026-12-16 **What makes a stock price move?** **First line:** "One ticket left. Ten people want it. What happens to the price?" Nobody sets it: eager buyers push it up, eager sellers push it down. Example: one concert ticket, ten buyers; then flip it.
 3. [x] 2026-12-16 **Who buys your stock when you sell?** **First line:** "You hit sell. So who just bought it from you?" Someone on the other side of the trade: another investor or a trading firm. Not the company (normally). Distinct from tt-x0012 (the spread).
-4. [ ] **Why you may not get the price on your screen.** **First line:** "Your screen said $50. Why did you pay $51?" Market order: fast, price not promised. Limit order: your price or better, but it may never fill.
+4. [x] 2026-12-17 **Why you may not get the price on your screen.** **First line:** "Your screen said $50. Why did you pay $51?" Market order: fast, price not promised. Limit order: your price or better, but it may never fill.
    Source: investor.gov "Understanding Order Types" (checked 15 Dec 2026). Distinct from tt-0006 (stop-loss gaps).
 5. [ ] **What is volume?** **First line:** "Two shops, same price. Why is one packed and one empty?" How many shares changed hands. Example: a busy market stall and an empty one. Careful: volume does not tell you where price goes next.
 6. [ ] **How to spot an uptrend.** **First line:** "Going up, or just bouncing around? Can you tell?" Higher highs and higher lows, like climbing stairs. Distinct from tt-0000 (how a trend breaks). Careful: a trend can end at any time.

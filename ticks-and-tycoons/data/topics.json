@@ -325,6 +325,25 @@
       "title": "You hit sell. Who just bought your stock? #shorts",
       "url": "https://www.youtube.com/shorts/qcpVrrBiz1Q",
       "qc": "APPROVED (2026-12-16): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (5 sources: Motley Fool, CFI, NYSE quoting the SEC, Kiplinger, FINRA; 'usually' kept because a company can sometimes buy back its own shares) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take (115/115 words match the script); Whisper unavailable so no transcript cross-check; 0.85 s pause added after 'your guess' because the take rushed it · subtitles readable 5/5 · technically valid 5/5 (40.19 s, 1080x1920, 6.8 MB, -14.1 LUFS) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: thumb stayed under the subtitles after the press; the hand covered the word SHARE; brick wall stopped halfway; you were cut off at the screen edge at the factory; the kid's hands missed the handlebars; the pen ring crossed faces and labels; 'Buys' label and flying shares overlapped; trade dots appeared too late to read; empty coin halves (now 'Side 1 / Side 2'); divider line ran through the title; worried face under 'Finally gone!'; cluttered fade into the last scene (now one amber wipe). Published public 2026-12-16 20:00 IST through GitHub (channel UCILnVTiH3EMnmCpPAQz4V5g)."
+    },
+    {
+      "id": "tt-0010",
+      "date": "2026-12-17",
+      "category": "how trades work",
+      "topic": "Why you may not get the price on your screen (market order vs limit order)",
+      "subtopic": "The price on the screen is the last trade; a market order is fast with no promised price, a limit order keeps your price but may never fill",
+      "learning_objective": "Understand that the price on a screen is what the last buyer paid, not a promise; that a market order is fast but its price is not promised; and that a limit order to buy never pays more than your limit but may never fill.",
+      "core_explanation": "Send your little brother to buy shoes with a note. 'Just get them!' is a market order: he is quick, but if the $50 pair is gone he pays $51. 'Fifty dollars, not one dollar more!' is a limit order: he never pays more, but he may come home with nothing. Each note gives something up.",
+      "hook": "Numbers that do not match: 'Your screen said fifty dollars. Why did you pay fifty-one?' (a receipt prints 51 next to a phone that says 50)",
+      "example": "Hypothetical: little brother sent to a shoe stall with one of two notes; $50 pair gone, next pair $51; then the same on a hypothetical chart with a limit line at 50",
+      "chart_demo": "planned",
+      "visual_method": "planned",
+      "why_distinct": "tt-0006 teaches stop orders (a trigger price and overnight gaps when selling); tt-x0012 teaches the gap between the buying and selling price at one moment; tt-0008 teaches why a price moves; tt-0009 teaches who is on the other side. None compares the two basic ways to place an order, or says that the price on the screen is the last trade.",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }
