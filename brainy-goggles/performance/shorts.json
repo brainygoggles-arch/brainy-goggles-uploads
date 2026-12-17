@@ -342,7 +342,6 @@
    "seconds": 56,
    "test": null,
    "series": "it-just-stopped",
-   "opening": "face",
    "script": "episodes/burps-quit"
   }
  ]
