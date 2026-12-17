@@ -203,13 +203,37 @@
    "title": "Why Do You Sound So Weird in Videos?",
    "published": "2026-12-16T14:01:49Z",
    "seconds": 28,
-   "note": "at 2.8 h YouTube Studio showed 1,553 views and 813 engaged (52%), stayed to watch 69.7%; public count 1,157 views, 37 likes"
+   "note": "at 2.8 h YouTube Studio showed 1,553 views and 813 engaged (52%), stayed to watch 69.7%; public count 1,157 views, 37 likes",
+   "early": {
+    "age_h": 10.9,
+    "views": 2229,
+    "likes": 53
+   }
   },
   {
    "id": "hyApXDqtJRk",
    "title": "Your Brain Just Stopped Ignoring Things (series It Just Stopped)",
    "published": "2026-12-16T15:30:22Z",
-   "seconds": 58
+   "seconds": 58,
+   "early": {
+    "age_h": 9.4,
+    "views": 1310,
+    "likes": 28
+   }
+  },
+  {
+   "id": "V6TjgO6RRAY",
+   "title": "Your Eyelids Just Quit. Now What? (series It Just Stopped)",
+   "published": "2026-12-16T17:00:10Z",
+   "seconds": 57,
+   "test": null
+  },
+  {
+   "id": "F1irviDS6M4",
+   "title": "Your Spit Just Stopped. Big Problem. (series It Just Stopped)",
+   "published": "2026-12-16T18:30:11Z",
+   "seconds": 57,
+   "test": null
   }
  ]
 }

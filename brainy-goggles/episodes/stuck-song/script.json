@@ -1,0 +1,79 @@
+{
+ "title": "Ugh, Why Is That Song Stuck in Your Head? #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "face",
+  "first_line": "Ugh, that song is stuck again!",
+  "rejected": [
+   "There's a song stuck in your head. And it's only a tiny piece of it. (the queue's line, shortened into lines 0-1)",
+   "Wobbly waffle, wobbly waffle! Now it's stuck."
+  ],
+  "learned_from": "The voice Short opened flat (9 words, strong word late, low pitch): line 1 here is 6 words and starts on the feeling word 'Ugh'. New surprises at about 5 s and 8 s, where viewers left before."
+ },
+ "sources": [
+  "Cleveland Clinic (2025), health.clevelandclinic.org/songs-get-stuck-head: 'Most earworms are just a portion of a song running 15 to 30 seconds'; nearly 90% of people in one study get them at least once a week; chewing gum can reduce musical thoughts by interfering with verbal memory; hard to pinpoint exactly what starts one",
+  "Harvard Gazette (2021), news.harvard.edu/gazette/story/2021/12/harvard-scientist-on-why-that-song-is-stuck-in-your-head: a looped piece of music, 'usually about 20 seconds long'",
+  "University of Reading study (Beaman et al., 2015) via ScienceDaily, sciencedaily.com/releases/2015/04/150428082010.htm: three experiments; 'gum-chewing reduced the number of times the tune was consciously experienced'; chewing is like the silent inner voice; tapping helped less",
+  "The Conversation in ScienceAlert (2025), sciencealert.com/why-do-songs-get-stuck-in-your-head-a-psychologist-explains-earworms: Finnish study, more than 90% get earworms at least weekly; British researchers: gum uses the same muscles as the inner voice. Sources disagree on playing the whole song, so it is left out"
+ ],
+ "lines": [
+  {
+   "text": "Ugh, that song is stuck again!"
+  },
+  {
+   "text": "And it's just one tiny piece,"
+  },
+  {
+   "text": "maybe twenty seconds, on repeat."
+  },
+  {
+   "text": "Here, try mine."
+  },
+  {
+   "text": "Wobbly waffle, wobbly waffle,"
+  },
+  {
+   "text": "wobbly waffle, whoops!"
+  },
+  {
+   "text": "Now try not to hear it."
+  },
+  {
+   "text": "One idea: the voice in your head"
+  },
+  {
+   "text": "keeps singing along."
+  },
+  {
+   "text": "So give your mouth a job."
+  },
+  {
+   "text": "Chew some gum!"
+  },
+  {
+   "text": "In tests, people chewing gum"
+  },
+  {
+   "text": "heard the tune less."
+  },
+  {
+   "text": "About nine in ten people"
+  },
+  {
+   "text": "get a stuck song every week."
+  },
+  {
+   "text": "Sorry about the waffle."
+  },
+  {
+   "text": "Which song is in your head?"
+  }
+ ]
+}
