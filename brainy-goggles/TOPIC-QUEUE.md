@@ -6,8 +6,27 @@ The notes are a starting point: open the sources again and check every fact befo
 Queue empty? Find a new topic with the topic rule in `CHANNEL.md`, and add 5 more candidates at the bottom under "Ideas" (not approved yet).
 
 ## Winner follow-ups (take these first; see "Go-viral rules" in shared/NARRATION.md)
+Chosen from the channel's own data on 17 Dec 2026, when the user asked for topics like the Shorts that perform. "when" = which daily run may take it.
+**Evening run only: series "It Just Stopped" (follow-ups of Spit, 14,400 views).** 50-58 seconds. Model: `episodes/spit-stops/` (script, shots.js) and `engine-extras/`.
+Copy its SHAPE, never its scenes or jokes: one body thing quits -> by 3 s you do something ordinary and it goes wrong on a real object -> 5 or 6 scenes of
+one normal day, each worse -> one short "because" per scene (under 2 s, first one not before 9 s) -> a surprising number -> a question that names ONE easy thing.
+Funny and a little gross, never scary: no threats of death, no medical advice. In shorts.json: `"test": null, "series": "it-just-stopped"`.
+- F1. [ ] when: evening. **Your burps just quit.** **First line:** "Your burps just quit. You drink a soda." Surprise: the gas wants out and can't; your neck and chest gurgle out loud; it has to
+   leave by the other door. This is real: no-burp syndrome, a throat muscle that does not open. Ask: "Which drink would you give up?" Use gurgle sounds.
+   Careful: do not say what causes the syndrome (doctors do not know). No treatment advice. Sources: hopkinsmedicine.org (No-Burp Syndrome, Jan 2025), yalemedicine.org (R-CPD).
+- F2. [ ] when: evening. **Your snot just stopped.** **First line:** "Your snot just stopped. Breathe in." Surprise: snot warms and wets the air and traps dust and germs, so a dry nose stings, cracks and can bleed.
+   Number: about 200 ml of nose snot a day (Karolinska). Ask: "What smell would you miss most?" Careful: find a solid source before saying smell needs mucus; the "ten liters" figure is the whole body.
+   Sources: news.ki.se/mucus-and-snot-more-important-than-you-think, livescience.com/52341-nose.html.
+- F3. [ ] when: evening. **Your voice just quit.** (joins both winners) **First line:** "Your voice just quit. You call your dog." Surprise: nothing comes out, all day: a call, a drive-through, a scream at a spider.
+   Cause: the cords in your throat are swollen. Ask: "Who would you call first?" Careful: sources disagree on whispering, so leave it out or check. Not the same as the voice-in-videos Short: no bones, no recordings.
+   Sources: health.clevelandclinic.org/losing-your-voice-whats-going-on-in-your-body. Find one source on how the cords make sound.
+**Morning run only: short ones (22-32 s) like Voice (5,500 views): something you can test on yourself while watching.**
+- F4. [ ] when: morning. **One side of your nose is off.** **First line:** "Breathe in. One side is blocked, isn't it?" Surprise: your nose takes turns, side by side, and you never notice. Ask: "Left or right?"
+   Careful: not everyone, and not always: say "often". Sources disagree on the timing (about every 2 hours, or 4-6): say "every few hours".
+   Sources: health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril, livescience.com/breathing-nose-sides.
 
 ## Queue
+(Items 4-6: when: morning. The evening run takes them only when no evening follow-up is left.)
 1. [x] (2026-12-16) **Your voice sounds weird in recordings.** **First line:** "Your mom has never heard the voice you hear." Surprise: the recording is close to what everyone else hears; the voice in your head is
    the odd one. Cause: you hear yourself through the air AND through your skull bones, and bone makes your voice sound deeper.
    The recording has only the air part, so it sounds higher and thinner. Careful: phone mics and speakers change the sound too, so say "closer to", not "exactly".
@@ -31,6 +50,8 @@ Queue empty? Find a new topic with the topic rule in `CHANNEL.md`, and add 5 mor
    Sources: medicalnewstoday.com/articles/324666, livescience.com/39225-why-people-twitch-falling-asleep.html
 
 ## Ideas (not approved yet)
+- Your sweat just quit (series; true danger is heatstroke, so hard to keep light) · snoring that does not wake you · embarrassing memories at night (mind topics have been average here: 1,200-1,600 views)
+- Weak fit, checked 17 Dec 2026: stomach acid stops (real effects are slow and medical) · food on a plane · waking before the alarm · time feels faster with age · never seeing sunlight. Never: helium (dangerous to copy).
 
 ## Already made by the user (15 Dec 2026): NEVER make these again
 The user made these six reels himself and uploads them himself. They are in `topics.json`. Never pick one, or a close version of one.

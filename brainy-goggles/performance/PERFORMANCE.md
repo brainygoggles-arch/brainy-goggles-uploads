@@ -71,7 +71,7 @@ The two Shorts measured so far lost about a third of their remaining viewers her
 Never start the explanation there with a calm picture.
 
 ## 4. Current test: "Simple first second" (started 16 Dec 2026)
-The next 8 Shorts made by the two scheduled runs all follow "First second" above and take turns, whatever the time of day:
+The next 8 short ones (22-32 s; normally the morning run's) count for this test. Series Shorts follow "First second" too but do not count. They all follow "First second" above and take turns, whatever the time of day:
 - **face**: one big face with a strong feeling + the line people feel ("That voice you hate? Your mom loves it.")
 - **object**: one big everyday thing already doing the surprising thing
 Give each `"test": "simple-first-second"` and `"opening": "face"/"object"` in shorts.json. Take the style used less so far. Change nothing else on purpose.
@@ -89,6 +89,9 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 17 Dec 2026, views by kind of topic (middle): world and science 1,250 (8 Shorts) · body, explained with "why" 1,250 (4) · mind and habits 1,380 (4) · series "It Just Stopped" 1,600, 1,560
+  and 14,400 (3). So "about your body" is not enough by itself. What stands out: something of YOURS breaks and you feel it on a real object within 3 s.
+- 17 Dec 2026: viewers so far: US about half the views and the longest watching (77 % viewed; India 45 %). Ages 25-44 about half, 13-17 about a fifth. Numbers end around 14 Dec.
 - 17 Dec 2026: the two best Shorts so far are Spit (14,400 views, 88.4 % stayed to watch) and Voice (5,500, 78.7 %). Likes per 100 views are ordinary (1.2 and 1.6),
   so likes do not explain it; staying does. Both are about your own mouth or voice, give you something you can feel or try at once, and hold the explanation
   until about 10 s. Spit: "You bite a cracker. It turns to dust." by 3 s.

@@ -4,6 +4,7 @@ Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill'
 
 - **Voice:** ElevenLabs "Mike Mills – Engaging Social Media", `x2Mp3WLNhBEjiIBi4a4f`.
 - **Length:** 22-32 seconds (60-85 spoken words) during the retention test below. The 60-second allowance returns only if the data supports it.
+  Exception since 17 Dec 2026 (Spit: 57 s, 88.4 % stayed): the series "It Just Stopped" may run 50-58 seconds, evening run only. Everything else keeps 22-32 s.
 - **Story (CCL):** open on a concrete everyday science puzzle → an escalating demonstration the viewer can follow → the cause →
   proof or a consequence → back to the opening image or idea for the payoff. Show what changes at each step.
 - **Visuals:** always the traced `gog()` rig, pastel rooms, facial acting, one-word Montserrat captions.
