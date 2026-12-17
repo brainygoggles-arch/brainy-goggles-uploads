@@ -202,7 +202,13 @@
    "title": "This Bird Outlived the Man Who Tagged Her",
    "published": "2026-12-15T08:19:17Z",
    "seconds": 36,
-   "script": "transcripts.json"
+   "script": "transcripts.json",
+   "late_check": {
+    "age_h": 52.6,
+    "views": 1531,
+    "likes": 46,
+    "source": "public count, late"
+   }
   },
   {
    "id": "0c_3uNmusac",
@@ -244,6 +250,13 @@
     "subs": 7,
     "watch_h": 25.0,
     "source": "YouTube Studio, sent by the user"
+   },
+   "day1b": {
+    "age_h": 22.9,
+    "views": 6698,
+    "likes": 109,
+    "comments": 2,
+    "source": "public count"
    }
   },
   {
@@ -298,6 +311,13 @@
     "subs": 19,
     "watch_h": 142.7,
     "source": "YouTube Studio, sent by the user"
+   },
+   "day1b": {
+    "age_h": 18.4,
+    "views": 18430,
+    "likes": 283,
+    "comments": 6,
+    "source": "public count"
    }
   },
   {
@@ -307,7 +327,13 @@
    "seconds": 30,
    "test": "simple-first-second",
    "opening": "face",
-   "script": "episodes/stuck-song"
+   "script": "episodes/stuck-song",
+   "early": {
+    "age_h": 10.9,
+    "views": 1561,
+    "likes": 26,
+    "comments": 2
+   }
   }
  ]
 }
