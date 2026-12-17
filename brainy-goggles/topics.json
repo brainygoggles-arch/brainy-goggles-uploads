@@ -304,6 +304,17 @@
    "retention_test": true,
    "title": "Ugh, Why Is That Song Stuck in Your Head? #shorts",
    "url": "https://www.youtube.com/shorts/T2bsWHyYAgg"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "What if you could not burp",
+   "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse; gas wants out of your throat and can't, so it gurgles and leaves by the other door",
+   "example": "soda, gurgling neck and chest, belly balloon, the other door",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "format_test": "it-just-stopped"
   }
  ]
 }

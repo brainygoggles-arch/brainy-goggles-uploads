@@ -12,7 +12,7 @@ These four may be taken twice a day, one per run (the "at most one a day" limit 
 Copy its SHAPE, never its scenes or jokes: one body thing quits -> by 3 s you do something ordinary and it goes wrong on a real object -> 5 or 6 scenes of
 one normal day, each worse -> one short "because" per scene (under 2 s, first one not before 9 s) -> a surprising number -> a question that names ONE easy thing.
 Funny and a little gross, never scary: no threats of death, no medical advice. In shorts.json: `"test": null, "series": "it-just-stopped"`.
-- F1. [ ] when: evening. **Your burps just quit.** **First line:** "Your burps just quit. You drink a soda." Surprise: the gas wants out and can't; your neck and chest gurgle out loud; it has to
+- F1. [x] (2026-12-17) when: evening. **Your burps just quit.** **First line:** "Your burps just quit. You drink a soda." Surprise: the gas wants out and can't; your neck and chest gurgle out loud; it has to
    leave by the other door. This is real: no-burp syndrome, a throat muscle that does not open. Ask: "Which drink would you give up?" Use gurgle sounds.
    Careful: do not say what causes the syndrome (doctors do not know). No treatment advice. Sources: hopkinsmedicine.org (No-Burp Syndrome, Jan 2025), yalemedicine.org (R-CPD).
 - F2. [ ] when: evening. **Your snot just stopped.** **First line:** "Your snot just stopped. Breathe in." Surprise: snot warms and wets the air and traps dust and germs, so a dry nose stings, cracks and can bleed.
