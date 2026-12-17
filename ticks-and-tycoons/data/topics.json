@@ -335,15 +335,20 @@
       "learning_objective": "Understand that the price on a screen is what the last buyer paid, not a promise; that a market order is fast but its price is not promised; and that a limit order to buy never pays more than your limit but may never fill.",
       "core_explanation": "Send your little brother to buy shoes with a note. 'Just get them!' is a market order: he is quick, but if the $50 pair is gone he pays $51. 'Fifty dollars, not one dollar more!' is a limit order: he never pays more, but he may come home with nothing. Each note gives something up.",
       "hook": "Numbers that do not match: 'Your screen said fifty dollars. Why did you pay fifty-one?' (a receipt prints 51 next to a phone that says 50)",
-      "example": "Hypothetical: little brother sent to a shoe stall with one of two notes; $50 pair gone, next pair $51; then the same on a hypothetical chart with a limit line at 50",
-      "chart_demo": "planned",
-      "visual_method": "planned",
+      "example": "Hypothetical: little brother sent to a shoe stall with one of two notes; the $50 pair just sold, the next pair is $51; then the same errand on a hypothetical chart (screen 50.00, filled at 51.00; limit line at 50 while price climbs away)",
+      "chart_demo": "Receipt prints '$51' out of a phone that says $50; spinning newspaper 'The last sale' that yellows, photo of the last buyer; hallway with a toe through a sock; pencil writes two notes; two hands (one finger, two fingers); street sprint to a shoe stall, $50 pair lifted away, SOLD; boy runs along the price on a candle chart; limit line he stands on; home with pockets inside out and a moth; two switches that flip each other off; teacher with two notes",
+      "visual_method": "receipt-from-phone mismatch hook; main device = a small boy running an errand with note 1 or note 2, who then runs on the chart itself; newspaper for the old price; finger vote; paired switches; teacher centred between two notes; one amber wipe",
       "why_distinct": "tt-0006 teaches stop orders (a trigger price and overnight gaps when selling); tt-x0012 teaches the gap between the buying and selling price at one moment; tt-0008 teaches why a price moves; tt-0009 teaches who is on the other side. None compares the two basic ways to place an order, or says that the price on the screen is the last trade.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "SEC / Investor.gov, Types of Orders, https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders: 'the last-traded price is not necessarily the price at which a market order will be executed'; a market order 'does not guarantee the execution price'; 'A buy limit order can only be executed at the limit price or lower'",
+        "FINRA, Order Types, https://www.finra.org/investors/investing/investment-products/stocks/order-types: 'you might not get the price you saw or were originally quoted, especially in fast-moving markets'; on limit orders 'there's a chance your order doesn't get executed at all'",
+        "Charles Schwab, 3 Order Types: Market, Limit, and Stop Orders (11 Jun 2024), https://www.schwab.com/learn/story/3-order-types-market-limit-and-stop-orders: 'the last trade price may not necessarily be current'; a market order 'doesn't guarantee a specific price'; a limit order fills only 'at the specified limit price or better', but 'there is no assurance of execution'",
+        "The shoes, the little brother, the shop and all prices and charts in this video are a hypothetical example"
+      ],
+      "status": "produced",
+      "title": "Your screen said $50. Why did you pay $51? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-17): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (3 sources: Investor.gov, FINRA, Schwab; 'can be old news' and 'can't always' kept) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take, words match the script ($50 and $51 are spoken as words); Whisper unavailable so no transcript cross-check; take sped up 6% · subtitles readable 5/5 · technically valid 5/5 (39.67 s, 1080x1920, 5.9 MB, -14.0 LUFS, voice 19.6 dB over music and effects) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: 'not $1 more' written before '$50'; receipt touching the subtitles; newspaper text cut off in the zoom; finger labels hidden behind the boy; buyer covering the $50 tag; 'You pay $51' label covering candles and the price axis; notes covering his face; shop sign cut to a wrong word in the doorway (now a shoe picture); moth too small to see; boy's head over the title; teacher appearing before the wipe; line 1 quieter than the rest."
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "title": "Your screen said $50. Why did you pay $51? #shorts",
+  "topic": "Why you may not get the price on your screen (market order vs limit order)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.12, "outro": 0.55, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "SEC / Investor.gov, Types of Orders, https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders: 'the last-traded price is not necessarily the price at which a market order will be executed'; a market order 'does not guarantee the execution price'; 'A buy limit order can only be executed at the limit price or lower'",
+    "FINRA, Order Types, https://www.finra.org/investors/investing/investment-products/stocks/order-types: 'you might not get the price you saw or were originally quoted, especially in fast-moving markets'; on limit orders 'there's a chance your order doesn't get executed at all'",
+    "Charles Schwab, 3 Order Types: Market, Limit, and Stop Orders (11 Jun 2024), https://www.schwab.com/learn/story/3-order-types-market-limit-and-stop-orders: 'the last trade price may not necessarily be current'; a market order 'doesn't guarantee a specific price'; a limit order fills only 'at the specified limit price or better', but 'there is no assurance of execution'",
+    "The shoes, the little brother, the shop and all prices and charts in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "Your screen said $50. Why did you pay $51?", "key": "$51" },
+    { "text": "That price can be old news. It's what the last buyer paid.", "key": "old news" },
+    { "text": "Say you send your little brother to buy shoes.", "key": "little brother" },
+    { "text": "Note one says, just get them!", "key": "just get them" },
+    { "text": "Note two says, $50, not one dollar more!", "key": "not one dollar more" },
+    { "text": "Quick, hold up one finger or two.", "key": "one finger or two" },
+    { "text": "One? He's fast. But the $50 pair just sold. He pays $51.", "key": "$51" },
+    { "text": "Stocks call that a market order. Fast, but no promised price.", "key": "market order" },
+    { "text": "Two? That's a limit order. You never pay more than your limit.", "key": "limit order" },
+    { "text": "But if nobody sells at $50, he comes home with nothing.", "key": "nothing" },
+    { "text": "You can't always get it fast and at your price.", "key": "at your price" },
+    { "text": "So which are you: fast, or picky?", "key": "fast, or picky" }
+  ]
+}
