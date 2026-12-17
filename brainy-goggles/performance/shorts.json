@@ -14,7 +14,8 @@
     "likes": 18,
     "comments": 0,
     "shares": 5
-   }
+   },
+   "script": "transcripts.json"
   },
   {
    "id": "VcImeVyQATA",
@@ -29,7 +30,8 @@
     "likes": 13,
     "comments": 0,
     "shares": 0
-   }
+   },
+   "script": "transcripts.json"
   },
   {
    "id": "WLFhFgVHaug",
@@ -44,7 +46,8 @@
     "likes": 17,
     "comments": 0,
     "shares": 0
-   }
+   },
+   "script": "transcripts.json"
   },
   {
    "id": "rtF9kRaXsOs",
@@ -59,7 +62,8 @@
     "likes": 19,
     "comments": 0,
     "shares": 0
-   }
+   },
+   "script": "transcripts.json"
   },
   {
    "id": "ar6gMGW0jCo",
@@ -74,7 +78,8 @@
     "likes": 12,
     "comments": 0,
     "shares": 0
-   }
+   },
+   "script": "transcripts.json"
   },
   {
    "id": "lbnDsujajtY",
@@ -89,7 +94,8 @@
     "likes": 16,
     "comments": 0,
     "shares": 0
-   }
+   },
+   "script": "transcripts.json"
   },
   {
    "id": "BfIolQ3Kt40",
@@ -113,7 +119,8 @@
     "half": 0.47,
     "end": 0.31
    },
-   "biggest_drop": "5-8 s"
+   "biggest_drop": "5-8 s: the explanation starts ('a hidden switch called the diving reflex, and every mammal has one')",
+   "script": "transcripts.json"
   },
   {
    "id": "kKFRUv-_R64",
@@ -128,7 +135,8 @@
     "likes": 12,
     "comments": 0,
     "shares": 0
-   }
+   },
+   "script": "transcripts.json"
   },
   {
    "id": "quDC7th-6eI",
@@ -152,7 +160,8 @@
     "half": 0.41,
     "end": 0.26
    },
-   "biggest_drop": "8-11 s"
+   "biggest_drop": "8-11 s: the explanation starts ('To see why, zoom in on the water')",
+   "script": "references/why-ice-floats"
   },
   {
    "id": "KyLZ2zAehyI",
@@ -167,7 +176,8 @@
     "likes": 13,
     "comments": 0,
     "shares": 1
-   }
+   },
+   "script": "references/why-spoons-flip-your-face"
   },
   {
    "id": "-tMahffkaHw",
@@ -178,25 +188,29 @@
     "age_h": 11.0,
     "views": 1175,
     "likes": 13
-   }
+   },
+   "script": "transcripts.json"
   },
   {
    "id": "AivRdxgnQFY",
    "title": "This Bird Outlived the Man Who Tagged Her",
    "published": "2026-12-15T08:19:17Z",
-   "seconds": 36
+   "seconds": 36,
+   "script": "transcripts.json"
   },
   {
    "id": "0c_3uNmusac",
    "title": "Why Does Your Arm Go Dead in Bed? (the user's own reel)",
    "published": "2026-12-15T20:00:15Z",
-   "seconds": 26
+   "seconds": 26,
+   "script": "transcripts.json"
   },
   {
    "id": "BBa2VtMZieo",
    "title": "Try Not to Yawn Before This Ends",
    "published": "2026-12-16T02:00:44Z",
-   "seconds": 26
+   "seconds": 26,
+   "script": "episodes/yawns-spread"
   },
   {
    "id": "fRwFktzdllU",
@@ -208,7 +222,8 @@
     "age_h": 10.9,
     "views": 2229,
     "likes": 53
-   }
+   },
+   "script": "episodes/voice-in-recordings"
   },
   {
    "id": "hyApXDqtJRk",
@@ -219,7 +234,8 @@
     "age_h": 9.4,
     "views": 1310,
     "likes": 28
-   }
+   },
+   "script": "episodes/brain-stops-ignoring"
   },
   {
    "id": "V6TjgO6RRAY",
@@ -231,14 +247,16 @@
     "age_h": 9.0,
     "views": 1358,
     "likes": 24
-   }
+   },
+   "script": "episodes/eyelids-quit"
   },
   {
    "id": "F1irviDS6M4",
    "title": "Your Spit Just Stopped. Big Problem. (series It Just Stopped)",
    "published": "2026-12-16T18:30:11Z",
    "seconds": 57,
-   "test": null
+   "test": null,
+   "script": "episodes/spit-stops"
   },
   {
    "id": "T2bsWHyYAgg",
@@ -246,7 +264,8 @@
    "published": "2026-12-17T02:00:16Z",
    "seconds": 30,
    "test": "simple-first-second",
-   "opening": "face"
+   "opening": "face",
+   "script": "episodes/stuck-song"
   }
  ]
 }

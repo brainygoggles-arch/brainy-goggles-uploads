@@ -18,6 +18,15 @@ filters=video==ID. Divide by the first value and save `hold`: {"1s","3s","5s","8
 stretch of about 2-3 s, in seconds, and what was on screen then (use the episode's script.json).
 Add every new public Short to `shorts.json`, the user's own reels too. Public view counts can be lower than YouTube Studio's.
 
+### What was said (get it yourself; NEVER ask the user to send a script or transcript)
+Read what each checked Short actually says, with times, before judging it. Use the first source that exists and write it in its `script` field:
+1. `brainy-goggles/episodes/<slug>/` (or `references/`): script.json + the `*.words.txt` word times. Every run saves both, and shots.js, for its new Short.
+2. `performance/transcripts.json`.
+3. Not there (the user's own reels, old Shorts): read YouTube's captions. Only the channel's own videos work, with the default connection:
+   GET youtube/v3/captions?part=snippet&videoId=ID -> take the track's id -> GET youtube/v3/captions/<track id>?tfmt=srt. It comes back as text.
+   Add it to transcripts.json as [second, text] pairs. Captions appear a few minutes after upload and are automatic, so names can be wrong.
+Then answer two questions: what are the words in the first 2 seconds, and what is being said at `biggest_drop`?
+
 ## 2. Learn (perf.py prints this)
 - **Main number: engaged % = engaged views / views.** It shows whether the first second works. Usual 52%, goal 60%.
 - **Second number: average % viewed.** Usual 66%, goal 80%. With `biggest_drop` it shows where the middle fails.
@@ -79,6 +88,9 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 17 Dec 2026, from the transcripts: ALL ten old Shorts opened with a question, mostly "Why...?", and most answered with an explanation by 3-4 s.
+  In both Shorts measured, the biggest drop is the moment the explanation starts. So: no plain "Why" question as line 1, no explanation before a second surprise.
+- 17 Dec 2026, a hint only (4 Shorts against 6): topics about your own body or face kept more people, 54.3 % engaged against 49.9 %.
 - 16 Dec 2026: the voice Short opened flat. Line 1 had 9 words and ended at 2.6 s, its strong word came at 1.2 s, and its voice was lower than the rest
   (124 Hz against 156). The liveliest lines (about 210 Hz) came at 7-13 s, after half the viewers had gone. One Short, measured, not proven as the cause.
 - 16 Dec 2026: views rise for about 1-2 hours, then nearly stop. The first four Shorts got 1-4 views each from day 3 on. So the first hours decide.
