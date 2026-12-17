@@ -226,7 +226,12 @@
    "title": "Your Eyelids Just Quit. Now What? (series It Just Stopped)",
    "published": "2026-12-16T17:00:10Z",
    "seconds": 57,
-   "test": null
+   "test": null,
+   "early": {
+    "age_h": 9.0,
+    "views": 1358,
+    "likes": 24
+   }
   },
   {
    "id": "F1irviDS6M4",
@@ -234,6 +239,14 @@
    "published": "2026-12-16T18:30:11Z",
    "seconds": 57,
    "test": null
+  },
+  {
+   "id": "T2bsWHyYAgg",
+   "title": "Ugh, Why Is That Song Stuck in Your Head?",
+   "published": "2026-12-17T02:00:16Z",
+   "seconds": 30,
+   "test": "simple-first-second",
+   "opening": "face"
   }
  ]
 }

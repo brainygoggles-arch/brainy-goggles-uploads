@@ -293,10 +293,17 @@
    "date": "2026-12-17",
    "topic": "Why a song gets stuck in your head (earworms)",
    "premise": "only a tiny piece of a song loops in your head; chewing gum can help",
-   "example": "invented silly tune, no real song",
-   "sources": [],
-   "status": "planned",
-   "retention_test": true
+   "example": "a pink note that rides the hero's head; Wobbly Waffle, a made-up singing waffle; gum quiets the stage in his head; nine of ten people in theater seats; callback to the note",
+   "sources": [
+    "Cleveland Clinic (2025), health.clevelandclinic.org/songs-get-stuck-head: 'Most earworms are just a portion of a song running 15 to 30 seconds'; nearly 90% of people in one study get them at least once a week; chewing gum can reduce musical thoughts by interfering with verbal memory; hard to pinpoint exactly what starts one",
+    "Harvard Gazette (2021), news.harvard.edu/gazette/story/2021/12/harvard-scientist-on-why-that-song-is-stuck-in-your-head: a looped piece of music, 'usually about 20 seconds long'",
+    "University of Reading study (Beaman et al., 2015) via ScienceDaily, sciencedaily.com/releases/2015/04/150428082010.htm: three experiments; 'gum-chewing reduced the number of times the tune was consciously experienced'; chewing is like the silent inner voice; tapping helped less",
+    "The Conversation in ScienceAlert (2025), sciencealert.com/why-do-songs-get-stuck-in-your-head-a-psychologist-explains-earworms: Finnish study, more than 90% get earworms at least weekly; British researchers: gum uses the same muscles as the inner voice. Sources disagree on playing the whole song, so it is left out"
+   ],
+   "status": "published",
+   "retention_test": true,
+   "title": "Ugh, Why Is That Song Stuck in Your Head? #shorts",
+   "url": "https://www.youtube.com/shorts/T2bsWHyYAgg"
   }
  ]
 }
