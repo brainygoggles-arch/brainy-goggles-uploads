@@ -7,6 +7,7 @@ Queue empty? Find a new topic with the topic rule in `CHANNEL.md`, and add 5 mor
 
 ## Winner follow-ups (take these first; see "Go-viral rules" in shared/NARRATION.md)
 Chosen from the channel's own data on 17 Dec 2026, when the user asked for topics like the Shorts that perform. "when" = which daily run may take it.
+These four may be taken twice a day, one per run (the "at most one a day" limit in shared/NARRATION.md is for new follow-ups).
 **Evening run only: series "It Just Stopped" (follow-ups of Spit, 14,400 views).** 50-58 seconds. Model: `episodes/spit-stops/` (script, shots.js) and `engine-extras/`.
 Copy its SHAPE, never its scenes or jokes: one body thing quits -> by 3 s you do something ordinary and it goes wrong on a real object -> 5 or 6 scenes of
 one normal day, each worse -> one short "because" per scene (under 2 s, first one not before 9 s) -> a surprising number -> a question that names ONE easy thing.
