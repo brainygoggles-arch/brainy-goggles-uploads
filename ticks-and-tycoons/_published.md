@@ -17,3 +17,4 @@ Format: - YYYY-MM-DD | topic id | topic | title | link | QC status
 - 2026-12-17 | tt-0010 | Why you may not get the price on your screen (market order vs limit order) | Your screen said $50. Why did you pay $51? #shorts | https://www.youtube.com/shorts/2YbYh92E6FU | APPROVED
 - 2026-12-17 | tt-0011 | What is volume (how many shares were traded) | Two shops, same price. Why is one empty? #shorts | https://www.youtube.com/shorts/wyfP17uQjxo | APPROVED
 - 2026-12-18 | tt-0012 | Why price often stops at round numbers (people like round numbers, so orders can bunch up there) | Why does price keep stopping at 100? #shorts | https://www.youtube.com/shorts/VU_METDdbC4 | APPROVED
+- 2026-12-18 | tt-0013 | How to spot an uptrend (higher tops and higher bottoms, like climbing stairs) | Going up, or just bouncing around? #shorts | https://www.youtube.com/shorts/fN3AmjZWbik | APPROVED
