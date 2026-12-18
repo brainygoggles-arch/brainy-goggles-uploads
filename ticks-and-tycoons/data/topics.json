@@ -373,6 +373,25 @@
       "title": "Two shops, same price. Why is one empty? #shorts",
       "url": "https://www.youtube.com/shorts/wyfP17uQjxo",
       "qc": "APPROVED (2026-12-17): topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (3 sources: Nasdaq, FINRA, Motley Fool; 'often easier' kept, volume does not predict price) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take, every script word matched; Whisper unavailable so no transcript cross-check; take sped up 5%, pause added after 'pick' · subtitles readable 5/5 · technically valid 5/5 (39.15 s, 1080x1920, 6.6 MB, about -14 LUFS) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: title over its small label; 'Pick me?' too wide for the sign; falling cups crossing the number; empty moment before the cups; piles crossing on the way to the chart; '1 share' over the tower; '?' box over the price scale; small candles and a label over them in the two-endings charts; teacher covering the sign and a price tag at the end; line 1 quieter than the rest. Published public 2026-12-17 20:00 IST through GitHub (channel UCILnVTiH3EMnmCpPAQz4V5g)."
+    },
+    {
+      "id": "tt-0012",
+      "date": "2026-12-18",
+      "category": "support and resistance",
+      "topic": "Why price often stops at round numbers (people like round numbers, so orders can bunch up there)",
+      "subtopic": "Round-number levels as a habit of people, not a rule",
+      "learning_objective": "Understand that people like round numbers when they pick a price, so many buy and sell orders can bunch up at prices like 50 or 100, which can make price pause or turn there; and that this is a habit that often shows up, not a rule.",
+      "core_explanation": "",
+      "hook": "",
+      "example": "",
+      "chart_demo": "",
+      "visual_method": "",
+      "why_distinct": "Winner follow-up to tt-0005 (a broken ceiling becomes a floor). tt-0005 teaches what happens to a level after a break; this teaches WHY a level can form at a round number in the first place (people pick round prices, orders bunch there).",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }

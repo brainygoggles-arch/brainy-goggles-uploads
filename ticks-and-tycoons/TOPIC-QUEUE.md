@@ -9,7 +9,7 @@ Company stories are PAUSED until the user says so.
 
 ## Winner follow-ups (take these first; see "Go-viral rules" in shared/NARRATION.md)
 At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 views; two Shorts older than 48 hours had over 3 times that.
-- [ ] **Why does price keep stopping at round numbers?** **First line:** "You're selling your old bike. Did you just say one hundred?" Follow-up to tt-0005 (ceiling turns into a floor, 483 views): same
+- [x] 2026-12-18 **Why does price keep stopping at round numbers?** **First line:** "You're selling your old bike. Did you just say one hundred?" Follow-up to tt-0005 (ceiling turns into a floor, 483 views): same
   "wait, it stopped there again?" feeling. People like round numbers, so orders can bunch up at 50 or 100. Careful: say "often" and "can"; it is a habit, not a rule. Distinct from tt-0005 (a broken ceiling
   becoming a floor): this is about WHY a level can form at a round number.
 - [ ] **What is a gap on a chart?** **First line:** "The market was closed. So how did the price jump?" Follow-up to tt-x0013 (liquidity sweep, 501 views): same "what happened there?" feeling. News comes out
