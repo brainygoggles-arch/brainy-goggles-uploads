@@ -406,15 +406,20 @@
       "topic": "How to spot an uptrend (higher highs and higher lows, like climbing stairs)",
       "subtopic": "Telling a real uptrend apart from price that just bounces up and down in a range",
       "learning_objective": "Tell an uptrend apart from price that only bounces around: in an uptrend each peak is higher than the last one AND each dip stops higher than the last one, like climbing stairs; in a range the peaks and dips stay at about the same heights. A trend can end at any time, so this describes what price has done, not what it will do.",
-      "core_explanation": "",
-      "hook": "",
-      "example": "",
-      "chart_demo": "",
-      "visual_method": "",
+      "core_explanation": "Look at the tops and the bottoms of the zigzag. In an uptrend each top is higher than the last and each bottom is higher too, like a kid hopping up stairs. If the tops and bottoms stay at the same heights (a trampoline), price is just bouncing around. An uptrend can stop at any time.",
+      "hook": "Dark-room guessing game: 'Going up, or just bouncing around? Can you tell?' (only a glowing headlamp trail is visible), then 'Guess now' with Up? / Just bouncing? chips and a timer",
+      "example": "Hypothetical: a kid with a headlamp hopping up 8 stairs (the trail is the line) vs the same kid on a trampoline; then a hypothetical candle chart 100 -> 115.9 with tops 104.6/107.5/110.3/113.1/115.9 and bottoms 102.3/105.1/107.9/110.7, and a sideways chart bouncing between about 100 and 106",
+      "chart_demo": "Glowing lamp trail in the dark; amber dots on tops, blue dots on bottoms; dashed rising lines; lights on reveal the stairs; trampoline trail scrolling like a chart with two flat lines; candle chart with a glowing zigzag, dots, rising lines, faint stairs under the bottoms and an 'Uptrend' stamp; sideways chart with 'Same tops' / 'Same bottoms' lines; stairs ending at a door; two dotted possible paths 'Could keep going' / 'Could stop'",
+      "visual_method": "dark-room headlamp trail (hook and loop) + lights-on reveal of a kid on stairs (main device); amber tops vs blue bottoms marking system; trampoline contrast with a scrolling trail; ghost stairs drawn under chart bottoms; one stamp, one fade, no wipe",
       "why_distinct": "tt-0000 starts from an uptrend that is already there and teaches the moment it breaks (a close below the last higher low). This one teaches how to recognise the trend in the first place by comparing it with sideways bouncing (a range), using two checks (peaks and dips). tt-0005 and tt-0012 teach horizontal price levels, not the direction of a series of swings.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "Fidelity Learning Center, Basic concepts of trend, https://www.fidelity.com/learning-center/trading-investing/technical-analysis/basic-concepts-trend: 'An uptrend is made up of ascending peaks and troughs. Higher highs and higher lows.' and 'A sideways trend (consolidation) is when prices move sideways in a horizontal range.'",
+        "Babypips Forexpedia, Uptrend, https://www.babypips.com/forexpedia/uptrend: 'An uptrend is an overall move higher in price, created by higher highs and higher lows.' and 'Trends are temporary.'",
+        "CME Group Education, Trend and continuation patterns, https://cmegroup.com/education/courses/technical-analysis/trend-and-continuation-patterns.html: 'Markets never move in one direction forever'; in a consolidation 'price moves in a narrow range with consistent highs and lows'",
+        "The kid, the stairs, the trampoline and all prices and charts in this video are a hypothetical example"
+      ],
+      "status": "produced",
+      "title": "Going up, or just bouncing around? #shorts",
       "url": "",
       "qc": ""
     }

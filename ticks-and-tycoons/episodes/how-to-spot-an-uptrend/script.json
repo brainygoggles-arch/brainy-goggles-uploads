@@ -1,0 +1,27 @@
+{
+  "title": "Going up, or just bouncing around? #shorts",
+  "topic": "How to spot an uptrend (higher highs and higher lows, like climbing stairs)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.12, "outro": 0.55, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "Fidelity Learning Center, Basic concepts of trend, https://www.fidelity.com/learning-center/trading-investing/technical-analysis/basic-concepts-trend: 'An uptrend is made up of ascending peaks and troughs. Higher highs and higher lows.' and 'A sideways trend (consolidation) is when prices move sideways in a horizontal range.'",
+    "Babypips Forexpedia, Uptrend, https://www.babypips.com/forexpedia/uptrend: 'An uptrend is an overall move higher in price, created by higher highs and higher lows.' and 'Trends are temporary.'",
+    "CME Group Education, Trend and continuation patterns, https://cmegroup.com/education/courses/technical-analysis/trend-and-continuation-patterns.html: 'Markets never move in one direction forever'; in a consolidation 'price moves in a narrow range with consistent highs and lows'",
+    "The kid, the stairs, the trampoline and all prices and charts in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "Going up, or just bouncing around? Can you tell?", "key": "bouncing around" },
+    { "text": "Guess now: up, or just bouncing?", "key": "Guess now" },
+    { "text": "Here's the trick: look at the tops and the bottoms.", "key": "tops and the bottoms" },
+    { "text": "Each top is higher than the last. Each bottom is higher too.", "key": "higher too" },
+    { "text": "It's a kid hopping up the stairs!", "key": "up the stairs" },
+    { "text": "On a trampoline, the tops and bottoms stay level.", "key": "stay level" },
+    { "text": "A stock price draws the same kind of zigzag.", "key": "zigzag" },
+    { "text": "Higher tops and higher bottoms? That's called an uptrend.", "key": "uptrend" },
+    { "text": "Same tops, same bottoms? It's just bouncing around.", "key": "just bouncing" },
+    { "text": "But stairs end. An uptrend can stop at any time.", "key": "stop at any time" },
+    { "text": "Going up means higher tops and higher bottoms.", "key": "higher bottoms" },
+    { "text": "So, what did you guess: up, or bouncing?", "key": "what did you guess" }
+  ]
+}
