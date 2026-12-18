@@ -1,0 +1,176 @@
+{
+ "title": "Why You Jerk Awake Just as You Fall Asleep #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "sources": [
+  "Sleep Foundation, Hypnic Jerks, sleepfoundation.org/parasomnias/hypnic-jerks: 'up to 70% of people experience them'; 'completely normal and generally harmless'; stress, sleep deprivation, caffeine, nicotine, hard exercise near bedtime; 'Researchers don't know for certain'; theory: relaxed muscles, brain 'mistakenly assumes you're really falling'; symptoms include 'banging, crackling, or snapping sounds' and 'flashing or blinding lights'; usually one side of the body, like an arm or leg",
+  "Live Science, Why Do People 'Twitch' When Falling Asleep?, livescience.com/39225-why-people-twitch-falling-asleep.html: '60 to 70 percent of people experience them'; 'completely normal'; researchers unsure why; stress, fatigue, caffeine, sleep loss; bright lights or loud noises 'coming from inside the head'",
+  "RNZ, Does your body do a big, convulsive twitch while dozing off?, rnz.co.nz/life/wellbeing/...hypnic-jerk: about 70 percent; normal; one theory: the brain misreads relaxation as falling or tripping; usually one side of the body",
+  "TIME, time.com/5008693/sleep-start-hypnic-jerk/: 60-70%; more likely when sleep deprived, anxious, after caffeine; no definite explanation"
+ ],
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "The Real Reason Falling Dreams Jolt You Awake!",
+    18292694
+   ],
+   [
+    "Why you JOLT Awake before Falling Asleep..",
+    1846962
+   ],
+   [
+    "Why you jerk awake as you fall asleep (Tumhari Body)",
+    179744
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do you jerk awake when falling asleep",
+  "own_angle": "the big Shorts sell the falling-dream reason; ours leads with the bed that never moved and the BANG / flash some people get inside their head, and says honestly the cause is only an idea"
+ },
+ "opening": {
+  "style": "face",
+  "first_line": "Almost asleep. Then you FALL!",
+  "rejected": [
+   "You're almost asleep. Then you fall. But you never moved.",
+   "Your whole body just jumped. In bed. For nothing."
+  ],
+  "learned_from": "Spit and Voice: something happens to YOU on a real object within 3 s; the series Shorts that opened on a countdown or list stalled; keep line 1 under 8 words with the feeling word early"
+ },
+ "hook_chain": [
+  [
+   0.1,
+   0,
+   "he is almost asleep: what is about to happen?"
+  ],
+  [
+   1.5,
+   1,
+   "he FALLS and jolts awake: what was that?"
+  ],
+  [
+   2.9,
+   2,
+   "the bed never moved: so what fell?"
+  ],
+  [
+   4.6,
+   3,
+   "some people hear a BANG: what else?"
+  ],
+  [
+   6.5,
+   4,
+   "a flash inside your head?! how common is this?"
+  ],
+  [
+   8.7,
+   5,
+   "7 in 10 beds jump: so why does it happen?"
+  ],
+  [
+   11.1,
+   6,
+   "nobody knows: what is the best guess?"
+  ],
+  [
+   13.0,
+   7,
+   "ONE IDEA: muscles go floppy, then what?"
+  ],
+  [
+   15.2,
+   8,
+   "he is falling through the sky: will he land?"
+  ],
+  [
+   17.0,
+   9,
+   "SNAP, yanked awake: is that bad?"
+  ],
+  [
+   18.6,
+   10,
+   "it's normal: when is it worse?"
+  ],
+  [
+   21.1,
+   11,
+   "a jittery coffee mug pops up: which one is yours?"
+  ],
+  [
+   23.0,
+   12,
+   "arm or leg? answer in the comments"
+  ],
+  [
+   25.9,
+   13,
+   "eyes closing again: the fall is coming (loop)"
+  ]
+ ],
+ "lines": [
+  {
+   "text": "Almost asleep."
+  },
+  {
+   "text": "Then you FALL!"
+  },
+  {
+   "text": "But your bed never moved."
+  },
+  {
+   "text": "Some people even hear a BANG."
+  },
+  {
+   "text": "Or see a flash, inside their head."
+  },
+  {
+   "text": "Up to seven in ten people get this.",
+   "caps": "up|to|7=seven|in|10=ten|people|get|this"
+  },
+  {
+   "text": "Nobody knows why for sure."
+  },
+  {
+   "text": "One idea: your muscles go floppy,"
+  },
+  {
+   "text": "and your brain thinks you're falling."
+  },
+  {
+   "text": "So it yanks you awake."
+  },
+  {
+   "text": "It's normal. And more likely when you're tired,"
+  },
+  {
+   "text": "stressed, or had coffee."
+  },
+  {
+   "text": "So which one kicks, your arm or your leg?"
+  },
+  {
+   "text": "Tonight, close your eyes, and relax..."
+  }
+ ],
+ "hook_chain_note": "checked against take2 word times: longest stretch with nothing pending under 3 s",
+ "accepted_take": "take2.mp3 (take1 failed open_check: line 1 quieter and lower than the rest; one retake with [excited] on line 1)"
+}

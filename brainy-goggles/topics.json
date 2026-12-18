@@ -347,10 +347,16 @@
    "date": "2026-12-18",
    "topic": "Why you jerk awake while falling asleep (hypnic jerk / sleep start)",
    "premise": "you are almost asleep, feel like you fall, and your whole body jumps; most people get it, it is normally harmless, more likely when very tired, stressed or after coffee; the cause is not proven",
-   "example": "(planned)",
-   "sources": [],
+   "example": "frame 0: the hero on his back in bed, sleepy, z's rising; the bed drops into the dark and he jolts with hands up on FALL; side view: the bed with a calm face never moved; head close-up: a BANG burst, then a white flash and sparkles; 10 little beds, 7 jump ('7 IN 10'); shrug; ONE IDEA: he goes floppy; he tumbles through a sky (the dream); SNAP back in bed; thumbs-up 'normal', droopy 'tired', facepalm 'stressed', a jittery coffee mug; 'ARM? LEG?' pills; eyes close again = frame 0 (loop)",
+   "sources": [
+    "sleepfoundation.org/parasomnias/hypnic-jerks",
+    "livescience.com/39225-why-people-twitch-falling-asleep.html",
+    "rnz.co.nz (hypnic jerk explainer)",
+    "time.com/5008693/sleep-start-hypnic-jerk/"
+   ],
    "status": "planned",
-   "slot": "evening"
+   "slot": "evening",
+   "retention_test": true
   }
  ]
 }

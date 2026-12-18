@@ -257,6 +257,12 @@
     "likes": 109,
     "comments": 2,
     "source": "public count"
+   },
+   "public_2026_12_18": {
+    "age_h": 52.8,
+    "views": 12931,
+    "likes": 162,
+    "comments": 3
    }
   },
   {
@@ -318,6 +324,12 @@
     "likes": 283,
     "comments": 6,
     "source": "public count"
+   },
+   "public_2026_12_18": {
+    "age_h": 48.3,
+    "views": 27942,
+    "likes": 302,
+    "comments": 6
    }
   },
   {
@@ -354,6 +366,13 @@
     "views": 1802,
     "likes": 29,
     "comments": 1
+   },
+   "day1": {
+    "age_h": 28.6,
+    "views": 2008,
+    "likes": 29,
+    "comments": 1,
+    "source": "public count"
    }
   },
   {
@@ -363,7 +382,13 @@
    "seconds": 23,
    "test": "simple-first-second",
    "opening": "object",
-   "script": "episodes/nose-takes-turns"
+   "script": "episodes/nose-takes-turns",
+   "early": {
+    "age_h": 10.9,
+    "views": 1674,
+    "likes": 14,
+    "comments": 1
+   }
   }
  ]
 }
