@@ -342,6 +342,15 @@
    "url": "https://www.youtube.com/shorts/SXIrV7eSznU",
    "retention_test": true,
    "opening": "object"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "Why you jerk awake while falling asleep (hypnic jerk / sleep start)",
+   "premise": "you are almost asleep, feel like you fall, and your whole body jumps; most people get it, it is normally harmless, more likely when very tired, stressed or after coffee; the cause is not proven",
+   "example": "(planned)",
+   "sources": [],
+   "status": "planned",
+   "slot": "evening"
   }
  ]
 }

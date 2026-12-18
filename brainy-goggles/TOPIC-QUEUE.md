@@ -50,7 +50,7 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    every 90-230 minutes that pushes out leftovers; gas and liquid squeezing through make the noise. Eating stops the wave.
    Careful: "louder because nothing muffles it" has only a weak source so far. No medical advice.
    Sources: en.wikipedia.org/wiki/Migrating_motor_complex. Find one stronger source (hospital, university or journal).
-6. [ ] **You jerk awake while falling asleep.** **First line:** "You're almost asleep. Then you fall. But you never moved." Surprise: 60-70% of people get it, and it is normally harmless. More likely when you are very tired, stressed or had coffee.
+6. [x] (2026-12-18) **You jerk awake while falling asleep.** **First line:** "You're almost asleep. Then you fall. But you never moved." Surprise: 60-70% of people get it, and it is normally harmless. More likely when you are very tired, stressed or had coffee.
    Careful: the cause is NOT proven. "Your brain thinks you are falling out of a tree" is only an idea; say "one idea is".
    Sources: medicalnewstoday.com/articles/324666, livescience.com/39225-why-people-twitch-falling-asleep.html
 
