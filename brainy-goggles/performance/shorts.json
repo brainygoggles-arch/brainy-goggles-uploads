@@ -389,6 +389,19 @@
     "likes": 14,
     "comments": 1
    }
+  },
+  {
+   "id": "MuLeC_67RgQ",
+   "title": "Why You Jerk Awake Just as You Fall Asleep",
+   "published": "2026-12-18T14:00:25Z",
+   "seconds": 29,
+   "test": "simple-first-second",
+   "opening": "face",
+   "series": null,
+   "early": null,
+   "day1": null,
+   "final": null,
+   "script": "episodes/jerk-awake/"
   }
  ]
 }
