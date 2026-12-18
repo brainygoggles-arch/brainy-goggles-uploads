@@ -381,17 +381,23 @@
       "topic": "Why price often stops at round numbers (people like round numbers, so orders can bunch up there)",
       "subtopic": "Round-number levels as a habit of people, not a rule",
       "learning_objective": "Understand that people like round numbers when they pick a price, so many buy and sell orders can bunch up at prices like 50 or 100, which can make price pause or turn there; and that this is a habit that often shows up, not a rule.",
-      "core_explanation": "",
-      "hook": "",
-      "example": "",
-      "chart_demo": "",
-      "visual_method": "",
+      "core_explanation": "People pick round prices (a bike for 100, not 97 or 103). People trading stocks do it too with their orders (a note: buy or sell at this price), so orders can pile up at round prices. Price can pause or turn there when it reaches that pile, but it is a habit that often shows up, not a rule: price can push right through.",
+      "hook": "Caught-you guess: 'You're selling your old bike. Did you just say one hundred?' (blank tag + 'Your price?' timer, then the tag fills in $100 and 'Caught you.')",
+      "example": "Hypothetical: an old bike priced $100 (not $97 or $103); yard sale tags $10/$20/$50/$5/$100; order notes Buy at 50 / Sell at 100; hypothetical chart climbs from 90 to 100, stalls under a pile of sell notes and falls to 95.5; replay where it pushes through to 104",
+      "chart_demo": "Notes fly in and stack on an amber 100 line (one lonely note at 97); candles climb, wick touches the pile, two notes torn off, price turns down (pen ring, 'Stopped at 100'); amber wipe to a replay where candles eat through the pile to 104 ('Pushed through')",
+      "visual_method": "garage bike with a blank swinging tag (hook and loop); three tags on a string (97 and 103 struck and dropped, 100 grows); yard sale table with zeros turning amber; three phone order screens typing prices; paper order notes; main device = a pile of paper order notes stacked on the 100 line of a hypothetical chart that candles bump into, then eat through; one stamp, one wipe, one fade",
       "why_distinct": "Winner follow-up to tt-0005 (a broken ceiling becomes a floor). tt-0005 teaches what happens to a level after a break; this teaches WHY a level can form at a round number in the first place (people pick round prices, orders bunch there).",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "C. L. Osler, Currency Orders and Exchange-Rate Dynamics: Explaining the Success of Technical Analysis, Federal Reserve Bank of New York Staff Report 125 (2001), https://fraser.stlouisfed.org/files/docs/publications/frbnysr/frbny_sr125.pdf: 'The requested execution rates of these orders are strongly clustered at round numbers'; it cannot prove the pattern holds for all orders",
+        "C. L. Osler, Stop-Loss Orders and Price Cascades in Currency Markets, Federal Reserve Bank of New York Staff Report 150 (2002), https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf: take-profit orders 'cluster more strongly at the exact round numbers'; 'rates reverse course relatively frequently upon reaching clusters of take-profit orders'; 'statistical analysis cannot prove that the connection is causal'",
+        "U. Bhattacharya, C. W. Holden, S. Jacobsen, Penny Wise, Dollar Foolish: Buy-Sell Imbalances On and Around Round Numbers, Management Science 58(2), 2012, https://host.kelley.iu.edu/cholden/Bhattacharya%20Holden%20and%20Jacobsen%20(2012).pdf: US stocks; traders 'often focus on round number thresholds as cognitive reference points for value'",
+        "DailyFX, Psychological levels and round numbers, https://www.dailyfx.com/education/support-and-resistance/psychological-levels-and-round-numbers.html: round numbers 'frequently act as levels of support and/or resistance' but are 'not always 100% reliable'",
+        "The bike, the notes and all prices and charts in this video are a hypothetical example"
+      ],
+      "status": "produced",
+      "title": "Why does price keep stopping at 100? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-18): topic distinct 5/5 (tt-0005 = a broken ceiling becomes a floor; this = why a level can form at a round number) · clear objective 5/5 · accurate 5/5 (4 sources: Osler NY Fed SR125 + SR150, Bhattacharya-Holden-Jacobsen 2012, DailyFX; said 'can' and 'often', 'habit, not a rule', and showed a replay where price pushes through) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take, every script word matched; Whisper unavailable so no transcript cross-check; pauses added after line 1 and after 'Watch.' · subtitles readable 5/5 · technically valid 5/5 (39.69 s, 1080x1920, 4.9 MB, -14.5 LUFS) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5 (new hook type, no split screen, receipt, wall slot or crowd). Fixed in QA: note pile overlapped so '100' was unreadable (rebuilt as a neat stack); 'Lots of sell notes' chip over the pile; '100' level label hidden behind the notes; lone note read '96.3'; 'Stopped at 100' and 'Pushed through' chips over notes, a wick and the price scale; guitar's $100 tag over the $50 tag; three hook tags cramped; half a second of empty frame before the order pad; bike and tag past the right safe edge; caption key split across two caption chunks; line 1 quieter than the rest."
     }
   ]
 }

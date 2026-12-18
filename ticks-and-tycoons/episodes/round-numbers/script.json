@@ -1,0 +1,26 @@
+{
+  "title": "Why does price keep stopping at 100? #shorts",
+  "topic": "Why price often stops at round numbers (people like round numbers, so orders can bunch up there)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.12, "outro": 0.55, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "C. L. Osler, Currency Orders and Exchange-Rate Dynamics: Explaining the Success of Technical Analysis, Federal Reserve Bank of New York Staff Report 125 (2001), https://fraser.stlouisfed.org/files/docs/publications/frbnysr/frbny_sr125.pdf: 'The requested execution rates of these orders are strongly clustered at round numbers'; it cannot prove the pattern holds for all orders",
+    "C. L. Osler, Stop-Loss Orders and Price Cascades in Currency Markets, Federal Reserve Bank of New York Staff Report 150 (2002), https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf: take-profit orders 'cluster more strongly at the exact round numbers'; 'rates reverse course relatively frequently upon reaching clusters of take-profit orders'; 'statistical analysis cannot prove that the connection is causal'",
+    "U. Bhattacharya, C. W. Holden, S. Jacobsen, Penny Wise, Dollar Foolish: Buy-Sell Imbalances On and Around Round Numbers, Management Science 58(2), 2012, https://host.kelley.iu.edu/cholden/Bhattacharya%20Holden%20and%20Jacobsen%20(2012).pdf: US stocks; traders 'often focus on round number thresholds as cognitive reference points for value'",
+    "DailyFX, Psychological levels and round numbers, https://www.dailyfx.com/education/support-and-resistance/psychological-levels-and-round-numbers.html: round numbers 'frequently act as levels of support and/or resistance' but are 'not always 100% reliable'",
+    "The bike, the notes and all prices and charts in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "You're selling your old bike. Did you just say one hundred?", "key": "one hundred" },
+    { "text": "Not 97. Not 103. A nice, round 100.", "key": "round" },
+    { "text": "Lots of us do that. Round numbers feel easy.", "key": "easy" },
+    { "text": "People trading stocks do it too, with their orders.", "key": "do it too" },
+    { "text": "An order is a note: buy or sell at this price.", "key": "a note" },
+    { "text": "So lots of notes can pile up at round prices like 100.", "key": "pile" },
+    { "text": "Watch. Price climbs to 100, hits that pile, and stops.", "key": "stops" },
+    { "text": "Habit, not a rule. Price can push right through, too.", "key": "not a rule" },
+    { "text": "Prices often stop at round numbers, because people love round numbers.", "key": "people love" },
+    { "text": "So be honest: what price did you pick for your bike?", "key": "be honest" }
+  ]
+}
