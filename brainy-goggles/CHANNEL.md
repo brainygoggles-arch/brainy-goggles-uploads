@@ -5,6 +5,7 @@ Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill'
 - **Voice:** ElevenLabs "Mike Mills – Engaging Social Media", `x2Mp3WLNhBEjiIBi4a4f`.
 - **Length:** 22-32 seconds (60-85 spoken words) during the retention test below. The 60-second allowance returns only if the data supports it.
   Exception since 17 Dec 2026 (Spit: 57 s, 88.4 % stayed): the series "It Just Stopped" may run 50-58 seconds (about 150-165 words), evening run only. Everything else keeps 22-32 s.
+  The series runs at most every other evening (see "Viral fixes" B).
 - **Story (CCL):** open on a concrete everyday science puzzle → an escalating demonstration the viewer can follow → the cause →
   proof or a consequence → back to the opening image or idea for the payoff. Show what changes at each step.
 - **Visuals:** always the traced `gog()` rig, pastel rooms, facial acting, one-word Montserrat captions.
@@ -16,6 +17,62 @@ Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill'
 - **References:** `brainy-goggles/references/` (spoon script + voice take for curiosity-to-reveal pacing; ice script for the visual payoff and callback). Learn from them, never reuse their topics.
 
 **Go-viral rules:** follow them in `shared/NARRATION.md` for every Short (feel, do, send, answer, follow up on winners).
+
+## Viral fixes (from the user, 18 Dec 2026; these win over everything else in this file and over the order of TOPIC-QUEUE.md)
+Why: most Shorts stop at 1,000-1,700 views because they fail YouTube's first small test audience; the two that broke out (Spit, Voice)
+made people feel something about themselves in the first second and kept them waiting for something the whole way. Research notes and
+sources: `performance/RESEARCH-2026-12-18.md`. Do all of A-G in every run, morning and evening.
+
+### A. Viral check: before you mark a topic [x]
+Take the first fitting `[ ]` topic as TOPIC-QUEUE.md says, then score it. Take it only if it scores 5 or more out of 7.
+1. **Demand (0-2).** YouTube Data API through Zapier (`youtube_make_api_get_request`, GET, fail_on_errors "false"):
+   `https://www.googleapis.com/youtube/v3/search` with part=id, q=<the plain question a viewer would type>, type=video, videoDuration=short,
+   order=viewCount, publishedAfter=<18 months ago>, maxResults=8, relevanceLanguage=en; then `videos` with part=snippet,statistics for those ids.
+   Try two wordings. Count only results clearly about the same thing (judge by the title). 2 = two or more such Shorts with 1M+ views;
+   1 = one with 1M+, or two with 100k+; 0 = less. Read titles and view counts ONLY: never watch, transcribe or copy another creator's script, order or pictures.
+2. **Felt on you within 3 s (0-2).** 2 = it happens to YOUR body or day and we can show it on a real object by 3 s (Spit: a cracker turns to dust).
+   1 = relatable but shown only by explaining. 0 = about the world, animals, space.
+3. **"That's me" or "try it now" (0-1).** A gross-funny moment, or something the viewer can test while watching.
+4. **Search phrase (0-1).** There is a plain phrase people type ("why does my stomach growl"). It goes in the title (see F).
+5. **Our own angle (0-1).** Our reveal is not simply the same reveal as the 1M+ Shorts found in step 1.
+If it scores under 5: change it to `[-] (date) skipped by viral check: score n/7, <reason>` and check the next fitting topic (queue items
+4-6 may run in the evening when the series rests, see B). If nothing in the queue scores 5+, research 3 new topics with the "Topic rule" and check them.
+If still nothing reaches 5, take the highest score and say so in the report. Write the result in script.json:
+`"viral_check": {"score": n, "demand": [["title", views], ...], "parts": {...}, "phrase": "..."}`.
+Be honest about it: the check raises the odds, it does not predict. Spit's topic had low demand (best similar Short 52k) and still got 28k;
+Burps had strong demand (similar Shorts 3-4M) and got about 2,000.
+
+### B. Series spacing (YouTube's "inauthentic content" rule)
+YouTube does not pay channels with too much "content that looks like it's made with a template", including "characters put in the same situation
+over and over with the same outcome". So "It Just Stopped" runs **at most every other evening** and never twice in a row. Every new one changes
+its shape too: a different first-scene type, setting and kind of payoff from the last two. On the other evenings take the best viral-check topic from the Queue.
+
+### C. Hook chain (target: 75% "stayed to watch")
+Before the voice, add `"hook_chain"` to script.json: one row per line, `[estimated second, line index, "what the viewer is waiting for now"]`
+(about 2.8 spoken words a second). No stretch longer than 3 seconds may have nothing pending. An explanation line must open a new question or
+ride on a picture or joke: not "A tiny muscle in your throat should open", but "You have a bouncer in your throat. And he just locked the door."
+After the import, check it again with the real word times. Targets: YouTube Studio "Stayed to watch" 75%+ (the user sends it; Spit 88%, Voice 79%),
+and engaged views / views 60%+ in the API.
+
+### D. Spoken loop
+The video loops, so the last spoken line must lead straight into line 1. Read "last line + line 1" aloud as one: it must make sense
+(e.g. "...and that is exactly how it starts." -> "Your burps just quit."). The comment question comes just before that last line, or is the last line
+when it flows into line 1. The last frame still matches frame 0, with no outro longer than 0.25 s.
+
+### E. Safe zone (the YouTube app covers parts of the frame)
+The app puts its buttons on the right and the title and channel name at the bottom. No official pixel numbers exist, so use this cautious box:
+**x 100-880, y 220-1500.** Faces, key props, labels, numbers and captions stay inside it; backgrounds and decoration may fill the whole frame.
+prep_project.py now keeps captions inside it. QA: `bash brainy-goggles/tools/safe_zone.sh <project>/renders/<name>.mp4 <project>/review/safe.jpg`,
+then look at the sheet: nothing that matters may sit under the red bands.
+
+### F. Search phrase
+The title keeps the curiosity hook AND includes the plain phrase from A.4, under 60 characters with " #shorts" (e.g. "You Can't Burp Anymore. Now What? #shorts",
+"Why You Jerk Awake Falling Asleep #shorts"). The description's first sentence asks that question in plain words. Say the phrase in the voice
+in the first 10 seconds only if it sounds natural.
+
+### G. Pace
+Two Shorts a day, at the two scheduled times, never more from these runs. If the channel already had 3 or more Shorts in the last 24 hours
+(the user's own reels count), say so in the report.
 
 ## Step 0, every run: check old Shorts first (from the user, 16 Dec 2026)
 BEFORE choosing the topic, read `brainy-goggles/performance/PERFORMANCE.md` in full and do it: check how the older Shorts did, learn from it,

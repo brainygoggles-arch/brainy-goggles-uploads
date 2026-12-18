@@ -27,7 +27,11 @@ Funny and a little gross, never scary: no threats of death, no medical advice. I
    Sources: health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril, livescience.com/breathing-nose-sides.
 
 ## Queue
-(Items 4-6: when: morning. The evening run takes them only when no evening follow-up is left.)
+**Viral check, 18 Dec 2026** (CHANNEL.md "Viral fixes" A; a run re-checks before taking one). Scores out of 7:
+6. jerk awake 7 (demand 18.3M, 1.8M) · 5. stomach growl 6 (12.8M, 10.3M, 6.2M; Zack D. Films did it on 4 Dec, so our reveal must differ: the cleaning wave) ·
+4. onions 7 (2.6M, 1.3M, 1.2M) · F2 snot 5 (1.2M, 0.9M; not on a day with another nose Short) · F3 voice 5 (best 0.19M).
+Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening: the series rests (Burps was 17 Dec), so take 6.**
+(Items 4-6: morning, and also the evening when the series rests; see CHANNEL.md "Viral fixes" B.)
 1. [x] (2026-12-16) **Your voice sounds weird in recordings.** **First line:** "Your mom has never heard the voice you hear." Surprise: the recording is close to what everyone else hears; the voice in your head is
    the odd one. Cause: you hear yourself through the air AND through your skull bones, and bone makes your voice sound deeper.
    The recording has only the air part, so it sounds higher and thinner. Careful: phone mics and speakers change the sound too, so say "closer to", not "exactly".

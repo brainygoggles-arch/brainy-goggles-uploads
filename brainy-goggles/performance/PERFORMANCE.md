@@ -70,6 +70,19 @@ Claude cannot hear. These are measurements; never write that the opening "sounds
 The two Shorts measured so far lost about a third of their remaining viewers here. Put a new surprise or a visible change at about 5 s and again at about 8 s.
 Never start the explanation there with a calm picture.
 
+## 3b. Act on it (from the user, 18 Dec 2026): every run turns the check into one action
+Write the action in the report (line 3). Use public counts at the early/day-1 checks and the user's Studio numbers when he sends them.
+| what you see | action |
+|---|---|
+| a new winner (3x the middle views, see shared/NARRATION.md) | 2 follow-ups at the top of the queue: same feeling, new topic (exists) |
+| the last 2 series Shorts both at or under the channel middle at day 1 | rest the series for 3 evenings; use viral-check Queue topics |
+| 3 Shorts with the same opening style or first-scene type all at or under the middle | don't use that opening for the next 3 Shorts |
+| "Stayed to watch" under 70% (user's screenshot) or engaged/views under 50% | next opening: a different first-frame type, line 1 shorter, the strongest picture first |
+| biggest drop at an explanation line | next script hides the explanation inside a hook (CHANNEL.md "Viral fixes" C) |
+| a topic family (body / mind / world) has 3+ Shorts at or under the middle | move its queue topics down; move families above the middle up |
+| a topic scored 6-7 in the viral check but stayed at the wall | note it: demand alone is not enough; look at its first 3 s |
+| nothing new | say "no action" in one line |
+
 ## 4. Current test: "Simple first second" (started 16 Dec 2026)
 The next 8 short ones (22-32 s; normally the morning run's) count for this test. Series Shorts follow "First second" too but do not count. They all follow "First second" above and take turns, whatever the time of day:
 - **face**: one big face with a strong feeling + the line people feel ("That voice you hate? Your mom loves it.")
@@ -89,6 +102,9 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 18 Dec 2026: Spit climbed from about hour 8 to hour 22, then went flat at about 28,000 (Studio: 15.1k engaged views, 6.8k unique viewers, 88.2% stayed).
+  Voice was still growing (12,700). Burps had about 2,000 at 16 h although Shorts on "can't burp" have 3-4M: topic demand alone does not carry a Short.
+  Research summary and the demand check: `RESEARCH-2026-12-18.md`.
 - 17 Dec 2026, views by kind of topic (middle): world and science 1,250 (8 Shorts) · body, explained with "why" 1,250 (4) · mind and habits 1,380 (4) · series "It Just Stopped" 1,600, 1,560
   and 14,400 (3). So "about your body" is not enough by itself. What stands out: something of YOURS breaks and you feel it on a real object within 3 s.
 - 17 Dec 2026: viewers so far: US about half the views and the longest watching (77 % viewed; India 45 %). Ages 25-44 about half, 13-17 about a fifth. Numbers end around 14 Dec.
