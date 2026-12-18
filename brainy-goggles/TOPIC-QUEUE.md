@@ -22,7 +22,7 @@ Funny and a little gross, never scary: no threats of death, no medical advice. I
    Cause: the cords in your throat are swollen. Ask: "Who would you call first?" Careful: sources disagree on whispering, so leave it out or check. Not the same as the voice-in-videos Short: no bones, no recordings.
    Sources: health.clevelandclinic.org/losing-your-voice-whats-going-on-in-your-body. Find one source on how the cords make sound.
 **Morning run only: short ones (22-32 s) like Voice (5,500 views): something you can test on yourself while watching.**
-- F4. [ ] when: morning. **One side of your nose is off.** **First line:** "Breathe in. One side is blocked, isn't it?" Surprise: your nose takes turns, side by side, and you never notice. Ask: "Left or right?"
+- F4. [x] (2026-12-18) when: morning. **One side of your nose is off.** **First line:** "Breathe in. One side is blocked, isn't it?" Surprise: your nose takes turns, side by side, and you never notice. Ask: "Left or right?"
    Careful: not everyone, and not always: say "often". Sources disagree on the timing (about every 2 hours, or 4-6): say "every few hours".
    Sources: health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril, livescience.com/breathing-nose-sides.
 

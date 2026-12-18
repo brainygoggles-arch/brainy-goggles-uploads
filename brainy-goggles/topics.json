@@ -323,6 +323,14 @@
    "url": "https://www.youtube.com/shorts/Z0uZiCHRDFo",
    "format_test": "it-just-stopped",
    "retention_test": true
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "Why one side of your nose is often blocked (the nasal cycle)",
+   "premise": "your nose often takes turns: one side swells a bit and lets less air through, the other opens, and they swap every few hours without you noticing",
+   "example": "",
+   "sources": [],
+   "status": "planned"
   }
  ]
 }
