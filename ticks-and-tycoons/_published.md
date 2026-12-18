@@ -16,3 +16,4 @@ Format: - YYYY-MM-DD | topic id | topic | title | link | QC status
 - 2026-12-16 | tt-0009 | Who buys your stock when you sell (another investor or a trading firm, usually not the company) | You hit sell. Who just bought your stock? #shorts | https://www.youtube.com/shorts/qcpVrrBiz1Q | APPROVED
 - 2026-12-17 | tt-0010 | Why you may not get the price on your screen (market order vs limit order) | Your screen said $50. Why did you pay $51? #shorts | https://www.youtube.com/shorts/2YbYh92E6FU | APPROVED
 - 2026-12-17 | tt-0011 | What is volume (how many shares were traded) | Two shops, same price. Why is one empty? #shorts | https://www.youtube.com/shorts/wyfP17uQjxo | APPROVED
+- 2026-12-18 | tt-0012 | Why price often stops at round numbers (people like round numbers, so orders can bunch up there) | Why does price keep stopping at 100? #shorts | https://www.youtube.com/shorts/VU_METDdbC4 | APPROVED
