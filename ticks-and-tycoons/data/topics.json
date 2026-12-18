@@ -398,6 +398,25 @@
       "title": "Why does price keep stopping at 100? #shorts",
       "url": "https://www.youtube.com/shorts/VU_METDdbC4",
       "qc": "APPROVED (2026-12-18): topic distinct 5/5 (tt-0005 = a broken ceiling becomes a floor; this = why a level can form at a round number) · clear objective 5/5 · accurate 5/5 (4 sources: Osler NY Fed SR125 + SR150, Bhattacharya-Holden-Jacobsen 2012, DailyFX; said 'can' and 'often', 'habit, not a rule', and showed a replay where price pushes through) · original script 5/5 · chart examples correct 5/5 (hypothetical, labelled) · visuals explain the idea 5/5 · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, one take, word times given with the take, every script word matched; Whisper unavailable so no transcript cross-check; pauses added after line 1 and after 'Watch.' · subtitles readable 5/5 · technically valid 5/5 (39.69 s, 1080x1920, 4.9 MB, -14.5 LUFS) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5 (new hook type, no split screen, receipt, wall slot or crowd). Fixed in QA: note pile overlapped so '100' was unreadable (rebuilt as a neat stack); 'Lots of sell notes' chip over the pile; '100' level label hidden behind the notes; lone note read '96.3'; 'Stopped at 100' and 'Pushed through' chips over notes, a wick and the price scale; guitar's $100 tag over the $50 tag; three hook tags cramped; half a second of empty frame before the order pad; bike and tag past the right safe edge; caption key split across two caption chunks; line 1 quieter than the rest. Published public 2026-12-18 08:00 IST through GitHub (channel UCILnVTiH3EMnmCpPAQz4V5g)."
+    },
+    {
+      "id": "tt-0013",
+      "date": "2026-12-18",
+      "category": "trend analysis",
+      "topic": "How to spot an uptrend (higher highs and higher lows, like climbing stairs)",
+      "subtopic": "Telling a real uptrend apart from price that just bounces up and down in a range",
+      "learning_objective": "Tell an uptrend apart from price that only bounces around: in an uptrend each peak is higher than the last one AND each dip stops higher than the last one, like climbing stairs; in a range the peaks and dips stay at about the same heights. A trend can end at any time, so this describes what price has done, not what it will do.",
+      "core_explanation": "",
+      "hook": "",
+      "example": "",
+      "chart_demo": "",
+      "visual_method": "",
+      "why_distinct": "tt-0000 starts from an uptrend that is already there and teaches the moment it breaks (a close below the last higher low). This one teaches how to recognise the trend in the first place by comparing it with sideways bouncing (a range), using two checks (peaks and dips). tt-0005 and tt-0012 teach horizontal price levels, not the direction of a series of swings.",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }
