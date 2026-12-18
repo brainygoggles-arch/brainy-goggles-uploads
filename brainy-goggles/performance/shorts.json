@@ -333,6 +333,12 @@
     "views": 1561,
     "likes": 26,
     "comments": 2
+   },
+   "day1": {
+    "age_h": 23.0,
+    "views": 1626,
+    "likes": 26,
+    "comments": 2
    }
   },
   {
@@ -342,7 +348,13 @@
    "seconds": 56,
    "test": null,
    "series": "it-just-stopped",
-   "script": "episodes/burps-quit"
+   "script": "episodes/burps-quit",
+   "early": {
+    "age_h": 11.0,
+    "views": 1802,
+    "likes": 29,
+    "comments": 1
+   }
   }
  ]
 }

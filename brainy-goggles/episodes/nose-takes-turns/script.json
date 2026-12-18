@@ -1,0 +1,76 @@
+{
+ "title": "Breathe In. One Side Is Blocked, Right? #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "object",
+  "first_line": "Breathe in. One side's blocked, right?",
+  "rejected": [
+   "Breathe in. One side is blocked, isn't it? (queue line, 8 words; shortened so it ends by about 2.4 s)",
+   "Your nose is only half working right now. (overstates it)",
+   "One side of your nose is on break. (cute, but says why, which nobody knows for sure)"
+  ],
+  "learned_from": "perf.py: next opening style is object (face 1, object 0); Spit and Voice won by giving you something to feel or try at once, so line 1 is a 3-second test on your own nose, and the cause waits until about 7.5 s"
+ },
+ "sources": [
+  "Cleveland Clinic, Why Do I Sometimes Get Stuffy in One Nostril? (Oct 2023), health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril: 'every four to six hours, one side of the nose becomes more congested, and the other side decongests'; the turbinates 'swell and shrink alternately in each nostril'; 'you shouldn't even notice'; stuffiness in the nostril facing down on the pillow when you sleep on your side is common",
+  "Live Science, livescience.com/breathing-nose-sides: 'one nostril becomes congested and thus contributes less to airflow, while the other becomes decongested'; switches about every 2 hours (small 2016 PLOS One study); lying on your right side, gravity makes the lower (right) nostril more congested; 'No one is sure why the nasal cycle occurs'",
+  "UTMB Health, Little-known nose facts (2018), utmb.edu/mdnews/podcast/episode/little-known-nose-facts: 'your body knows to switch to the other nostril every few hours'; controlled by the autonomic nervous system; the body sends more blood to tissue in the nose to make it bigger",
+  "Hasegawa & Kern, The human nasal cycle, Mayo Clinic Proceedings 1977, pubmed.ncbi.nlm.nih.gov/609283/: 72% of 50 subjects had a clear nasal cycle (so the script says 'often' and 'may'); people are not usually aware of it 'because the total nasal resistance usually remains fairly constant'",
+  "The Conversation via ScienceAlert (Mar 2026), sciencealert.com/one-nostril-is-more-dominant-than-the-other-heres-why: switch 'as frequently as every two hours while we're awake', less often asleep; automatic; more blood flow to the nose's vessels on the blocked side; some people have no nasal cycle; when you lie down, blood pools in the nose tissue and the nostril nearest the pillow gets more",
+  "Timing differs between sources (2 h to 6 h), so the script says 'a few hours'"
+ ],
+ "lines": [
+  {
+   "text": "Breathe in."
+  },
+  {
+   "text": "One side's blocked, right?"
+  },
+  {
+   "text": "In a few hours,"
+  },
+  {
+   "text": "the other side may be blocked."
+  },
+  {
+   "text": "Your nose often takes turns."
+  },
+  {
+   "text": "The inside of one side puffs up,"
+  },
+  {
+   "text": "so less air gets through."
+  },
+  {
+   "text": "The other side opens up."
+  },
+  {
+   "text": "You don't notice,"
+  },
+  {
+   "text": "because you still get about the same air."
+  },
+  {
+   "text": "But lie on your side,"
+  },
+  {
+   "text": "and the low side gets stuffier."
+  },
+  {
+   "text": "So breathe in again."
+  },
+  {
+   "text": "Which side is open?"
+  },
+  {
+   "text": "Left or right?"
+  }
+ ]
+}
