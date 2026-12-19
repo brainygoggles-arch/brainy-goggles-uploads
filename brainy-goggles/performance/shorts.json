@@ -208,6 +208,15 @@
     "views": 1531,
     "likes": 46,
     "source": "public count, late"
+   },
+   "final": {
+    "views": 1526,
+    "engaged": 715,
+    "avg_pct": 174.05,
+    "likes": 46,
+    "comments": 0,
+    "shares": 1,
+    "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
    }
   },
   {
@@ -215,7 +224,16 @@
    "title": "Why Does Your Arm Go Dead in Bed? (the user's own reel)",
    "published": "2026-12-15T20:00:15Z",
    "seconds": 26,
-   "script": "transcripts.json"
+   "script": "transcripts.json",
+   "final": {
+    "views": 1277,
+    "engaged": 585,
+    "avg_pct": 63.69,
+    "likes": 16,
+    "comments": 0,
+    "shares": 0,
+    "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
+   }
   },
   {
    "id": "BBa2VtMZieo",
@@ -228,6 +246,15 @@
     "views": 1203,
     "likes": 11,
     "source": "public count; it had only 346 at 15 h"
+   },
+   "final": {
+    "views": 1205,
+    "engaged": 571,
+    "avg_pct": 84.06,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0,
+    "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
    }
   },
   {
@@ -412,7 +439,13 @@
     "comments": 0,
     "note": "viral check 7/7 (demand 18.3M) but under the early middle (1,561): demand alone is not enough; its first 3 s were a face and two short lines before anything happened on an object"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 1317,
+    "likes": 38,
+    "comments": 0,
+    "source": "public count"
+   },
    "final": null,
    "script": "episodes/jerk-awake/"
   },
@@ -424,10 +457,28 @@
    "test": "simple-first-second",
    "opening": "object",
    "series": null,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 950,
+    "likes": 14,
+    "comments": 0
+   },
    "day1": null,
    "final": null,
    "script": "episodes/onions-shoot/"
+  },
+  {
+   "id": null,
+   "title": "Why You Need Snot: Your Snot Just Stopped (series It Just Stopped)",
+   "published": null,
+   "seconds": 57,
+   "test": null,
+   "series": "it-just-stopped",
+   "opening": "object",
+   "early": null,
+   "day1": null,
+   "final": null,
+   "script": "episodes/snot-stopped/"
   }
  ]
 }
