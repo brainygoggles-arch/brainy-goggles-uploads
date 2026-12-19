@@ -383,12 +383,21 @@
    "date": "2026-12-19",
    "topic": "What if your snot stopped (series It Just Stopped)",
    "premise": "one day with no snot: you can't smell (smells must soak into snot to reach your smell sensors), dust and germs fly straight in (snot is the sticky trap), the inside of your nose burns and itches when dry; your airways make over a quart of this slime a day and you swallow it without noticing",
-   "example": "planned: a dry tissue at frame 0; a rose you can't smell; a rug shaken out, dust up the nose; cold wind and a sandpaper nose; a sneeze on the bus; an itchy night; the quart reveal",
-   "sources": [],
-   "status": "planned",
+   "example": "frame 0: a big tissue at his nose (honk) comes away DRY; he sniffs a smiling rose: nothing, petals sucked off; inside the nose: smell puffs sink into a slime floor and wake a sensor, then bounce off a dry cracked floor (NO SMELL); TRY IT: sniff your sleeve; shaking a rug, dust bunnies slide WHEE through a dry nose vs stuck in slime (TRAP); snow wind, red glowing nose (OW), sandpaper buddy, slime makes it WET; bus sneeze, germs fly at the camera and up his nose vs caught in a slime NET; itchy night, clock to 3 am; quick guess, a quart jug fills (1 QUART+), gulp; smells he'd miss (rose, cookie, pizza, rain); 'Gross? Sure. Until the day...' and the tissue rises back = frame 0",
+   "sources": [
+    "opentext.uoregon.edu/neurobiology/chapter/olfactory-system/",
+    "scientificamerican.com/article/colds-bring-lots-of-snot-but-just-how-much",
+    "livescience.com/54745-why-do-i-have-so-much-snot.html",
+    "face.meei.harvard.edu/dry-nasal-passages",
+    "allergyasthmanetwork.org/news/your-nose-the-ultimate-air-cleaner/"
+   ],
+   "status": "published",
    "slot": "evening",
    "series": "it-just-stopped",
-   "viral_check": 6
+   "viral_check": 6,
+   "title": "Why You Need Snot: Your Snot Just Stopped #shorts",
+   "url": "https://www.youtube.com/shorts/f25pbQwfRGc",
+   "retention_test": true
   }
  ]
 }
