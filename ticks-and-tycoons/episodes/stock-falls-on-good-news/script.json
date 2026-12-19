@@ -1,0 +1,25 @@
+{
+  "title": "Great news came out. Why did the stock fall? #shorts",
+  "topic": "Why a stock can fall on good news (people had already expected it, or hoped for more)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.12, "outro": 0.6, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "FINRA, What Is Earnings Season? (July 23, 2024), https://www.finra.org/investors/insights/earnings-season: 'A company's shares might jump or tumble after investors compare the actual results to estimates.' / 'Sometimes a company might beat estimates but provide a dour outlook for the future, leading the share price to drop.' / a stock may 'simply doesn't have enough new buyers to bid the shares higher' / 'But simply beating or missing estimates isn't always what moves a company's stock price.'",
+    "Charles Schwab, Why Stocks Sometimes Ignore Good (or Bad) News (June 2, 2026), https://www.schwab.com/learn/story/why-stocks-sometimes-ignore-good-or-bad-news: 'Investors' expectations about what stocks may earn in the future often drive near-term price movement.' / 'Stocks can move against positive or negative headlines if the news is already anticipated and effectively \"priced in.\"' / 'Headline numbers don't tell the whole story.'",
+    "The birthday, the gifts and all prices and charts in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "Great news came out. So why did the stock fall?", "key": "fall" },
+    { "text": "Picture this. Everyone says you're getting a bike.", "key": "bike" },
+    { "text": "You open the box. Quick: happy or not?", "key": "happy or not" },
+    { "text": "A nice skateboard. Good gift, but you hoped for more.", "key": "hoped for more" },
+    { "text": "A stock's price can already hold what people expect.", "key": "what people expect" },
+    { "text": "Here, people expected great news. So the price climbed early.", "key": "climbed early" },
+    { "text": "Then the news came. Good, but not as good as hoped.", "key": "not as good" },
+    { "text": "Fewer new buyers, more sellers. So the price fell.", "key": "price fell" },
+    { "text": "It's often not about good or bad. It's about better than expected.", "key": "better than expected" },
+    { "text": "Careful: a price can move for many reasons at once.", "key": "many reasons" },
+    { "text": "Next good news: what will you ask first?", "key": "ask first" }
+  ]
+}
