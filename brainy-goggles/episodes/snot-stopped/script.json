@@ -1,0 +1,393 @@
+{
+ "title": "Why You Need Snot: Your Snot Just Stopped #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "series": "it-just-stopped",
+ "opening": {
+  "style": "object",
+  "first_line": "Your snot just stopped.",
+  "rejected": [
+   "Your nose just went dry. Forever.",
+   "No more snot. Ever. Breathe in."
+  ],
+  "learned_from": "Three new final checks (Wisdom 46.9%, arm 45.8%, yawn 47.4% engaged) are all under 50%, so per PERFORMANCE 3b: a different first-frame type (an object, not the hero's face like Burps), line 1 cut to 4 words, the strongest picture first: a big tissue that comes away bone dry at frame 0."
+ },
+ "sources": [
+  "University of Oregon, Neurobiology open text, Olfactory System: opentext.uoregon.edu/neurobiology/chapter/olfactory-system/ - 'The odorants dissolve in the mucus' of the olfactory epithelium; receptors are engaged 'when the odorants dissolve in the mucus' (so: smells have to soak into your snot)",
+  "Scientific American, Colds bring lots of snot: scientificamerican.com/article/colds-bring-lots-of-snot-but-just-how-much - mucus 'helps trap dust, allergens and infectious particles in the nose'; the body makes over 1.5 liters a day; it is usually swallowed without you noticing",
+  "Live Science, Where does all my snot come from?: livescience.com/54745-why-do-i-have-so-much-snot.html - 'The respiratory tract produces more than a liter (33.8 fluid ounces) of mucus a day' (over a quart); 'you're swallowing your snot all day, every day. You just don't notice it.'",
+  "Harvard Medical School / Mass Eye and Ear, Dry nasal passages: face.meei.harvard.edu/dry-nasal-passages - the nasal lining 'requires a certain level of moisture to filter air, trap pollutants'; dryness brings 'crusting, itching, or a burning sensation inside the nose'",
+  "Allergy & Asthma Network, Your nose: the ultimate air cleaner: allergyasthmanetwork.org/news/your-nose-the-ultimate-air-cleaner/ - mucus 'traps dust particles, bacteria and other pollutants'; dried out nasal passages are less able to sweep out germs"
+ ],
+ "careful": "No claim that snot warms or wets the air (sources credit the nose lining and blood vessels). No nosebleed or cracking claim (not in the read sources). No medical advice, nothing scary. The quart is the whole airway's slime, so the line says 'this slime', not nose-only snot.",
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "What the Color of Your Mucus Really Means",
+    1281494
+   ],
+   [
+    "Why Is Your Mucus Yellow?",
+    222891
+   ],
+   [
+    "What If You Had No Snot? #Shorts",
+    16127
+   ],
+   [
+    "Clear, Yellow, or Green — What Your Mucus Color Means",
+    87165
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do we need snot",
+  "notes": "Two wordings ('why do we have snot', 'what if you had no snot'). One 1M+ snot Short (mucus colour) and one 100k+, so demand 1. The 1M+ one is about colour; ours is a day without it. Gross-funny and felt on your own nose by 3 s (a dry tissue, a rose you can't smell)."
+ },
+ "lines": [
+  {
+   "text": "Your snot just stopped."
+  },
+  {
+   "text": "You sniff a rose."
+  },
+  {
+   "text": "Nothing."
+  },
+  {
+   "text": "Not even a little."
+  },
+  {
+   "text": "You sniff harder."
+  },
+  {
+   "text": "Still nothing."
+  },
+  {
+   "text": "Wait."
+  },
+  {
+   "text": "Smells have to soak into your snot."
+  },
+  {
+   "text": "No snot, no smell."
+  },
+  {
+   "text": "Sniff your sleeve right now."
+  },
+  {
+   "text": "Smell that?"
+  },
+  {
+   "text": "Thank your snot."
+  },
+  {
+   "text": "Fine. You clean your room."
+  },
+  {
+   "text": "You shake out a rug."
+  },
+  {
+   "text": "Dust shoots up your nose."
+  },
+  {
+   "text": "And keeps going."
+  },
+  {
+   "text": "Snot was your dust trap."
+  },
+  {
+   "text": "Now you go outside."
+  },
+  {
+   "text": "Cold wind."
+  },
+  {
+   "text": "Your nose burns. Ow."
+  },
+  {
+   "text": "It feels like sandpaper in there."
+  },
+  {
+   "text": "A nose needs to stay wet."
+  },
+  {
+   "text": "On the bus,"
+  },
+  {
+   "text": "a man sneezes."
+  },
+  {
+   "text": "Right at you."
+  },
+  {
+   "text": "Germs fly straight in."
+  },
+  {
+   "text": "Nothing sticky stops them."
+  },
+  {
+   "text": "Snot was the net."
+  },
+  {
+   "text": "Bedtime."
+  },
+  {
+   "text": "Your nose itches."
+  },
+  {
+   "text": "Then it burns."
+  },
+  {
+   "text": "You rub it all night."
+  },
+  {
+   "text": "Quick guess."
+  },
+  {
+   "text": "How much of this slime do you make a day?"
+  },
+  {
+   "text": "Over a quart."
+  },
+  {
+   "text": "And you swallow it."
+  },
+  {
+   "text": "All day."
+  },
+  {
+   "text": "Without noticing."
+  },
+  {
+   "text": "So, what smell would you miss most?"
+  },
+  {
+   "text": "Gross? Sure."
+  },
+  {
+   "text": "Until the day..."
+  }
+ ],
+ "hook_chain": [
+  [
+   0.1,
+   0,
+   "the tissue came out DRY: what breaks next?"
+  ],
+  [
+   2.08,
+   1,
+   "will he smell the rose?"
+  ],
+  [
+   3.44,
+   2,
+   "why nothing?!"
+  ],
+  [
+   4.14,
+   3,
+   "rose jammed on his nose: comic beat"
+  ],
+  [
+   5.39,
+   4,
+   "huge sniff: petals get sucked off"
+  ],
+  [
+   6.62,
+   5,
+   "bald rose: what is going on?"
+  ],
+  [
+   7.81,
+   6,
+   "WAIT: the reason is coming"
+  ],
+  [
+   8.37,
+   7,
+   "smell puffs sink into snot, sensor lights up"
+  ],
+  [
+   10.44,
+   8,
+   "dry floor: puffs bounce off, NO SMELL"
+  ],
+  [
+   12.16,
+   9,
+   "TRY IT: sniff your sleeve now"
+  ],
+  [
+   13.71,
+   10,
+   "do I smell it? (viewer tests)"
+  ],
+  [
+   14.45,
+   11,
+   "snot buddy bows: payoff"
+  ],
+  [
+   15.68,
+   12,
+   "next scene: what goes wrong now?"
+  ],
+  [
+   17.7,
+   13,
+   "rug shake: dust cloud coming"
+  ],
+  [
+   18.99,
+   14,
+   "dust shoots up his nose"
+  ],
+  [
+   20.64,
+   15,
+   "where does it go? WHEE through the dry nose"
+  ],
+  [
+   22.05,
+   16,
+   "TRAP: why snot matters"
+  ],
+  [
+   23.74,
+   17,
+   "outside: what will the cold do?"
+  ],
+  [
+   25.13,
+   18,
+   "wind blast"
+  ],
+  [
+   26.23,
+   19,
+   "his nose glows red: OW"
+  ],
+  [
+   28.29,
+   20,
+   "sandpaper buddy: how bad?"
+  ],
+  [
+   30.38,
+   21,
+   "wet slime slides in: fix shown"
+  ],
+  [
+   32.21,
+   22,
+   "bus: someone next to him..."
+  ],
+  [
+   33.01,
+   23,
+   "the sneeze winds up: ACHOO"
+  ],
+  [
+   34.26,
+   24,
+   "germs fly at YOU (camera)"
+  ],
+  [
+   35.32,
+   25,
+   "germs go straight up his nose"
+  ],
+  [
+   36.86,
+   26,
+   "they skate through: nothing stops them"
+  ],
+  [
+   38.43,
+   27,
+   "NET: snot catches germs"
+  ],
+  [
+   39.88,
+   28,
+   "bedtime: can he sleep?"
+  ],
+  [
+   40.88,
+   29,
+   "eyes pop open: itch"
+  ],
+  [
+   42.1,
+   30,
+   "red glow again"
+  ],
+  [
+   43.19,
+   31,
+   "clock races to 3 am"
+  ],
+  [
+   44.68,
+   32,
+   "quick guess: viewer guesses"
+  ],
+  [
+   45.48,
+   33,
+   "how much a day? (answer pending)"
+  ],
+  [
+   47.63,
+   34,
+   "jug fills: over a quart"
+  ],
+  [
+   48.79,
+   35,
+   "gross reveal: you swallow it"
+  ],
+  [
+   50.07,
+   36,
+   "clock spins, gulp gulp"
+  ],
+  [
+   50.91,
+   37,
+   "he has no idea: slime rides a slide"
+  ],
+  [
+   52.0,
+   38,
+   "what smell would you miss? (comment)"
+  ],
+  [
+   54.36,
+   39,
+   "gross? sure: shrug"
+  ],
+  [
+   55.8,
+   40,
+   "until the day... tissue rises = frame 0 (loop)"
+  ]
+ ],
+ "duration_s": 56.91,
+ "take_note": "ElevenLabs take 1 (59.5 s) trimmed of edge silence and sped up 4.5% (atempo 1.045) to fit the 50-58 s series length; word times aligned offline with pocketsphinx (the take came back without word times; Whisper model blocked)."
+}
