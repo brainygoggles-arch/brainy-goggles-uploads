@@ -42,7 +42,7 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
 3. [x] (2026-12-17) **A song gets stuck in your head.** **First line:** "There's a song stuck in your head. And it's only a tiny piece of it." Surprise: it is usually just 15-30 seconds of the song; about 9 in 10 people get one every week; chewing gum can help (studies).
    Careful: sources disagree on whether playing the whole song helps, so leave it out or say so. Use NO real lyrics, melody, song or artist; invent a silly tune.
    Sources: health.clevelandclinic.org/songs-get-stuck-head, sciencealert.com/why-do-songs-get-stuck-in-your-head-a-psychologist-explains-earworms
-4. [ ] **Onions make you cry.** **First line:** "This onion is shooting at your eyes." Surprise: the onion sprays you. Pressing the knife builds pressure, then tiny drops shoot out much faster than the knife moves
+4. [x] (2026-12-19) **Onions make you cry.** **First line:** "This onion is shooting at your eyes." Surprise: the onion sprays you. Pressing the knife builds pressure, then tiny drops shoot out much faster than the knife moves
    (5-40 m/s against about 1 m/s; they can reach two thirds of a meter). The drops carry a chemical that stings your eyes. Fix: sharp knife, slow cuts.
    Careful: nothing about chilling the onion unless a good source is found. Do not say the chemical's name.
    Sources: news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry, loc.gov/everyday-mysteries (onion)

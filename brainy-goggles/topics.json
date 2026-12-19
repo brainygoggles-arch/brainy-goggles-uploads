@@ -360,6 +360,19 @@
    "title": "Why You Jerk Awake Just as You Fall Asleep #shorts",
    "url": "https://www.youtube.com/shorts/MuLeC_67RgQ",
    "viral_check": 7
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "Why onions make you cry (the onion sprays you)",
+   "premise": "cutting presses the onion's skin layers until they burst: tiny drops shoot out much faster than the knife moves and carry an eye-stinging chemical; a sharp knife and slow cuts make fewer drops",
+   "example": "(to be filled after the script)",
+   "sources": [
+    "news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
+    "loc.gov/everyday-mysteries (onion)"
+   ],
+   "status": "planned",
+   "slot": "morning",
+   "viral_check": 7
   }
  ]
 }
