@@ -422,6 +422,25 @@
       "title": "Going up, or just bouncing around? #shorts",
       "url": "https://www.youtube.com/shorts/fN3AmjZWbik",
       "qc": "APPROVED (2026-12-18). topic distinct 5/5 (tt-0000 teaches the break of an existing trend; this teaches recognising one vs sideways bouncing) · clear objective 5/5 · accurate 5/5 (Fidelity, Babypips, CME checked before the voice; trend can end said) · original script 5/5 · chart examples correct 5/5 (every top and bottom higher on the uptrend chart; flat tops/bottoms on the sideways chart; both labelled Hypothetical example) · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (40.47 s, 1080x1920, 3.9 MB, AAC audio, -13.7 LUFS, music+effects about 17 dB under the mix) · licensed assets only 5/5 (code-drawn, OFL fonts, own music bed) · no advice/hype 5/5 · not repetitive 5/5. Narration QC: voice_id FGr8QGkaG37Ub1YI8tEG (Mike Mills - eLearning & Training, eleven_v4, one take); script.json and captions hold only spoken words; the take's 105 returned words matched the script word for word (import stops otherwise; Whisper unavailable); 0.5 s guess pause added after line 2 and kept in the timing; reveals land on their words; timing, lip sync, cues and mix rebuilt after the only take; final MP4 key frames and 3 stills looked at. Claude cannot hear audio: these are measured checks. Fixed in QA: 'Uptrend' stamp moved off the candles and price axis; 'Same tops' label moved off the price axis; 'Just bouncing' chip moved off the candles; hook frame 0 showed almost no trail, so the hops start earlier and frame 0 shows a full arc."
+    },
+    {
+      "id": "tt-0014",
+      "date": "2026-12-19",
+      "category": "price action",
+      "topic": "What is a gap on a chart (price jumps while the market is closed)",
+      "subtopic": "Gap up and gap down between one close and the next open; gaps do not have to fill",
+      "learning_objective": "Understand that a gap is an empty space on a chart where no trades happened: the market closes, news and orders pile up while it is shut, so the first trade of the next day can be at a quite different price (gap up or gap down); and that a gap does not have to 'fill' (price may or may not come back to it).",
+      "core_explanation": "",
+      "hook": "",
+      "example": "",
+      "chart_demo": "",
+      "visual_method": "",
+      "why_distinct": "Winner follow-up to tt-x0013 (liquidity sweep: 'what happened there?' feeling). tt-0006 used an overnight gap only as the setting for a stop order filling below its trigger; it never defined a gap, why one forms, gap up vs gap down, or whether gaps fill. This lesson is about the gap itself.",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }
