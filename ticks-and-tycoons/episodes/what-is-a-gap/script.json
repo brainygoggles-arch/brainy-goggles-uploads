@@ -1,0 +1,25 @@
+{
+  "title": "The market was closed. How did the price jump? #shorts",
+  "topic": "What is a gap on a chart (price jumps while the market is closed)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.12, "outro": 0.6, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "StockCharts ChartSchool, Gaps and Gap Analysis, https://chartschool.stockcharts.com/table-of-contents/chart-analysis/gaps-and-gap-analysis: 'Price charts often have blank spaces known as gaps, representing times when no shares were traded within a particular price range.' / 'Usually this occurs between the market close and the next trading day's open.' / 'Gaps result from extraordinary buying or selling interests often developing while the market is closed' (example: an earnings report after the close) / 'The adage that all gaps eventually get filled might not always hold true'",
+    "SEC Investor.gov, Extended-Hours Trading: Investor Bulletin, https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-after-hours-trading: regular trading hours 'are from 9:30 a.m. to 4:00 p.m. Eastern Time'; 'Companies may announce important news or financial information outside of regular trading hours', which 'may lead to significant price changes'",
+    "The apple stall, the storm and all prices and charts in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "The market was closed. So how did the price jump?", "key": "price jump" },
+    { "text": "Quick, guess what happened overnight.", "key": "guess" },
+    { "text": "At night, the stall is shut. No one buys.", "key": "No one buys" },
+    { "text": "But news comes in: a storm hit the apple farms.", "key": "storm" },
+    { "text": "Next morning, the first apple costs three dollars.", "key": "three dollars" },
+    { "text": "A stock market closes at night too.", "key": "closes at night" },
+    { "text": "If news comes out, the price can open somewhere new.", "key": "open somewhere new" },
+    { "text": "On the chart, that leaves an empty space: a gap.", "key": "a gap" },
+    { "text": "Nobody traded at the prices inside it.", "key": "Nobody traded" },
+    { "text": "Price may come back to fill it. Or it may not.", "key": "may not" },
+    { "text": "So, this one: gap up, or gap down?", "key": "gap up, or gap down?" }
+  ]
+}
