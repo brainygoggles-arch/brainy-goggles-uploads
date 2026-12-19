@@ -1,0 +1,158 @@
+{
+ "title": "Why Onions Make You Cry: They Shoot You #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "object",
+  "first_line": "This onion is SHOOTING at your eyes.",
+  "rejected": [
+   "You're not crying. The onion sprayed you. (two sentences, the feeling word comes late)",
+   "Your onion is spitting at you. (cute, but 'spitting' is too close to the Spit Short)"
+  ],
+  "learned_from": "perf.py: next opening style is object (face 2, object 1); the jerk-awake Short opened on a face and sat at 1,117 views at 11 h, so frame 0 is the onion itself already firing a spray, the queue's first line kept as is (7 words), and the second surprise (forty times faster than the knife) comes at about 2.5 s"
+ },
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "Why Do Onions Make You Cry? (Tiny Tots Playhouse)",
+    2845540
+   ],
+   [
+    "Why do Onions make us Cry? (AumSum)",
+    1281898
+   ],
+   [
+    "Why Do Onions Make You Cry ? (EyeFacts)",
+    1164387
+   ],
+   [
+    "Why Do Onions Make You Cry? (Daily Facts)",
+    67530
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "notes": "two wordings searched (why do onions make you cry; cutting onions crying); the second found mostly cutting hacks (Epicurious 14.0M, Zack D. Films dice hack 2.5M), not the why. Titles only were read. Own angle: the onion fires a mist at 5-40 m/s when the skin pops (Cornell, PNAS Oct 2025), not the usual gas-only answer.",
+  "phrase": "why onions make you cry"
+ },
+ "hook_chain": [
+  [
+   0.0,
+   0,
+   "an onion is shooting at me? how? (spray already flying in frame 0)"
+  ],
+  [
+   2.5,
+   1,
+   "drops fly; at 3.6 s 'forty times faster than your knife': how can a vegetable fire anything?"
+  ],
+  [
+   5.9,
+   2,
+   "the knife squeezes a layer: something has to give"
+  ],
+  [
+   7.7,
+   2,
+   "it turns into a straining water balloon: it is going to pop"
+  ],
+  [
+   8.7,
+   3,
+   "POP at 9.5 s: what comes out?"
+  ],
+  [
+   10.0,
+   4,
+   "a mist two feet high, up to the hero's face: does it reach my eyes?"
+  ],
+  [
+   12.5,
+   5,
+   "green drops drift into his eyes: what happens? STING at 14.1 s"
+  ],
+  [
+   15.4,
+   6,
+   "boom, crying waterfalls while the onion laughs (that's me): how do I stop it?"
+  ],
+  [
+   17.2,
+   7,
+   "the fix is asked as a question: sharp + slow"
+  ],
+  [
+   20.0,
+   8,
+   "dull vs sharp side by side: fewer, slower drops"
+  ],
+  [
+   22.0,
+   9,
+   "is YOUR knife sharp? (comment question)"
+  ],
+  [
+   23.6,
+   10,
+   "because if it's not... -> the knife comes down again = frame 0 (loop)"
+  ]
+ ],
+ "sources": [
+  "Cornell Chronicle, 'Mist opportunity' reveals how onions make cooks cry (Oct 7, 2025), news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry: pressing a knife 'pressurizes the cells within its layers'; 'when the knife penetrates the top skin, the pent-up pressure within the layer forces out a mist of tiny droplets'; droplets at 'estimated rates of 5 to 40 meters per second' while chefs 'slice at a rate of only 1 meter per second' (so up to forty times faster); mist reaches 'up to two-thirds of a meter into the air' (about two feet); explains how the sulfur compounds that cause tears reach the eyes; advice: 'Cut onions slowly with a sharpened blade'. Study: Wu, ..., Jung, PNAS, Oct 7 2025, doi 10.1073/pnas.2512779122",
+  "Wu et al., Droplet Outbursts from Onion Cutting, arXiv:2505.06016 (May 2025), arxiv.org/abs/2505.06016: 'faster or blunter blades significantly increase both the number and energy of ejected droplets'; sharpened blades give 'not only fewer but also slower droplets'; the enzyme reaction makes the eye-irritating propanethial S-oxide when onion tissue breaks",
+  "Physics World, The physics behind why cutting onions makes us cry (Oct 10, 2025), physicsworld.com/a/the-physics-behind-why-cutting-onions-makes-us-cry/: droplets 'up to 40 m/s', 'up to 60 cm high'; 'chemical-laden droplets reach the eyes'; blunter blades and faster cuts made significantly more droplets",
+  "Library of Congress, Everyday Mysteries: Why does chopping an onion make you cry?, loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/: cutting starts an enzyme reaction that makes an irritant that reaches the eyes and makes them release tears",
+  "Careful notes kept: the chemical's name is not said; nothing about chilling the onion (Physics World even reports chilled onions made more droplets, and the usual fridge tip was not tested); 'up to' kept on speed and height"
+ ],
+ "lines": [
+  {
+   "text": "This onion is shooting at your eyes."
+  },
+  {
+   "text": "The drops fly up to forty times faster than your knife.",
+   "caps": "the|drops|fly|up|to|40x=forty|faster|than|your|knife"
+  },
+  {
+   "text": "Your knife squeezes each layer like a water balloon."
+  },
+  {
+   "text": "Then the skin pops,"
+  },
+  {
+   "text": "and a mist sprays up to two feet high.",
+   "caps": "and|a|mist|sprays|up|to|2=two|feet|high"
+  },
+  {
+   "text": "That mist carries the stuff that stings your eyes."
+  },
+  {
+   "text": "And boom, you're crying."
+  },
+  {
+   "text": "The fix? A sharp knife and slow cuts."
+  },
+  {
+   "text": "Fewer drops, and slower ones."
+  },
+  {
+   "text": "So, is your knife sharp?"
+  },
+  {
+   "text": "Because if it's not..."
+  }
+ ],
+ "hook_chain_check": "checked with the real word times of take 2: longest stretch with nothing new pending is about 1.6 s (12.5-14.1 s, drops drifting in); line 1 ends at 2.08 s; second surprise ('forty') at 3.6 s",
+ "accepted_take": "take 2 (ElevenLabs generation PX12pf3q8rQn80sP0RjV, 2026-12-19); take 1 failed open_check (line 1 ended at 2.30 s)"
+}

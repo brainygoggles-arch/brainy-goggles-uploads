@@ -365,14 +365,17 @@
    "date": "2026-12-19",
    "topic": "Why onions make you cry (the onion sprays you)",
    "premise": "cutting presses the onion's skin layers until they burst: tiny drops shoot out much faster than the knife moves and carry an eye-stinging chemical; a sharp knife and slow cuts make fewer drops",
-   "example": "(to be filled after the script)",
+   "example": "frame 0: a big angry onion with a knife sunk in its top, a mist of drops already flying at the camera and growing; the hero's face as drops zip past; a race lane: a creeping knife vs a drop lapping it, 40× FASTER; cut-side half onion with its outer layer's cells squashing under the knife; the same knife on a straining water balloon; POP! the skin breaks and a spray jumps out; onion on the board, mist fountain up to the hero's face, 2 FT arrow; green drops drift into his eyes, STING!; crying waterfalls while the onion laughs; SHARP + SLOW knife glides down; DULL vs SHARP side by side (lots of fast drops vs a few slow ones); 'is your knife sharp?' with a '?'; the knife comes down again = frame 0 (loop)",
    "sources": [
     "news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
-    "loc.gov/everyday-mysteries (onion)"
+    "arxiv.org/abs/2505.06016 (Wu et al., PNAS 2025 preprint)",
+    "physicsworld.com/a/the-physics-behind-why-cutting-onions-makes-us-cry/",
+    "loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
    ],
    "status": "planned",
    "slot": "morning",
-   "viral_check": 7
+   "viral_check": 7,
+   "title": "Why Onions Make You Cry: They Shoot You #shorts"
   }
  ]
 }

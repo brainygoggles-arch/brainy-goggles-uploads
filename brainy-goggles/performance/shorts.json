@@ -388,6 +388,13 @@
     "views": 1674,
     "likes": 14,
     "comments": 1
+   },
+   "day1": {
+    "age_h": 22.9,
+    "views": 1819,
+    "likes": 15,
+    "comments": 1,
+    "source": "public count"
    }
   },
   {
@@ -398,10 +405,29 @@
    "test": "simple-first-second",
    "opening": "face",
    "series": null,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1117,
+    "likes": 36,
+    "comments": 0,
+    "note": "viral check 7/7 (demand 18.3M) but under the early middle (1,561): demand alone is not enough; its first 3 s were a face and two short lines before anything happened on an object"
+   },
    "day1": null,
    "final": null,
    "script": "episodes/jerk-awake/"
+  },
+  {
+   "id": null,
+   "title": "Why Onions Make You Cry: They Shoot You",
+   "published": null,
+   "seconds": 25,
+   "test": "simple-first-second",
+   "opening": "object",
+   "series": null,
+   "early": null,
+   "day1": null,
+   "final": null,
+   "script": "episodes/onions-shoot/"
   }
  ]
 }

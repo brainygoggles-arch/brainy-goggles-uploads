@@ -1,0 +1,76 @@
+{
+ "duration": 24.95,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take2.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "This onion is shooting at your eyes.",
+   "start": 0.13,
+   "end": 2.483
+  },
+  {
+   "i": 1,
+   "text": "The drops fly up to forty times faster than your knife.",
+   "start": 2.503,
+   "end": 5.843
+  },
+  {
+   "i": 2,
+   "text": "Your knife squeezes each layer like a water balloon.",
+   "start": 5.863,
+   "end": 8.67
+  },
+  {
+   "i": 3,
+   "text": "Then the skin pops,",
+   "start": 8.69,
+   "end": 10.003
+  },
+  {
+   "i": 4,
+   "text": "and a mist sprays up to two feet high.",
+   "start": 10.023,
+   "end": 12.51
+  },
+  {
+   "i": 5,
+   "text": "That mist carries the stuff that stings your eyes.",
+   "start": 12.53,
+   "end": 15.424
+  },
+  {
+   "i": 6,
+   "text": "And boom, you're crying.",
+   "start": 15.444,
+   "end": 17.219
+  },
+  {
+   "i": 7,
+   "text": "The fix? A sharp knife and slow cuts.",
+   "start": 17.239,
+   "end": 20.03
+  },
+  {
+   "i": 8,
+   "text": "Fewer drops, and slower ones.",
+   "start": 20.05,
+   "end": 22.03
+  },
+  {
+   "i": 9,
+   "text": "So, is your knife sharp?",
+   "start": 22.05,
+   "end": 23.63
+  },
+  {
+   "i": 10,
+   "text": "Because if it's not...",
+   "start": 23.65,
+   "end": 25.03
+  }
+ ]
+}
