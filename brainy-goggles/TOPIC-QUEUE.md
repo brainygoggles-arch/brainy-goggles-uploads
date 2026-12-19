@@ -15,7 +15,7 @@ Funny and a little gross, never scary: no threats of death, no medical advice. I
 - F1. [x] (2026-12-17) when: evening. **Your burps just quit.** **First line:** "Your burps just quit. You drink a soda." Surprise: the gas wants out and can't; your neck and chest gurgle out loud; it has to
    leave by the other door. This is real: no-burp syndrome, a throat muscle that does not open. Ask: "Which drink would you give up?" Use gurgle sounds.
    Careful: do not say what causes the syndrome (doctors do not know). No treatment advice. Sources: hopkinsmedicine.org (No-Burp Syndrome, Jan 2025), yalemedicine.org (R-CPD).
-- F2. [ ] when: evening. **Your snot just stopped.** **First line:** "Your snot just stopped. Breathe in." Surprise: snot warms and wets the air and traps dust and germs, so a dry nose stings, cracks and can bleed.
+- F2. [x] (2026-12-19) when: evening. **Your snot just stopped.** **First line:** "Your snot just stopped. Breathe in." Surprise: snot warms and wets the air and traps dust and germs, so a dry nose stings, cracks and can bleed.
    Number: about 200 ml of nose snot a day (Karolinska). Ask: "What smell would you miss most?" Careful: find a solid source before saying smell needs mucus; the "ten liters" figure is the whole body.
    Sources: news.ki.se/mucus-and-snot-more-important-than-you-think, livescience.com/52341-nose.html.
 - F3. [ ] when: evening. **Your voice just quit.** (joins both winners) **First line:** "Your voice just quit. You call your dog." Surprise: nothing comes out, all day: a call, a drive-through, a scream at a spider.
