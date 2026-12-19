@@ -18,3 +18,4 @@ Format: - YYYY-MM-DD | topic id | topic | title | link | QC status
 - 2026-12-17 | tt-0011 | What is volume (how many shares were traded) | Two shops, same price. Why is one empty? #shorts | https://www.youtube.com/shorts/wyfP17uQjxo | APPROVED
 - 2026-12-18 | tt-0012 | Why price often stops at round numbers (people like round numbers, so orders can bunch up there) | Why does price keep stopping at 100? #shorts | https://www.youtube.com/shorts/VU_METDdbC4 | APPROVED
 - 2026-12-18 | tt-0013 | How to spot an uptrend (higher tops and higher bottoms, like climbing stairs) | Going up, or just bouncing around? #shorts | https://www.youtube.com/shorts/fN3AmjZWbik | APPROVED
+- 2026-12-19 | tt-0014 | What is a gap on a chart (price jumps while the market is closed; nobody traded inside it; it may or may not fill) | The market was closed. How did the price jump? #shorts | https://www.youtube.com/shorts/Pd5L2eZYg-g | APPROVED
