@@ -372,10 +372,12 @@
     "physicsworld.com/a/the-physics-behind-why-cutting-onions-makes-us-cry/",
     "loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
    ],
-   "status": "planned",
+   "status": "published",
    "slot": "morning",
    "viral_check": 7,
-   "title": "Why Onions Make You Cry: They Shoot You #shorts"
+   "title": "Why Onions Make You Cry: They Shoot You #shorts",
+   "url": "https://www.youtube.com/shorts/nU-fTXYhlMM",
+   "retention_test": true
   }
  ]
 }
