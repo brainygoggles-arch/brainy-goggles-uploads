@@ -1,0 +1,172 @@
+{
+ "title": "Why Do We Hiccup? Your Throat Slams a Door #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "face",
+  "first_line": "HIC! You just slammed a door.",
+  "rejected": [
+   "Hic! Something inside you just slammed a door. (8 words, the feeling word comes late)",
+   "You hiccup. Your water flies everywhere. (no surprise, just the moment)"
+  ],
+  "learned_from": "perf.py: next opening style is face (3 face, 3 object); Stomach Growl scored 6/7 but had 1,069 views at 10.9 h (early middle 1,334) and Jerk Awake 7/7 had 1,117: demand alone is not enough, so the first 3 s put the hiccup on YOU with a real object going wrong (water jumps out of the glass on HIC at 0.0 s), the Spit pattern"
+ },
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "Why Do WE Hiccup?",
+    2706948
+   ],
+   [
+    "Why has no one cured hiccups yet?",
+    1697311
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do we hiccup",
+  "notes": "one wording searched for hiccups (why do we get hiccups), titles and view counts only; non-English and how-to-stop videos not counted. Compared: brain freeze 6/7 (2.7M, 0.83M), static shock 4/7 (best about 3k). Own angle: the hic is a door slamming in your throat, you did it in the womb, the 68-year record; the big titles point to the evolution question and to cures; titles cannot prove their reveal differs."
+ },
+ "hook_chain": [
+  [
+   0.15,
+   0,
+   "HIC! water jumps out of his glass (frame 0): what door?"
+  ],
+  [
+   1.27,
+   0,
+   "second jolt on 'slammed', SLAM! tag"
+  ],
+  [
+   2.63,
+   1,
+   "a little wooden door in a pink throat swings shut on 'throat' (3.36)"
+  ],
+  [
+   4.36,
+   2,
+   "a baby with tiny goggles hiccups on 'did' (4.64) and 'born' (5.76): before you were born?!"
+  ],
+  [
+   6.63,
+   3,
+   "x-ray lungs on a red dome muscle; it KICKS on 'kicks' (8.24): kicks what?"
+  ],
+  [
+   9.59,
+   4,
+   "his mouth pops open on 'gulp' (9.84), air rushes in: then what?"
+  ],
+  [
+   10.86,
+   5,
+   "the throat door SLAMS on 'slams' (12.0): burst, shake, SLAM!"
+  ],
+  [
+   13.11,
+   6,
+   "back at the table, braced: HIC + splash on 'hic' (14.28)"
+  ],
+  [
+   14.95,
+   7,
+   "soda, burger, party popper pop in on their words"
+  ],
+  [
+   17.91,
+   8,
+   "stopwatch, MINUTES; 'The record?' (19.36) big '?': guess"
+  ],
+  [
+   20.15,
+   9,
+   "farm, calendar years race to 1990, 68 YEARS on 'sixty-eight' (21.04)"
+  ],
+  [
+   22.98,
+   10,
+   "counter rolls to 420,000,000 by 'million' (23.84), hic! tags pop"
+  ],
+  [
+   25.11,
+   11,
+   "he shrugs on 'nobody' (25.3), '?' on 'why' (26.4)"
+  ],
+  [
+   27.77,
+   12,
+   "'what's your cure?' answer tags (WATER? BOO? SUGAR?); 'Quick, before...' back to the table, braced = frame 0 (loop)"
+  ]
+ ],
+ "sources": [
+  "Mayo Clinic, Hiccups - symptoms and causes, https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613: hiccups are spasms of the diaphragm you can't control; the spasm makes the vocal cords suddenly close, producing the hic; carbonated drinks, eating too much, being excited can start them; most last a few minutes",
+  "Better Health Channel (Victoria), Hiccups, https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/hiccups: the quick inhalation makes a structure in the throat slam shut, which makes the hic sound; it is not known why this occurs",
+  "UCL press release via EurekAlert, 11 Nov 2019, https://www.eurekalert.org/news-releases/563888: hiccups begin in the womb at just nine weeks; the reasons why we hiccup are not entirely clear",
+  "Guinness World Records, 11 Jul 2023, https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877: Charles Osborne (USA), a farmer, hiccupped for 68 years (1922-1990), said to be more than 420 million times"
+ ],
+ "lines": [
+  {
+   "text": "HIC! You just slammed a door."
+  },
+  {
+   "text": "Inside your throat."
+  },
+  {
+   "text": "And you did it before you were born."
+  },
+  {
+   "text": "A big muscle under your lungs kicks by itself."
+  },
+  {
+   "text": "You gulp air."
+  },
+  {
+   "text": "Then a flap in your throat slams shut."
+  },
+  {
+   "text": "That slam is the hic."
+  },
+  {
+   "text": "Soda, a big meal, or getting excited can start it."
+  },
+  {
+   "text": "Most stop in minutes. The record?"
+  },
+  {
+   "text": "One farmer: sixty-eight years.",
+   "caps": "one|farmer|68=sixty-eight|years"
+  },
+  {
+   "text": "Over four hundred million hics.",
+   "caps": "over|400=four|million|hics"
+  },
+  {
+   "text": "And nobody knows for sure why we have them."
+  },
+  {
+   "text": "So what's your cure? Quick, before..."
+  }
+ ],
+ "hook_chain_note": "checked with the real word times after the import: no stretch over 3 s without a new picture or a pending question (longest: 5.76 to 8.24 s, with the new lungs picture at 6.63)",
+ "qa_fixes": [
+  "throat door was a thin stick, nearly invisible when open: made it twice as thick with a bigger face and a knob, open at 60 degrees so it reads as a door",
+  "opening scene: hero and glass enlarged (head about half the frame width), water drops already flying in frame 0 and bigger",
+  "soda can, burger, party popper, stopwatch and the 420,000,000 counter were too small: enlarged",
+  "calendar number faded under a page-flip overlay: removed the overlay, years now count up clearly",
+  "safe-zone sheet: the 420,000,000 pill ran under the right-side buttons, the lungs box and the baby bubble crossed x 880, the hero's head crossed x 100 and the straw hat x 100: all moved or scaled inside x 100-880"
+ ],
+ "md5": "ef9306ab403ad87380c6aa3f3f59e5c1"
+}

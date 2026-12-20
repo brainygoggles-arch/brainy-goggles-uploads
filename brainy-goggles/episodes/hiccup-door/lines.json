@@ -1,0 +1,88 @@
+{
+ "duration": 29.78,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "HIC! You just slammed a door.",
+   "start": 0.15,
+   "end": 2.61
+  },
+  {
+   "i": 1,
+   "text": "Inside your throat.",
+   "start": 2.63,
+   "end": 4.33
+  },
+  {
+   "i": 2,
+   "text": "And you did it before you were born.",
+   "start": 4.363,
+   "end": 6.61
+  },
+  {
+   "i": 3,
+   "text": "A big muscle under your lungs kicks by itself.",
+   "start": 6.63,
+   "end": 9.57
+  },
+  {
+   "i": 4,
+   "text": "You gulp air.",
+   "start": 9.59,
+   "end": 10.837
+  },
+  {
+   "i": 5,
+   "text": "Then a flap in your throat slams shut.",
+   "start": 10.857,
+   "end": 13.09
+  },
+  {
+   "i": 6,
+   "text": "That slam is the hic.",
+   "start": 13.11,
+   "end": 14.93
+  },
+  {
+   "i": 7,
+   "text": "Soda, a big meal, or getting excited can start it.",
+   "start": 14.95,
+   "end": 17.89
+  },
+  {
+   "i": 8,
+   "text": "Most stop in minutes. The record?",
+   "start": 17.91,
+   "end": 20.13
+  },
+  {
+   "i": 9,
+   "text": "One farmer: sixty-eight years.",
+   "start": 20.15,
+   "end": 22.957
+  },
+  {
+   "i": 10,
+   "text": "Over four hundred million hics.",
+   "start": 22.977,
+   "end": 25.09
+  },
+  {
+   "i": 11,
+   "text": "And nobody knows for sure why we have them.",
+   "start": 25.11,
+   "end": 27.746
+  },
+  {
+   "i": 12,
+   "text": "So what's your cure? Quick, before...",
+   "start": 27.766,
+   "end": 29.77
+  }
+ ]
+}
