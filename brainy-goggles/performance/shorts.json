@@ -532,6 +532,21 @@
    "early": null,
    "day1": null,
    "final": null
+  },
+  {
+   "id": "POcW-uxmpE0",
+   "slug": "hiccup-door",
+   "title": "Why Do We Hiccup? Your Throat Slams a Door",
+   "published": "2026-12-20T14:00:22Z",
+   "seconds": 30,
+   "test": "simple-first-second",
+   "opening": "face",
+   "series": null,
+   "script": "episodes/hiccup-door",
+   "viral_check": 7,
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }

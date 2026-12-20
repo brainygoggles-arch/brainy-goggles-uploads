@@ -427,10 +427,13 @@
     "https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877",
     "https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/hiccups"
    ],
-   "status": "planned",
+   "status": "published",
    "slug": "hiccup-door",
    "retention_test": true,
-   "viral_check": 7
+   "viral_check": 7,
+   "title": "Why Do We Hiccup? Your Throat Slams a Door #shorts",
+   "url": "https://www.youtube.com/shorts/POcW-uxmpE0",
+   "route": "github uploader"
   }
  ]
 }
