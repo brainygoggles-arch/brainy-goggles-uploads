@@ -1,0 +1,94 @@
+{
+ "duration": 28.23,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your stomach just growled!",
+   "start": 0.12,
+   "end": 1.7
+  },
+  {
+   "i": 1,
+   "text": "Everyone heard.",
+   "start": 1.72,
+   "end": 2.98
+  },
+  {
+   "i": 2,
+   "text": "But it's not just yelling \"feed me.\"",
+   "start": 3.0,
+   "end": 5.433
+  },
+  {
+   "i": 3,
+   "text": "It's cleaning.",
+   "start": 5.453,
+   "end": 6.66
+  },
+  {
+   "i": 4,
+   "text": "When your belly's been empty about two hours,",
+   "start": 6.744,
+   "end": 8.82
+  },
+  {
+   "i": 5,
+   "text": "it squeezes, like a broom sweeping a hallway.",
+   "start": 8.84,
+   "end": 11.7
+  },
+  {
+   "i": 6,
+   "text": "It sweeps out leftovers and germs.",
+   "start": 11.72,
+   "end": 14.02
+  },
+  {
+   "i": 7,
+   "text": "Air and juice get pushed along.",
+   "start": 14.04,
+   "end": 16.087
+  },
+  {
+   "i": 8,
+   "text": "Glug, glug. That's the growl.",
+   "start": 16.107,
+   "end": 18.18
+  },
+  {
+   "i": 9,
+   "text": "And it's not just your stomach.",
+   "start": 18.2,
+   "end": 19.833
+  },
+  {
+   "i": 10,
+   "text": "It's often your gut, lower down.",
+   "start": 19.853,
+   "end": 21.807
+  },
+  {
+   "i": 11,
+   "text": "Eat something, and the sweeping stops.",
+   "start": 21.827,
+   "end": 23.908
+  },
+  {
+   "i": 12,
+   "text": "Where did yours growl the loudest?",
+   "start": 23.928,
+   "end": 25.62
+  },
+  {
+   "i": 13,
+   "text": "Because it always picks the quietest room...",
+   "start": 25.64,
+   "end": 28.22
+  }
+ ]
+}

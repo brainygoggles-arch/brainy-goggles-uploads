@@ -1,0 +1,183 @@
+{
+ "title": "Why Your Stomach Growls: It's Cleaning #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "face",
+  "first_line": "Your stomach just GROWLED!",
+  "rejected": [
+   "Your stomach growls in a quiet room. But it may not want food. (queue line: 13 words, too long for 2 s)",
+   "Everyone heard that. Your stomach just roared. (the feeling word comes late)"
+  ],
+  "learned_from": "perf.py: next opening style is face (face 2, object 3); Onions scored 7/7 in the viral check but sat at 945 views at day 1 (under the 1,614 middle), so demand alone is not enough: frame 0 puts the feeling on the viewer (your own stomach, a silent room, a big embarrassed face) with a real growl sound in the first 0.3 s, line 1 is 4 words and ends at 1.5 s"
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Why Our Stomach Growls (FactoHolic)",
+    12762485
+   ],
+   [
+    "Why Your Stomach Growls (Zack D. Films, 4 Dec 2026)",
+    6278819
+   ],
+   [
+    "Why does our Stomach Growl? (AumSum)",
+    2093966
+   ],
+   [
+    "Why Your Stomach Growls When It's Empty (Anatomeez)",
+    1571258
+   ],
+   [
+    "Why does my stomach growl so loud? (Semigenius)",
+    1502054
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 1,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "notes": "two wordings searched (why does my stomach growl; stomach growling), titles and view counts only; skits (Auntie Charli 10.3M etc.) not counted. felt_in_3s 1, not 2: it is your body and the sound carries it, but there is no real object to show it on. Own angle: the growl is a cleaning wave that sweeps leftovers and germs, it is often the gut lower down, not only the stomach; the big titles suggest the usual 'empty stomach' answer, but titles cannot prove their reveal differs.",
+  "phrase": "why does my stomach growl"
+ },
+ "hook_chain": [
+  [
+   0.12,
+   0,
+   "my stomach growled out loud in a silent library (growl sound at 0.0 s, red face, GRRR!)"
+  ],
+  [
+   1.72,
+   1,
+   "everyone heard: every book on the shelf turns and stares"
+  ],
+  [
+   3.0,
+   2,
+   "the stomach itself roars; '?' at 3.4 s: it's NOT just asking for food? then what?"
+  ],
+  [
+   4.25,
+   2,
+   "FEED ME? tag pops: so what else is it saying?"
+  ],
+  [
+   5.45,
+   3,
+   "it's CLEANING? it grabs a broom: cleaning what?"
+  ],
+  [
+   6.74,
+   4,
+   "a stopwatch races to 2 HOURS (8.1 s): what starts after two empty hours?"
+  ],
+  [
+   8.84,
+   5,
+   "the tube pinches (9.0 s), a broom pops in (10.2 s): what is it sweeping?"
+  ],
+  [
+   11.72,
+   6,
+   "crumbs (12.5 s) and germs (13.3 s) get shoved out: BYE!"
+  ],
+  [
+   14.04,
+   7,
+   "AIR bubbles (14.0 s) and JUICE (14.6 s) get shoved through the pinch: what does that do?"
+  ],
+  [
+   16.11,
+   8,
+   "GLUG, GLUG: two bubbles squeeze through, then the lens on the belly growls (17.4 s)"
+  ],
+  [
+   18.2,
+   9,
+   "'?' at 18.6 s: wait, it isn't just the stomach?"
+  ],
+  [
+   19.85,
+   10,
+   "the curly gut in the lens lights up and wiggles (20.5 s), LOWER tag (20.9 s)"
+  ],
+  [
+   21.83,
+   11,
+   "a bite of a sandwich, then the broom drops on 'stops' (23.1 s)"
+  ],
+  [
+   23.93,
+   12,
+   "CLASS? BUS? DATE?: where did yours growl the loudest? (comment)"
+  ],
+  [
+   25.64,
+   13,
+   "back in the silent library, SHHH (27.1 s): loops into 'Your stomach just growled!'"
+  ]
+ ],
+ "sources": [
+  "Scientific American, 'Why does your stomach growl?' (Mark A. W. Andrews, physiology professor), scientificamerican.com/article/why-does-your-stomach-gro/: growling comes from moving 'gas and fluids through the stomach and small intestines'; it 'can occur at any time, on an empty or full stomach'; it 'doesn't only come from the stomach but, just as often, can be heard coming from the small intestines'; activity 'increases after the stomach and small intestines have been empty for approximately two hours'; 'They clear out any and all stomach contents, including mucus, remaining foodstuffs and bacteria'; 'After feeding, the MMCs subside'",
+  "TIME, 'Here's Why Your Stomach Growls' (Markham Heid, 2015), time.com/3966643/stomach-growling/: the rumbling is 'one phase of a larger process called the migrating motor complex (MMC)', contractions 'cleansing your empty stomach of left-behind food particles, bacteria overgrowth and other debris', 'Like street sweepers cleaning up after a parade'; hunger and the MMC phases are both triggered by the hormone motilin (Dr. Jan Tack, KU Leuven)",
+  "Wikipedia, Migrating motor complex (listed in the queue): cyclic waves of activity in the fasting gut that sweep leftovers along; feeding interrupts them. Not used for the timing because it gives a different cycle (90-230 min); the script says 'about two hours' of empty belly before it starts, which is the Scientific American figure",
+  "Careful notes kept: 'not JUST yelling feed me' (the waves and hunger are linked through motilin, so we do not say it has nothing to do with hunger); 'often your gut' (just as often, not always); nothing about 'louder because nothing muffles it'; no medical advice"
+ ],
+ "lines": [
+  {
+   "text": "Your stomach just growled!"
+  },
+  {
+   "text": "Everyone heard."
+  },
+  {
+   "text": "But it's not just yelling \"feed me.\""
+  },
+  {
+   "text": "It's cleaning."
+  },
+  {
+   "text": "When your belly's been empty about two hours,",
+   "caps": "when|your|belly's|been|empty|about|2=two|hours"
+  },
+  {
+   "text": "it squeezes, like a broom sweeping a hallway."
+  },
+  {
+   "text": "It sweeps out leftovers and germs."
+  },
+  {
+   "text": "Air and juice get pushed along."
+  },
+  {
+   "text": "Glug, glug. That's the growl."
+  },
+  {
+   "text": "And it's not just your stomach."
+  },
+  {
+   "text": "It's often your gut, lower down."
+  },
+  {
+   "text": "Eat something, and the sweeping stops."
+  },
+  {
+   "text": "Where did yours growl the loudest?"
+  },
+  {
+   "text": "Because it always picks the quietest room..."
+  }
+ ],
+ "hook_chain_note": "checked again with the real word times after the import: the longest stretch with nothing new pending is 8.84-10.2 s (1.4 s)"
+}
