@@ -1,0 +1,25 @@
+{
+  "title": "One share became two. Are you richer? #shorts",
+  "topic": "What is a stock split (more shares, lower price each, same total value)",
+  "voice": "am_michael", "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.12, "outro": 0.6, "gap": 0.3, "music": "desk", "fadeIn": false,
+  "sources": [
+    "FINRA, Stock Splits, https://www.finra.org/investors/investing/investment-products/stocks/stock-splits: a split increases 'the number of outstanding shares in the company by issuing new shares to existing shareholders in a set proportion'; 2-for-1 example: 10 shares at $100 become 20 shares at a market-adjusted $50, and 'the total value of those shares is the same as it was before the split: $1,000'; market cap 'remains the same, too'; 'When a stock price gets high, sometimes a public company will want to lower that price and can do that with a stock split'",
+    "Yahoo Help, What is the adjusted close?, https://help.yahoo.com/kb/SLN28256.html: 'Adjusted close is the closing price after adjustments for all applicable splits and dividend distributions'; 'In a 2 for 1 split, the pre-split data is multiplied by 0.5'",
+    "Corporate Finance Institute, Adjusted Closing Price, https://corporatefinanceinstitute.com/resources/equities/adjusted-closing-price: a split 'results in a decrease in the market price of the individual shares and an increase in the number of shares'; 'the value for that particular investor remains the same'; after a split 'the closing price will need to be adjusted'",
+    "The ten-dollar bill, the $100 share and all prices and charts in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "You went to bed with one share and woke up with two. Are you richer?", "key": "Are you richer" },
+    { "text": "Swap a ten-dollar bill for two fives. Still ten dollars.", "key": "Still ten dollars" },
+    { "text": "That's a stock split: the company cuts each share into more shares.", "key": "stock split" },
+    { "text": "One share at a hundred dollars becomes two shares at fifty.", "key": "two shares at fifty" },
+    { "text": "Quick math: two times fifty?", "key": "two times fifty" },
+    { "text": "Still one hundred. Not richer, not poorer.", "key": "Not richer, not poorer" },
+    { "text": "On a chart, the price can look like it fell by half.", "key": "fell by half" },
+    { "text": "Nothing was lost. Many charts redraw old prices to match.", "key": "redraw old prices" },
+    { "text": "A split gives you more pieces, not more money.", "key": "not more money" },
+    { "text": "One big share, or two smaller ones: which would you pick?", "key": "which would you pick" }
+  ]
+}

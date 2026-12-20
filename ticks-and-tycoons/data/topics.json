@@ -477,16 +477,20 @@
       "subtopic": "A 2-for-1 split: one $100 share becomes two $50 shares; charts often adjust old prices",
       "learning_objective": "Understand that in a stock split the company divides each share into more shares, so you own more shares that each cost less, while the total value of what you own (and of the company) stays the same at the moment of the split; and that a chart can show an apparent drop unless old prices are adjusted.",
       "core_explanation": "2-for-1: 1 x $100 -> 2 x $50 = still $100. Like swapping a ten-dollar bill for two fives.",
-      "hook": "",
+      "hook": "'Count it up' puzzle: 'You went to bed with one share and woke up with two. Are you richer?' (one $100 share card bobbing on the desk divides into two $50 cards on 'two', the count flips to '2 shares', 'Total value: $?' circled on 'richer')",
       "example": "Hypothetical: a ten-dollar bill swapped for two five-dollar bills; one $100 share becoming two $50 shares; a hypothetical daily chart with an apparent halving on split day, then the same chart with old prices adjusted",
-      "chart_demo": "",
-      "visual_method": "",
+      "chart_demo": "Hypothetical daily chart: 11 candles near 97-103, a 'Split' line, then 7 candles near 50-53; amber arrow and 'Looks like -50%' on the apparent drop; the old candles are then redrawn to half (adjusted chart) so the line is smooth",
+      "visual_method": "brass balance scale as the main device ($10 bill vs two $5 bills, then a $100 share card vs two $50 cards; it levels both times); hook = one paper share card dividing like a cell under a share counter (no night/morning time-lapse, shutter, party popper, split-flap board, thought cloud or guess timer); stamp 'Stock split' over four cards dividing into eight; big on-screen sum 2 x $50 = ? as the 'do'; chart with old candles sliding down to half (redraw); teacher centred for the takeaway; one big card vs two smaller cards for the question; one stamp, one fade, no wipe",
       "why_distinct": "No earlier Short covers stock splits. tt-0007 teaches what a share is (a piece of a company, pizza shop puzzle); this teaches what happens when the company divides each share into more shares: count up, price per share down, total value unchanged. Example (banknote change, two share cards) and visuals differ from tt-0007's sliced shop.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "FINRA, Stock Splits, https://www.finra.org/investors/investing/investment-products/stocks/stock-splits (2-for-1: 10 shares at $100 become 20 at $50; total value the same; market cap the same; companies may split when the price gets high)",
+        "Yahoo Help, What is the adjusted close?, https://help.yahoo.com/kb/SLN28256.html (adjusted close is adjusted for splits; in a 2 for 1 split pre-split data is multiplied by 0.5)",
+        "Corporate Finance Institute, Adjusted Closing Price, https://corporatefinanceinstitute.com/resources/equities/adjusted-closing-price (a split lowers the price per share and raises the number of shares; the holder's value stays the same)"
+      ],
+      "status": "produced",
+      "title": "One share became two. Are you richer? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED · topic distinct 5/5 (no earlier Short covers splits; tt-0007 is what a share is) · clear objective 5/5 · accurate 5/5 (FINRA, Yahoo Help, CFI; all prices hypothetical) · original script 5/5 · chart examples correct 5/5 (post-split open = last close / 2; redraw multiplies old prices by 0.5) · visuals explain the idea 5/5 · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take, 102 words, 37.08 s, -14.6 LUFS) · subtitles readable 5/5 · technically valid 5/5 (1080x1920, 37.07 s, 3.6 MB, audio present) · licensed assets only 5/5 (code-drawn, OFL fonts) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: overlapping $5 bills and $50 cards on the scale pan, cramped '2 x $50 = $100' sum, '-50%' chip running into the price axis, chart labels crossing candles during the redraw, teacher bubble moving over the chart before the takeaway fade, a half-transparent falling bill showing as a grey box, falling cards passing behind the teacher bubble, pen circle covering 'value:', small hook card."
     }
   ]
 }

@@ -14,6 +14,11 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
   becoming a floor): this is about WHY a level can form at a round number.
 - [x] 2026-12-19 **What is a gap on a chart?** **First line:** "The market was closed. So how did the price jump?" Follow-up to tt-x0013 (liquidity sweep, 501 views): same "what happened there?" feeling. News comes out
   overnight, so the first trade of the day can be at a new price. Example: shop closed at night, new price tag in the morning. Careful: gaps do not have to "fill". Distinct from tt-0006 (what a gap does to a stop-loss).
+- [ ] **Which company is bigger: the $10 stock or the $500 stock?** **First line:** "Two stocks: one costs ten dollars, one costs five hundred. Which company is bigger?" Follow-up to tt-0011 (two shops, same price, 1,064 views; added 2026-12-20: median of the last 10 Shorts about 99 views):
+  same "two things side by side, but something doesn't match" feeling. The share price alone does not say how big a company is: market value = price x number of shares. Example: two lemonade stands, one cut into
+  10 pieces, one into 1,000. Careful: check the definition with two sources (investor.gov / FINRA). Distinct from tt-0016 (a split changes the count and price, not the size) and tt-0007 (what a share is).
+- [ ] **Same price at the end. Why was one a wild ride?** **First line:** "Two stocks both ended the year at fifty dollars. Why was one so bumpy?" Follow-up to tt-0011 (same feeling, new topic): volatility is how much a price
+  swings up and down. Example: two roller coasters, same start and finish, one flat and one with big drops. Careful: bigger swings go both ways; no predictions, no "more risk = more profit". Distinct from tt-0013 (trend direction) and tt-0011 (volume).
 
 ## Queue
 1. [x] 2026-12-15 **What do you really own when you buy a stock?** **First line:** "You just bought a stock. So what do you actually own?" A tiny piece of a company. Example: a pizza shop cut into 100 slices. Careful: owning a share does not
