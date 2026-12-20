@@ -403,14 +403,18 @@
    "date": "2026-12-20",
    "topic": "Why your stomach growls (the cleaning wave)",
    "premise": "growling is not only hunger: when you haven't eaten for a while your gut runs a squeezing cleaning wave that sweeps leftovers and germs along; gas and liquid squeezed through make the noise; it can come from the small intestine too and can happen after eating; eating stops the wave",
-   "example": "",
+   "example": "a growl in a silent library; the stomach grabs a broom; inside the gut a squeeze ring sweeps crumbs and germs, air bubbles go GLUG GLUG; a zoom lens shows the curly gut lower down growling; a sandwich bite makes the stomach drop the broom",
    "sources": [
     "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
-    "https://time.com/3966643/stomach-growling/",
-    "https://en.wikipedia.org/wiki/Migrating_motor_complex"
+    "https://time.com/3966643/stomach-growling/"
    ],
-   "status": "planned",
-   "slug": "stomach-growl"
+   "status": "published",
+   "slug": "stomach-growl",
+   "title": "Why Your Stomach Growls: It's Cleaning #shorts",
+   "url": "https://www.youtube.com/shorts/lL2c0Y1X93A",
+   "retention_test": true,
+   "viral_check": 6,
+   "route": "github uploader"
   }
  ]
 }

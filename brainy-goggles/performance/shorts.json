@@ -490,6 +490,17 @@
    "day1": null,
    "final": null,
    "script": "episodes/snot-stopped/"
+  },
+  {
+   "id": "lL2c0Y1X93A",
+   "slug": "stomach-growl",
+   "title": "Why Your Stomach Growls: It's Cleaning",
+   "published": "2026-12-20T02:00:20Z",
+   "test": "simple-first-second",
+   "opening": "face",
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }
