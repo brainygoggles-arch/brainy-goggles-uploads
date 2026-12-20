@@ -54,8 +54,14 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Careful: the cause is NOT proven. "Your brain thinks you are falling out of a tree" is only an idea; say "one idea is".
    Sources: medicalnewstoday.com/articles/324666, livescience.com/39225-why-people-twitch-falling-asleep.html
 
+7. [x] (2026-12-20) **Why we hiccup.** (new topic, evening run 20 Dec: series rested after Snot on 19 Dec, items 1-6 all done; viral check 7/7: "Why Do WE Hiccup?" 2.7M, "Why has no one cured hiccups yet?" 1.7M)
+   Surprise: a door in your throat slams shut (the "hic"), you did it before you were born (9 weeks in the womb), the record is 68 years. Careful: nobody knows for sure why we hiccup; no cures or medical advice.
+   Sources: mayoclinic.org (hiccups, symptoms and causes), eurekalert.org/news-releases/563888 (UCL 2019), guinnessworldrecords.com (Charles Osborne), betterhealth.vic.gov.au (hiccups).
+
 ## Ideas (not approved yet)
 - Your sweat just quit (series; true danger is heatstroke, so hard to keep light) · snoring that does not wake you · embarrassing memories at night (mind topics have been average here: 1,200-1,600 views)
+- New candidates, checked 20 Dec 2026 (evening run): brain freeze 6/7 (2.7M, 0.83M) · static shock from a door handle in winter 4/7 (best similar Short about 3k) ·
+  ears pop on a plane or in an elevator · goosebumps when you are cold or moved · teeth chatter in the cold (last three not checked yet)
 - Weak fit, checked 17 Dec 2026: stomach acid stops (real effects are slow and medical) · food on a plane · waking before the alarm · time feels faster with age · never seeing sunlight. Never: helium (dangerous to copy).
 
 ## Already made by the user (15 Dec 2026): NEVER make these again

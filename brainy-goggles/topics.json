@@ -415,6 +415,22 @@
    "retention_test": true,
    "viral_check": 6,
    "route": "github uploader"
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "Why we hiccup (the throat door slams)",
+   "premise": "a hiccup is a big muscle under your lungs kicking by itself; you gulp air and a flap in your throat slams shut, which is the hic sound; you did it in the womb from about nine weeks; soda, a big meal or excitement can start it; most stop in minutes, the record is 68 years; nobody knows for sure why we have them",
+   "example": "frame 0: huge face mid-HIC, water jumps out of his glass; a little door in his throat slams; a baby doodle hiccups inside a round belly-bubble; the floor muscle under two lung balloons kicks; soda/meal/party icons; an old farmer with a calendar flipping to 68 YEARS",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+    "https://www.eurekalert.org/news-releases/563888",
+    "https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877",
+    "https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/hiccups"
+   ],
+   "status": "planned",
+   "slug": "hiccup-door",
+   "retention_test": true,
+   "viral_check": 7
   }
  ]
 }
