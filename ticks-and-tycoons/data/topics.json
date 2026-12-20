@@ -468,6 +468,25 @@
       "title": "Great news came out. Why did the stock fall? #shorts",
       "url": "https://www.youtube.com/shorts/gMkvqirb9BI",
       "qc": "APPROVED (2026-12-19). topic distinct 5/5 (no earlier Short covers expectations; tt-0014 shows news moving a price overnight, tt-0008 buyers vs sellers; this teaches why GOOD news can still bring a fall) · clear objective 5/5 · accurate 5/5 (FINRA and Schwab checked before the voice; 'can' and 'often' kept; 'a price can move for many reasons at once' said and shown) · original script 5/5 · chart examples correct 5/5 (price climbs 101 -> 112 before the news-day line; news-day candles open 111.6 and fall to 107.9 and 105.7; all charts and the price board labelled Hypothetical example) · visuals explain the idea 5/5 · narration clear 5/5 · subtitles readable 5/5 · technically valid 5/5 (39.39 s, 1080x1920, 4.2 MB, H.264 + AAC, -14.5 LUFS, voice about 20 dB above the bed in pauses) · licensed assets only 5/5 (code-drawn, OFL fonts, own music bed) · no advice/hype 5/5 · not repetitive 5/5 (new main device: thought cloud with star score; new hook: celebration that backfires). QA fixes: the gift box's lid and bow hid the kid's face (kid raised); the bike cloud touched the party hat (cloud moved and narrowed); the 'Happy or not?' close-up was framed wrong and its timer crossed the kid's head and the bunting (reframed, bunting hidden in that shot); confetti covered the 'Hypothetical example' tag on the board (confetti now flies behind the board); the 'Good' news card covered the climb candles (lowered under them); 'Before the news' chip hit the pen line and the 'News day' chip (moved to the empty top-left); 'Other news' and 'Whole market' tags sat on candles (re-pinned); the teacher's move to the centre started over the reason tags (now starts after the fade); the sideways chart left the panel mostly empty for 1.5 s (camera now starts close and pulls out). Narration QC: voice_id FGr8QGkaG37Ub1YI8tEG (Mike Mills - eLearning & Training, eleven_v4, one take, sped up evenly to 1.035x to stay inside 40 s); script.json and captions hold only spoken words; the take's 105 returned words matched the script word for word (import stops otherwise; Whisper unavailable); the pause after 'happy or not?' kept in the timing; reveals land on their words; timing, lip sync, cues and mix built from the only take; final MP4 key frames and 3 stills looked at. Claude cannot hear audio: these are measured checks."
+    },
+    {
+      "id": "tt-0016",
+      "date": "2026-12-20",
+      "category": "terminology",
+      "topic": "What is a stock split (more shares, lower price each, same total value)",
+      "subtopic": "A 2-for-1 split: one $100 share becomes two $50 shares; charts often adjust old prices",
+      "learning_objective": "Understand that in a stock split the company divides each share into more shares, so you own more shares that each cost less, while the total value of what you own (and of the company) stays the same at the moment of the split; and that a chart can show an apparent drop unless old prices are adjusted.",
+      "core_explanation": "2-for-1: 1 x $100 -> 2 x $50 = still $100. Like swapping a ten-dollar bill for two fives.",
+      "hook": "",
+      "example": "Hypothetical: a ten-dollar bill swapped for two five-dollar bills; one $100 share becoming two $50 shares; a hypothetical daily chart with an apparent halving on split day, then the same chart with old prices adjusted",
+      "chart_demo": "",
+      "visual_method": "",
+      "why_distinct": "No earlier Short covers stock splits. tt-0007 teaches what a share is (a piece of a company, pizza shop puzzle); this teaches what happens when the company divides each share into more shares: count up, price per share down, total value unchanged. Example (banknote change, two share cards) and visuals differ from tt-0007's sliced shop.",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }
