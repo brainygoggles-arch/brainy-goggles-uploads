@@ -491,6 +491,25 @@
       "title": "One share became two. Are you richer? #shorts",
       "url": "https://www.youtube.com/shorts/gSSKtr1DH7U",
       "qc": "APPROVED · topic distinct 5/5 (no earlier Short covers splits; tt-0007 is what a share is) · clear objective 5/5 · accurate 5/5 (FINRA, Yahoo Help, CFI; all prices hypothetical) · original script 5/5 · chart examples correct 5/5 (post-split open = last close / 2; redraw multiplies old prices by 0.5) · visuals explain the idea 5/5 · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take, 102 words, 37.08 s, -14.6 LUFS) · subtitles readable 5/5 · technically valid 5/5 (1080x1920, 37.07 s, 3.6 MB, audio present) · licensed assets only 5/5 (code-drawn, OFL fonts) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: overlapping $5 bills and $50 cards on the scale pan, cramped '2 x $50 = $100' sum, '-50%' chip running into the price axis, chart labels crossing candles during the redraw, teacher bubble moving over the chart before the takeaway fade, a half-transparent falling bill showing as a grey box, falling cards passing behind the teacher bubble, pen circle covering 'value:', small hook card."
+    },
+    {
+      "id": "tt-0017",
+      "date": "2026-12-20",
+      "category": "terminology",
+      "topic": "Which company is bigger: the $10 stock or the $500 stock? (market value = price x number of shares)",
+      "subtopic": "Market capitalization: share price alone does not show company size",
+      "learning_objective": "Understand that a share price alone does not tell you how big a company is; the company's total market value (market cap) is the share price times the number of shares, so a $10 stock can belong to a bigger company than a $500 stock.",
+      "core_explanation": "",
+      "hook": "",
+      "example": "",
+      "chart_demo": "",
+      "visual_method": "",
+      "why_distinct": "Winner follow-up to tt-0011 (two things side by side that don't match). tt-0016 (split) shows that changing the share count leaves total value unchanged; tt-0007 teaches what a share is. Neither teaches comparing two different companies by price x shares, or that a higher share price does not mean a bigger company.",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }
