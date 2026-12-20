@@ -1,0 +1,72 @@
+{
+  "title": "$10 stock or $500 stock: which company is bigger? #shorts",
+  "topic": "Which company is bigger: the $10 stock or the $500 stock? (market value = price x number of shares)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.6,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), Glossary: Market Capitalization, https://www.investor.gov/glossary/glossary_terms/market-capitalization: market capitalization is the value of a corporation found by 'multiplying the current public market price of one share' by the number of total outstanding shares",
+    "FINRA, Market Cap Explained (30 Sep 2022), https://www.finra.org/investors/insights/market-cap: market cap 'is one measurement of a company's size'; multiply the number of shares outstanding by the current stock price; 'Newer investors might mistakenly believe that stock price alone could be a good indicator of how large a company is'; example: two companies both at $50 a share, 5 million shares ($250 million) vs 5 billion shares ($250 billion); market cap is the perceived value, not necessarily the actual value",
+    "The Motley Fool on Nasdaq, Market Capitalization (2016), https://www.nasdaq.com/articles/market-capitalization-2016-03-22: 'The price of an individual share of stock doesn't tell us how much its issuing company is worth overall'; multiply shares outstanding by the stock's market price",
+    "The two lemonade stands, their share counts and prices, and the chart in this video are a hypothetical example"
+  ],
+  "lines": [
+    {
+      "text": "Two stocks: one costs ten dollars, one costs five hundred. Which company is bigger?",
+      "key": "Which company is bigger"
+    },
+    {
+      "text": "Make your guess.",
+      "key": "Make your guess"
+    },
+    {
+      "text": "Picture two lemonade stands, cut into pieces called shares.",
+      "key": "shares"
+    },
+    {
+      "text": "Stand one: ten shares at five hundred dollars each.",
+      "key": "ten shares"
+    },
+    {
+      "text": "Stand two: a thousand shares at ten dollars each.",
+      "key": "a thousand shares"
+    },
+    {
+      "text": "Now multiply. Stand one is worth five thousand dollars.",
+      "key": "five thousand dollars"
+    },
+    {
+      "text": "Stand two? Ten thousand. The ten-dollar one is bigger!",
+      "key": "Ten thousand"
+    },
+    {
+      "text": "Price times the number of shares is called market cap.",
+      "key": "market cap"
+    },
+    {
+      "text": "It's one way to measure size.",
+      "key": "measure size"
+    },
+    {
+      "text": "A price chart shows one share, not the company.",
+      "key": "one share"
+    },
+    {
+      "text": "A pricey share doesn't mean a big company.",
+      "key": "doesn't mean a big company"
+    },
+    {
+      "text": "Next time you see a price, what would you ask?",
+      "key": "what would you ask"
+    }
+  ]
+}

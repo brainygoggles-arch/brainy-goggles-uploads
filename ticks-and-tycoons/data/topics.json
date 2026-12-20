@@ -499,17 +499,21 @@
       "topic": "Which company is bigger: the $10 stock or the $500 stock? (market value = price x number of shares)",
       "subtopic": "Market capitalization: share price alone does not show company size",
       "learning_objective": "Understand that a share price alone does not tell you how big a company is; the company's total market value (market cap) is the share price times the number of shares, so a $10 stock can belong to a bigger company than a $500 stock.",
-      "core_explanation": "",
-      "hook": "",
-      "example": "",
-      "chart_demo": "",
-      "visual_method": "",
+      "core_explanation": "A share price is the price of ONE piece of a company. To see how big the whole company is, multiply the price by the number of shares: that total is the market cap (market value), one common way to measure a company's size. So a $10 stock with many shares can be a bigger company than a $500 stock with few shares.",
+      "hook": "Side-by-side mismatch + guess: 'Two stocks: one costs ten dollars, one costs five hundred. Which company is bigger?' (chalk writes $10 and $500 on two signs over stands hidden under sheets), then 'Make your guess' with an amber arrow hopping between them",
+      "example": "Hypothetical: two lemonade stands; stand one 10 shares at $500 = $5,000, stand two 1,000 shares at $10 = $10,000; then a hypothetical daily chart of the $10 stock near $10.15 that shows only the price of one share",
+      "chart_demo": "Hypothetical daily candles around $9.5-$10.5; last price $10.15 labelled 'price of 1 share'; dashed card 'Number of shares? Not on this chart'",
+      "visual_method": "glass measuring jugs filling with lemonade to each stand's total value as the main device (share tickets pour in); hook = two chalkboard price signs on poles over sheet-covered stands, chalk writing in frame 0 (no balance scale, dividing card, shutter, time-lapse, party popper, split-flap board, thought cloud or guess timer); hopping amber arrow for the guess; ten big $500 tickets vs a counting grid of 1,000 tiny $10 tickets; Price x Shares formula + stamp 'Market cap' + tape measure; hypothetical chart; teacher centred for the takeaway; the $500 sign returns with 'Shares: ?'; one stamp, one fade, no wipe",
       "why_distinct": "Winner follow-up to tt-0011 (two things side by side that don't match). tt-0016 (split) shows that changing the share count leaves total value unchanged; tt-0007 teaches what a share is. Neither teaches comparing two different companies by price x shares, or that a higher share price does not mean a bigger company.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "Investor.gov (SEC), Glossary: Market Capitalization, https://www.investor.gov/glossary/glossary_terms/market-capitalization",
+        "FINRA, Market Cap Explained (30 Sep 2022), https://www.finra.org/investors/insights/market-cap",
+        "The Motley Fool on Nasdaq, Market Capitalization (2016), https://www.nasdaq.com/articles/market-capitalization-2016-03-22"
+      ],
+      "status": "produced",
+      "title": "$10 stock or $500 stock: which company is bigger? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-20): topic distinct · clear objective · accurate (market cap = price x shares outstanding; 'one measurement of a company's size', FINRA; investor.gov) · original script · chart example correct and tagged hypothetical · visuals explain the idea (jugs fill to total value) · narration clear (ElevenLabs Mike Mills eLearning, one take, sped 4% to fit 42 s; voice about 18 dB over music+fx; -14.3 LUFS) · subtitles readable · technically valid (41.23 s, 1080x1920, 4.2 MB, audio present) · licensed assets only (code-drawn, OFL fonts) · no advice/hype · not repetitive. QA fixes: 'Your guess?' chip moved off the sheets/labels; sheets now lift behind the signs; ticket panel that covered the stands replaced by a small '1 piece = 1 share' row; pen circle no longer crosses the $10,000 chip; 'Price x Shares' spacing evened; empty lower half of the market-cap shot filled with a mini price sign and share grid; teacher bubble no longer slides into the chart header before the takeaway."
     }
   ]
 }
