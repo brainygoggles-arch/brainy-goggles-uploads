@@ -46,7 +46,7 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    (5-40 m/s against about 1 m/s; they can reach two thirds of a meter). The drops carry a chemical that stings your eyes. Fix: sharp knife, slow cuts.
    Careful: nothing about chilling the onion unless a good source is found. Do not say the chemical's name.
    Sources: news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry, loc.gov/everyday-mysteries (onion)
-5. [ ] **Your stomach growls.** **First line:** "Your stomach growls in a quiet room. But it may not want food." Surprise: it is not only your stomach, and it is not only "feed me". Cause: when you have not eaten, your gut runs a cleaning wave
+5. [x] (2026-12-20) **Your stomach growls.** **First line:** "Your stomach growls in a quiet room. But it may not want food." Surprise: it is not only your stomach, and it is not only "feed me". Cause: when you have not eaten, your gut runs a cleaning wave
    every 90-230 minutes that pushes out leftovers; gas and liquid squeezing through make the noise. Eating stops the wave.
    Careful: "louder because nothing muffles it" has only a weak source so far. No medical advice.
    Sources: en.wikipedia.org/wiki/Migrating_motor_complex. Find one stronger source (hospital, university or journal).

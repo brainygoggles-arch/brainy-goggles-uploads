@@ -463,7 +463,13 @@
     "likes": 14,
     "comments": 0
    },
-   "day1": null,
+   "day1": {
+    "age_h": 23.1,
+    "views": 945,
+    "likes": 14,
+    "comments": 0,
+    "source": "public count"
+   },
    "final": null,
    "script": "episodes/onions-shoot/"
   },
@@ -475,7 +481,12 @@
    "test": null,
    "series": "it-just-stopped",
    "opening": "object",
-   "early": null,
+   "early": {
+    "age_h": 11.1,
+    "views": 1119,
+    "likes": 33,
+    "comments": 0
+   },
    "day1": null,
    "final": null,
    "script": "episodes/snot-stopped/"

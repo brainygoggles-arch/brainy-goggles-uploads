@@ -398,6 +398,19 @@
    "title": "Why You Need Snot: Your Snot Just Stopped #shorts",
    "url": "https://www.youtube.com/shorts/f25pbQwfRGc",
    "retention_test": true
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "Why your stomach growls (the cleaning wave)",
+   "premise": "growling is not only hunger: when you haven't eaten for a while your gut runs a squeezing cleaning wave that sweeps leftovers and germs along; gas and liquid squeezed through make the noise; it can come from the small intestine too and can happen after eating; eating stops the wave",
+   "example": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+    "https://time.com/3966643/stomach-growling/",
+    "https://en.wikipedia.org/wiki/Migrating_motor_complex"
+   ],
+   "status": "planned",
+   "slug": "stomach-growl"
   }
  ]
 }
