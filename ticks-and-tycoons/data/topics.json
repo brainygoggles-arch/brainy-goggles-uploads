@@ -487,9 +487,9 @@
         "Yahoo Help, What is the adjusted close?, https://help.yahoo.com/kb/SLN28256.html (adjusted close is adjusted for splits; in a 2 for 1 split pre-split data is multiplied by 0.5)",
         "Corporate Finance Institute, Adjusted Closing Price, https://corporatefinanceinstitute.com/resources/equities/adjusted-closing-price (a split lowers the price per share and raises the number of shares; the holder's value stays the same)"
       ],
-      "status": "produced",
+      "status": "published",
       "title": "One share became two. Are you richer? #shorts",
-      "url": "",
+      "url": "https://www.youtube.com/shorts/gSSKtr1DH7U",
       "qc": "APPROVED · topic distinct 5/5 (no earlier Short covers splits; tt-0007 is what a share is) · clear objective 5/5 · accurate 5/5 (FINRA, Yahoo Help, CFI; all prices hypothetical) · original script 5/5 · chart examples correct 5/5 (post-split open = last close / 2; redraw multiplies old prices by 0.5) · visuals explain the idea 5/5 · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take, 102 words, 37.08 s, -14.6 LUFS) · subtitles readable 5/5 · technically valid 5/5 (1080x1920, 37.07 s, 3.6 MB, audio present) · licensed assets only 5/5 (code-drawn, OFL fonts) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: overlapping $5 bills and $50 cards on the scale pan, cramped '2 x $50 = $100' sum, '-50%' chip running into the price axis, chart labels crossing candles during the redraw, teacher bubble moving over the chart before the takeaway fade, a half-transparent falling bill showing as a grey box, falling cards passing behind the teacher bubble, pen circle covering 'value:', small hook card."
     }
   ]

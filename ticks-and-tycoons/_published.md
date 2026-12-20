@@ -20,3 +20,4 @@ Format: - YYYY-MM-DD | topic id | topic | title | link | QC status
 - 2026-12-18 | tt-0013 | How to spot an uptrend (higher tops and higher bottoms, like climbing stairs) | Going up, or just bouncing around? #shorts | https://www.youtube.com/shorts/fN3AmjZWbik | APPROVED
 - 2026-12-19 | tt-0014 | What is a gap on a chart (price jumps while the market is closed; nobody traded inside it; it may or may not fill) | The market was closed. How did the price jump? #shorts | https://www.youtube.com/shorts/Pd5L2eZYg-g | APPROVED
 - 2026-12-19 | tt-0015 | Why a stock can fall on good news (the price can already hold what people expect; good but not as good as hoped) | Great news came out. Why did the stock fall? #shorts | https://www.youtube.com/shorts/gMkvqirb9BI | APPROVED
+- 2026-12-20 | tt-0016 | What is a stock split (more shares, lower price each, same total value) | One share became two. Are you richer? #shorts | https://www.youtube.com/shorts/gSSKtr1DH7U | APPROVED
