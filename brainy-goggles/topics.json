@@ -445,11 +445,14 @@
     "https://my.clevelandclinic.org/health/diseases/21478-brain-freeze",
     "https://www.eurekalert.org/news-releases/816505"
    ],
-   "status": "planned",
+   "status": "published",
    "slug": "brain-freeze",
    "slot": "morning",
    "retention_test": true,
-   "viral_check": 6
+   "viral_check": 6,
+   "title": "Why Do You Get Brain Freeze? It's Your Mouth #shorts",
+   "url": "https://www.youtube.com/shorts/UCrhlaDqJck",
+   "route": "github uploader"
   }
  ]
 }
