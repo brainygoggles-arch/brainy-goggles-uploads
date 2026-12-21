@@ -1,0 +1,68 @@
+{
+  "title": "Two stocks, both $50. Why was one a wild ride? #shorts",
+  "topic": "What is volatility (how much a price swings up and down)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.42,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "FINRA, Volatility, https://www.finra.org/investors/investing/investing-basics/volatility: 'some days market indexes and stock prices move up and other days they move down. This is called volatility'; 'The more dramatic the swings, the higher the level of volatility'; it 'can be a liability' for investors who need their money soon (supports 'the day you get off matters more')",
+    "Fidelity, What is volatility? (9 Apr 2026), https://www.fidelity.com/learning-center/smart-money/what-is-volatility: 'Volatility is the fluctuation of share prices in either direction over a short time' (supports 'both ways')",
+    "Nasdaq / Money, What Is Volatility?, https://www.nasdaq.com/articles/what-is-volatility: 'volatility does not measure the direction of the swing, but the size of the deviation' (supports 'don't tell you what's next')",
+    "The two roller coasters, both stocks, all prices and all charts in this video are a hypothetical example"
+  ],
+  "lines": [
+    {
+      "text": "Two stocks both ended the year at fifty dollars. Why was one so bumpy?",
+      "key": "so bumpy"
+    },
+    {
+      "text": "Pick your ride: one finger or two?",
+      "key": "one finger or two"
+    },
+    {
+      "text": "Ride one rolls along, nice and flat.",
+      "key": "flat"
+    },
+    {
+      "text": "Ride two climbs, drops, and climbs again.",
+      "key": "climbs again"
+    },
+    {
+      "text": "Same start. Same finish. Very different ride.",
+      "key": "different ride"
+    },
+    {
+      "text": "On a chart, how much a price swings is called volatility.",
+      "key": "volatility"
+    },
+    {
+      "text": "Small swings, low volatility. Big swings, high volatility.",
+      "key": "high volatility"
+    },
+    {
+      "text": "Big swings go both ways. They don't tell you what's next.",
+      "key": "both ways"
+    },
+    {
+      "text": "But on a bumpy ride, the day you get off matters more.",
+      "key": "the day you get off"
+    },
+    {
+      "text": "The final price can hide a wild ride.",
+      "key": "can hide a wild ride"
+    },
+    {
+      "text": "So, did you pick one or two?",
+      "key": "one or two"
+    }
+  ]
+}
