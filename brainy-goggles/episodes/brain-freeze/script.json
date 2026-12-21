@@ -39,7 +39,78 @@
   "phrase": "why do you get brain freeze",
   "notes": "two wordings searched, titles and view counts only. Reaction clips (When You Get A Brain Freeze 1.4M) not counted as explainers. Also checked: eyelid twitch 5/7 (5.2M, 0.9M; hard to show on an object), goosebumps 5/7 (one 9.1M kids song-style video, then 0.2M). Own angle: pain at the wrong address, and the viewer finds the spot with the tongue; titles cannot prove other reveals differ."
  },
- "hook_chain": [],
+ "hook_chain": [
+  [
+   0.13,
+   0,
+   "frame 0: OW! he bites a giant ice cream, head jerks, bolts: ouch, what happened?"
+  ],
+  [
+   1.2,
+   0,
+   "frost climbs his face, an ice block snaps round his head on 'freeze'"
+  ],
+  [
+   2.2,
+   1,
+   "cut inside the mouth: the ice cream squashes on the roof; COLD! on 'mouth' (3.3): but it's a BRAIN freeze?"
+  ],
+  [
+   3.96,
+   2,
+   "why does your FOREHEAD hurt? it flashes red at 4.9, OUCH, '?'"
+  ],
+  [
+   5.88,
+   3,
+   "TRY IT: tongue shoots up on 'up' (7.0), the spot rings on 'feel': what is that spot?"
+  ],
+  [
+   8.36,
+   4,
+   "the ice cream smacks that spot (8.7); tubes with faces (9.4) get squeezed blue (10.5)"
+  ],
+  [
+   11.7,
+   5,
+   "held breath, then they POP wide (12.2)"
+  ],
+  [
+   13.56,
+   6,
+   "red alarm screams, PAIN!: where does it go?"
+  ],
+  [
+   15.36,
+   7,
+   "a wire grows up his face, the spark hits his forehead (16.6)"
+  ],
+  [
+   17.24,
+   8,
+   "a PAIN parcel lands on the wrong door (18.0), stamp WRONG ADDRESS (18.8)"
+  ],
+  [
+   19.94,
+   9,
+   "is that proven? BEST GUESS, shrug"
+  ],
+  [
+   21.54,
+   10,
+   "the fix? tongue back up (22.7), ice melts, AHHH (23.8)"
+  ],
+  [
+   24.28,
+   11,
+   "which one gets YOU? cone or slushie"
+  ],
+  [
+   26.92,
+   12,
+   "one more big bite... the cone rises to his open mouth = frame 0 (loop)"
+  ]
+ ],
  "sources": [
   "Johns Hopkins Medicine, How to Ease Brain Freeze, https://www.hopkinsmedicine.org/health/articles-and-answers/wellbeing/how-to-ease-brain-freeze: cold touching the roof of the mouth; blood vessels constrict, then quickly open up; the rebound sends a pain signal through the trigeminal nerve, whose upper branch reaches the forehead; an example of referred pain; several theories, this one probably makes the most sense; press your tongue to the roof of your mouth",
   "Cleveland Clinic, Brain Freeze, https://my.clevelandclinic.org/health/diseases/21478-brain-freeze: press your tongue or thumb against the roof of your mouth to transfer warmth; not serious; usually a few seconds to two minutes",
@@ -83,7 +154,17 @@
    "text": "Ice cream or slushie: what gets you?"
   },
   {
-   "text": "Now, one more big bite..."
+   "text": "One more big bite..."
   }
- ]
+ ],
+ "hook_chain_note": "checked with the real word times after the import: no stretch over 3 s without a new picture or a pending question",
+ "qa_fixes": [
+  "opening was too wide and had loose floating fingers on the cone: framed closer, fingers removed",
+  "opening had only a shake in the first half second: added a head jerk, impact lines and frost climbing his face before the ice block",
+  "squeezed blood tubes had unreadable faces: gave them bigger pinched faces",
+  "tongue looked too narrow when raised: made it wider with taste bumps; its mouth sat behind the caption: moved up",
+  "the PAIN parcel melted into the door: made it wider than the door with a tape line",
+  "OUCH, COLD! and the '?' sat at the edge of the app's safe zone: moved inside"
+ ],
+ "md5": "21496b2ef25d52788f0ee1eaf94309b6"
 }

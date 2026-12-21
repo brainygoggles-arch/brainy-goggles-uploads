@@ -307,7 +307,8 @@
     "8s": 0.7,
     "half": 0.62,
     "end": 0.4
-   }
+   },
+   "biggest_drop": "after the opening: 3-6 s ('That weird voice in your videos? That's closer to what SHE hears.')"
   },
   {
    "id": "hyApXDqtJRk",
@@ -342,7 +343,8 @@
     "8s": 0.78,
     "half": 0.57,
     "end": 0.35
-   }
+   },
+   "biggest_drop": "after the opening: 3.5-6 s, small ('It's right there. It was always there.')"
   },
   {
    "id": "V6TjgO6RRAY",
@@ -378,7 +380,8 @@
     "8s": 0.7,
     "half": 0.5,
     "end": 0.26
-   }
+   },
+   "biggest_drop": "after the opening: 5-7 s: a countdown, then the explanation starts ('Ten seconds. It starts to sting. The thin layer of tears')"
   },
   {
    "id": "F1irviDS6M4",
@@ -425,7 +428,8 @@
     "8s": 0.72,
     "half": 0.59,
     "end": 0.28
-   }
+   },
+   "biggest_drop": "after the opening: 5-7 s, small (5 points) ('And it stays dust. You chew.')"
   },
   {
    "id": "T2bsWHyYAgg",
@@ -622,7 +626,8 @@
     "age_h": 10.9,
     "views": 1236,
     "likes": 29,
-    "comments": 1
+    "comments": 1,
+    "note": "viral check 7/7 but under the early middle: demand alone is not enough"
    },
    "day1": null,
    "final": null

@@ -102,6 +102,9 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 21 Dec 2026, first final numbers for the two winners: Spit 54.3 % engaged, 95 % viewed; Voice 54.1 %, 98.7 %. Their sisters Brain 57.2 %, 88 % and Eyelids 59.0 %, 69 % had MORE engaged
+  but far fewer views. A hint only (4 Shorts): here the share watched to the end (and again) went with the big view counts, not the first-second number. So loops and things to test on yourself matter as much as line 1.
+- 21 Dec 2026: the last five body "why" Shorts sit at 1,110-1,320 views after about a day (Hiccup 7/7: 1,236 at 11 h; Stomach 6/7: 1,283 at 23 h; Onions 7/7: 945 at 23 h). Strong topic demand has not helped any of them.
 - 18 Dec 2026: Spit climbed from about hour 8 to hour 22, then went flat at about 28,000 (Studio: 15.1k engaged views, 6.8k unique viewers, 88.2% stayed).
   Voice was still growing (12,700). Burps had about 2,000 at 16 h although Shorts on "can't burp" have 3-4M: topic demand alone does not carry a Short.
   Research summary and the demand check: `RESEARCH-2026-12-18.md`.
