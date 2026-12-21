@@ -453,6 +453,18 @@
    "title": "Why Do You Get Brain Freeze? It's Your Mouth #shorts",
    "url": "https://www.youtube.com/shorts/UCrhlaDqJck",
    "route": "github uploader"
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "What if you lost your voice (series It Just Stopped)",
+   "premise": "your voice quits for a day: the dog, the drive-through, the boss, a spider; two small cords in your throat make your voice by buzzing together, and when they are swollen they can't buzz well",
+   "example": "dog steals a sandwich; hum test with a hand on your throat; drive-through speaker; working Saturday; silent scream at a spider; voice comes back, you overdo it",
+   "sources": [],
+   "status": "planned",
+   "slug": "voice-quit",
+   "slot": "evening",
+   "series": "it-just-stopped",
+   "viral_check": 5
   }
  ]
 }
