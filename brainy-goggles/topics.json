@@ -434,6 +434,22 @@
    "title": "Why Do We Hiccup? Your Throat Slams a Door #shorts",
    "url": "https://www.youtube.com/shorts/POcW-uxmpE0",
    "route": "github uploader"
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "Why you get brain freeze (pain at the wrong address)",
+   "premise": "something cold touches the roof of your mouth; tiny blood vessels tighten, then open fast; that sets off a pain signal in a nerve that also reaches the forehead, so the forehead hurts, not the mouth; best theory so far; pressing your tongue up there warms the spot",
+   "example": "a giant ice cream bite and an ice block round his head; inside a pink mouth cave; try it: push your tongue up; blood tubes with faces squeeze, then pop wide; an alarm with a wire to the forehead; a PAIN parcel at the wrong door; ice cream or slushie",
+   "sources": [
+    "https://www.hopkinsmedicine.org/health/articles-and-answers/wellbeing/how-to-ease-brain-freeze",
+    "https://my.clevelandclinic.org/health/diseases/21478-brain-freeze",
+    "https://www.eurekalert.org/news-releases/816505"
+   ],
+   "status": "planned",
+   "slug": "brain-freeze",
+   "slot": "morning",
+   "retention_test": true,
+   "viral_check": 6
   }
  ]
 }

@@ -290,6 +290,23 @@
     "views": 12931,
     "likes": 162,
     "comments": 3
+   },
+   "final": {
+    "views": 13401,
+    "engaged": 7248,
+    "avg_pct": 98.68,
+    "likes": 162,
+    "comments": 3,
+    "shares": 1,
+    "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
+   },
+   "hold": {
+    "1s": 0.93,
+    "3s": 0.83,
+    "5s": 0.78,
+    "8s": 0.7,
+    "half": 0.62,
+    "end": 0.4
    }
   },
   {
@@ -308,6 +325,23 @@
     "views": 1601,
     "likes": 35,
     "source": "public count"
+   },
+   "final": {
+    "views": 2597,
+    "engaged": 1486,
+    "avg_pct": 88.09,
+    "likes": 41,
+    "comments": 0,
+    "shares": 1,
+    "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
+   },
+   "hold": {
+    "1s": 0.96,
+    "3s": 0.87,
+    "5s": 0.82,
+    "8s": 0.78,
+    "half": 0.57,
+    "end": 0.35
    }
   },
   {
@@ -327,6 +361,23 @@
     "views": 1560,
     "likes": 25,
     "source": "public count"
+   },
+   "final": {
+    "views": 1787,
+    "engaged": 1054,
+    "avg_pct": 68.64,
+    "likes": 30,
+    "comments": 1,
+    "shares": 0,
+    "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
+   },
+   "hold": {
+    "1s": 0.93,
+    "3s": 0.84,
+    "5s": 0.79,
+    "8s": 0.7,
+    "half": 0.5,
+    "end": 0.26
    }
   },
   {
@@ -357,6 +408,23 @@
     "views": 27942,
     "likes": 302,
     "comments": 6
+   },
+   "final": {
+    "views": 28076,
+    "engaged": 15237,
+    "avg_pct": 95.06,
+    "likes": 304,
+    "comments": 5,
+    "shares": 1,
+    "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
+   },
+   "hold": {
+    "1s": 0.93,
+    "3s": 0.82,
+    "5s": 0.78,
+    "8s": 0.72,
+    "half": 0.59,
+    "end": 0.28
    }
   },
   {
@@ -510,7 +578,13 @@
     "likes": 19,
     "comments": 0
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 1283,
+    "likes": 19,
+    "comments": 0,
+    "source": "public count"
+   },
    "final": null
   },
   {
@@ -544,7 +618,12 @@
    "series": null,
    "script": "episodes/hiccup-door",
    "viral_check": 7,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1236,
+    "likes": 29,
+    "comments": 1
+   },
    "day1": null,
    "final": null
   }

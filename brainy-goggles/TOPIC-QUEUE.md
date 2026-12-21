@@ -58,9 +58,14 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: a door in your throat slams shut (the "hic"), you did it before you were born (9 weeks in the womb), the record is 68 years. Careful: nobody knows for sure why we hiccup; no cures or medical advice.
    Sources: mayoclinic.org (hiccups, symptoms and causes), eurekalert.org/news-releases/563888 (UCL 2019), guinnessworldrecords.com (Charles Osborne), betterhealth.vic.gov.au (hiccups).
 
+8. [x] (2026-12-21) **Why you get brain freeze.** (new topic, morning run 21 Dec: only F3, evening, was left in the queue; viral check 6/7: "Why Cold Drinks Cause Instant Headaches?" 2.7M, "Brain Freeze Explained" 0.83M;
+   also checked: eyelid twitch 5/7, goosebumps 5/7) Surprise: the cold is in your mouth but your forehead hurts; pain at the wrong address; test the spot with your tongue. Careful: it is the best theory, not proven. No medical advice beyond "press your tongue up".
+   Sources: hopkinsmedicine.org (How to Ease Brain Freeze), my.clevelandclinic.org/health/diseases/21478-brain-freeze, eurekalert.org/news-releases/816505.
+
 ## Ideas (not approved yet)
+- Checked 21 Dec 2026: eyelid twitch 5/7 (5.2M, 0.9M) · goosebumps 5/7 (9.1M, 0.45M)
 - Your sweat just quit (series; true danger is heatstroke, so hard to keep light) · snoring that does not wake you · embarrassing memories at night (mind topics have been average here: 1,200-1,600 views)
-- New candidates, checked 20 Dec 2026 (evening run): brain freeze 6/7 (2.7M, 0.83M) · static shock from a door handle in winter 4/7 (best similar Short about 3k) ·
+- New candidates, checked 20 Dec 2026 (evening run): static shock from a door handle in winter 4/7 (best similar Short about 3k) ·
   ears pop on a plane or in an elevator · goosebumps when you are cold or moved · teeth chatter in the cold (last three not checked yet)
 - Weak fit, checked 17 Dec 2026: stomach acid stops (real effects are slow and medical) · food on a plane · waking before the alarm · time feels faster with age · never seeing sunlight. Never: helium (dangerous to copy).
 

@@ -1,0 +1,89 @@
+{
+ "title": "Why Do You Get Brain Freeze? It's Your Mouth #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "object",
+  "first_line": "OW! Brain freeze!",
+  "rejected": [
+   "Your ice cream just punched your forehead. (feeling word comes late, and a picture trick like the onion that 'shoots', our lowest day-1 Short)",
+   "Your brain is freezing. Except it isn't. (no feeling, sounds like a riddle)"
+  ],
+  "learned_from": "perf.py: next style is object; Onions (object, 'it shoots at you') got 945 on day 1 and Stomach Growl 1,283, so line 1 is the feeling itself in 3 words, on a real object (a giant ice cream bite) and something changes at once; the explanation hides behind a thing you can test with your own tongue, like Voice (13,400 views)"
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Why Cold Drinks Cause Instant Headaches?",
+    2739694
+   ],
+   [
+    "What Happens Inside Your Body When You Eat Ice Cream? (Brain Freeze Explained)",
+    828830
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do you get brain freeze",
+  "notes": "two wordings searched, titles and view counts only. Reaction clips (When You Get A Brain Freeze 1.4M) not counted as explainers. Also checked: eyelid twitch 5/7 (5.2M, 0.9M; hard to show on an object), goosebumps 5/7 (one 9.1M kids song-style video, then 0.2M). Own angle: pain at the wrong address, and the viewer finds the spot with the tongue; titles cannot prove other reveals differ."
+ },
+ "hook_chain": [],
+ "sources": [
+  "Johns Hopkins Medicine, How to Ease Brain Freeze, https://www.hopkinsmedicine.org/health/articles-and-answers/wellbeing/how-to-ease-brain-freeze: cold touching the roof of the mouth; blood vessels constrict, then quickly open up; the rebound sends a pain signal through the trigeminal nerve, whose upper branch reaches the forehead; an example of referred pain; several theories, this one probably makes the most sense; press your tongue to the roof of your mouth",
+  "Cleveland Clinic, Brain Freeze, https://my.clevelandclinic.org/health/diseases/21478-brain-freeze: press your tongue or thumb against the roof of your mouth to transfer warmth; not serious; usually a few seconds to two minutes",
+  "American Physiological Society via EurekAlert (2012), https://www.eurekalert.org/news-releases/816505: a nearly universal experience; a brain artery opened fast as the pain came and tightened as it left (13 people); scientists still can't fully explain it"
+ ],
+ "lines": [
+  {
+   "text": "OW! Brain freeze!"
+  },
+  {
+   "text": "But the cold is in your mouth."
+  },
+  {
+   "text": "So why does your forehead hurt?"
+  },
+  {
+   "text": "Push your tongue straight up. Feel that spot?"
+  },
+  {
+   "text": "Cold hits it, and tiny blood tubes squeeze tight."
+  },
+  {
+   "text": "Then they pop wide open."
+  },
+  {
+   "text": "That sets off a pain alarm."
+  },
+  {
+   "text": "Its wire runs up to your forehead."
+  },
+  {
+   "text": "So the pain shows up at the wrong address."
+  },
+  {
+   "text": "That's the best guess so far."
+  },
+  {
+   "text": "The fix? Tongue back up. Warm that spot."
+  },
+  {
+   "text": "Ice cream or slushie: what gets you?"
+  },
+  {
+   "text": "Now, one more big bite..."
+  }
+ ]
+}
