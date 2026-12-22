@@ -1,0 +1,35 @@
+{
+  "title": "Everyone's buying it. Why do you want it too? #shorts",
+  "topic": "Why do we buy at the top? (fear of missing out)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC Office of Investor Education and Assistance), Say \"NO GO to FOMO\" (Director's Take), https://www.investor.gov/additional-resources/spotlight/directors-take/say-no-go-fomo: names FOMO (Fear of Missing Out), likens it to wanting the hottest restaurant table or ticket; 'just because others around you might be buying into these kinds of opportunities, it doesn't mean you have to'; advises not to make investment decisions based on a fear of missing out (supports the term, the everyday feeling, and 'the itch is a feeling, not a reason')",
+    "Schwab Asset Management, Herd mentality bias, https://www.schwabassetmanagement.com/content/herd-mentality-bias: 'the tendency to copy the behavior of others instead of making independent decisions'; 'Investors with this bias often buy high and sell low'; 'we might feel tempted to follow along with the latest investment trend for fear of missing out' (supports 'following the crowd can mean paying a high price')",
+    "CNBC (30 Oct 2022), The fear of missing out can be a killer for investors, https://www.cnbc.com/2022/10/30/fear-of-missing-out-can-be-a-killer-for-investors-how-top-advisors-keep-it-at-bay-.html: 'The fear of missing out, or FOMO, has led many people to buy into \"hot\" investments' (background: FOMO pulls people into popular investments)",
+    "No real prices, dates or statistics are used. The yo-yo prices ($5, $15) and the chart are a hypothetical example. 'It may keep climbing, or turn down' is a statement of uncertainty, not a prediction"
+  ],
+  "lines": [
+    { "text": "Everyone is buying it. So why do you suddenly want it too?", "key": "want it too" },
+    { "text": "Everyone at school has a glowing yo-yo.", "key": "glowing yo-yo" },
+    { "text": "Kids sold it for five dollars. Now it's fifteen.", "key": "fifteen" },
+    { "text": "Would you pay fifteen? Nod yes or shake no.", "key": "Nod yes or shake no" },
+    { "text": "That itch has a name: fear of missing out, or FOMO.", "key": "fear of missing out" },
+    { "text": "The worry that you'll be left out.", "key": "left out" },
+    { "text": "Stocks can feel the same. A price climbs, and everyone talks.", "key": "everyone talks" },
+    { "text": "Following the crowd can mean paying a high price, late in the climb.", "key": "late in the climb" },
+    { "text": "From there, it may keep climbing, or turn down.", "key": "turn down" },
+    { "text": "The itch is a feeling, not a reason.", "key": "a feeling, not a reason" },
+    { "text": "So, did you nod yes or shake no?", "key": "nod yes or shake no" }
+  ]
+}

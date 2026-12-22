@@ -570,14 +570,19 @@
       "subtopic": "When everyone is talking about a price that already went up a lot, we feel the urge to rush in late",
       "learning_objective": "Understand fear of missing out (FOMO): when a price has already gone up a lot and everyone is talking about it, people often feel a rush to buy so they don't miss out, which can mean buying late, after much of the rise; and that the feeling is normal and worth noticing, while a rise can keep going or turn, so it is not a sure sign either way.",
       "core_explanation": "News and friends talk most about a thing after it has already gone up, so the pull to join is strongest late. Noticing the feeling and asking 'am I late?' helps; it does not predict the price.",
-      "hook": "",
-      "example": "",
-      "chart_demo": "",
-      "visual_method": "",
+      "hook": "Relatable 'ha, that's me' moment + nod/shake: 'Everyone is buying it. So why do you suddenly want it too?' (seven hands hang glowing yo-yos from the top edge, bobbing in frame 0; your empty hand reaches in from the left with an amber '?'), then 'Would you pay fifteen? Nod yes or shake no.'",
+      "example": "Hypothetical: glowing yo-yos everyone at school has; kids sold them for $5, now $15; then a hypothetical candle chart climbing from about 20 to 57 with chat bubbles piling up ('Did you see it?', 'Everyone is buying', 'Are you in?'), 'You' landing at the top, 'Early' vs 'Late in the climb', and two dotted possible paths (may keep climbing / may turn down)",
+      "chart_demo": "Hypothetical daily candles 20 -> 57 in three steps with small pullbacks; chat bubbles appear as it climbs; camera eases to the top; 'You' marker on the top candle on 'high price'; amber bracket 'Late in the climb'; possibleFuture up (bull) and down (bear) with a yo-yo bobbing between",
+      "visual_method": "glowing yo-yos on strings as the main device (hook = hands hanging them from the TOP of the frame with no headline; school hallway where a yo-yo pops into every kid's hand; one big yo-yo with paper price tags $5 struck -> $15 swinging in; a yo-yo bobbing over the top of the chart between two possible paths; loop back to the hands); nodding/shaking face with Nod = yes / Shake = no chips; 'Fear Of Missing Out' acrostic + stamp 'FOMO'; dashed ring around the crowd with 'You' left outside; chat bubbles piling up on a climbing chart; no coins, cards, coasters, chalk signs, jugs, scale, shutter, thought cloud, split screen or finger vote; one stamp, one wipe, one fade",
       "why_distinct": "tt-0008 explains how eager buyers push a price up (mechanics); tt-0019 is about the size of one bet. This one is about the viewer's own feeling (FOMO) and its timing: why the urge to buy is strongest late in a rise. No earlier Short covers trading psychology or emotions.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "Investor.gov (SEC Office of Investor Education and Assistance), Say \"NO GO to FOMO\" (Director's Take), https://www.investor.gov/additional-resources/spotlight/directors-take/say-no-go-fomo: names FOMO (Fear of Missing Out), likens it to wanting the hottest restaurant table or ticket; 'just because others around you might be buying into these kinds of opportunities, it doesn't mean you have to'; advises not to make investment decisions based on a fear of missing out (supports the term, the everyday feeling, and 'the itch is a feeling, not a reason')",
+        "Schwab Asset Management, Herd mentality bias, https://www.schwabassetmanagement.com/content/herd-mentality-bias: 'the tendency to copy the behavior of others instead of making independent decisions'; 'Investors with this bias often buy high and sell low'; 'we might feel tempted to follow along with the latest investment trend for fear of missing out' (supports 'following the crowd can mean paying a high price')",
+        "CNBC (30 Oct 2022), The fear of missing out can be a killer for investors, https://www.cnbc.com/2022/10/30/fear-of-missing-out-can-be-a-killer-for-investors-how-top-advisors-keep-it-at-bay-.html: 'The fear of missing out, or FOMO, has led many people to buy into \"hot\" investments' (background: FOMO pulls people into popular investments)",
+        "No real prices, dates or statistics are used. The yo-yo prices ($5, $15) and the chart are a hypothetical example. 'It may keep climbing, or turn down' is a statement of uncertainty, not a prediction"
+      ],
+      "status": "produced",
+      "title": "Everyone's buying it. Why do you want it too? #shorts",
       "url": "",
       "qc": ""
     }
