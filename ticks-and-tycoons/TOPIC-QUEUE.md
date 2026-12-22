@@ -33,4 +33,4 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
 8. [x] 2026-12-20 **What is a stock split?** **First line:** "You went to bed with one share and woke up with two. Are you richer?" One $100 share becomes two $50 shares; same total. Example: cutting a pizza into more slices.
 9. [x] 2026-12-22 **Why one trade should not be able to wipe you out.** **First line:** "Would you bet your whole lunch money on one coin flip?" Show a small loss and a huge loss side by side. Teach the idea only: no "risk X%" instruction, no advice.
    Distinct from tt-0003 (the math of getting back).
-10. [ ] **Why do we buy at the top?** **First line:** "Everyone is buying it. So why do you suddenly want it too?" Fear of missing out: everyone is talking about it, so we rush in late. Careful: no made-up "X% of traders".
+10. [x] 2026-12-22 **Why do we buy at the top?** **First line:** "Everyone is buying it. So why do you suddenly want it too?" Fear of missing out: everyone is talking about it, so we rush in late. Careful: no made-up "X% of traders".

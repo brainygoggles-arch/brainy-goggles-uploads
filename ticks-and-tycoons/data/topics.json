@@ -561,6 +561,25 @@
       "title": "All your lunch money on one coin flip? #shorts",
       "url": "https://www.youtube.com/shorts/QcWank9JnLM",
       "qc": "APPROVED (2026-12-22). topic distinct 5/5 (new objective vs tt-0003 recovery math and the evening 'One Dollar Just Doubled the Risk' sizing Short) · clear objective 5/5 · accurate 5/5 (sources checked before the voice; no percentages or sizing rule) · original script 5/5 · chart examples correct 5/5 (Win/Loss cards computed from the hypothetical candles: W L W L W L; tagged 'Hypothetical example') · visuals explain the idea 5/5 · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take, 100/100 words matched via --times, 33.06 s) · subtitles readable 5/5 · technically valid 5/5 (1080x1920, 33.06 s, 3.7 MB, -14.5 LUFS, voice about 16 dB over the bed in pauses) · licensed assets only 5/5 (code-drawn, OFL fonts) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: '0 coins left' chip moved off the sliding stack; the first losing toss moved inside 'Lose three in a row' (it landed early); the waiting coin no longer leaves the '7 left' ring; Win/Loss cards on the chart collided, now wins sit above and losses below; the coin stack covered the 'Trade' word, word moved up; 'Another try' stamp touched the card; header shortened to one line; small labels raised toward the 44 px minimum; '10 coins' chip visible from frame 0."
+    },
+    {
+      "id": "tt-0020",
+      "date": "2026-12-22",
+      "category": "trading psychology",
+      "topic": "Why do we buy at the top? (fear of missing out)",
+      "subtopic": "When everyone is talking about a price that already went up a lot, we feel the urge to rush in late",
+      "learning_objective": "Understand fear of missing out (FOMO): when a price has already gone up a lot and everyone is talking about it, people often feel a rush to buy so they don't miss out, which can mean buying late, after much of the rise; and that the feeling is normal and worth noticing, while a rise can keep going or turn, so it is not a sure sign either way.",
+      "core_explanation": "News and friends talk most about a thing after it has already gone up, so the pull to join is strongest late. Noticing the feeling and asking 'am I late?' helps; it does not predict the price.",
+      "hook": "",
+      "example": "",
+      "chart_demo": "",
+      "visual_method": "",
+      "why_distinct": "tt-0008 explains how eager buyers push a price up (mechanics); tt-0019 is about the size of one bet. This one is about the viewer's own feeling (FOMO) and its timing: why the urge to buy is strongest late in a rise. No earlier Short covers trading psychology or emotions.",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }
