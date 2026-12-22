@@ -557,9 +557,9 @@
         "CME Group, Controlling Risk, https://www.cmegroup.com/education/courses/trade-and-risk-management/controlling-risk",
         "Wikipedia, Risk of ruin, https://en.wikipedia.org/wiki/Risk_of_ruin"
       ],
-      "status": "produced",
+      "status": "published",
       "title": "All your lunch money on one coin flip? #shorts",
-      "url": "",
+      "url": "https://www.youtube.com/shorts/QcWank9JnLM",
       "qc": "APPROVED (2026-12-22). topic distinct 5/5 (new objective vs tt-0003 recovery math and the evening 'One Dollar Just Doubled the Risk' sizing Short) · clear objective 5/5 · accurate 5/5 (sources checked before the voice; no percentages or sizing rule) · original script 5/5 · chart examples correct 5/5 (Win/Loss cards computed from the hypothetical candles: W L W L W L; tagged 'Hypothetical example') · visuals explain the idea 5/5 · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take, 100/100 words matched via --times, 33.06 s) · subtitles readable 5/5 · technically valid 5/5 (1080x1920, 33.06 s, 3.7 MB, -14.5 LUFS, voice about 16 dB over the bed in pauses) · licensed assets only 5/5 (code-drawn, OFL fonts) · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: '0 coins left' chip moved off the sliding stack; the first losing toss moved inside 'Lose three in a row' (it landed early); the waiting coin no longer leaves the '7 left' ring; Win/Loss cards on the chart collided, now wins sit above and losses below; the coin stack covered the 'Trade' word, word moved up; 'Another try' stamp touched the card; header shortened to one line; small labels raised toward the 44 px minimum; '10 coins' chip visible from frame 0."
     }
   ]
