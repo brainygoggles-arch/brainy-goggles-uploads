@@ -18,7 +18,7 @@ Funny and a little gross, never scary: no threats of death, no medical advice. I
 - F2. [x] (2026-12-19) when: evening. **Your snot just stopped.** **First line:** "Your snot just stopped. Breathe in." Surprise: snot warms and wets the air and traps dust and germs, so a dry nose stings, cracks and can bleed.
    Number: about 200 ml of nose snot a day (Karolinska). Ask: "What smell would you miss most?" Careful: find a solid source before saying smell needs mucus; the "ten liters" figure is the whole body.
    Sources: news.ki.se/mucus-and-snot-more-important-than-you-think, livescience.com/52341-nose.html.
-- F3. [x] (2026-12-21) when: evening. **Your voice just quit.** (joins both winners; viral check 5/7) **First line:** "Your voice just quit. You call your dog." Surprise: nothing comes out, all day: a call, a drive-through, a scream at a spider.
+- F3. [x] (2026-12-22; the 21 Dec evening run planned it but never made or uploaded it) when: evening. **Your voice just quit.** (joins both winners; viral check 5/7 on 18 Dec, 7/7 on 22 Dec: "When The Drill Instructor Loses His Voice" 29.4M and "HE LOST HIS VOICE" 3.0M, both skits) **First line:** "Your voice just quit. You call your dog." Surprise: nothing comes out, all day: a call, a drive-through, a scream at a spider.
    Cause: the cords in your throat are swollen. Ask: "Who would you call first?" Careful: sources disagree on whispering, so leave it out or check. Not the same as the voice-in-videos Short: no bones, no recordings.
    Sources: health.clevelandclinic.org/losing-your-voice-whats-going-on-in-your-body. Find one source on how the cords make sound.
 **Morning run only: short ones (22-32 s) like Voice (5,500 views): something you can test on yourself while watching.**

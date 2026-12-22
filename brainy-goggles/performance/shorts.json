@@ -530,7 +530,25 @@
     "likes": 15,
     "comments": 1,
     "source": "public count"
-   }
+   },
+   "final": {
+    "views": 1885,
+    "engaged": 1008,
+    "avg_pct": 90.17,
+    "likes": 15,
+    "comments": 1,
+    "shares": 0,
+    "source": "YouTube Analytics 15-22 Dec, read 22 Dec evening run"
+   },
+   "hold": {
+    "1s": 0.94,
+    "3s": 0.79,
+    "5s": 0.73,
+    "8s": 0.65,
+    "half": 0.57,
+    "end": 0.38
+   },
+   "biggest_drop": "0-3 s: the opening itself ('Breathe in. ONE side's blocked, right?'); next steepest 8-9 s when the cause starts ('The inside of one side puffs up')"
   },
   {
    "id": "MuLeC_67RgQ",
@@ -701,10 +719,32 @@
    "series": null,
    "script": "episodes/knuckle-reload",
    "viral_check": 7,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1276,
+    "likes": 12,
+    "comments": 0,
+    "note": "about the early middle (1,273); viral check 7/7"
+   },
    "day1": null,
    "final": null,
    "note": "object opening chosen by the 3b action: the last three face openings were all under the day-1 middle"
+  },
+  {
+   "id": "STMKLGFTlXA",
+   "title": "Why Does This Cold Pan Melt Ice Faster? (metal recut, made 15 Dec, made public 21 Dec)",
+   "published": "2026-12-21T20:00:38Z",
+   "test": null,
+   "opening": null,
+   "script": "episodes/metal-recut",
+   "early": null,
+   "day1": {
+    "age_h": 16.9,
+    "views": 997,
+    "likes": 18,
+    "comments": 0,
+    "source": "public count"
+   }
   }
  ]
 }
