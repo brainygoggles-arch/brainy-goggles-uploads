@@ -581,9 +581,9 @@
         "CNBC (30 Oct 2022), The fear of missing out can be a killer for investors, https://www.cnbc.com/2022/10/30/fear-of-missing-out-can-be-a-killer-for-investors-how-top-advisors-keep-it-at-bay-.html: 'The fear of missing out, or FOMO, has led many people to buy into \"hot\" investments' (background: FOMO pulls people into popular investments)",
         "No real prices, dates or statistics are used. The yo-yo prices ($5, $15) and the chart are a hypothetical example. 'It may keep climbing, or turn down' is a statement of uncertainty, not a prediction"
       ],
-      "status": "produced",
+      "status": "published",
       "title": "Everyone's buying it. Why do you want it too? #shorts",
-      "url": "",
+      "url": "https://www.youtube.com/shorts/1H0DDkVMA0U",
       "qc": "APPROVED (2026-12-22): topic distinct 5 (first trading-psychology Short) · clear objective 5 · accurate 5 (FOMO and 'can mean paying a high price' checked against investor.gov and Schwab before the voice; no real prices or statistics) · original script 5 · chart examples correct 5 · visuals explain the idea 5 · narration clear 5 (ElevenLabs Mike Mills eLearning, one take, 104/104 words, -14.4 LUFS, voice ~4.7x the music bed) · subtitles readable 5 · technically valid 5 (1080x1920, 38.49 s, 4.1 MB, audio present) · licensed assets only 5 (code-drawn, OFL fonts, own music bed) · no advice/hype 5 · not repetitive 5. Fixed in QA: hook had an empty lower half (bigger hands, longer strings, your hand now enters on 'So why'); 1.5 s of near-empty frame before 'fear of missing out' (now a big 'That itch / has a name' title); chat bubbles and the 'Late in the climb' chip sat on the candles (moved to empty chart areas); the yo-yo string crossed the 'May keep climbing' label (moved left of the top candle); the presenter bubble covered two hands in the closing loop (teacher steps out, matching frame 0)."
     }
   ]
