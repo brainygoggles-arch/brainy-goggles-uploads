@@ -478,11 +478,14 @@
     "discovermagazine.com (Why do knuckles crack, 2018)",
     "health.harvard.edu (Knuckle cracking: annoying and harmful?)"
    ],
-   "status": "planned",
+   "status": "published",
    "slug": "knuckle-reload",
    "slot": "morning",
    "series": null,
-   "viral_check": 7
+   "viral_check": 7,
+   "title": "Why Do Knuckles Crack? Now Try It Twice #shorts",
+   "url": "https://www.youtube.com/shorts/CfLzZBK4kQw",
+   "retention_test": true
   }
  ]
 }

@@ -689,6 +689,22 @@
     "note": "under the day-1 middle (1,580); viral check 6/7"
    },
    "final": null
+  },
+  {
+   "id": "CfLzZBK4kQw",
+   "slug": "knuckle-reload",
+   "title": "Why Do Knuckles Crack? Now Try It Twice",
+   "published": "2026-12-22T02:00:22Z",
+   "seconds": 27,
+   "test": "simple-first-second",
+   "opening": "object",
+   "series": null,
+   "script": "episodes/knuckle-reload",
+   "viral_check": 7,
+   "early": null,
+   "day1": null,
+   "final": null,
+   "note": "object opening chosen by the 3b action: the last three face openings were all under the day-1 middle"
   }
  ]
 }
