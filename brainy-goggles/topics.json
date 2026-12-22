@@ -465,6 +465,24 @@
    "slot": "evening",
    "series": "it-just-stopped",
    "viral_check": 5
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Why your knuckles crack (and why the same one won't crack again for about 20 minutes)",
+   "premise": "you crack a knuckle and try again: nothing; pulling the joint opens a gap in the slippery joint juice and gas comes out as a bubble with a pop; scientists filmed it in an MRI; the joint needs about 20 minutes to reset, but the knuckle next to it is ready",
+   "example": "frame 0: a giant hand with a knuckle mid-CRACK; the second try does nothing (a sad dud); a 20-minute timer; a see-through knuckle on the real hand: juice, gap, bubble POP; a scanner shot of a finger; the next knuckle 'loaded'; which knuckle first?",
+   "sources": [
+    "pmc.ncbi.nlm.nih.gov/articles/PMC4398549 (Kawchuk et al., PLoS ONE 2015)",
+    "ualberta.ca (Pull my finger, 2015)",
+    "cedars-sinai.org (Ask a Doc: Is knuckle cracking bad?)",
+    "discovermagazine.com (Why do knuckles crack, 2018)",
+    "health.harvard.edu (Knuckle cracking: annoying and harmful?)"
+   ],
+   "status": "planned",
+   "slug": "knuckle-reload",
+   "slot": "morning",
+   "series": null,
+   "viral_check": 7
   }
  ]
 }

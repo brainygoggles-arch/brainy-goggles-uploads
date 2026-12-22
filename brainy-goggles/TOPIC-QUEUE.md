@@ -62,6 +62,10 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    also checked: eyelid twitch 5/7, goosebumps 5/7) Surprise: the cold is in your mouth but your forehead hurts; pain at the wrong address; test the spot with your tongue. Careful: it is the best theory, not proven. No medical advice beyond "press your tongue up".
    Sources: hopkinsmedicine.org (How to Ease Brain Freeze), my.clevelandclinic.org/health/diseases/21478-brain-freeze, eurekalert.org/news-releases/816505.
 
+9. [x] (2026-12-22) **Why your knuckles crack.** (new topic, morning run 22 Dec: no [ ] topic left for the morning; viral check 7/7: "What Happens When You Crack Your Knuckles?" 8.5M, "Can cracking knuckles give you arthritis?!" 5.4M, "Why Do Knuckles Crack" 4.8M) Surprise: try to crack the same knuckle again and it won't, for about 20 minutes; the knuckle next to it is ready.
+   Our angle: the reload test, not the arthritis myth or the 'doctor tested it for 60 years' story (both already 1M+ Shorts). Careful: scientists disagree on whether the pop is the bubble forming or partly collapsing; say only that a gas bubble appears with the pop.
+   Sources: pmc.ncbi.nlm.nih.gov/articles/PMC4398549 (Kawchuk 2015), cedars-sinai.org (Ask a Doc), discovermagazine.com (2018), health.harvard.edu.
+
 ## Ideas (not approved yet)
 - Checked 21 Dec 2026: eyelid twitch 5/7 (5.2M, 0.9M) · goosebumps 5/7 (9.1M, 0.45M)
 - Your sweat just quit (series; true danger is heatstroke, so hard to keep light) · snoring that does not wake you · embarrassing memories at night (mind topics have been average here: 1,200-1,600 views)
