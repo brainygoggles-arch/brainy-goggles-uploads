@@ -1,0 +1,76 @@
+{
+ "duration": 26.83,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "CRACK! Now crack that knuckle again.",
+   "start": 0.14,
+   "end": 2.76
+  },
+  {
+   "i": 1,
+   "text": "Nothing, right? It won't pop.",
+   "start": 2.78,
+   "end": 4.92
+  },
+  {
+   "i": 2,
+   "text": "Not for about twenty minutes!",
+   "start": 4.94,
+   "end": 6.84
+  },
+  {
+   "i": 3,
+   "text": "Inside your knuckle is a pocket of slippery juice.",
+   "start": 6.86,
+   "end": 9.96
+  },
+  {
+   "i": 4,
+   "text": "Pull on it, and a little gap opens.",
+   "start": 9.98,
+   "end": 12.16
+  },
+  {
+   "i": 5,
+   "text": "Gas jumps out of the juice. POP! A bubble.",
+   "start": 12.313,
+   "end": 15.24
+  },
+  {
+   "i": 6,
+   "text": "Scientists filmed it inside a real finger.",
+   "start": 15.26,
+   "end": 17.88
+  },
+  {
+   "i": 7,
+   "text": "The bubble showed up in a flash.",
+   "start": 17.9,
+   "end": 20.04
+  },
+  {
+   "i": 8,
+   "text": "Then that knuckle needs time to reset.",
+   "start": 20.06,
+   "end": 22.4
+  },
+  {
+   "i": 9,
+   "text": "But the one next to it? Ready to go.",
+   "start": 22.444,
+   "end": 24.68
+  },
+  {
+   "i": 10,
+   "text": "So which knuckle are you cracking first?",
+   "start": 24.7,
+   "end": 26.72
+  }
+ ]
+}

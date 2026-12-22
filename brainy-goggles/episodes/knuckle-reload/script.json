@@ -1,0 +1,190 @@
+{
+ "title": "Why Do Knuckles Crack? Now Try It Twice #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "object",
+  "first_line": "CRACK! Now crack that knuckle again.",
+  "rejected": [
+   "That knuckle won't crack again. Not for 20 minutes. (11 words, the feeling comes late)",
+   "POP! That's a bubble in your finger. (gives away the cause in second 1; the explanation-first opening is where old Shorts lost people)"
+  ],
+  "learned_from": "3b action: the last three face openings (Jerk 1,117, Stomach 1,283, Hiccup 1,397) all sat under the day-1 middle (1,560), so no face opening for the next 3 Shorts: frame 0 is one giant hand mid-crack. Song (final) and Burps (final) lost the most viewers right after line 1 on a setup line, so line 2 is already the second surprise (it won't pop), and the viewer gets a test to do in second 1, like Voice and Spit"
+ },
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "What Happens When You Crack Your Knuckles?",
+    8503765
+   ],
+   [
+    "Can cracking knuckles give you arthritis?!",
+    5359232
+   ],
+   [
+    "Why Do Knuckles Crack",
+    4750227
+   ],
+   [
+    "Is Cracking Your Knuckles Bad? (A Doctor Tested It For 50 Years)",
+    1881992
+   ],
+   [
+    "is cracking your knuckles bad for you?",
+    1126454
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do knuckles crack",
+  "notes": "two wordings ('why do knuckles crack', 'what happens when you crack your knuckles'), titles and view counts only; non-English and 'cracking every bone' chiropractor clips not counted. Own angle: the reload test (try the same knuckle again: it won't pop for about 20 minutes, the next one will); the 1M+ titles are about what happens, arthritis and the doctor's 60-year test. Titles cannot prove their reveals differ, so this part is a judgment."
+ },
+ "hook_chain": [
+  [
+   0.0,
+   0,
+   "frame 0: one giant hand, a yellow CRACK star on the index knuckle, the hand jolts: you crack yours too"
+  ],
+  [
+   0.8,
+   0,
+   "cut: the hero glares at his hand; on 'again' (2.0) he folds the same finger hard: will it pop?"
+  ],
+  [
+   2.7,
+   1,
+   "tight on the knuckle: a sad grey dud puff, no crack: why not?"
+  ],
+  [
+   3.7,
+   1,
+   "hero front close-up, puzzled; '?' on 'pop' (4.2)"
+  ],
+  [
+   4.9,
+   2,
+   "a 20 MIN stopwatch slams onto the knuckle on 'twenty' (5.7), hero shocked: twenty minutes?! why?"
+  ],
+  [
+   6.8,
+   3,
+   "the hand turns see-through, bones inside; the knuckle glows blue on 'knuckle' (7.4): what's in there?"
+  ],
+  [
+   8.0,
+   3,
+   "inside the joint: a juice pocket with a face, wobbles and shines on 'slippery' (8.8): gross-funny"
+  ],
+  [
+   9.9,
+   4,
+   "an arrow pulls the finger bone; the gap opens on 'gap' (11.1), juice face shocked: what fills it?"
+  ],
+  [
+   12.2,
+   5,
+   "gas dots jump out of the juice on 'jumps' (12.5) and rush into the gap"
+  ],
+  [
+   13.8,
+   5,
+   "tight: a bubble pops into being on POP with a crack sound, smiles on 'bubble' (14.5)"
+  ],
+  [
+   15.2,
+   6,
+   "lab: a hand slides into a scanner ring, the monitor lights up with the finger on 'finger' (17.3): proof on the object"
+  ],
+  [
+   17.8,
+   7,
+   "monitor close-up: white flash on 'flash' (19.5), a dark bubble appears in the gap"
+  ],
+  [
+   20.0,
+   8,
+   "back to the hand: the cracked knuckle sleeps in a slowly filling ring, a 20 MIN stopwatch on 'reset' (21.5)"
+  ],
+  [
+   22.4,
+   9,
+   "the next knuckle glows green on 'next' (22.9), READY on 'Ready' (23.7): try it now"
+  ],
+  [
+   24.6,
+   10,
+   "the hero, cheeky, wiggles his fingers: which one first?"
+  ],
+  [
+   25.7,
+   10,
+   "the frame-0 hand returns, the index folding toward the crack: loops into CRACK!"
+  ]
+ ],
+ "sources": [
+  "Kawchuk et al., Real-Time Visualization of Joint Cavitation, PLoS ONE 2015, pmc.ncbi.nlm.nih.gov/articles/PMC4398549: MRI of finger joints being pulled; the crack comes with a gas-filled cavity forming in the joint fluid (dissolved gas comes out of solution as pressure drops); the crack happened within one frame (under 310 ms); after a crack the joint is in a refractory phase, no further cracking 'until time has passed (approximately 20 minutes)'",
+  "University of Alberta, 'Pull my finger!' say scientists who solve knuckle-cracking riddle (2015), ualberta.ca: synovial fluid is 'a super-slippery substance that lubricates the joints'; as the joint surfaces separate a cavity forms; filmed in an MRI",
+  "Cedars-Sinai, Ask a Doc: Is knuckle cracking bad? (2018), cedars-sinai.org: joint fluid lubricates like motor oil; the bubbles 'usually take 20 minutes to re-form' before the joint can crack again",
+  "Discover Magazine, Why do knuckles crack? Engineers calculate the answer (2018), discovermagazine.com: about 20 minutes to reset; 2018 model says the sound may come from a bubble partly collapsing (so the script only says a bubble appears with the pop)",
+  "Harvard Health, Knuckle cracking: annoying and harmful, or just annoying? (2018/2020), health.harvard.edu: gas bubbles in the joint fluid; it takes some time for them to build up again; probably harmless"
+ ],
+ "lines": [
+  {
+   "text": "CRACK! Now crack that knuckle again."
+  },
+  {
+   "text": "Nothing, right? It won't pop."
+  },
+  {
+   "text": "Not for about twenty minutes!",
+   "caps": "not|for|about|20=twenty|minutes"
+  },
+  {
+   "text": "Inside your knuckle is a pocket of slippery juice."
+  },
+  {
+   "text": "Pull on it, and a little gap opens."
+  },
+  {
+   "text": "Gas jumps out of the juice. POP! A bubble."
+  },
+  {
+   "text": "Scientists filmed it inside a real finger."
+  },
+  {
+   "text": "The bubble showed up in a flash."
+  },
+  {
+   "text": "Then that knuckle needs time to reset."
+  },
+  {
+   "text": "But the one next to it? Ready to go."
+  },
+  {
+   "text": "So which knuckle are you cracking first?"
+  }
+ ],
+ "hook_chain_note": "checked with the real word times after the import and on the final render: no stretch over 3 s without a new picture or a pending question (longest shot 2.6 s, the scanner, with a hand sliding in and the monitor turning on)",
+ "qa_fixes": [
+  "shot 2 started at 0.04 s because 'crack' matched the first word CRACK!, so frame 0's crack was never seen: cut now starts on 'Now' (0.8 s)",
+  "frame 0's crack burst was thin grey lines: added a yellow impact star on the knuckle so the crack reads at phone size and as a thumbnail",
+  "the hand stood on the floor next to the hero like a strange object: its wrist now runs off the bottom of the frame (your own hand, seen from your eyes)",
+  "the inside-the-joint shots were small with empty space above and below: framed about 45 % closer; the gap close-up 1.9x",
+  "the dud puff was too small to read: made it bigger and higher",
+  "safe zone: the hero's head (20 MIN shot), the pull arrow, the scanner-shot hero, the monitor, the pointing hero and the last hand sat under the app's right-side buttons: moved inside x 100-880",
+  "the small hero's face touched the caption in the scanner and READY shots: raised him"
+ ],
+ "md5": "655ea92ddf5654b382e32f094df15d5f"
+}
