@@ -1,0 +1,308 @@
+{
+ "title": "What If You Lost Your Voice for a Day? #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.0,
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "series": "it-just-stopped",
+ "opening": {
+  "style": "face",
+  "first_line": "Your voice just quit.",
+  "rejected": [
+   "Your voice just quit. You call your dog. (queue line; shortened so line 1 ends near 1.2 s and the dog gets its own cut)",
+   "You yell. Nothing comes out. (strong picture, but nobody knows WHY he is silent until line 2)",
+   "Your dog steals lunch. You can't even yell. (9 words, the feeling word comes late)"
+  ],
+  "learned_from": "Nose (final 53.5 % engaged) lost most at 0-3 s on an instruction opening ('Breathe in.'), and Burps lost most right after line 1; so line 1 is the felt result in 4 words on a huge yelling face with an EMPTY speech bubble, and the dog steals the sandwich (a real object) by 3 s. Body 'why' explainers sit at 945-1,320 views at day 1; the series (Spit 28k, Burps 2.4k) is the format above the middle, so tonight is a series Short."
+ },
+ "shape": {
+  "first_scene": "another character acts on you (the dog takes the sandwich) in a sunny backyard; Burps opened on a face with a soda, Snot on a dry tissue (object) indoors",
+  "payoff": "a story that loops: the voice comes back, you yell all day, and that is exactly how it quits again; Burps and Snot both ended on a 'quick guess' number",
+  "number": "over a hundred times a second, told as a fact after a try-it, not as a guess"
+ },
+ "careful": "No whispering (sources disagree). No medical advice, no 'see a doctor', nothing scary. Say only that swollen cords can't buzz well and that a cold or yelling can swell them (Cleveland Clinic). The vibration number is 'over a hundred times a second' (Weill Cornell; UMN gives about 115 for men and 200 for women in talk). The zzz test is the standard voiced/voiceless test (Maricopa linguistics text, UNC). Not the voice-in-recordings Short: no bones, no recordings.",
+ "sources": [
+  "Cleveland Clinic, Losing Your Voice? What's Going On (Mar 2025), health.clevelandclinic.org/losing-your-voice-whats-going-on-in-your-body: laryngitis is 'when the tissue covering your vocal cords becomes inflamed or swollen' and can mean 'not have a voice at all'; causes include colds and 'Talking loudly, yelling or cheering'; it usually clears 'in a week or two'",
+  "University of Minnesota Lions Voice Clinic, Physiology, med.umn.edu/ent/patient-care/lions-voice-clinic/about-the-voice/how-it-works/physiology: 'The air makes the vocal folds vibrate'; men average about 115 Hz and women about 200 Hz in conversation",
+  "Weill Cornell Voice Center, Normal Voice Function, voice.weill.cornell.edu/voice-evaluation/normal-voice-function: two folds ('a pair of pliable shelves of tissue'); they 'vibrate in excess of 100 times per second during voicing'; 'Hoarseness is the result of irregularity of mucosal vibration'",
+  "The Voice Foundation, Understanding Voice Production, voicefoundation.org/health-science/voice-disorders/anatomy-physiology-of-voice-production/understanding-voice-production/: 110 cycles per second (men), 180-220 (women); swelling of the folds produces hoarseness",
+  "Essentials of Linguistics, 2.2 How Humans Produce Speech, open.maricopa.edu/essentialsoflinguistics/chapter/2-2-how-humans-produce-speech/: 'You can feel your larynx vibrate on \"ZZZZZ\" but not on \"SSSSS\"' with a hand on the front of the larynx",
+  "UNC, Some low-tech means of observing your articulators, users.castle.unc.edu/~moreton/Materials/Observing.html: 'Put your left hand on your throat ... [ssssssssss zzzzzzzz]'"
+ ],
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "When The Drill Instructor Loses His Voice 😂",
+    29433279
+   ],
+   [
+    "HE LOST HIS VOICE #shorts",
+    2992811
+   ],
+   [
+    "How Your Voice Works 🤔 (Zack D. Films; how, not losing it)",
+    4556676
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "what if you lost your voice",
+  "notes": "Wordings 'why do you lose your voice' and 'what if you lost your voice' (short, last 18 months, by views). Two 1M+ Shorts about losing your voice, but both are comedy skits, not explanations, so demand is softer than the score says (the 18 Dec check found only 0.19M). Own angle: a whole day without a voice plus a zzz test on your own throat; Zack D. Films explains how a voice works, not a day without one."
+ },
+ "lines": [
+  {
+   "text": "Your voice just quit."
+  },
+  {
+   "text": "Your dog grabs your sandwich."
+  },
+  {
+   "text": "You yell."
+  },
+  {
+   "text": "Nothing."
+  },
+  {
+   "text": "He looks right at you. And eats it."
+  },
+  {
+   "text": "Hand on your throat."
+  },
+  {
+   "text": "Say zzzz."
+  },
+  {
+   "text": "Feel that buzz?"
+  },
+  {
+   "text": "Two tiny flaps in there make it."
+  },
+  {
+   "text": "Today, yours are puffed up. They can't buzz."
+  },
+  {
+   "text": "Lunch. The drive-through."
+  },
+  {
+   "text": "You try to order at the speaker."
+  },
+  {
+   "text": "Hello? Anybody there?"
+  },
+  {
+   "text": "Your air comes out. But no buzz, no voice."
+  },
+  {
+   "text": "You leave with a fish sandwich."
+  },
+  {
+   "text": "You hate fish."
+  },
+  {
+   "text": "Then your boss calls."
+  },
+  {
+   "text": "You answer. And just breathe at him."
+  },
+  {
+   "text": "He hangs up. Creeped out."
+  },
+  {
+   "text": "A cold can puff up those flaps. So can yelling."
+  },
+  {
+   "text": "Bedtime. A giant spider."
+  },
+  {
+   "text": "You scream with all you've got."
+  },
+  {
+   "text": "Silence. The spider doesn't even move."
+  },
+  {
+   "text": "When you talk, those flaps buzz together"
+  },
+  {
+   "text": "over a hundred times a second."
+  },
+  {
+   "text": "Next morning, it's back!"
+  },
+  {
+   "text": "Who would you call first?"
+  },
+  {
+   "text": "You call everyone. Loud. All day."
+  },
+  {
+   "text": "And that's exactly how it quits."
+  }
+ ],
+ "hook_chain": [
+  [
+   0.01,
+   0,
+   "the bubble is EMPTY: why no sound?"
+  ],
+  [
+   1.87,
+   1,
+   "the dog grabs the sandwich: will he stop it?"
+  ],
+  [
+   3.75,
+   2,
+   "he yells: does anything come out?"
+  ],
+  [
+   4.81,
+   3,
+   "NOTHING: three dots, what now?"
+  ],
+  [
+   5.74,
+   4,
+   "the dog stares and eats it: comic beat"
+  ],
+  [
+   8.28,
+   5,
+   "TRY IT: hand on your throat"
+  ],
+  [
+   9.25,
+   6,
+   "say zzzz: viewer tests it"
+  ],
+  [
+   10.49,
+   7,
+   "feel the buzz? (viewer feels it)"
+  ],
+  [
+   11.52,
+   8,
+   "2 FLAPS: what are those?"
+  ],
+  [
+   13.52,
+   9,
+   "they puff up: they can't buzz (X)"
+  ],
+  [
+   16.42,
+   10,
+   "next scene: lunch, what goes wrong now?"
+  ],
+  [
+   17.94,
+   11,
+   "he leans in to order: will it work?"
+  ],
+  [
+   19.62,
+   12,
+   "HELLO? the speaker can't hear him"
+  ],
+  [
+   21.42,
+   13,
+   "inside: air rushes past, NO BUZZ"
+  ],
+  [
+   24.47,
+   14,
+   "what did he get? a fish sandwich"
+  ],
+  [
+   26.32,
+   15,
+   "he hates fish: comic beat"
+  ],
+  [
+   27.55,
+   16,
+   "the phone rings: BOSS"
+  ],
+  [
+   28.97,
+   17,
+   "he answers... and just breathes"
+  ],
+  [
+   31.5,
+   18,
+   "the boss is creeped out and hangs up"
+  ],
+  [
+   33.79,
+   19,
+   "why did they puff? a germ, then yelling: setup for the end"
+  ],
+  [
+   36.9,
+   20,
+   "bedtime: a giant spider drops"
+  ],
+  [
+   39.31,
+   21,
+   "he screams with everything: will it work?"
+  ],
+  [
+   41.32,
+   22,
+   "silence: the spider doesn't care"
+  ],
+  [
+   44.07,
+   23,
+   "how fast do they buzz? (number pending)"
+  ],
+  [
+   46.3,
+   24,
+   "100+ in 1 second: the number"
+  ],
+  [
+   48.39,
+   25,
+   "next morning: it's back!"
+  ],
+  [
+   49.94,
+   26,
+   "who would you call first? (comment)"
+  ],
+  [
+   51.2,
+   27,
+   "he yells all day: uh-oh, yelling..."
+  ],
+  [
+   54.14,
+   28,
+   "...that's how it quits = frame 0 (loop)"
+  ]
+ ],
+ "hook_chain_check": "checked with the real word times: longest stretch between new pending things 3.11 s (line 19); first 'because' at 10.5 s; that 3.1 s line has two events inside it (the germ lands on 'cold' at 33.9 s, the bolts on 'yelling' at 36.2 s), so nothing is flat for more than 3 s",
+ "duration_s": 56.4,
+ "take_note": "ElevenLabs take 1 (56.2 s), one take, no retakes, not sped up. The take came back without word times and Whisper's model host is blocked here, so word times were force-aligned offline with pocketsphinx against the script (all 151 words in order).",
+ "retention_test": true
+}

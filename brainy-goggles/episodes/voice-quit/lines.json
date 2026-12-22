@@ -1,0 +1,184 @@
+{
+ "duration": 56.4,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your voice just quit.",
+   "start": 0.01,
+   "end": 1.85
+  },
+  {
+   "i": 1,
+   "text": "Your dog grabs your sandwich.",
+   "start": 1.87,
+   "end": 3.73
+  },
+  {
+   "i": 2,
+   "text": "You yell.",
+   "start": 3.75,
+   "end": 4.79
+  },
+  {
+   "i": 3,
+   "text": "Nothing.",
+   "start": 4.81,
+   "end": 5.71
+  },
+  {
+   "i": 4,
+   "text": "He looks right at you. And eats it.",
+   "start": 5.74,
+   "end": 8.26
+  },
+  {
+   "i": 5,
+   "text": "Hand on your throat.",
+   "start": 8.28,
+   "end": 9.23
+  },
+  {
+   "i": 6,
+   "text": "Say zzzz.",
+   "start": 9.25,
+   "end": 10.47
+  },
+  {
+   "i": 7,
+   "text": "Feel that buzz?",
+   "start": 10.49,
+   "end": 11.5
+  },
+  {
+   "i": 8,
+   "text": "Two tiny flaps in there make it.",
+   "start": 11.52,
+   "end": 13.5
+  },
+  {
+   "i": 9,
+   "text": "Today, yours are puffed up. They can't buzz.",
+   "start": 13.52,
+   "end": 16.4
+  },
+  {
+   "i": 10,
+   "text": "Lunch. The drive-through.",
+   "start": 16.42,
+   "end": 17.92
+  },
+  {
+   "i": 11,
+   "text": "You try to order at the speaker.",
+   "start": 17.94,
+   "end": 19.6
+  },
+  {
+   "i": 12,
+   "text": "Hello? Anybody there?",
+   "start": 19.62,
+   "end": 21.4
+  },
+  {
+   "i": 13,
+   "text": "Your air comes out. But no buzz, no voice.",
+   "start": 21.42,
+   "end": 24.45
+  },
+  {
+   "i": 14,
+   "text": "You leave with a fish sandwich.",
+   "start": 24.47,
+   "end": 26.3
+  },
+  {
+   "i": 15,
+   "text": "You hate fish.",
+   "start": 26.32,
+   "end": 27.53
+  },
+  {
+   "i": 16,
+   "text": "Then your boss calls.",
+   "start": 27.55,
+   "end": 28.95
+  },
+  {
+   "i": 17,
+   "text": "You answer. And just breathe at him.",
+   "start": 28.97,
+   "end": 31.48
+  },
+  {
+   "i": 18,
+   "text": "He hangs up. Creeped out.",
+   "start": 31.5,
+   "end": 33.77
+  },
+  {
+   "i": 19,
+   "text": "A cold can puff up those flaps. So can yelling.",
+   "start": 33.79,
+   "end": 36.88
+  },
+  {
+   "i": 20,
+   "text": "Bedtime. A giant spider.",
+   "start": 36.9,
+   "end": 39.29
+  },
+  {
+   "i": 21,
+   "text": "You scream with all you've got.",
+   "start": 39.31,
+   "end": 41.3
+  },
+  {
+   "i": 22,
+   "text": "Silence. The spider doesn't even move.",
+   "start": 41.32,
+   "end": 44.05
+  },
+  {
+   "i": 23,
+   "text": "When you talk, those flaps buzz together",
+   "start": 44.07,
+   "end": 46.28
+  },
+  {
+   "i": 24,
+   "text": "over a hundred times a second.",
+   "start": 46.3,
+   "end": 48.37
+  },
+  {
+   "i": 25,
+   "text": "Next morning, it's back!",
+   "start": 48.39,
+   "end": 49.92
+  },
+  {
+   "i": 26,
+   "text": "Who would you call first?",
+   "start": 49.94,
+   "end": 51.18
+  },
+  {
+   "i": 27,
+   "text": "You call everyone. Loud. All day.",
+   "start": 51.2,
+   "end": 54.12
+  },
+  {
+   "i": 28,
+   "text": "And that's exactly how it quits.",
+   "start": 54.14,
+   "end": 56.22
+  }
+ ]
+}
