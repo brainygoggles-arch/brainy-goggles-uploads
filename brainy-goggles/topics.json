@@ -457,15 +457,26 @@
   {
    "date": "2026-12-22",
    "topic": "What if you lost your voice (series It Just Stopped)",
-   "premise": "your voice quits for a day: the dog, the drive-through, the boss, a spider; two small cords in your throat make your voice by buzzing together, and when they are swollen they can't buzz well",
-   "example": "dog steals a sandwich; hum test with a hand on your throat; drive-through speaker; working Saturday; silent scream at a spider; voice comes back, you overdo it",
-   "sources": [],
-   "status": "planned",
+   "premise": "your voice quits for a day; hand on your throat and say zzzz to feel the buzz; two tiny flaps in your throat buzz to make your voice; a cold or yelling can puff them up so they can't buzz; they buzz over a hundred times a second when you talk",
+   "example": "frame 0: huge yelling face with an EMPTY bubble, red X on 'quit'; backyard dog steals a sandwich and eats it staring at you; a hand on his throat, z's fly out; two cute flaps in a throat tube buzz, then puff up red; drive-through speaker can't hear; fish sandwich; breathing at the boss on the phone; germ and yell bolts puff the flaps; silent scream at a giant cute spider; 1 SEC stopwatch with 100+; morning cheer; phone with three contacts; yelling HI! all day back to frame 0",
+   "sources": [
+    "Cleveland Clinic, Losing Your Voice? What's Going On (Mar 2025), health.clevelandclinic.org/losing-your-voice-whats-going-on-in-your-body: laryngitis is 'when the tissue covering your vocal cords becomes inflamed or swollen' and can mean 'not have a voice at all'; causes include colds and 'Talking loudly, yelling or cheering'; it usually clears 'in a week or two'",
+    "University of Minnesota Lions Voice Clinic, Physiology, med.umn.edu/ent/patient-care/lions-voice-clinic/about-the-voice/how-it-works/physiology: 'The air makes the vocal folds vibrate'; men average about 115 Hz and women about 200 Hz in conversation",
+    "Weill Cornell Voice Center, Normal Voice Function, voice.weill.cornell.edu/voice-evaluation/normal-voice-function: two folds ('a pair of pliable shelves of tissue'); they 'vibrate in excess of 100 times per second during voicing'; 'Hoarseness is the result of irregularity of mucosal vibration'",
+    "The Voice Foundation, Understanding Voice Production, voicefoundation.org/health-science/voice-disorders/anatomy-physiology-of-voice-production/understanding-voice-production/: 110 cycles per second (men), 180-220 (women); swelling of the folds produces hoarseness",
+    "Essentials of Linguistics, 2.2 How Humans Produce Speech, open.maricopa.edu/essentialsoflinguistics/chapter/2-2-how-humans-produce-speech/: 'You can feel your larynx vibrate on \"ZZZZZ\" but not on \"SSSSS\"' with a hand on the front of the larynx",
+    "UNC, Some low-tech means of observing your articulators, users.castle.unc.edu/~moreton/Materials/Observing.html: 'Put your left hand on your throat ... [ssssssssss zzzzzzzz]'"
+   ],
+   "status": "published",
    "slug": "voice-quit",
    "slot": "evening",
    "series": "it-just-stopped",
    "viral_check": 7,
-   "note": "planned by the 21 Dec evening run, which stopped before making it (nothing uploaded); taken again by the 22 Dec evening run"
+   "note": "planned by the 21 Dec evening run, which stopped before making it (nothing uploaded); taken again by the 22 Dec evening run",
+   "title": "What If You Lost Your Voice for a Day? #shorts",
+   "url": "https://www.youtube.com/shorts/jSDu4IeOKiQ",
+   "route": "github uploader",
+   "retention_test": true
   },
   {
    "date": "2026-12-22",

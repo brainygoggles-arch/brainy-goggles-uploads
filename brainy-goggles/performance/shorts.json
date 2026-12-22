@@ -745,6 +745,19 @@
     "comments": 0,
     "source": "public count"
    }
+  },
+  {
+   "id": "jSDu4IeOKiQ",
+   "title": "What If You Lost Your Voice for a Day? (series It Just Stopped)",
+   "published": "2026-12-22T14:00:27Z",
+   "seconds": 56,
+   "test": null,
+   "series": "it-just-stopped",
+   "opening": "face",
+   "script": "episodes/voice-quit",
+   "viral_check": 7,
+   "early": null,
+   "day1": null
   }
  ]
 }
