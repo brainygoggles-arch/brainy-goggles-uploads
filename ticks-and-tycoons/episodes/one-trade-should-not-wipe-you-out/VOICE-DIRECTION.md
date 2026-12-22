@@ -32,3 +32,6 @@ No excitement about money.
 [slowly, clearly] One flip should never cost your whole lunch.
 
 [playfully] So, what did you call: heads or tails?
+
+Accepted take: take1 (2026-12-22), 32.6 s, one take, nothing added or cut, 100 words matching script.json word for word (checked by
+import_narration --times). The [pause] after "Heads or tails?" survives as about 0.7 s. Final narration 33.06 s.
