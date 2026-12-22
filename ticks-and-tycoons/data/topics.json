@@ -537,6 +537,30 @@
       "title": "Two stocks, both $50. Why was one a wild ride? #shorts",
       "url": "https://www.youtube.com/shorts/cb1mK2yXsWA",
       "qc": "APPROVED (2026-12-21): topic distinct · clear objective · accurate (size of swings in either direction, not direction itself; FINRA, Fidelity, Nasdaq/Money) · original script · chart examples correct, same dollar scale in both panels, tagged hypothetical · visuals explain the idea (coaster track = price line) · narration clear (ElevenLabs Mike Mills eLearning, one take; voice about 18 dB over the bed; -14.1 LUFS) · subtitles readable · technically valid (39.97 s, 1080x1920, 6.8 MB, audio present) · licensed assets only (code-drawn, OFL fonts) · no advice/hype · not repetitive. QA fixes: ride scenes put in a window so the track no longer crosses the header; riders no longer cropped at the top of the drop; a flying hat that landed on a face removed; empty pick panels now show fists first; price chips moved off the tracks; 'Volatility' stamp moved off the chart labels; fog moved back so the last car shows; wipe and fade no longer show two headers at once; $50 flags raised above the riders."
+    },
+    {
+      "id": "tt-0019",
+      "date": "2026-12-22",
+      "category": "risk management",
+      "topic": "Why one trade should not be able to wipe you out (small losses let you keep going)",
+      "subtopic": "Bet size: all your money on one try vs a small piece each time; losing streaks happen",
+      "learning_objective": "Understand that nobody wins every trade and losses can come several in a row, so if one trade holds all your money a single loss can take it all, while keeping each loss small lets you take another try; small bets do not promise a win, they only let you keep going.",
+      "core_explanation": "Everyday first: ten coins of lunch money bet on one coin flip vs one coin per flip (lose three in a row, seven left). Then trades on a hypothetical chart: some win, some lose. All money on one trade: one loss can take it all; one coin per trade: lose one, try again. No rule or percentage is given.",
+      "hook": "What would you do?: 'Would you bet your whole lunch money on one coin flip?' (a coin already spinning over a desk while the whole 10-coin stack slides onto a bet spot), then 'Quick, call it out loud. Heads or tails?'",
+      "example": "Hypothetical: 10 coins of lunch money; one all-in flip lands tails; then one coin per flip, three tails in a row, 7 coins left; a hypothetical candle chart with six trades (win, loss, win, loss, win, loss); all 10 coins on one trade card that flips to Loss vs 1 coin on a card, then Try 2",
+      "chart_demo": "Hypothetical 30-candle sideways-up chart with six trade brackets (entry and exit dots); trade cards flip above each bracket to Win or Loss, decided by the candle data; the losses are circled",
+      "visual_method": "silver coins and flipping trade cards as the main device (coin flips in the air over a dark desk, a 10-coin stack, a lunch tray that empties, a dashed bet spot; trade cards flip like coins to Win or Loss, on the chart and next to a glass coin jar); hook = spinning coin + stack sliding onto the bet spot (no roller coasters, chalk signs, jugs, balance scale, dividing card, shutter, thought cloud, split screen or finger vote); 'Sure win' card struck through; row of 'Try' cards; one stamp, one wipe, one fade",
+      "why_distinct": "tt-0003 teaches the arithmetic of getting back to even after a percentage loss (-50% needs +100%); the evening Short 'One Dollar Just Doubled the Risk' teaches how stop distance and share count set a planned loss. Neither teaches that one all-in loss can end everything while small losses let you keep trying through a losing streak. No percentage or sizing rule is given (education only).",
+      "sources": [
+        "Investor.gov (SEC), What is diversification?, https://www.investor.gov/outreach/teachers/classroom-resources/what-diversification",
+        "Investor.gov (SEC), Diversify Your Investments, https://www.investor.gov/introduction-investing/basics/save-invest/diversify-your-investments",
+        "CME Group, Controlling Risk, https://www.cmegroup.com/education/courses/trade-and-risk-management/controlling-risk",
+        "Wikipedia, Risk of ruin, https://en.wikipedia.org/wiki/Risk_of_ruin"
+      ],
+      "status": "planned",
+      "title": "All your lunch money on one coin flip? #shorts",
+      "url": "",
+      "qc": ""
     }
   ]
 }

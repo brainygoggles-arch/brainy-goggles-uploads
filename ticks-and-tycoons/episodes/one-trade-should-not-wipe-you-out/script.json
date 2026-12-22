@@ -1,0 +1,36 @@
+{
+  "title": "All your lunch money on one coin flip? #shorts",
+  "topic": "Why one trade should not be able to wipe you out (small losses let you keep going)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), What is diversification?, https://www.investor.gov/outreach/teachers/classroom-resources/what-diversification: 'your overall holdings will not be wiped out if one investment fails'; 'If you had just one investment and it went down in value, then you would lose money' (supports 'one trade with all your money, one loss can take it all')",
+    "Investor.gov (SEC), Diversify Your Investments, https://www.investor.gov/introduction-investing/basics/save-invest/diversify-your-investments: 'Don't put all your eggs in one basket'; 'Diversification can't guarantee that your investments won't suffer' (supports the idea and 'small bets don't promise a win')",
+    "CME Group, Controlling Risk, https://www.cmegroup.com/education/courses/trade-and-risk-management/controlling-risk: 'Account losses are inevitable when you are trading'; smaller trade size 'slows your account's decay when you experience a losing streak' (supports 'nobody wins every one' and 'if each loss is small, you get another try')",
+    "Wikipedia, Risk of ruin, https://en.wikipedia.org/wiki/Risk_of_ruin: 'the risk of losses reducing a trading account below minimum requirements to make further trades'; 'risk of ruin accumulates with the number of bets' (background: losing so much you cannot go on)",
+    "Coin flips: arithmetic only (10 coins, lose 3 one-coin flips, 7 left). The lunch money, coin flips, trades and any chart in this video are a hypothetical example"
+  ],
+  "lines": [
+    { "text": "Would you bet your whole lunch money on one coin flip?", "key": "one coin flip" },
+    { "text": "Quick, call it out loud. Heads or tails?", "key": "Heads or tails" },
+    { "text": "Tails. If you said heads, lunch is gone.", "key": "lunch is gone" },
+    { "text": "Now bet one coin at a time.", "key": "one coin at a time" },
+    { "text": "Lose three in a row? You still have seven.", "key": "still have seven" },
+    { "text": "Trades are like flips, too. Nobody wins every one.", "key": "Nobody wins every one" },
+    { "text": "One trade with all your money? One loss can take it all.", "key": "take it all" },
+    { "text": "If each loss is small, you get another try.", "key": "another try" },
+    { "text": "Small bets don't promise a win. They let you keep going.", "key": "don't promise a win" },
+    { "text": "One flip should never cost your whole lunch.", "key": "whole lunch" },
+    { "text": "So, what did you call: heads or tails?", "key": "heads or tails" }
+  ]
+}
