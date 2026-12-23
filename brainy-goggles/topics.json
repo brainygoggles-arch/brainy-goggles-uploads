@@ -498,6 +498,18 @@
    "title": "Why Do Knuckles Crack? Now Try It Twice #shorts",
    "url": "https://www.youtube.com/shorts/CfLzZBK4kQw",
    "retention_test": true
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Why your ears pop (swallow and hear a tiny click: the tube from the back of your nose to your ear opens)",
+   "premise": "swallow now and you may hear a click; a tiny tube from the back of your nose to your middle ear stays shut and pops open for a moment when you swallow, yawn or chew, letting air in or out so the pressure on both sides of your eardrum stays the same; on a plane the air pressure changes fast, the tube stays shut, the eardrum gets pushed and sounds go muffled until a big swallow pops it",
+   "example": "frame 0: big face mid-gulp with a click at the ear; see-through head with a tunnel from nose to ear; a little door that opens on each gulp; a plane window with a squished eardrum; a big gulp and POP, sound back",
+   "sources": [],
+   "status": "planned",
+   "slug": "ears-pop",
+   "slot": "morning",
+   "series": null,
+   "viral_check": 7
   }
  ]
 }

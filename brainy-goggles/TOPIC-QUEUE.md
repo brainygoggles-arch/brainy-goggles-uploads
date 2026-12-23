@@ -66,6 +66,10 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Our angle: the reload test, not the arthritis myth or the 'doctor tested it for 60 years' story (both already 1M+ Shorts). Careful: scientists disagree on whether the pop is the bubble forming or partly collapsing; say only that a gas bubble appears with the pop.
    Sources: pmc.ncbi.nlm.nih.gov/articles/PMC4398549 (Kawchuk 2015), cedars-sinai.org (Ask a Doc), discovermagazine.com (2018), health.harvard.edu.
 
+10. [x] (2026-12-23) **Why your ears pop.** (new topic, morning run 23 Dec: no [ ] topic left for the morning; viral check 7/7: "Your Ears Pop And Now You Hear In Ultra 8K HD." 12.8M, "Why Your Ears Pop On A Plane" 11.5M, "How THIS can clear your ears" 8.8M) Surprise: swallow right now and you may hear a tiny click: a hidden tube from the back of your nose to your ear just opened. The plane is only when that door gets stuck.
+   Our angle: the try-it-now swallow click (like Knuckles), not the plane tips of the 1M+ Shorts. Careful: not everyone hears the click: say "did you hear". No medical advice beyond swallow, yawn or chew.
+   Sources: mayoclinic.org (airplane ear), health.clevelandclinic.org (how to pop your ears), popsci.com (why do ears pop on a plane), webmd.com (eustachian tubes).
+
 ## Ideas (not approved yet)
 - Checked 21 Dec 2026: eyelid twitch 5/7 (5.2M, 0.9M) · goosebumps 5/7 (9.1M, 0.45M)
 - Your sweat just quit (series; true danger is heatstroke, so hard to keep light) · snoring that does not wake you · embarrassing memories at night (mind topics have been average here: 1,200-1,600 views)
