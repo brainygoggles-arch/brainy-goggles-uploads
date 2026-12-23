@@ -23,7 +23,7 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
   median of the last 10 Shorts about 114 views): same "wait, what?" side-by-side mismatch. "The market" on the news is usually an index: one number made from many stocks together, so one stock can go
   the other way. Example: a class average goes up while one kid's score goes down. Careful: not every index is a simple average; say "one number made from many stock prices". No predictions.
   Distinct from tt-0017 (company size) and tt-0008 (why one price moves).
-- [ ] **Same stock, same day. Why did one friend make money and the other lose?** **First line:** "Two friends own the same stock. Why is one up and one down?" Follow-up to tt-0017 (same feeling, new topic):
+- [x] 2026-12-23 **Same stock, same day. Why did one friend make money and the other lose?** **First line:** "Two friends own the same stock. Why is one up and one down?" Follow-up to tt-0017 (same feeling, new topic):
   your gain or loss depends on the price YOU paid, not on what the stock did today. Example: two kids bought the same trading card at different prices. Careful: hypothetical numbers only, no profit claims.
   Distinct from tt-0003 (loss-recovery math) and tt-0020 (buying late from FOMO).
 
