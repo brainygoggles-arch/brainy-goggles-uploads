@@ -524,18 +524,24 @@
    "date": "2026-12-23",
    "topic": "Why hitting your funny bone zaps your pinky (it is a nerve, the ulnar nerve, not a bone)",
    "premise": "you bump your elbow and your PINKY zings; the funny bone is a big nerve that runs through a groove on the inside of your elbow under only a thin layer of skin; a bump squeezes it against the bone; that nerve carries feeling from your pinky and half your ring finger, so your brain feels the hit out there; harmless, gone in minutes",
-   "example": "(planned)",
+   "example": "frame 0: a big doodle arm, the elbow slamming a cheeky table corner, BONK!, the pinky gold with a shocked face and zaps; a big hand, ZING!; a smiling bone crossed out, NOT A BONE; see-through arm, a gold wire shoots shoulder to pinky, WIRE; close elbow, NERVE, a light runs along it; cross-section: the wire in a groove of the bone, JUST SKIN on top; a table corner drops, the wire squashes dizzy, SQUISH!; the pinky and half the ring finger light up and a light runs up the wire; hero thinks, a dashed path to his hand, OUCH! on the pinky; a second hand touches the bump inside the elbow, TRY IT; the wire peeks out from behind the bump with a sneaky face; a stopwatch, MIN, the pinky calms down; a door, a chair and a table corner with cheeky faces; the arm swings back down to the frame-0 picture",
    "sources": [
     "my.clevelandclinic.org/health/body/21664-ulnar-nerve",
     "houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much",
     "livescience.com/32215-what-is-the-funny-bone.html",
     "vitalrecord.tamu.edu/hit-your-funny-bone"
    ],
-   "status": "planned",
+   "status": "published",
    "slug": "funny-bone-zap",
    "slot": "evening",
    "series": null,
-   "viral_check": 6
+   "viral_check": 6,
+   "title": "Why Does Hitting Your Funny Bone Zap Your Pinky? #shorts",
+   "url": "https://www.youtube.com/shorts/owvYCKV-F2E",
+   "retention_test": true,
+   "opening": "object",
+   "test": "simple-first-second",
+   "voice": "ElevenLabs Mike Mills (take 2)"
   }
  ]
 }

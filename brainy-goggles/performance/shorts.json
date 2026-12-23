@@ -805,6 +805,21 @@
    },
    "day1": null,
    "final": null
+  },
+  {
+   "id": "owvYCKV-F2E",
+   "slug": "funny-bone-zap",
+   "title": "Why Does Hitting Your Funny Bone Zap Your Pinky?",
+   "published": "2026-12-23T14:00:23Z",
+   "seconds": 27,
+   "test": "simple-first-second",
+   "opening": "object",
+   "series": null,
+   "script": "episodes/funny-bone-zap",
+   "viral_check": 6,
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }
