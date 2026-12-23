@@ -1,0 +1,38 @@
+{
+  "title": "Same stock. Why is one friend up and one down? #shorts",
+  "topic": "Same stock, same day. Why is one friend up and one down? (your gain or loss depends on the price YOU paid)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "FINRA, Cost Basis Basics, https://www.finra.org/investors/insights/cost-basis-basics: 'the cost basis is generally your purchase price for the securities', 'plus additional costs such as the commission or other fees' (supports 'The price you paid is called your cost basis'; fees are left out of this simple example)",
+    "FINRA, Capital Gains Explained, https://www.finra.org/investors/insights/capital-gains-explained: 'Your capital gain (or loss) is the difference between the sale price of your investment and the cost basis' (supports 'Up or down is today's price, minus what you paid')",
+    "IRS, Topic no. 703 Basis of assets, https://www.irs.gov/taxtopics/tc703: 'Basis is generally the amount you paid for the asset'; for stocks 'your basis is the purchase price plus any additional costs such as commissions' (second source for the definition)",
+    "Fidelity, What is cost basis?, https://www.fidelity.com/learning-center/personal-finance/what-is-cost-basis: cost basis is 'the price you paid to purchase it'; gain or loss is 'the difference between your cost basis and your sale price' (third source)",
+    "Nasdaq glossary, Unrealized capital gain/loss, https://www.nasdaq.com/glossary/u/unrealized-capital-gain-loss: 'An increase/decrease in the value of a security that is not \"real\" because the security has not been sold' (supports 'Until they sell, it can still change')",
+    "No real prices, dates or statistics are used. The card prices, Mia and Leo, the stock and its chart are a hypothetical example. Nothing here predicts any price"
+  ],
+  "lines": [
+    { "text": "Two friends own the same stock. Why is one up and one down?", "key": "one up and one down" },
+    { "text": "Look closely. The clue is in the tiny writing.", "key": "tiny writing", "gap": 0.6 },
+    { "text": "Think of a trading card. Mia paid two dollars. Leo paid eight.", "key": "trading card" },
+    { "text": "Today, it sells for five.", "key": "five" },
+    { "text": "Mia is up three. Leo is down three.", "key": "down three" },
+    { "text": "The price you paid is called your cost basis.", "key": "cost basis" },
+    { "text": "Up or down is today's price, minus what you paid.", "key": "minus what you paid" },
+    { "text": "Same with the stock. Mia bought at twenty, Leo at forty.", "key": "Same with the stock" },
+    { "text": "Now it's thirty. Mia is up ten. Leo, down ten.", "key": "thirty" },
+    { "text": "Until they sell, it can still change.", "key": "still change" },
+    { "text": "The stock doesn't know what you paid.", "key": "doesn't know what you paid" },
+    { "text": "Ever paid more than a friend for the same thing?", "key": "paid more" }
+  ]
+}

@@ -618,16 +618,23 @@
       "subtopic": "the price you paid (cost basis) vs today's price",
       "learning_objective": "Understand that whether you are up or down on a stock depends on the price you paid compared with the price now, not on what the stock did today; two people who own the same stock at the same moment can be one up and one down because they bought at different prices. Being up or down on paper does not say what the price does next.",
       "core_explanation": "Your gain or loss = the price now minus the price you paid (per share). Same stock, same price today, different buying prices -> different results. The price you paid is often called your cost basis.",
-      "hook": "(planned) Two friends, same stock, opposite results",
+      "hook": "Puzzle on the chart: 'Two friends own the same stock. Why is one up and one down?' (one live hypothetical chart with the last candle forming to 30.00 in frame 0; Mia and Leo under it, both tied by dotted lines to the same price tag; +$10 and -$10 chips land on 'up' / 'down'), then 'Look closely. The clue is in the tiny writing.' with a magnifying glass over 'paid $20' / 'paid $40'",
       "example": "Hypothetical: two kids bought the same trading card at different prices; then a hypothetical chart of one stock with two buying points",
-      "chart_demo": "(planned)",
-      "visual_method": "(planned)",
+      "chart_demo": "Hypothetical trading card 'Comet #7' next to a $0-$10 price ruler: Mia's flag at $2, Leo's at $8, Today $5, brackets +$3 / -$3, formula 5 - 2 = +3, 5 - 8 = -3; then a hypothetical candle chart from about 14 up to 41.6 and back to 30.00 with Mia's flag at 20 and Leo's at 40, brackets +$10 / -$10, two dotted possible paths ('Not sold yet: it can change')",
+      "visual_method": "name flags planted at the price each friend paid as the main device (Mia amber, Leo cool; on a tall price ruler next to an original trading card, then on the candle chart, Leo's flag lifted on a stem) with pen brackets from each flag to today's price; hook = one live chart with two round friend faces tied by dotted lines to the same price tag (no TV, phone, dots, scoreboard, classroom, crowd, yo-yos, hands from the top, chat bubbles, coins, Win/Loss cards, coasters, chalk signs, jugs, quiz lamps or finger vote); magnifying glass for the tiny writing; 'Today' pointer sliding up the ruler; formula rows; stamp 'Cost basis'; teacher centred for the takeaway; outlined 'You?' flag at the end; one stamp, one wipe, one fade",
       "why_distinct": "Winner follow-up to tt-0017 (same 'wait, what?' side-by-side mismatch). tt-0003 teaches loss-recovery percentages; tt-0020 buying late from FOMO; tt-0010 why the fill price can differ from the screen. No earlier Short explains that your own result depends on your buying price.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "FINRA, Cost Basis Basics, https://www.finra.org/investors/insights/cost-basis-basics: 'the cost basis is generally your purchase price for the securities', plus commissions or other fees (fees left out of this simple example)",
+        "FINRA, Capital Gains Explained, https://www.finra.org/investors/insights/capital-gains-explained: 'Your capital gain (or loss) is the difference between the sale price of your investment and the cost basis'",
+        "IRS, Topic no. 703 Basis of assets, https://www.irs.gov/taxtopics/tc703: 'Basis is generally the amount you paid for the asset'",
+        "Fidelity, What is cost basis?, https://www.fidelity.com/learning-center/personal-finance/what-is-cost-basis: cost basis is 'the price you paid to purchase it'; gain or loss is the difference between cost basis and sale price",
+        "Nasdaq glossary, Unrealized capital gain/loss, https://www.nasdaq.com/glossary/u/unrealized-capital-gain-loss: a gain or loss is not 'real' until the security is sold (supports 'Until they sell, it can still change')",
+        "No real prices, dates or statistics are used. Card prices, Mia, Leo, the stock and its chart are a hypothetical example. Nothing here predicts any price"
+      ],
+      "status": "produced",
+      "title": "Same stock. Why is one friend up and one down? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-23): topic distinct 5 (first Short on the price you paid / cost basis) · clear objective 5 · accurate 5 (cost basis and gain/loss checked against FINRA x2, IRS and Fidelity, 'not final until sold' against the Nasdaq glossary, all before the voice; all numbers hypothetical and the arithmetic is shown on screen) · original script 5 · chart examples correct 5 (flags at 20 and 40 sit on candles that trade there; last close 30.00; brackets +10 / -10) · visuals explain the idea 5 · narration clear 5 (ElevenLabs Mike Mills eLearning, one take, 111/111 words matched by import_narration --times; take sped up 4% to fit 40 s; final -14.4 LUFS) · subtitles readable 5 · technically valid 5 (1080x1920, 39.09 s, 3.8 MB, audio present) · licensed assets only 5 (code-drawn, OFL fonts, own music bed) · no advice/hype 5 · not repetitive 5. Fixed in QA: take was 40.6 s (sped up 4%, times rescaled, 39.1 s); 'Same stock. Same price.' sat on the candles (moved under the faces); dotted ties crossed the price axis (rerouted along the panel edge); the 'Cost basis' stamp touched Mia's flag (moved onto the space the card leaves); the Mia/Leo math rows appeared only at the wipe (now on 'minus' / 'paid'); 'Spot it?' came too late (now 'Spot the clue?' on 'Look closely'); 'Today $0' sat on the ruler's $0 label; Mia's chart flag clipped at the left edge (more room on the left) and Leo's covered candles (lifted on a stem); +/-$10 chips covered axis labels (axis hidden, prices on the flags); flag notches cut the first letter of the names (wider flags); dotted possible paths crossed the brackets (brackets fade); the takeaway text sat on the dimmed chart (solid veil); missing 'Hypothetical example' tag in the cost-basis shot."
     }
   ]
 }
