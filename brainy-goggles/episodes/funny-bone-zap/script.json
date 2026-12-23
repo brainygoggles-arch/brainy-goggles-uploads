@@ -1,0 +1,188 @@
+{
+ "title": "Why Does Hitting Your Funny Bone Zap Your Pinky? #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "object",
+  "first_line": "You BONK your elbow. Your PINKY zings!",
+  "rejected": [
+   "Your funny bone isn't a bone. (the reveal comes before the feeling; nothing happens to an object)",
+   "Hit your elbow and your pinky screams. Why? (a plain 'why' question and longer)"
+  ],
+  "learned_from": "Knuckles (object, a test on yourself) is now at 27,342 views at 35 h, 20x the channel middle; Voice (series) 1,916 at 23 h and Ears 1,906 at 11 h are above the early middle. Today: object opening (this test's turn), the bump-and-zing everyone has felt in line 1, the second surprise (not a bone, a wire) by 4-6 s, and a feel-it-on-yourself test (the bump inside your elbow)."
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Why Hitting Your Funny Bone Hurts",
+    8595930
+   ],
+   [
+    "por que bater o cotovelo dói assim? (same topic, Portuguese)",
+    912024
+   ],
+   [
+    "Air Hammer VS Funny Bone… Bad Idea",
+    798760
+   ],
+   [
+    "Why Hitting Your Funny Bone Hurts (Surgeon Reacts)",
+    641377
+   ],
+   [
+    "Your Funny Bone Isn't Actually a Bone",
+    349635
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why does hitting your funny bone hurt",
+  "notes": "two wordings ('why does your funny bone hurt', 'hitting your funny bone'), titles and view counts only; skits counted only where the title is the same thing; one 1M+ (8.6M), so demand 1. Own angle: the zap lands in your PINKY (the pinky map) plus feel the bump on yourself; the 1M+ title only says why it hurts. Titles cannot prove their reveals differ, so this part is a judgment. Also checked: teeth chatter in the cold 4/7 (best 0.26M, then 2-3k)."
+ },
+ "hook_chain": [
+  [
+   0.13,
+   0,
+   "frame 0: a big doodle arm, elbow slams a table corner with a face: what just happened?"
+  ],
+  [
+   1.79,
+   1,
+   "the zap lands in the PINKY, far from the elbow: wait, why there?"
+  ],
+  [
+   3.47,
+   2,
+   "a bone with a face shrugs, crossed out: then what did I hit?"
+  ],
+  [
+   5.57,
+   3,
+   "the arm goes see-through: a yellow wire lights up from shoulder to pinky: a WIRE in my arm?"
+  ],
+  [
+   6.97,
+   4,
+   "close on the elbow: the wire squeezes through a groove by a bony bump: where is the padding?"
+  ],
+  [
+   8.93,
+   5,
+   "thin skin on top, no cushion: uh-oh, what happens when it gets hit?"
+  ],
+  [
+   10.53,
+   6,
+   "BONK: the table corner squishes the wire flat on the bone, the wire's face goes dizzy: and then?"
+  ],
+  [
+   13.09,
+   7,
+   "a zap runs along the wire, and the pinky and half the ring finger light up: why the pinky?"
+  ],
+  [
+   15.8,
+   8,
+   "the hero's brain points at his pinky: OUCH lands out there: try it on yourself"
+  ],
+  [
+   18.42,
+   9,
+   "a hand finds the bony bump on the inside of the elbow: you feel yours"
+  ],
+  [
+   20.03,
+   10,
+   "the wire peeks out from behind the bump with a face and waves: it's right there"
+  ],
+  [
+   22.05,
+   11,
+   "a stopwatch spins, the pinky's face calms down: phew"
+  ],
+  [
+   23.81,
+   12,
+   "door frame, chair arm, table corner, all with cheeky faces: which one got YOU?"
+  ],
+  [
+   25.33,
+   13,
+   "the arm swings toward the table again: loops into 'You BONK your elbow'"
+  ]
+ ],
+ "sources": [
+  "Cleveland Clinic, Ulnar nerve, my.clevelandclinic.org/health/body/21664-ulnar-nerve (updated Feb 2025): the funny bone 'isn't a bone at all'; the nerve 'runs underneath the first layer of skin near your elbow'; hitting it 'you may temporarily pinch your ulnar nerve'; it gives feeling to the pinky finger and the ring finger on the side closest to the pinky; it 'sends sensory information like touch, temperature and pain to your brain'",
+  "Houston Methodist, Why does hitting your funny bone hurt so much? (Feb 2021), houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much: 'It's the ulnar nerve'; the cubital tunnel 'runs underneath the little bony bump (called the medial epicondyle) on the inside of the back of your elbow'; 'protected by only a small layer of skin'; 'you feel this nerve pain in the areas where your ulnar nerve provides sensation'; the pain 'is temporary'",
+  "Live Science, Why does it hurt so much when you hit your funny bone?, livescience.com/32215-what-is-the-funny-bone.html: 'It's a nerve, not a bone'; 'you compress it between the bone in your elbow and the hard surface that you hit'; it lets you feel things 'in their pinky and ring fingers'; 'one big nerve that is really close to the skin'; 'rarely causes any damage', pain 'typically subsides after a few minutes'",
+  "Texas A&M Vital Record, Hit your funny bone?, vitalrecord.tamu.edu/hit-your-funny-bone: 'wedged between the bone and the skin near the elbow joint with little to no cushion or protection'; the name's origin is 'still unclear' (so the script leaves it out)"
+ ],
+ "lines": [
+  {
+   "text": "You bonk your ELBOW."
+  },
+  {
+   "text": "Your PINKY zings!"
+  },
+  {
+   "text": "Because your funny bone isn't a bone."
+  },
+  {
+   "text": "It's a wire."
+  },
+  {
+   "text": "A big nerve runs through your elbow,"
+  },
+  {
+   "text": "with just skin on top."
+  },
+  {
+   "text": "Bonk! It gets squished against the bone."
+  },
+  {
+   "text": "But that wire carries feeling from your pinky."
+  },
+  {
+   "text": "So your brain feels the hit way out there!"
+  },
+  {
+   "text": "Feel the bump inside your elbow?"
+  },
+  {
+   "text": "The wire hides right behind it."
+  },
+  {
+   "text": "The zing fades in minutes."
+  },
+  {
+   "text": "What did you bonk yours on?"
+  },
+  {
+   "text": "Now you know what's happening when..."
+  }
+ ],
+ "hook_chain_check": "rebuilt with the accepted take's real line starts (take 2): the longest gap between lines is 2.7 s (line 7 at 13.1 s to line 8 at 15.8 s), and inside it the pinky lights up on \"pinky\" at about 15.1 s; nothing flat for more than 3 s",
+ "loop": "'Now you know what's happening when...' -> 'You bonk your ELBOW. Your PINKY zings!'; the last frame is the frame-0 arm and table (no outro beyond 0.25 s)",
+ "qa_fixes": [
+  "frame 0: the arm and hand moved left and down so the zapping pinky sits inside the safe zone; BONK! moved off the caption line (it sat on y 1290)",
+  "S07: the table corner landed beside the squished wire instead of on it (wrong offset after rotating it): it now lands on the skin over the wire; SQUISH! moved off the caption",
+  "S10: the 'other hand' was a stick with a ball and the hero stood on the forearm: now a real second doodle hand touches the bump, hero removed from that shot",
+  "S03: NOT A BONE pill ran past the right safe-zone edge and over the hero's head: smaller and higher; hero moved right (face was under the left band)",
+  "S05: the NERVE pill and the glowing pinky sat under the right band: arm and pill moved left",
+  "S08 and S09: hero faces sat at the safe-zone edges: moved inside; S12 stopwatch and S13 door moved inside the safe zone",
+  "S11: the wire's face was hidden behind the bony bump: drawn in front, bigger",
+  "line 1 voice: open_check flagged a 0.27 s pause in take 1 ('You ... BONK', a 0.16 s gap in the word times): one new take (take 2) with ELBOW as the stressed word; its line 1 ends at 1.63 s with no word gap over 0.08 s. open_check still reports 0.28 s, which the waveform shows is the silence AFTER 'elbow' (1.30-1.52 s) counted inside the line because the word's end time is padded, not a pause inside the line"
+ ]
+}

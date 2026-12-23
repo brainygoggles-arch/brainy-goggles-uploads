@@ -1,0 +1,94 @@
+{
+ "duration": 26.94,
+ "voice": "am_puck",
+ "timing": "given",
+ "audio": [
+  "take2.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "You bonk your ELBOW.",
+   "start": 0.13,
+   "end": 1.75
+  },
+  {
+   "i": 1,
+   "text": "Your PINKY zings!",
+   "start": 1.788,
+   "end": 3.27
+  },
+  {
+   "i": 2,
+   "text": "Because your funny bone isn't a bone.",
+   "start": 3.468,
+   "end": 5.55
+  },
+  {
+   "i": 3,
+   "text": "It's a wire.",
+   "start": 5.57,
+   "end": 6.87
+  },
+  {
+   "i": 4,
+   "text": "A big nerve runs through your elbow,",
+   "start": 6.97,
+   "end": 8.91
+  },
+  {
+   "i": 5,
+   "text": "with just skin on top.",
+   "start": 8.93,
+   "end": 10.51
+  },
+  {
+   "i": 6,
+   "text": "Bonk! It gets squished against the bone.",
+   "start": 10.53,
+   "end": 13.07
+  },
+  {
+   "i": 7,
+   "text": "But that wire carries feeling from your pinky.",
+   "start": 13.09,
+   "end": 15.777
+  },
+  {
+   "i": 8,
+   "text": "So your brain feels the hit way out there!",
+   "start": 15.797,
+   "end": 18.403
+  },
+  {
+   "i": 9,
+   "text": "Feel the bump inside your elbow?",
+   "start": 18.423,
+   "end": 20.01
+  },
+  {
+   "i": 10,
+   "text": "The wire hides right behind it.",
+   "start": 20.03,
+   "end": 22.03
+  },
+  {
+   "i": 11,
+   "text": "The zing fades in minutes.",
+   "start": 22.05,
+   "end": 23.79
+  },
+  {
+   "i": 12,
+   "text": "What did you bonk yours on?",
+   "start": 23.81,
+   "end": 25.31
+  },
+  {
+   "i": 13,
+   "text": "Now you know what's happening when...",
+   "start": 25.33,
+   "end": 26.95
+  }
+ ]
+}

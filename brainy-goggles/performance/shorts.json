@@ -735,7 +735,14 @@
     "note": "10x the day-1 middle (1,439): likely winner, the 48 h winner check is due on 24 Dec; a try-it-now morning Short with an object opening"
    },
    "final": null,
-   "note": "object opening chosen by the 3b action: the last three face openings were all under the day-1 middle"
+   "note": "object opening chosen by the 3b action: the last three face openings were all under the day-1 middle",
+   "note_35h": {
+    "age_h": 34.9,
+    "views": 27342,
+    "likes": 30,
+    "comments": 1,
+    "note": "about 20x the channel middle; not yet 48 h old, so not yet a 'winner' by the shared/NARRATION.md rule; check again at 48 h"
+   }
   },
   {
    "id": "STMKLGFTlXA",
@@ -770,7 +777,13 @@
     "comments": 0,
     "note": "about the early middle (1,276); series"
    },
-   "day1": null
+   "day1": {
+    "age_h": 22.9,
+    "views": 1916,
+    "likes": 32,
+    "comments": 0,
+    "source": "public count"
+   }
   },
   {
    "id": "UH8244WCTKg",
@@ -783,7 +796,13 @@
    "series": null,
    "script": "episodes/ears-pop",
    "viral_check": 7,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1906,
+    "likes": 27,
+    "comments": 0,
+    "note": "above the early middle (1,290); public count, read 23 Dec 12:55 UTC"
+   },
    "day1": null,
    "final": null
   }
