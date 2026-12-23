@@ -519,6 +519,23 @@
    "title": "Why Do Your Ears Pop? Swallow Right Now #shorts",
    "url": "https://www.youtube.com/shorts/UH8244WCTKg",
    "retention_test": true
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Why hitting your funny bone zaps your pinky (it is a nerve, the ulnar nerve, not a bone)",
+   "premise": "you bump your elbow and your PINKY zings; the funny bone is a big nerve that runs through a groove on the inside of your elbow under only a thin layer of skin; a bump squeezes it against the bone; that nerve carries feeling from your pinky and half your ring finger, so your brain feels the hit out there; harmless, gone in minutes",
+   "example": "(planned)",
+   "sources": [
+    "my.clevelandclinic.org/health/body/21664-ulnar-nerve",
+    "houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much",
+    "livescience.com/32215-what-is-the-funny-bone.html",
+    "vitalrecord.tamu.edu/hit-your-funny-bone"
+   ],
+   "status": "planned",
+   "slug": "funny-bone-zap",
+   "slot": "evening",
+   "series": null,
+   "viral_check": 6
   }
  ]
 }

@@ -70,7 +70,13 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Our angle: the try-it-now swallow click (like Knuckles), not the plane tips of the 1M+ Shorts. Careful: not everyone hears the click: say "did you hear". No medical advice beyond swallow, yawn or chew.
    Sources: mayoclinic.org (airplane ear), health.clevelandclinic.org (how to pop your ears), popsci.com (why do ears pop on a plane), webmd.com (eustachian tubes).
 
+11. [x] (2026-12-23) **Why hitting your funny bone zaps your pinky.** (new topic, evening run 23 Dec: no [ ] topic left; the series rests after Voice on 22 Dec; viral check 6/7: "Why Hitting Your Funny Bone Hurts" 8.6M, "Air Hammer VS Funny Bone" 0.80M, "Your Funny Bone Isn't Actually a Bone" 0.35M; also checked: teeth chatter in the cold 4/7, best 0.26M)
+   Surprise: you hit your elbow but your PINKY zings: the funny bone is a nerve, squeezed against the bone in a groove with only skin on top; it carries feeling from your pinky and half your ring finger, so the brain feels the hit there.
+   Our angle: the pinky map (the zap lands in the wrong place), not only "it's not a bone". Careful: the name's origin is uncertain (humerus pun is one idea); no "largest unprotected nerve" (no source); harmless, passes in minutes; no medical advice.
+   Sources: my.clevelandclinic.org/health/body/21664-ulnar-nerve, houstonmethodist.org (why does hitting your funny bone hurt so much, 2021), livescience.com/32215-what-is-the-funny-bone.html, vitalrecord.tamu.edu/hit-your-funny-bone.
+
 ## Ideas (not approved yet)
+- Checked 23 Dec 2026: teeth chatter in the cold 4/7 (best similar Short 0.26M)
 - Checked 21 Dec 2026: eyelid twitch 5/7 (5.2M, 0.9M) · goosebumps 5/7 (9.1M, 0.45M)
 - Your sweat just quit (series; true danger is heatstroke, so hard to keep light) · snoring that does not wake you · embarrassing memories at night (mind topics have been average here: 1,200-1,600 views)
 - New candidates, checked 20 Dec 2026 (evening run): static shock from a door handle in winter 4/7 (best similar Short about 3k) ·
