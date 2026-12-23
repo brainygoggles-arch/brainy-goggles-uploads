@@ -594,16 +594,21 @@
       "subtopic": "index vs one stock",
       "learning_objective": "Understand that 'the market' on the news usually means an index: one number made from the prices of many stocks together, so it shows how a big group did, not how each stock did; one stock can go down on a day the index goes up. An index move does not say what any single stock will do.",
       "core_explanation": "An index tracks a group of stocks (for example 500 big US companies) and turns their prices into one number. When most of them rise, the number rises, even if some fall. Your one stock is one piece of that group.",
-      "hook": "",
+      "hook": "Side-by-side mismatch + guess: 'The news says the market went up today. So why did your stock go down?' (an old TV with a scrolling ticker says 'The market / Up today' in frame 0; a phone slides up in front: 'Your stock / Down'), then 'Guess: did the news get it wrong?' with two quiz lamps lighting in turn",
       "example": "Hypothetical: a class average that goes up while one kid's score goes down; then a hypothetical index line rising next to one hypothetical stock's candles falling on the same day",
-      "chart_demo": "",
-      "visual_method": "",
+      "chart_demo": "Hypothetical one-day chart: your stock's candles fall from about 50 to 47.5 while a cool 'Index' line climbs across the same panel (no price axis, both labelled); before it, a hypothetical index scoreboard 4,812 -> 4,850 over a grid of 500 dots that turn mostly green with a few red, your dot ringed and red",
+      "visual_method": "crowd of dots under one scoreboard number as the main device (twelve price chips fly into the number; 500 dots fill row by row; most turn green, a few red, your ringed dot red; ends as a stadium crowd of round faces with one face turned away); hook = old TV news set with a live ticker + phone sliding up in front (no hands from the top, yo-yos, chat bubbles, coins, cards, coasters, chalk signs, jugs, scale, shutter, thought cloud, split screen, finger vote, guess timer or hopping arrow); quiz lamps for the guess; classroom with score papers under a class-average meter (cool up, amber down); 'The market' struck on the TV + stamp 'Index'; teacher stays in the corner (no centred takeaway); one stamp, one wipe, one fade",
       "why_distinct": "Winner follow-up to tt-0017 (two things side by side that don't match). tt-0017 teaches company size (price x shares); tt-0008 why one price moves; tt-0011 volume; tt-0018 volatility. No earlier Short explains what an index is or why one stock can move against 'the market'.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "Investor.gov (SEC Office of Investor Education and Assistance), Index Funds, https://www.investor.gov/introduction-investing/basics/investment-products/index-funds: 'A market index measures the performance of a \"basket\" of securities (like stocks or bonds)', 'meant to represent a sector of a stock market, or of an economy'; many indexes weight by market capitalization, the Dow is price-weighted (supports 'an index is one number made from many stock prices' and why we do not call it a simple average)",
+        "Nasdaq, Dow, Nasdaq, S&P 500: What Does It All Mean?, https://www.nasdaq.com/articles/dow-nasdaq-sp-500-what-does-it-all-mean: 'a market index lumps a bunch of stocks together into a weighted average'; the S&P 500 'tracks big U.S.-based companies, but it uses 500 of them'; the Dow is easy to 'confuse it with the market or the economy as a whole' (supports 'one famous index follows five hundred big companies' and 'the market on the news is an index')",
+        "S&P Dow Jones Indices, What Is an Index?, https://www.spglobal.com/spdji/en/research-insights/index-literacy/what-is-an-index/: an index 'represents and measures the performance of a specific market'; the S&P 500 represents the large-cap U.S. equity market (background)",
+        "No real prices, dates or statistics are used beyond the 500-company count. The class scores, the index number and both charts are a hypothetical example. Nothing here predicts any price"
+      ],
+      "status": "produced",
+      "title": "The market went up. Why did your stock go down? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-23): topic distinct 5 (first Short on indexes) · clear objective 5 · accurate 5 (index definition and the 500-company count checked against Investor.gov and Nasdaq before the voice; no other real prices, dates or statistics; class average 70 -> 74 is computed from the papers on screen) · original script 5 · chart examples correct 5 · visuals explain the idea 5 · narration clear 5 (ElevenLabs Mike Mills eLearning, one take, 106/106 words matched by import_narration --times, final -14.5 LUFS) · subtitles readable 5 · technically valid 5 (1080x1920, 35.07 s, 6.1 MB, audio present) · licensed assets only 5 (code-drawn, OFL fonts, own music bed) · no advice/hype 5 · not repetitive 5. Fixed in QA: 'Your guess?' ran past the right safe edge (now two lines); the 'last test: 85' chip and its pointer sat on the row of kids above (moved to a free row, pointer removed, more space between rows); the 'not wrong' notes overlapped the Index chip and the candles (shorter chart panel, notes above it); '+38' showed while the index number was still rolling (now after); the face turned the other way was too subtle (now shows the back of the head); the 'You?' chip covered a score paper (moved onto the turned kid, the others dim); source line enlarged."
     }
   ]
 }

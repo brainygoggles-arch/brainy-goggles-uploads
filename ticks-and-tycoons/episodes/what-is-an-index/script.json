@@ -1,0 +1,35 @@
+{
+  "title": "The market went up. Why did your stock go down? #shorts",
+  "topic": "The news says the market is up. So why is your stock down? (what a stock market index is)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC Office of Investor Education and Assistance), Index Funds, https://www.investor.gov/introduction-investing/basics/investment-products/index-funds: 'A market index measures the performance of a \"basket\" of securities (like stocks or bonds)', 'meant to represent a sector of a stock market, or of an economy'; many indexes weight by market capitalization, the Dow is price-weighted (supports 'an index is one number made from many stock prices' and why we do not call it a simple average)",
+    "Nasdaq, Dow, Nasdaq, S&P 500: What Does It All Mean?, https://www.nasdaq.com/articles/dow-nasdaq-sp-500-what-does-it-all-mean: 'a market index lumps a bunch of stocks together into a weighted average'; the S&P 500 'tracks big U.S.-based companies, but it uses 500 of them'; the Dow is easy to 'confuse it with the market or the economy as a whole' (supports 'one famous index follows five hundred big companies' and 'the market on the news is an index')",
+    "S&P Dow Jones Indices, What Is an Index?, https://www.spglobal.com/spdji/en/research-insights/index-literacy/what-is-an-index/: an index 'represents and measures the performance of a specific market'; the S&P 500 represents the large-cap U.S. equity market (background)",
+    "No real prices, dates or statistics are used beyond the 500-company count. The class scores, the index number and both charts are a hypothetical example. Nothing here predicts any price"
+  ],
+  "lines": [
+    { "text": "The news says the market went up today. So why did your stock go down?", "key": "your stock go down" },
+    { "text": "Guess: did the news get it wrong?", "key": "get it wrong", "gap": 0.6 },
+    { "text": "Think of a class. The average score went up.", "key": "average score" },
+    { "text": "But one kid's score went down. Both are true.", "key": "Both are true" },
+    { "text": "The market on the news is an index.", "key": "index" },
+    { "text": "That's one number made from many stock prices.", "key": "one number" },
+    { "text": "One famous index follows five hundred big companies.", "key": "five hundred" },
+    { "text": "When most of them rise, the number rises, even if yours falls.", "key": "even if yours falls" },
+    { "text": "The news wasn't wrong. It just wasn't about your stock.", "key": "wasn't about your stock" },
+    { "text": "The market is a crowd. Your stock is one face in it.", "key": "one face in it" },
+    { "text": "Ever been the one going the other way?", "key": "the other way" }
+  ]
+}
