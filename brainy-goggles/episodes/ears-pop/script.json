@@ -1,0 +1,212 @@
+{
+ "title": "Why Do Your Ears Pop? Swallow Right Now #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "face",
+  "first_line": "Swallow right now. Did your ears click?",
+  "rejected": [
+   "Your ear just clicked. You only swallowed. (the viewer did not swallow yet: no test to do in second 1)",
+   "There's a secret door in your head. Swallow. (the reveal comes before the feeling)"
+  ],
+  "learned_from": "Knuckles (object, try-it-now) jumped to 14,335 views at about 23 h, the first morning Short to break out: today copies its feeling (a 3-second test on yourself in line 1, the reveal right after) with a face opening, which is this test's turn. Song and Burps lost people right after line 1 on a setup line, so line 3 is already the second surprise (a secret door)."
+ },
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "Your Ears Pop And Now You Hear In Ultra 8K HD.",
+    12828246
+   ],
+   [
+    "Why Your Ears Pop On A Plane",
+    11453221
+   ],
+   [
+    "How THIS can clear your ears",
+    8828072
+   ],
+   [
+    "Unblock your ears naturally with acupressure",
+    2201926
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do your ears pop",
+  "notes": "two wordings ('why do your ears pop', 'ears popping on a plane'), titles and view counts only; whistle, ear-infection scare, ear drops, K-pop and non-English clips not counted. Own angle: the swallow test right now (a click you can hear on the ground, every gulp); the 1M+ titles are about planes and clearing your ears. Titles cannot prove their reveals differ, so this part is a judgment."
+ },
+ "hook_chain": [
+  [
+   0.22,
+   0,
+   "frame 0: one big face mid-gulp, a yellow click star at his ear: you swallow too: did MY ear click?"
+  ],
+  [
+   1.82,
+   1,
+   "did it click? you check your own ear"
+  ],
+  [
+   3.1,
+   2,
+   "a SECRET door? where?"
+  ],
+  [
+   4.94,
+   3,
+   "a tunnel inside your head, from your throat... to where?"
+  ],
+  [
+   7.02,
+   4,
+   "to your EAR: see-through head, the tunnel lights up: why is it there?"
+  ],
+  [
+   8.06,
+   5,
+   "it's shut: then how did it click?"
+  ],
+  [
+   9.18,
+   6,
+   "every gulp kicks the little door open: watch it swing"
+  ],
+  [
+   11.1,
+   7,
+   "air whooshes through the door: what made the sound?"
+  ],
+  [
+   12.46,
+   8,
+   "that's the click: you swallow again to check"
+  ],
+  [
+   13.66,
+   9,
+   "now a plane: what goes wrong up there?"
+  ],
+  [
+   15.13,
+   10,
+   "the air outside changes: a pressure gauge spins"
+  ],
+  [
+   17.34,
+   11,
+   "the door is stuck: what happens to your ear?"
+  ],
+  [
+   19.1,
+   12,
+   "the eardrum caves in: gross-funny, does that hurt?"
+  ],
+  [
+   20.86,
+   13,
+   "sounds go far away: the hero can't hear the flight attendant"
+  ],
+  [
+   22.54,
+   14,
+   "one big gulp... will it work?"
+  ],
+  [
+   24.22,
+   15,
+   "POP! sound is back: relief"
+  ],
+  [
+   25.8,
+   16,
+   "what pops yours: you answer gum or yawn"
+  ],
+  [
+   28.38,
+   17,
+   "try it again: loops into 'Swallow right now'"
+  ]
+ ],
+ "sources": [
+  "Mayo Clinic, Airplane ear, mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701: 'A narrow passage called the eustachian tube connects the middle ear to the back of the nose and throat'; 'Swallowing or yawning opens the eustachian tube'; 'When an airplane climbs or goes lower, the air pressure changes fast'; 'The eustachian tube often can't react fast enough'; fullness; yawning, swallowing or chewing gum usually help",
+  "Cleveland Clinic, How to pop your ears, health.clevelandclinic.org/how-to-pop-your-ears/: 'Your eustachian tubes are typically closed. But they open when you swallow'; yawning opens them too; they keep air pressure balanced behind the eardrum; gum works because it makes you swallow",
+  "Popular Science, Why do ears pop on a plane, popsci.com/science/why-do-ears-pop-on-plane/: the tube 'opens briefly when we swallow, yawn, or talk'; it opens 'to equalize these pressures, creating that familiar popping sound'; pressure can 'draw the eardrum inward, reducing its ability to vibrate and make our hearing seem muffled'",
+  "WebMD, What Are Eustachian Tubes?, webmd.com/a-to-z-guides/eustachian-tubes-what-to-know: 'These tubes connect your middle ear to the back of your nose and throat'; 'usually are closed'; 'When you hear your ears pop after swallowing or yawning, that is actually your Eustachian tubes at work'; about 36 mm long",
+  "Stanford Ear Institute, Eustachian tube dysfunction, med.stanford.edu/ohns/OHNS-healthcare/earinstitute/conditions-we-treat/eustachian-tube-dysfunction.html: a pressure-equalizing valve for the middle ear that opens with swallowing or yawning; yawning, swallowing or chewing gum usually help on descent"
+ ],
+ "lines": [
+  {
+   "text": "Swallow right now."
+  },
+  {
+   "text": "Did your ears click?"
+  },
+  {
+   "text": "That was a secret door."
+  },
+  {
+   "text": "A tiny tunnel runs from your throat"
+  },
+  {
+   "text": "to your ear."
+  },
+  {
+   "text": "It stays shut."
+  },
+  {
+   "text": "Every gulp pops it open."
+  },
+  {
+   "text": "Air slips through."
+  },
+  {
+   "text": "That's the click."
+  },
+  {
+   "text": "Now you're on a plane."
+  },
+  {
+   "text": "The air outside changes fast."
+  },
+  {
+   "text": "Your little door can't keep up."
+  },
+  {
+   "text": "Your eardrum gets pulled in."
+  },
+  {
+   "text": "Sounds go far away."
+  },
+  {
+   "text": "Then one big gulp."
+  },
+  {
+   "text": "POP! You're back."
+  },
+  {
+   "text": "What pops yours? Gum, or a yawn?"
+  },
+  {
+   "text": "Try it again."
+  }
+ ],
+ "qa_fixes": [
+  "gulp bump drew as an oval on his chest (the neck is shorter than guessed): removed, the cheeks carry the gulp",
+  "CLICK star and tag sat past x 880 in frame 0: face moved left, star smaller",
+  "the tunnel started at his mouth and read like a straw: it now starts under the mouth at the chin",
+  "inset door circle (10 s) and plane window (14 s) crossed the right safe-zone band: moved left",
+  "eardrum CLICK star nudged inside the safe zone"
+ ]
+}

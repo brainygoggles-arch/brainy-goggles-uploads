@@ -726,7 +726,14 @@
     "comments": 0,
     "note": "about the early middle (1,273); viral check 7/7"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 14335,
+    "likes": 43,
+    "comments": 1,
+    "source": "public count",
+    "note": "10x the day-1 middle (1,439): likely winner, the 48 h winner check is due on 24 Dec; a try-it-now morning Short with an object opening"
+   },
    "final": null,
    "note": "object opening chosen by the 3b action: the last three face openings were all under the day-1 middle"
   },
@@ -756,8 +763,29 @@
    "opening": "face",
    "script": "episodes/voice-quit",
    "viral_check": 7,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1303,
+    "likes": 31,
+    "comments": 0,
+    "note": "about the early middle (1,276); series"
+   },
    "day1": null
+  },
+  {
+   "id": null,
+   "slug": "ears-pop",
+   "title": "Why Do Your Ears Pop? Swallow Right Now",
+   "published": null,
+   "seconds": 29,
+   "test": "simple-first-second",
+   "opening": "face",
+   "series": null,
+   "script": "episodes/ears-pop",
+   "viral_check": 7,
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }

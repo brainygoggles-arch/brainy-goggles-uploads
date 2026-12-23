@@ -1,0 +1,118 @@
+{
+ "duration": 29.29,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Swallow right now.",
+   "start": 0.22,
+   "end": 1.8
+  },
+  {
+   "i": 1,
+   "text": "Did your ears click?",
+   "start": 1.82,
+   "end": 3.08
+  },
+  {
+   "i": 2,
+   "text": "That was a secret door.",
+   "start": 3.1,
+   "end": 4.92
+  },
+  {
+   "i": 3,
+   "text": "A tiny tunnel runs from your throat",
+   "start": 4.94,
+   "end": 7.0
+  },
+  {
+   "i": 4,
+   "text": "to your ear.",
+   "start": 7.02,
+   "end": 8.04
+  },
+  {
+   "i": 5,
+   "text": "It stays shut.",
+   "start": 8.06,
+   "end": 9.16
+  },
+  {
+   "i": 6,
+   "text": "Every gulp pops it open.",
+   "start": 9.18,
+   "end": 11.08
+  },
+  {
+   "i": 7,
+   "text": "Air slips through.",
+   "start": 11.1,
+   "end": 12.44
+  },
+  {
+   "i": 8,
+   "text": "That's the click.",
+   "start": 12.46,
+   "end": 13.64
+  },
+  {
+   "i": 9,
+   "text": "Now you're on a plane.",
+   "start": 13.66,
+   "end": 15.107
+  },
+  {
+   "i": 10,
+   "text": "The air outside changes fast.",
+   "start": 15.127,
+   "end": 17.32
+  },
+  {
+   "i": 11,
+   "text": "Your little door can't keep up.",
+   "start": 17.34,
+   "end": 19.08
+  },
+  {
+   "i": 12,
+   "text": "Your eardrum gets pulled in.",
+   "start": 19.1,
+   "end": 20.84
+  },
+  {
+   "i": 13,
+   "text": "Sounds go far away.",
+   "start": 20.86,
+   "end": 22.52
+  },
+  {
+   "i": 14,
+   "text": "Then one big gulp.",
+   "start": 22.54,
+   "end": 24.2
+  },
+  {
+   "i": 15,
+   "text": "POP! You're back.",
+   "start": 24.22,
+   "end": 25.78
+  },
+  {
+   "i": 16,
+   "text": "What pops yours? Gum, or a yawn?",
+   "start": 25.8,
+   "end": 28.36
+  },
+  {
+   "i": 17,
+   "text": "Try it again.",
+   "start": 28.38,
+   "end": 29.4
+  }
+ ]
+}
