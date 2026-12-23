@@ -605,9 +605,9 @@
         "S&P Dow Jones Indices, What Is an Index?, https://www.spglobal.com/spdji/en/research-insights/index-literacy/what-is-an-index/: an index 'represents and measures the performance of a specific market'; the S&P 500 represents the large-cap U.S. equity market (background)",
         "No real prices, dates or statistics are used beyond the 500-company count. The class scores, the index number and both charts are a hypothetical example. Nothing here predicts any price"
       ],
-      "status": "produced",
+      "status": "published",
       "title": "The market went up. Why did your stock go down? #shorts",
-      "url": "",
+      "url": "https://www.youtube.com/shorts/gm8JVBNlvCQ",
       "qc": "APPROVED (2026-12-23): topic distinct 5 (first Short on indexes) · clear objective 5 · accurate 5 (index definition and the 500-company count checked against Investor.gov and Nasdaq before the voice; no other real prices, dates or statistics; class average 70 -> 74 is computed from the papers on screen) · original script 5 · chart examples correct 5 · visuals explain the idea 5 · narration clear 5 (ElevenLabs Mike Mills eLearning, one take, 106/106 words matched by import_narration --times, final -14.5 LUFS) · subtitles readable 5 · technically valid 5 (1080x1920, 35.07 s, 6.1 MB, audio present) · licensed assets only 5 (code-drawn, OFL fonts, own music bed) · no advice/hype 5 · not repetitive 5. Fixed in QA: 'Your guess?' ran past the right safe edge (now two lines); the 'last test: 85' chip and its pointer sat on the row of kids above (moved to a free row, pointer removed, more space between rows); the 'not wrong' notes overlapped the Index chip and the candles (shorter chart panel, notes above it); '+38' showed while the index number was still rolling (now after); the face turned the other way was too subtle (now shows the back of the head); the 'You?' chip covered a score paper (moved onto the turned kid, the others dim); source line enlarged."
     }
   ]
