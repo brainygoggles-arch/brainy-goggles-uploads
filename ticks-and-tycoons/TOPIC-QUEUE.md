@@ -19,6 +19,13 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
   10 pieces, one into 1,000. Careful: check the definition with two sources (investor.gov / FINRA). Distinct from tt-0016 (a split changes the count and price, not the size) and tt-0007 (what a share is).
 - [x] 2026-12-21 **Same price at the end. Why was one a wild ride?** **First line:** "Two stocks both ended the year at fifty dollars. Why was one so bumpy?" Follow-up to tt-0011 (same feeling, new topic): volatility is how much a price
   swings up and down. Example: two roller coasters, same start and finish, one flat and one with big drops. Careful: bigger swings go both ways; no predictions, no "more risk = more profit". Distinct from tt-0013 (trend direction) and tt-0011 (volume).
+- [x] 2026-12-23 **The news says the market is up. So why is your stock down?** **First line:** "The news says the market went up today. So why did your stock go down?" Follow-up to tt-0017 ($10 vs $500 stock, 705 views; added 2026-12-23:
+  median of the last 10 Shorts about 114 views): same "wait, what?" side-by-side mismatch. "The market" on the news is usually an index: one number made from many stocks together, so one stock can go
+  the other way. Example: a class average goes up while one kid's score goes down. Careful: not every index is a simple average; say "one number made from many stock prices". No predictions.
+  Distinct from tt-0017 (company size) and tt-0008 (why one price moves).
+- [ ] **Same stock, same day. Why did one friend make money and the other lose?** **First line:** "Two friends own the same stock. Why is one up and one down?" Follow-up to tt-0017 (same feeling, new topic):
+  your gain or loss depends on the price YOU paid, not on what the stock did today. Example: two kids bought the same trading card at different prices. Careful: hypothetical numbers only, no profit claims.
+  Distinct from tt-0003 (loss-recovery math) and tt-0020 (buying late from FOMO).
 
 ## Queue
 1. [x] 2026-12-15 **What do you really own when you buy a stock?** **First line:** "You just bought a stock. So what do you actually own?" A tiny piece of a company. Example: a pizza shop cut into 100 slices. Careful: owning a share does not

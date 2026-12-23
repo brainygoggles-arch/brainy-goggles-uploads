@@ -585,6 +585,25 @@
       "title": "Everyone's buying it. Why do you want it too? #shorts",
       "url": "https://www.youtube.com/shorts/1H0DDkVMA0U",
       "qc": "APPROVED (2026-12-22): topic distinct 5 (first trading-psychology Short) · clear objective 5 · accurate 5 (FOMO and 'can mean paying a high price' checked against investor.gov and Schwab before the voice; no real prices or statistics) · original script 5 · chart examples correct 5 · visuals explain the idea 5 · narration clear 5 (ElevenLabs Mike Mills eLearning, one take, 104/104 words, -14.4 LUFS, voice ~4.7x the music bed) · subtitles readable 5 · technically valid 5 (1080x1920, 38.49 s, 4.1 MB, audio present) · licensed assets only 5 (code-drawn, OFL fonts, own music bed) · no advice/hype 5 · not repetitive 5. Fixed in QA: hook had an empty lower half (bigger hands, longer strings, your hand now enters on 'So why'); 1.5 s of near-empty frame before 'fear of missing out' (now a big 'That itch / has a name' title); chat bubbles and the 'Late in the climb' chip sat on the candles (moved to empty chart areas); the yo-yo string crossed the 'May keep climbing' label (moved left of the top candle); the presenter bubble covered two hands in the closing loop (teacher steps out, matching frame 0)."
+    },
+    {
+      "id": "tt-0021",
+      "date": "2026-12-23",
+      "category": "terminology",
+      "topic": "The news says the market is up. So why is your stock down? (what a stock market index is)",
+      "subtopic": "index vs one stock",
+      "learning_objective": "Understand that 'the market' on the news usually means an index: one number made from the prices of many stocks together, so it shows how a big group did, not how each stock did; one stock can go down on a day the index goes up. An index move does not say what any single stock will do.",
+      "core_explanation": "An index tracks a group of stocks (for example 500 big US companies) and turns their prices into one number. When most of them rise, the number rises, even if some fall. Your one stock is one piece of that group.",
+      "hook": "",
+      "example": "Hypothetical: a class average that goes up while one kid's score goes down; then a hypothetical index line rising next to one hypothetical stock's candles falling on the same day",
+      "chart_demo": "",
+      "visual_method": "",
+      "why_distinct": "Winner follow-up to tt-0017 (two things side by side that don't match). tt-0017 teaches company size (price x shares); tt-0008 why one price moves; tt-0011 volume; tt-0018 volatility. No earlier Short explains what an index is or why one stock can move against 'the market'.",
+      "sources": [],
+      "status": "planned",
+      "title": "",
+      "url": "",
+      "qc": ""
     }
   ]
 }
