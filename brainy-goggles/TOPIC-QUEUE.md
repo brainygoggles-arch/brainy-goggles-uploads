@@ -26,6 +26,13 @@ Funny and a little gross, never scary: no threats of death, no medical advice. I
    Careful: not everyone, and not always: say "often". Sources disagree on the timing (about every 2 hours, or 4-6): say "every few hours".
    Sources: health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril, livescience.com/breathing-nose-sides.
 
+**Morning run: follow-ups of Knuckles (CfLzZBK4kQw, "Why Do Knuckles Crack? Now Try It Twice": 27,506 public views at 47 h, about 20x the channel middle).** Added 24 Dec 2026 (PERFORMANCE.md 3b).
+Same feeling: "wait, try it on YOUR hand/body right now" and it does something surprising, 22-32 s, morning. New topic, new example, new look each time.
+- F5. [x] (2026-12-24) when: morning. **Your ring finger is stuck.** Fold the middle finger under; pointer and pinky lift, the ring finger won't. Cause: little straps tie its lifting cord to the middle and pinky cords, and one forearm muscle pulls all four cords; pointer and pinky have an extra muscle of their own. Viral check 7/7: "why does the ring finger freeze?" 13.1M, "how to paralyze your finger" 11.0M, "Why Is Your Ring Finger Impossible to Lift?" 1.9M (judged by titles; our angle: the pointer and pinky have their own extra muscle).
+   Careful: say "most people"; some can lift it a little. Sources: wheelessonline.com (extensor digitorum communis: juncturae from the ring finger to middle and little, limit its independent extension), pmc.ncbi.nlm.nih.gov/articles/PMC4461641 (one shared muscle belly, juncturae link tendon motion), en.wikipedia.org/wiki/Juncturae_tendinum, en.wikipedia.org/wiki/Extensor_indicis_muscle.
+- F6. [ ] when: morning. **You can't hum with your nose pinched.** Try it: the hum stops within a second. Cause: a hum comes out of your nose when your mouth is shut; pinch it and the air has nowhere to go. Viral check 24 Dec: 6/7 ("Can You Hum While Holding Your Nose?" 3.2M; the rest under 30k).
+   Careful: check the cause on a voice-science source; not on a day after another nose Short.
+
 ## Queue
 **Viral check, 18 Dec 2026** (CHANNEL.md "Viral fixes" A; a run re-checks before taking one). Scores out of 7:
 6. jerk awake 7 (demand 18.3M, 1.8M) · 5. stomach growl 6 (12.8M, 10.3M, 6.2M; Zack D. Films did it on 4 Dec, so our reveal must differ: the cleaning wave) ·

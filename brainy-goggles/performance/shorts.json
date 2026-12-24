@@ -572,8 +572,25 @@
     "comments": 0,
     "source": "public count"
    },
-   "final": null,
-   "script": "episodes/jerk-awake/"
+   "final": {
+    "views": 1376,
+    "engaged": 739,
+    "avg_pct": 70.58,
+    "likes": 39,
+    "comments": 0,
+    "shares": 0,
+    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+   },
+   "script": "episodes/jerk-awake/",
+   "hold": {
+    "1s": 0.98,
+    "3s": 0.89,
+    "5s": 0.8,
+    "8s": 0.68,
+    "half": 0.52,
+    "end": 0.24
+   },
+   "biggest_drop": "3-6 s: second line, more words about the fall instead of a new picture ('But your bed never moved. Some people even hear a BANG.')"
   },
   {
    "id": "nU-fTXYhlMM",
@@ -596,8 +613,25 @@
     "comments": 0,
     "source": "public count"
    },
-   "final": null,
-   "script": "episodes/onions-shoot/"
+   "final": {
+    "views": 1116,
+    "engaged": 645,
+    "avg_pct": 66.9,
+    "likes": 19,
+    "comments": 0,
+    "shares": 0,
+    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+   },
+   "script": "episodes/onions-shoot/",
+   "hold": {
+    "1s": 0.97,
+    "3s": 0.86,
+    "5s": 0.72,
+    "8s": 0.57,
+    "half": 0.47,
+    "end": 0.26
+   },
+   "biggest_drop": "4-6.5 s: a number and the cause start ('times faster than your knife. Your knife squeezes')"
   },
   {
    "id": "f25pbQwfRGc",
@@ -620,8 +654,25 @@
     "comments": 0,
     "source": "public count"
    },
-   "final": null,
-   "script": "episodes/snot-stopped/"
+   "final": {
+    "views": 1140,
+    "engaged": 737,
+    "avg_pct": 64.92,
+    "likes": 33,
+    "comments": 0,
+    "shares": 0,
+    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+   },
+   "script": "episodes/snot-stopped/",
+   "hold": {
+    "1s": 0.97,
+    "3s": 0.89,
+    "5s": 0.85,
+    "8s": 0.74,
+    "half": 0.51,
+    "end": 0.21
+   },
+   "biggest_drop": "4-6.5 s: the same beat repeated ('Not even a little. You sniff harder. Still nothing.')"
   },
   {
    "id": "lL2c0Y1X93A",
@@ -643,7 +694,25 @@
     "comments": 0,
     "source": "public count"
    },
-   "final": null
+   "final": {
+    "views": 1374,
+    "engaged": 801,
+    "avg_pct": 72.19,
+    "likes": 20,
+    "comments": 0,
+    "shares": 0,
+    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+   },
+   "hold": {
+    "1s": 0.97,
+    "3s": 0.84,
+    "5s": 0.77,
+    "8s": 0.63,
+    "half": 0.52,
+    "end": 0.21
+   },
+   "biggest_drop": "0-2.6 s: the opening itself ('Your stomach just GROWLED! Everyone heard.')",
+   "seconds": 29
   },
   {
    "id": "Ny0n-A1Jj00",
@@ -653,7 +722,15 @@
    "user_reel": true,
    "early": null,
    "day1": null,
-   "final": null
+   "final": {
+    "views": 1455,
+    "engaged": 686,
+    "avg_pct": 84.92,
+    "likes": 10,
+    "comments": 2,
+    "shares": 0,
+    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+   }
   },
   {
    "id": "-ynaojchYoM",
@@ -663,7 +740,15 @@
    "user_reel": true,
    "early": null,
    "day1": null,
-   "final": null
+   "final": {
+    "views": 1119,
+    "engaged": 443,
+    "avg_pct": 78.96,
+    "likes": 12,
+    "comments": 0,
+    "shares": 1,
+    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+   }
   },
   {
    "id": "POcW-uxmpE0",
@@ -742,6 +827,14 @@
     "likes": 30,
     "comments": 1,
     "note": "about 20x the channel middle; not yet 48 h old, so not yet a 'winner' by the shared/NARRATION.md rule; check again at 48 h"
+   },
+   "h47": {
+    "age_h": 47.0,
+    "views": 27506,
+    "likes": 31,
+    "comments": 1,
+    "source": "public count",
+    "note": "WINNER: about 20x the channel middle; 2 follow-ups added to the queue 24 Dec"
    }
   },
   {
@@ -803,7 +896,14 @@
     "comments": 0,
     "note": "above the early middle (1,290); public count, read 23 Dec 12:55 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 23.0,
+    "views": 2015,
+    "likes": 27,
+    "comments": 0,
+    "source": "public count",
+    "note": "above the day-1 middle (1,580)"
+   },
    "final": null
   },
   {
@@ -817,7 +917,13 @@
    "series": null,
    "script": "episodes/funny-bone-zap",
    "viral_check": 6,
-   "early": null,
+   "early": {
+    "age_h": 11.0,
+    "views": 961,
+    "likes": 14,
+    "comments": 0,
+    "note": "under the early middle (1,303); viral check 6/7; public count, read 24 Dec 00:58 UTC"
+   },
    "day1": null,
    "final": null
   }

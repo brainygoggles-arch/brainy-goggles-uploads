@@ -542,6 +542,25 @@
    "opening": "object",
    "test": "simple-first-second",
    "voice": "ElevenLabs Mike Mills (take 2)"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Why you can't lift your ring finger when your middle finger is folded (juncturae tendinum, shared extensor muscle)",
+   "premise": "fold your middle finger under and your pointer and pinky lift but your ring finger won't; little straps tie the ring finger's lifting cord to the middle and pinky cords, so the folded middle finger drags it down; one forearm muscle pulls all four cords, and the pointer and pinky have an extra muscle of their own, the ring finger has none",
+   "example": "planned",
+   "sources": [
+    "wheelessonline.com/ortho/extensor_digitorum_communis",
+    "pmc.ncbi.nlm.nih.gov/articles/PMC4461641",
+    "en.wikipedia.org/wiki/Juncturae_tendinum",
+    "en.wikipedia.org/wiki/Extensor_indicis_muscle"
+   ],
+   "status": "planned",
+   "slug": "ring-finger-stuck",
+   "slot": "morning",
+   "series": null,
+   "viral_check": 7,
+   "opening": "object",
+   "test": "simple-first-second"
   }
  ]
 }
