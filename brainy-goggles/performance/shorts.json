@@ -972,6 +972,21 @@
    },
    "day1": null,
    "final": null
+  },
+  {
+   "id": "sIcjQXaxFzE",
+   "slug": "eye-floaters",
+   "title": "Why Do You See Floaters? Stare at This Screen",
+   "published": "2026-12-24T14:00:18Z",
+   "seconds": 29,
+   "test": "simple-first-second",
+   "opening": "face",
+   "series": null,
+   "viral_check": 7,
+   "script": "episodes/eye-floaters",
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }

@@ -578,14 +578,17 @@
     "my.clevelandclinic.org/health/symptoms/14209-eye-floaters-myodesopias (almost always harmless; blinking won't make them go away)",
     "upmc.com/healthbeat/eye-health/what-are-eye-floaters (most people have floaters; mostly harmless; move when your eyes move)"
    ],
-   "status": "planned",
+   "status": "published",
    "slug": "eye-floaters",
    "slot": "evening",
    "series": null,
    "viral_check": 7,
    "opening": "face",
    "test": "simple-first-second",
-   "voice": "ElevenLabs Mike Mills (take 2)"
+   "voice": "ElevenLabs Mike Mills (take 2)",
+   "title": "Why Do You See Floaters? Stare at This Screen #shorts",
+   "url": "https://www.youtube.com/shorts/sIcjQXaxFzE",
+   "retention_test": true
   }
  ]
 }
