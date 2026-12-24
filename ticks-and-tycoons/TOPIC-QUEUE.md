@@ -32,7 +32,7 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
   same "wait, what?" feeling. A dollar move means little until you know where the price started: percent change = the move divided by the starting price, times 100. Example: two plants of very different sizes.
   Careful: percent compares how fast each grew, not how many dollars a person made (one share of the pricey stock still made more dollars); hypothetical numbers only, no predictions.
   Distinct from tt-0003 (percent math of getting back after a loss) and tt-0017 (company size).
-- [ ] **The company paid you a dollar. So why did the stock drop?** **First line:** "The company just paid you one dollar. So why did the stock drop?" Follow-up to tt-0018 (same "wait, what?" feeling):
+- [x] 2026-12-24 **The company paid you a dollar. So why did the stock drop?** **First line:** "The company just paid you one dollar. So why did the stock drop?" Follow-up to tt-0018 (same "wait, what?" feeling):
   a dividend is cash a company may pay its owners; on the day the stock starts trading without the next payment (the ex-dividend date) the price often drops by about that amount. Example: a lemon tree sold the
   day after the lemons were picked. Careful: say "often" and "about"; prices move for many reasons; dividends are never promised and can be cut. Distinct from tt-0007 (what a share is).
 
