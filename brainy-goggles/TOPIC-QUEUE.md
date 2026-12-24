@@ -82,7 +82,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Our angle: the pinky map (the zap lands in the wrong place), not only "it's not a bone". Careful: the name's origin is uncertain (humerus pun is one idea); no "largest unprotected nerve" (no source); harmless, passes in minutes; no medical advice.
    Sources: my.clevelandclinic.org/health/body/21664-ulnar-nerve, houstonmethodist.org (why does hitting your funny bone hurt so much, 2021), livescience.com/32215-what-is-the-funny-bone.html, vitalrecord.tamu.edu/hit-your-funny-bone.
 
+12. [x] (2026-12-24) **Why you see floaters in your eyes.** (new topic, evening run 24 Dec: no [ ] topic fits the evening and no series topic is left; viral check 7/7: "கண்ணுல புழு மாதிரி தெரியுதா?" 3.1M, "Eye Floaters in the Sky be like!" 2.8M (skit), "Aankhon ke Saamne Dots Dikhna | Eye Floaters Explained" 2.1M)
+   Surprise: look at this white screen and squiggles drift by; they are INSIDE your eye, shadows of tiny clumps in the clear jelly, and they slide away when you try to look at one. Our angle: the white-screen test and the chase, not the "when to see a doctor" talks of the 1M+ Shorts.
+   Careful: say "usually harmless"; no fear and no medical advice. Sources: my.clevelandclinic.org (eye floaters), aao.org (what are floaters and flashes), nei.nih.gov (floaters).
+
 ## Ideas (not approved yet)
+- New candidates, 24 Dec 2026 (evening run; not checked yet): the shower curtain blows in at you · chapped lips in winter · seeing stars when you stand up fast · a side stitch when you run · your eyes water when you yawn
 - Checked 23 Dec 2026: teeth chatter in the cold 4/7 (best similar Short 0.26M)
 - Checked 21 Dec 2026: eyelid twitch 5/7 (5.2M, 0.9M) · goosebumps 5/7 (9.1M, 0.45M)
 - Your sweat just quit (series; true danger is heatstroke, so hard to keep light) · snoring that does not wake you · embarrassing memories at night (mind topics have been average here: 1,200-1,600 views)

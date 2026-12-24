@@ -769,7 +769,24 @@
     "note": "viral check 7/7 but under the early middle: demand alone is not enough"
    },
    "day1": null,
-   "final": null
+   "final": {
+    "views": 1420,
+    "engaged": 798,
+    "avg_pct": 76.87,
+    "likes": 28,
+    "comments": 1,
+    "shares": 2,
+    "read": "2026-12-24, analytics 20-24 Dec"
+   },
+   "hold": {
+    "1s": 0.97,
+    "3s": 0.86,
+    "5s": 0.79,
+    "8s": 0.64,
+    "half": 0.49,
+    "end": 0.31
+   },
+   "biggest_drop": "6.5-9 s: the cause starts ('A big muscle under your lungs kicks by itself. You gulp air.')"
   },
   {
    "id": "UCrhlaDqJck",
@@ -924,7 +941,14 @@
     "comments": 0,
     "note": "under the early middle (1,303); viral check 6/7; public count, read 24 Dec 00:58 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 969,
+    "likes": 14,
+    "comments": 0,
+    "source": "public count",
+    "note": "under the day-1 middle (1,580); barely moved since the early check (961)"
+   },
    "final": null
   },
   {
@@ -939,7 +963,13 @@
    "script": "episodes/ring-finger-stuck",
    "viral_check": 7,
    "follow_up_of": "CfLzZBK4kQw",
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1342,
+    "likes": 13,
+    "comments": 1,
+    "note": "about the early middle (1,303); public count, read 24 Dec 12:56 UTC"
+   },
    "day1": null,
    "final": null
   }

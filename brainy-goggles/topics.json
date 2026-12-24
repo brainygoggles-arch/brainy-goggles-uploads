@@ -566,6 +566,20 @@
    "url": "https://www.youtube.com/shorts/EOA3Bb6y5OE",
    "retention_test": true,
    "voice": "ElevenLabs Mike Mills (take 1)"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Why you see floaters drifting in your eyes (and why they slide away when you look at them)",
+   "premise": "look at a bright white screen or the sky and tiny squiggles and dots drift by; they are inside your eye: the clear jelly that fills it has tiny clumps that cast shadows on the back of the eye; when you try to look at one your eye moves, the jelly sloshes and the floater slides away; most people have them, usually harmless",
+   "example": "(planned)",
+   "sources": [],
+   "status": "planned",
+   "slug": "eye-floaters",
+   "slot": "evening",
+   "series": null,
+   "viral_check": 7,
+   "opening": "face",
+   "test": "simple-first-second"
   }
  ]
 }
