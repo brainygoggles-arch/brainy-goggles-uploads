@@ -1,0 +1,36 @@
+{
+  "title": "Paid $1, so why did the stock drop? #shorts",
+  "topic": "The company paid you a dollar. So why did the stock drop? (dividends and the ex-dividend date)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), Glossary: Dividend, https://www.investor.gov/introduction-investing/investing-basics/glossary/dividend: 'A portion of a company's profit paid to shareholders.' (supports line 5: 'cash a company may pay its owners')",
+    "FINRA, Stocks, https://www.finra.org/investors/investing/investment-products/stocks: 'The issuing company may pay dividends, but it doesn't have to'; 'the amount of the dividend isn't guaranteed'; 'the company can cut the amount of the dividend or eliminate it altogether' (supports 'may' in line 5 and 'dividends can be cut' in line 9)",
+    "Investor.gov (SEC), Glossary: Ex-Dividend Dates, https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates, same wording on SEC Fast Answers https://www.sec.gov/answers/dividen.htm: 'If you purchase a stock on its ex-dividend date or after, you will not receive the next dividend payment. Instead, the seller gets the dividend.' (supports line 6); 'With a significant dividend, the price of a stock may fall by that amount on the ex-dividend date.' (supports line 7)",
+    "Nasdaq, All About Ex-Dividend Dates, https://www.nasdaq.com/articles/all-about-ex-dividend-dates: 'Many stocks see their prices fall by roughly the value of their dividend'; the median stock declines by around 90% of its dividend, and about 20% of stocks rise on the ex-date; a dividend 'reduces the net assets of the company — by an amount exactly equal to the dividend' (supports 'often' and 'about' in line 7, 'Prices move for many reasons' in line 9, and the cash leaving the company in line 8)",
+    "Arithmetic shown on screen: $50.00 share - $1.00 dividend = about $49.00; $49 share + $1 cash = $50; lemon tree $10 with lemons, $9 without (illustration)",
+    "No real company, prices, dates or statistics are used on screen. The company, the lemon tree, the share and the chart are a hypothetical example. Nothing here predicts any price"
+  ],
+  "lines": [
+    { "text": "The company is paying you one dollar. So why did the stock drop?", "key": "why did the stock drop" },
+    { "text": "Make a guess.", "key": "Make a guess", "gap": 0.55 },
+    { "text": "Picture a lemon tree for sale, full of lemons.", "key": "lemon tree" },
+    { "text": "The owner picks them first. The next buyer pays less for a bare tree.", "key": "bare tree" },
+    { "text": "A dividend is like those lemons: cash a company may pay its owners.", "key": "dividend" },
+    { "text": "Buy on the ex-dividend date or later, and you miss it.", "key": "ex-dividend date" },
+    { "text": "So that day, the price often drops by about the dividend.", "key": "about the dividend" },
+    { "text": "The dollar didn't disappear. It moved to your pocket.", "key": "your pocket" },
+    { "text": "Prices move for many reasons, and dividends can be cut.", "key": "can be cut" },
+    { "text": "Your turn: a two-dollar dividend. About how much might it drop?", "key": "how much" }
+  ]
+}
