@@ -828,13 +828,13 @@
     "comments": 1,
     "note": "about 20x the channel middle; not yet 48 h old, so not yet a 'winner' by the shared/NARRATION.md rule; check again at 48 h"
    },
-   "h47": {
-    "age_h": 47.0,
-    "views": 27506,
+   "h48": {
+    "age_h": 48.0,
+    "views": 27581,
     "likes": 31,
     "comments": 1,
     "source": "public count",
-    "note": "WINNER: about 20x the channel middle; 2 follow-ups added to the queue 24 Dec"
+    "note": "WINNER (48 h, about 20x the channel middle): 2 follow-ups added to the queue 24 Dec (F5 made 24 Dec morning, F6 waiting)"
    }
   },
   {
@@ -924,6 +924,22 @@
     "comments": 0,
     "note": "under the early middle (1,303); viral check 6/7; public count, read 24 Dec 00:58 UTC"
    },
+   "day1": null,
+   "final": null
+  },
+  {
+   "id": "EOA3Bb6y5OE",
+   "slug": "ring-finger-stuck",
+   "title": "Why Can't You Lift Your Ring Finger? Try It",
+   "published": "2026-12-24T02:00:05Z",
+   "seconds": 31,
+   "test": "simple-first-second",
+   "opening": "object",
+   "series": null,
+   "script": "episodes/ring-finger-stuck",
+   "viral_check": 7,
+   "follow_up_of": "CfLzZBK4kQw",
+   "early": null,
    "day1": null,
    "final": null
   }

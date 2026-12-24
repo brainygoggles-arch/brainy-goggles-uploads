@@ -102,6 +102,7 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 24 Dec 2026: Knuckles (object opening, a test on your own hand in second 1, try it twice) is the channel's biggest Short so far: 27,506 public views at 47 h (day-1 14,335), about 20x the middle. Its ears-pop sister (also try-it-now) was above the day-1 middle (2,015). New finals: Jerk 53.7 % engaged, Onions 57.8 %, Snot 64.6 %, Stomach 58.3 %; in Jerk, Onions and Snot the steepest drop was at about 4-6.5 s (a second line that adds words but no new picture, a number, a repeated beat), so the 4-6 s moment must be a second surprise on screen.
 - 21 Dec 2026, first final numbers for the two winners: Spit 54.3 % engaged, 95 % viewed; Voice 54.1 %, 98.7 %. Their sisters Brain 57.2 %, 88 % and Eyelids 59.0 %, 69 % had MORE engaged
   but far fewer views. A hint only (4 Shorts): here the share watched to the end (and again) went with the big view counts, not the first-second number. So loops and things to test on yourself matter as much as line 1.
 - 21 Dec 2026: the last five body "why" Shorts sit at 1,110-1,320 views after about a day (Hiccup 7/7: 1,236 at 11 h; Stomach 6/7: 1,283 at 23 h; Onions 7/7: 945 at 23 h). Strong topic demand has not helped any of them.
