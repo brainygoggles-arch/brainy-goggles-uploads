@@ -1,0 +1,37 @@
+{
+  "title": "Up $10 or up $1: which stock did better? #shorts",
+  "topic": "Up ten dollars or up one: which stock did better? (percent change: the move compared with where the price started)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Motley Fool, What Is Percent Change and How Do You Calculate It?, https://www.fool.com/terms/p/percent-change-formula: percent change 'is expressed as a percentage of the original value'; it 'provides a standardized way of comparing investments with different starting values'; 'a $10 change can be huge for one stock but just a rounding error for another' (supports lines 4-6 and 'Ten dollars can be tiny. One dollar can be huge.')",
+    "Math is Fun, Percentage Change, https://www.mathsisfun.com/numbers/percentage-change.html: 'Subtract the old from the new, then divide by the old value. Show that as a Percentage.'; its own example 'A pair of socks went from $5 to $6' is a 20% rise (supports 'One dollar on five? Twenty percent' and 'Ten dollars on five hundred? Two percent': 10 / 500 x 100 = 2)",
+    "CFPB, Comparing stock investments (youth financial education activity), https://www.consumerfinance.gov/practitioner-resources/youth-financial-education/teach/activities/comparing-stock-investments: students 'calculate capital gains and capital losses for stock transactions in terms of dollars and percentages' and find which had the greatest gain in dollars versus in percentages (supports that the dollar answer and the percent answer can differ)",
+    "Merriam-Webster, percent, https://www.merriam-webster.com/dictionary/percent: 'one part in a hundred'; Phoenix College math tutorial, https://www.pc.maricopa.edu/msc/NewMathTutorial/Percents.html: 'Percent literally means parts per one hundred' (supports 'Put a hundred dollars in each. Yours grew two dollars. Theirs grew twenty.': 2% of $100 = $2, 20% of $100 = $20)",
+    "Arithmetic shown on screen: 10 / 500 = 0.02 = 2%; 1 / 5 = 0.20 = 20%; tree 10 / 500 inches = 2%, sprout 1 / 5 inches = 20%; question 1 / 2 = 50%",
+    "No real prices, dates or statistics are used. The stocks, the friend, the tree, the sprout and the charts are a hypothetical example. Nothing here predicts any price"
+  ],
+  "lines": [
+    { "text": "Your stock went up ten dollars. Your friend's went up one. Who did better?", "key": "Who did better" },
+    { "text": "Point at your pick.", "key": "your pick", "gap": 0.55 },
+    { "text": "A tree grows ten inches. A tiny sprout grows one.", "key": "tiny sprout" },
+    { "text": "But the tree was five hundred inches tall. The sprout, just five.", "key": "five hundred inches" },
+    { "text": "So compare the jump to where it started. That's percent change.", "key": "percent change" },
+    { "text": "Ten dollars on five hundred? Two percent.", "key": "Two percent" },
+    { "text": "One dollar on five? Twenty percent!", "key": "Twenty percent" },
+    { "text": "Put a hundred dollars in each. Yours grew two dollars. Theirs, twenty.", "key": "Theirs, twenty" },
+    { "text": "Percent shows what happened, not what comes next.", "key": "not what comes next" },
+    { "text": "Ten dollars can be tiny. One dollar can be huge.", "key": "One dollar can be huge" },
+    { "text": "Your turn: up one dollar on a two-dollar stock. What percent?", "key": "What percent" }
+  ]
+}
