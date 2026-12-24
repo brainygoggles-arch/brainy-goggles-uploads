@@ -683,10 +683,10 @@
     "Arithmetic shown on screen: $50.00 share - $1.00 dividend = about $49.00; $49 share + $1 cash = $50; lemon tree $10 with lemons, $9 without (illustration)",
     "No real company, prices, dates or statistics are used on screen. The company, the lemon tree, the share and the chart are a hypothetical example. Nothing here predicts any price"
    ],
-   "status": "produced",
+   "status": "published",
    "title": "Paid $1, so why did the stock drop? #shorts",
-   "url": "",
-   "qc": ""
+   "url": "https://www.youtube.com/shorts/U8iAHPIEdSY",
+   "qc": "APPROVED (2026-12-24): topic distinct 5 (first Short on dividends and the ex-dividend date; tt-0007 only mentions in passing that a company may share profit) \u00b7 clear objective 5 \u00b7 accurate 5 (dividend checked against investor.gov; 'may pay, can be cut' against FINRA Stocks; 'buy on or after the ex-dividend date, the seller gets it' and 'price may fall by that amount' against investor.gov and SEC Fast Answers; 'roughly the value of the dividend', 'not always' against Nasdaq; all before the voice; every number hypothetical, arithmetic on screen: $50.00 - $1 = about $49, $49 + $1 = $50) \u00b7 original script 5 \u00b7 chart examples correct 5 (last close 50.00, ex-day candle 49.05 -> 48.96, bracket about $1; labelled hypothetical) \u00b7 visuals explain the idea 5 \u00b7 narration clear 5 (ElevenLabs Mike Mills eLearning, one take, 104/104 words imported with --times, 37.28 s take, no speed change; narration 37.68 s; final -14.8 LUFS, -0.9 dBTP) \u00b7 subtitles readable 5 \u00b7 technically valid 5 (1080x1920, 37.67 s, 3.4 MB, audio present; 3 stills from the MP4 checked) \u00b7 licensed assets only 5 (code-drawn, OFL fonts, own music bed) \u00b7 no advice/hype 5 \u00b7 not repetitive 5. First line changed from the queue's 'just paid you' to 'is paying you' (the drop happens on the ex-dividend date, before the payment arrives). Fixed in QA: the 'Hypothetical example' tag collided with the '\u25bc 1.00' chip in the hook (moved to the panel's bottom right); 'A mistake? or Totally normal?' overlapped and hid 'or' (smaller, re-spaced inside the safe edge); the 'Dividend: $1.00' chip sat on the candles (moved to the empty bottom-left of the panel, 'Can be cut' above it); the 'about $1' chip sat on candle highs (moved left of the ex-dividend line, below the candles); the $50.00 tag split before it could be read (split now starts after 'dollar')."
   }
  ]
 }
