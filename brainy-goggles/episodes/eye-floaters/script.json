@@ -1,0 +1,168 @@
+{
+ "title": "Why Do You See Floaters? Stare at This Screen #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.08,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "face",
+  "first_line": "There's stuff FLOATING in your eyes!",
+  "rejected": [
+   "Stare at this white screen. See the squiggles? (an instruction first; the feeling comes at second 2)",
+   "Those little worms in your eyes? Try to catch one. ('worms' is not true; two beats)",
+   "There's stuff FLOATING inside your eyes. (take 1: open_check said line 1 ended at 2.41 s; 'inside' cut to 'in')"
+  ],
+  "learned_from": "Face's turn in the test (face 6, object 7). Hiccup's final (56.2 % engaged) lost the most viewers at 6.5-9 s when the cause started ('A big muscle under your lungs...'), so tonight the cause rides on pictures and jokes: a jelly snow globe, shadow clumps, a chase you can try (PERFORMANCE.md 3b: hide the explanation inside a hook). Knuckles (27.7k) won with a test on your own body in second 1-2, so line 2 is a test on the screen itself."
+ },
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "கண்ணுல புழு மாதிரி தெரியுதா? சாதாரணமா? ஆபத்தா?",
+    3090507
+   ],
+   [
+    "Eye Floaters in the Sky be like! 😂😂",
+    2782760
+   ],
+   [
+    "Aankhon ke Saamne Dots Dikhna | Eye Floaters Explained",
+    2140263
+   ],
+   [
+    "Eye Floaters Explained in telugu",
+    909487
+   ],
+   [
+    "Why Do You See Floaters Moving Across Your Vision?",
+    38031
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do you see floaters",
+  "notes": "two wordings ('what are eye floaters', 'why do I see squiggly lines floating in my eyes'), titles and view counts only. Felt in 3 s: the viewer's own floaters show up on our white screen at about 2 s. Own angle: the white-screen test and the chase (they slide away); the 1M+ titles are explainers in Tamil and Hindi and a skit; titles cannot prove their reveals differ, so this part is a judgment. No queue topic fits the evening (the series has no topic left; F6 is morning only)."
+ },
+ "hook_chain": [
+  [
+   0.1,
+   0,
+   "frame 0: one huge hero face, eyes wide, squiggles drifting across his eye: is there stuff floating in MY eyes?"
+  ],
+  [
+   2.6,
+   1,
+   "the whole screen goes plain white: the viewer looks for their own floaters (try it now)"
+  ],
+  [
+   5.3,
+   2,
+   "his eyes chase a squiggle and it slides away on 'slides' (second surprise, about 4.5 s): why can't I look at it?"
+  ],
+  [
+   8.4,
+   3,
+   "pull back: the squiggle is INSIDE a giant eyeball on 'IN': in there?"
+  ],
+  [
+   11.8,
+   4,
+   "the eyeball becomes a jelly snow globe and shakes: what is floating in it?"
+  ],
+  [
+   14.7,
+   5,
+   "little clumps with faces drift through the jelly: what do they do?"
+  ],
+  [
+   16.5,
+   6,
+   "a light beam shines through, their SHADOWS land on the back of the eye: that's what you see!"
+  ],
+  [
+   19.1,
+   7,
+   "the eyeball looks left and right, the clumps swirl along and keep drifting: try it, move your eyes"
+  ],
+  [
+   22.6,
+   8,
+   "hero thumbs-up, 'MOST PEOPLE' pill: relief, it's normal"
+  ],
+  [
+   25.3,
+   9,
+   "hero counting on his fingers, '?': answer in a comment"
+  ],
+  [
+   26.6,
+   10,
+   "hero blinks hard, the squiggles are still there, back to the frame-0 face: 'Because...' runs into line 1"
+  ]
+ ],
+ "sources": [
+  "National Eye Institute, nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/floaters: 'tiny strands of your vitreous (the gel-like fluid that fills your eye) stick together and cast shadows on your retina'; 'Floaters move as your eyes move — so when you try to look at them directly, they seem to move away'; 'When your eyes stop moving, floaters keep drifting across your vision'; 'You may notice floaters more when you look at something bright, like white paper or a blue sky'; 'Most people have floaters that come and go'",
+  "Mayo Clinic, Eye floaters, mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346: 'Scattered clumps of collagen fibers form within the vitreous and can cast tiny shadows on your retina'; vitreous 'a jelly-like material inside your eyes', made primarily of water, collagen and hyaluronan; 'Floaters appear to dart away when you try to look at them directly'; most noticeable on 'a plain bright background, such as a blue sky or a white wall'",
+  "Cleveland Clinic, Eye floaters, my.clevelandclinic.org/health/symptoms/14209-eye-floaters-myodesopias: 'almost always a harmless side effect of your eyes naturally aging'; 'Blinking won't make them go away'; more likely noticed 'looking at something blank and bright'",
+  "UPMC HealthBeat, What are eye floaters, upmc.com/healthbeat/eye-health/what-are-eye-floaters: 'Most people have eye floaters, to some degree'; 'For the most part, eye floaters are harmless'; 'Eye floaters move when your eyes move, so you can't focus on them'"
+ ],
+ "lines": [
+  {
+   "text": "There's stuff FLOATING in your eyes!"
+  },
+  {
+   "text": "Stare at this white screen. See them drift?"
+  },
+  {
+   "text": "Now try to look at one. It slides away!"
+  },
+  {
+   "text": "Because it's not on the screen. It's IN your eye."
+  },
+  {
+   "text": "Your eyeball is a tiny snow globe of jelly."
+  },
+  {
+   "text": "Little clumps float in it."
+  },
+  {
+   "text": "Light hits them. You see their SHADOWS."
+  },
+  {
+   "text": "Move your eyes. They swirl along, then keep drifting."
+  },
+  {
+   "text": "Most people have them. They're usually harmless."
+  },
+  {
+   "text": "How many can you count?"
+  },
+  {
+   "text": "Blink all you want. They stay. Because..."
+  }
+ ],
+ "hook_chain_check": "re-checked with the real word times: cuts at 0.0, 2.6, 5.2, 8.3, 9.9 (eyeball), 11.7, 14.6, 16.4, 19.0, 22.5, 25.2, 26.6, 28.8 s; second surprise (the squiggle slides away) at 7.0 s with the drifting squiggle at 4.5 s; the longest stretch with nothing new is the white screen 2.6-4.2 s (1.6 s, the viewer is hunting for their own floaters)",
+ "qa_fixed": [
+  "take 1: open_check said line 1 ended at 2.41 s (want about 2): 'inside' cut to 'in', one new take (take 2): line 1 ends 2.17 s, OPENING SOUND OK",
+  "squiggles too faint and thin to read on a phone (first sheet): alpha 0.55 -> 0.85, strokes 20/11 -> 26/14 px; frame-0 squiggles scaled up",
+  "the 'not on the screen' shot was skipped: Wd(\"It's\") matched the first \"it's\" of the line; the eyeball cut now keys on 'IN' (shot shows from 8.3 s)",
+  "snow globe shot started with an empty base for 1.4 s (eyeball dropped in on 'snow'): the eyeball now sits on the base from the cut and shakes on 'snow'",
+  "shadows on the back wall drawn partly outside the eyeball and too pale: moved onto the pink back wall, darker and thicker; clumps scaled 0.9/0.75 -> 1.2/1.0",
+  "safe zone: eyeball fronts and the hero's raised hand crossed the side bands: eyeballs moved left and to R 320, hero moved right, screen panel moved off his head"
+ ],
+ "md5": "32a5f9feb6943c0e0145c9a38f884845"
+}

@@ -571,15 +571,21 @@
    "date": "2026-12-24",
    "topic": "Why you see floaters drifting in your eyes (and why they slide away when you look at them)",
    "premise": "look at a bright white screen or the sky and tiny squiggles and dots drift by; they are inside your eye: the clear jelly that fills it has tiny clumps that cast shadows on the back of the eye; when you try to look at one your eye moves, the jelly sloshes and the floater slides away; most people have them, usually harmless",
-   "example": "(planned)",
-   "sources": [],
+   "example": "frame 0: one huge hero face, eyes wide and cross-eyed, grey squiggles drifting across it, FLOATING tag; the whole screen goes plain white with a STARE pill (your own floaters show up), one faint squiggle drifts on 'drift'; hero close, eyes creep toward a squiggle and it zips away on 'slides'; hero hold-on beside a little white screen that gets a red X; a giant side-view eyeball with the squiggle inside, IN HERE; the eyeball sits on a wooden snow-globe base with a face and shakes, specks swirl, JELLY; inside the jelly four little clumps with faces; a yellow beam goes in through the front, dark shadows land on the pink back wall, SHADOWS; hero's eyes dart and the squiggles swirl after them, then keep drifting; thumbs-up, MOST PEOPLE, green check on 'harmless'; white screen again, squiggles numbered 1 2 3; hero blinks hard, STILL THERE; back to the frame-0 face on 'Because...' (loop)",
+   "sources": [
+    "nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/floaters (strands of the gel-like vitreous stick together and cast shadows on the retina; they move as your eyes move so they seem to move away; keep drifting when the eyes stop; easiest on white paper or blue sky; most people have floaters)",
+    "mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346 (clumps of collagen fibers in the jelly-like vitreous cast tiny shadows on the retina; dart away when you look at them; plain bright background)",
+    "my.clevelandclinic.org/health/symptoms/14209-eye-floaters-myodesopias (almost always harmless; blinking won't make them go away)",
+    "upmc.com/healthbeat/eye-health/what-are-eye-floaters (most people have floaters; mostly harmless; move when your eyes move)"
+   ],
    "status": "planned",
    "slug": "eye-floaters",
    "slot": "evening",
    "series": null,
    "viral_check": 7,
    "opening": "face",
-   "test": "simple-first-second"
+   "test": "simple-first-second",
+   "voice": "ElevenLabs Mike Mills (take 2)"
   }
  ]
 }

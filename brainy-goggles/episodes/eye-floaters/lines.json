@@ -1,0 +1,76 @@
+{
+ "duration": 29.43,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's stuff FLOATING in your eyes!",
+   "start": 0.07,
+   "end": 2.57
+  },
+  {
+   "i": 1,
+   "text": "Stare at this white screen. See them drift?",
+   "start": 2.63,
+   "end": 5.25
+  },
+  {
+   "i": 2,
+   "text": "Now try to look at one. It slides away!",
+   "start": 5.27,
+   "end": 8.33
+  },
+  {
+   "i": 3,
+   "text": "Because it's not on the screen. It's IN your eye.",
+   "start": 8.406,
+   "end": 11.77
+  },
+  {
+   "i": 4,
+   "text": "Your eyeball is a tiny snow globe of jelly.",
+   "start": 11.79,
+   "end": 14.69
+  },
+  {
+   "i": 5,
+   "text": "Little clumps float in it.",
+   "start": 14.71,
+   "end": 16.45
+  },
+  {
+   "i": 6,
+   "text": "Light hits them. You see their SHADOWS.",
+   "start": 16.47,
+   "end": 18.97
+  },
+  {
+   "i": 7,
+   "text": "Move your eyes. They swirl along, then keep drifting.",
+   "start": 19.083,
+   "end": 22.53
+  },
+  {
+   "i": 8,
+   "text": "Most people have them. They're usually harmless.",
+   "start": 22.55,
+   "end": 25.25
+  },
+  {
+   "i": 9,
+   "text": "How many can you count?",
+   "start": 25.27,
+   "end": 26.61
+  },
+  {
+   "i": 10,
+   "text": "Blink all you want. They stay. Because...",
+   "start": 26.63,
+   "end": 29.45
+  }
+ ]
+}
