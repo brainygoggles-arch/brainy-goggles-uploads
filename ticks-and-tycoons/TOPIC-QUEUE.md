@@ -27,6 +27,15 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
   your gain or loss depends on the price YOU paid, not on what the stock did today. Example: two kids bought the same trading card at different prices. Careful: hypothetical numbers only, no profit claims.
   Distinct from tt-0003 (loss-recovery math) and tt-0020 (buying late from FOMO).
 
+- Added 2026-12-24: median of the last 10 Shorts about 96 views; tt-0018 (volatility, 975 views, about 70 hours old) is a new winner (over 3 times = 288).
+- [x] 2026-12-24 **Up ten dollars or up one: which stock did better?** **First line:** "Your stock went up ten dollars. Your friend's went up one. Who did better?" Follow-up to tt-0018 (two rides, same finish, 975 views):
+  same "wait, what?" feeling. A dollar move means little until you know where the price started: percent change = the move divided by the starting price, times 100. Example: two plants of very different sizes.
+  Careful: percent compares how fast each grew, not how many dollars a person made (one share of the pricey stock still made more dollars); hypothetical numbers only, no predictions.
+  Distinct from tt-0003 (percent math of getting back after a loss) and tt-0017 (company size).
+- [ ] **The company paid you a dollar. So why did the stock drop?** **First line:** "The company just paid you one dollar. So why did the stock drop?" Follow-up to tt-0018 (same "wait, what?" feeling):
+  a dividend is cash a company may pay its owners; on the day the stock starts trading without the next payment (the ex-dividend date) the price often drops by about that amount. Example: a lemon tree sold the
+  day after the lemons were picked. Careful: say "often" and "about"; prices move for many reasons; dividends are never promised and can be cut. Distinct from tt-0007 (what a share is).
+
 ## Queue
 1. [x] 2026-12-15 **What do you really own when you buy a stock?** **First line:** "You just bought a stock. So what do you actually own?" A tiny piece of a company. Example: a pizza shop cut into 100 slices. Careful: owning a share does not
    mean you can walk in and take a pizza; a share can fall to zero.
