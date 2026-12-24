@@ -1,0 +1,187 @@
+{
+ "title": "Why Can't You Lift Your Ring Finger? Try It #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.08,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "object",
+  "first_line": "Your ring finger is STUCK. Try it.",
+  "rejected": [
+   "Fold your middle finger. Now lift your ring finger. (an instruction first; the feeling comes at second 3)",
+   "Your pointer lifts. Your ring finger won't. (two beats, the strong word comes late)"
+  ],
+  "learned_from": "Knuckles (object opening, a test on your own hand in second 1) became the channel's biggest Short (27.5k at 47 h), so this is its follow-up; it is face's turn in the test, but the trick lives on the hand, so object, and the report says so. Jerk awake, Onions and Snot (final) lost the most viewers at 4-6.5 s on a setup or a repeated beat, so line 3 (about 4.5 s) is the second surprise: pointer lifts, pinky lifts, ring finger nothing."
+ },
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "why does the ring finger freeze?",
+    13065990
+   ],
+   [
+    "how to paralyze your finger",
+    10994293
+   ],
+   [
+    "Why Is Your Ring Finger Impossible to Lift?",
+    1856450
+   ],
+   [
+    "Por Qué No Puedes Levantarlo?",
+    1548619
+   ],
+   [
+    "Why Can't You Move Every Finger Independently?",
+    847814
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why can't you lift your ring finger",
+  "notes": "two wordings ('why can't you lift your ring finger', 'ring finger trick tendon'), titles and view counts only. Own angle: pointer and pinky each have an extra muscle of their own and the ring finger has none (the 1M+ titles only ask why); titles cannot prove their reveals differ, so this part is a judgment. Also checked: hum with your nose pinched 6/7 (3.2M, the rest under 30k), blind spot 6/7 (3.1M)."
+ },
+ "hook_chain": [
+  [
+   0.0,
+   0,
+   "frame 0: one giant hand on a table, the ring finger straining with a face and sweat: is MY ring finger stuck?"
+  ],
+  [
+   1.3,
+   0,
+   "STUCK tag on 'STUCK'; on 'Try it' (2.0) the hero grins a thumbs-up: you start the test"
+  ],
+  [
+   3.0,
+   1,
+   "close on the hand: the middle finger folds under on 'under': doing it along"
+  ],
+  [
+   5.2,
+   2,
+   "pointer pops up (check), pinky pops up (check): so the ring finger should too?"
+  ],
+  [
+   7.3,
+   2,
+   "tight on the ring finger straining, red X on 'NOTHING' (8.1): why only this one?"
+  ],
+  [
+   9.2,
+   3,
+   "hero, arms crossed: 'not weak' — then what? cut at 10.3: rope ties it to its neighbours: tied by what?"
+  ],
+  [
+   11.9,
+   4,
+   "x-ray hand: gold straps grow from the ring cord to both neighbours: but why does folding matter?"
+  ],
+  [
+   14.6,
+   5,
+   "the middle finger folds, its cord turns orange, arrow down: watch the strap"
+  ],
+  [
+   17.3,
+   6,
+   "straps snap tight on 'drag', ring finger shocked: is that all?"
+  ],
+  [
+   19.9,
+   7,
+   "pull back to the forearm: ONE muscle with a face pulls all four: so how do the others lift?"
+  ],
+  [
+   22.4,
+   8,
+   "gold helper muscles pop on the pointer and pinky sides: and the ring finger?"
+  ],
+  [
+   25.1,
+   9,
+   "empty dashed spot, '0' on 'No': the dry joke"
+  ],
+  [
+   26.9,
+   10,
+   "hero squints at you: did yours move? (answer in a comment)"
+  ],
+  [
+   28.8,
+   11,
+   "back to the frame-0 hand: 'Here's the thing:' runs straight into 'Your ring finger is STUCK.'"
+  ]
+ ],
+ "sources": [
+  "Wheeless' Textbook of Orthopaedics, Extensor Digitorum Communis, wheelessonline.com/ortho/extensor_digitorum_communis: juncturae 'diverge from ring finger, & go on to attach to extensor tendons of middle and little digits'; function 'limits independent extension of ulnar 3 digits', 'prevent its independent extension of ring finger'",
+  "Chinchalkar, Barker, Owsley, J Hand Microsurg 2015;7(1):96-101, pmc.ncbi.nlm.nih.gov/articles/PMC4461641: 'the four extensor tendons in the hand are motored by the common EDC muscle belly'; juncturae 'link motion between the extensor tendons'; 'Lack of MCP extension in one finger will result in decreased excursion of the adjacent tendons through distal tension on the juncturae tendinum'",
+  "Wikipedia, Juncturae tendinum, en.wikipedia.org/wiki/Juncturae_tendinum: type 2 'mainly between the middle and the ring fingers', type 3 'mostly found between the ring and the little finger'; they 'may make it more difficult to extend each finger independently'",
+  "Wikipedia, Extensor indicis muscle and Extensor digiti minimi muscle: extra extensors of the index finger and the little finger; Extensor digitorum muscle: one muscle that 'extends the medial four digits'",
+  "I'm a Scientist (archive.imascientist.org.uk, 2013): the table test, bend the middle finger under and try to raise the ring finger: 'Not possible. Index and little fingers are fine.' (demo only; 'most people' because some can lift it a little)"
+ ],
+ "lines": [
+  {
+   "text": "Your ring finger is STUCK. Try it."
+  },
+  {
+   "text": "Fold your middle finger under, like this."
+  },
+  {
+   "text": "Pointer lifts. Pinky lifts. Ring finger? NOTHING!"
+  },
+  {
+   "text": "It's not weak. It's tied down."
+  },
+  {
+   "text": "Tiny straps tie its cord to both neighbors."
+  },
+  {
+   "text": "Fold the middle one, and its cord pulls down."
+  },
+  {
+   "text": "The straps drag the ring finger down too."
+  },
+  {
+   "text": "And one muscle pulls all four cords."
+  },
+  {
+   "text": "Pointer and pinky get their own extra muscle."
+  },
+  {
+   "text": "Ring finger? No extra.",
+   "caps": "ring|finger|no|extra"
+  },
+  {
+   "text": "Did yours move even a little?"
+  },
+  {
+   "text": "Mine didn't. Here's the thing:"
+  }
+ ],
+ "qa_fixed": [
+  "hand too small, fingers low in frame (first sheet): scaled the hand up 1.3 -> 1.7 so the fingers fill the frame",
+  "ring finger's face and sweat drops too small for a phone: face 0.4 -> 0.56, drops 0.9 -> 1.4",
+  "hero shots (Try it / not weak / did yours) were full-body and small: changed to close-ups (head about 40% of the width); 'point' at nothing became a thumbs-up",
+  "red X on 'NOTHING' sat on the palm: moved down onto the ring finger",
+  "'+1 EACH' pill sat behind the caption: removed (the gold helpers and the caption carry it)",
+  "forearm shots: muscle top crossed the top safe band: lowered the arm; '1 MUSCLE' pill and 'FOLD' tag crossed the right band: moved inside x 880",
+  "open_check: voice started at 0.16 s (want 0.15): lead 0.1 -> 0.08, re-imported, re-cued, re-mixed, re-rendered: now 0.14 s"
+ ],
+ "md5": "8abe2ae603db08d111888bc6e6728ec4"
+}

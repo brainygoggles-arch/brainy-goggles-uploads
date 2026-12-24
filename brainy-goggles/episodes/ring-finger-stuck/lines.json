@@ -1,0 +1,82 @@
+{
+ "duration": 30.57,
+ "voice": "am_puck",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your ring finger is STUCK. Try it.",
+   "start": 0.12,
+   "end": 2.98
+  },
+  {
+   "i": 1,
+   "text": "Fold your middle finger under, like this.",
+   "start": 3.0,
+   "end": 5.22
+  },
+  {
+   "i": 2,
+   "text": "Pointer lifts. Pinky lifts. Ring finger? NOTHING!",
+   "start": 5.24,
+   "end": 9.18
+  },
+  {
+   "i": 3,
+   "text": "It's not weak. It's tied down.",
+   "start": 9.208,
+   "end": 11.887
+  },
+  {
+   "i": 4,
+   "text": "Tiny straps tie its cord to both neighbors.",
+   "start": 11.907,
+   "end": 14.58
+  },
+  {
+   "i": 5,
+   "text": "Fold the middle one, and its cord pulls down.",
+   "start": 14.6,
+   "end": 17.28
+  },
+  {
+   "i": 6,
+   "text": "The straps drag the ring finger down too.",
+   "start": 17.3,
+   "end": 19.86
+  },
+  {
+   "i": 7,
+   "text": "And one muscle pulls all four cords.",
+   "start": 19.88,
+   "end": 22.42
+  },
+  {
+   "i": 8,
+   "text": "Pointer and pinky get their own extra muscle.",
+   "start": 22.44,
+   "end": 25.06
+  },
+  {
+   "i": 9,
+   "text": "Ring finger? No extra.",
+   "start": 25.08,
+   "end": 26.9
+  },
+  {
+   "i": 10,
+   "text": "Did yours move even a little?",
+   "start": 26.92,
+   "end": 28.82
+  },
+  {
+   "i": 11,
+   "text": "Mine didn't. Here's the thing:",
+   "start": 28.84,
+   "end": 30.7
+  }
+ ]
+}
