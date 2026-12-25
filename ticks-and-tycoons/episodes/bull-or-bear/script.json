@@ -1,0 +1,37 @@
+{
+  "title": "Bull or bear: which one means prices fall? #shorts",
+  "topic": "Bull market and bear market (a long, big rise vs a long, big fall; many people call a fall of about 20% from the top a bear market)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.6,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (U.S. SEC), Glossary: Bull market, https://www.investor.gov/introduction-investing/investing-basics/glossary/bull-market: 'Generally, a bull market occurs when there is a rise of 20% or more in a broad market index over at least a two-month period.' (supports line 6)",
+    "Investor.gov (U.S. SEC), Glossary: Bear market, https://www.investor.gov/introduction-investing/investing-basics/glossary/bear-market: 'Generally, a bear market occurs when a broad market index falls by 20% or more over at least a two-month period.' (supports lines 7-8)",
+    "Fidelity Learning Center, What is a bull market?, https://www.fidelity.com/learning-center/smart-money/bull-market: some sources say a bull market is 'a 20% increase from recent lows while others don't provide an exact threshold'; a bear market 'when market indexes decrease by at least 20% from recent market highs'; 'Some think it's a metaphor ... Bulls attack by bucking their horns upward ... bears ... swipe their claws downward' (supports lines 3-5, 8)",
+    "Dictionary.com, Bull market vs. bear market, https://www.dictionary.com/articles/bull-market-vs-bear-market: the origin of both names 'is uncertain'; one explanation: a bull attacks 'by throwing its horns upward', a bear 'by swiping downward'; a 20% decline 'is sometimes used as the threshold' (supports lines 3-5: said as a trick to remember, not as the true origin)",
+    "Arithmetic: $10 to $8 is a drop of $2, which is 20% of $10 (line 9)",
+    "No real index, prices or dates are used on screen. Every chart, the toy and its price are a hypothetical example. Nothing here predicts any price"
+  ],
+  "lines": [
+    { "text": "Why does the money news keep talking about bulls and bears?", "key": "bulls and bears" },
+    { "text": "Quick guess: which one means prices are falling?", "key": "falling", "gap": 0.6 },
+    { "text": "Here's an easy trick to remember it.", "key": "easy trick" },
+    { "text": "A bull pushes its horns up.", "key": "horns up" },
+    { "text": "A bear swipes its paws down.", "key": "paws down" },
+    { "text": "When the whole market rises for months, that's a bull market.", "key": "bull market" },
+    { "text": "A long, big fall? That's a bear market.", "key": "bear market" },
+    { "text": "How big? Often, about twenty percent down from the top.", "key": "twenty percent" },
+    { "text": "Like a ten dollar toy dropping to eight.", "key": "eight" },
+    { "text": "The name tells you what already happened. Not what comes next.", "key": "already happened", "gap": 0.45 },
+    { "text": "So look at this chart. Bull or bear?", "key": "Bull or bear" }
+  ]
+}

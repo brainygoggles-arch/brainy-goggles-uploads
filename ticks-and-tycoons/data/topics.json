@@ -721,17 +721,24 @@
    "topic": "Bull market and bear market (a long, big rise vs a long, big fall; many people call a fall of about 20% from the top a bear market)",
    "subtopic": "bull vs bear market, the 20% rule of thumb, the horns-up / paws-down way to remember it",
    "learning_objective": "Understand that a bull market means prices across the market rise for a long stretch and a bear market means they fall for a long stretch, that a common rule of thumb calls a drop of about 20% or more from a recent high a bear market (and a 20% rise from a low a bull market), that one easy way to remember the names is a bull's horns pushing up and a bear's paws swiping down, and that the labels describe the past and do not tell you when the move will end.",
-   "core_explanation": "",
-   "hook": "",
-   "example": "",
-   "chart_demo": "",
-   "visual_method": "",
+   "core_explanation": "A bull market is when prices across the whole market rise for months; a bear market is a long, big fall. A common rule of thumb (Investor.gov: a broad market index falling 20% or more over at least two months) calls a drop of about 20% from the top a bear market. One easy way to remember the names: a bull pushes its horns up, a bear swipes its paws down (the true origin of the names is uncertain, so it is taught as a memory trick). The names describe what already happened, not what comes next.",
+   "hook": "Beginner question + guess: 'Why does the money news keep talking about bulls and bears?' (two original cartoon heads, bull and bear, bobbing from frame 0 under 'On the money news' with a drifting quote 'The bulls are back!'), then 'Quick guess: which one means prices are falling?' with a red down arrow and '?' between them",
+   "example": "Hypothetical: a bull tossing its horns up and a bear swiping its paws down; a weekly 'whole market' chart climbing 100 -> 140 for months, then falling to 107 (a -20% line at 112); a $10 toy robot dropping to $8; a second weekly chart 81 -> 60 for the closing question",
+   "chart_demo": "Hypothetical weekly chart (1 candle = 1 week): about 32 candles rising 100 -> 140 (amber 'Bull market' zone, 'Months of rises' bracket), then 20 candles falling to about 107 (cool 'Bear market' zone); 'Top 140', a dashed '-20% -> 112' line and a '20% down' bracket; then the same chart with 'Already happened' over every candle and fog + '? Next' to the right; closing chart 81 -> 60 with '-26%' bracket",
+   "visual_method": "the animal's move draws the line as the main device (a bull's horn toss leaves a green up-stroke, a bear's paw swipe leaves three red claw strokes, in two side panels with the bull low and the bear high); the same two original cartoon heads then ride the newest candle of the chart (bull on the climb, bear on the fall) and return as small heads on the 'Bull? / Bear?' answer chips; hook = two bobbing animal heads under 'On the money news' with drifting quote chips (no TV, phone, viewfinder, hiker, twin charts, flags, plants, lemon tree, pocket, cards, dots or scoreboard); toy robot with a price tag struck from $10 to $8; amber 'Already happened' bracket + fog over the next candles",
    "why_distinct": "tt-0021 explained what 'the market' number (an index) is; tt-0013 spotted an uptrend on one chart; tt-0018 was about swing size; tt-0025 was timeframes. None named the long, big market-wide rise or fall or taught the 20% rule of thumb.",
-   "sources": [],
-   "status": "planned",
-   "title": "",
+   "sources": [
+    "Investor.gov (U.S. SEC), Glossary: Bull market, https://www.investor.gov/introduction-investing/investing-basics/glossary/bull-market: 'Generally, a bull market occurs when there is a rise of 20% or more in a broad market index over at least a two-month period.' (supports line 6)",
+    "Investor.gov (U.S. SEC), Glossary: Bear market, https://www.investor.gov/introduction-investing/investing-basics/glossary/bear-market: 'Generally, a bear market occurs when a broad market index falls by 20% or more over at least a two-month period.' (supports lines 7-8)",
+    "Fidelity Learning Center, What is a bull market?, https://www.fidelity.com/learning-center/smart-money/bull-market: some sources say a bull market is 'a 20% increase from recent lows while others don't provide an exact threshold'; a bear market 'when market indexes decrease by at least 20% from recent market highs'; 'Some think it's a metaphor ... Bulls attack by bucking their horns upward ... bears ... swipe their claws downward' (supports lines 3-5, 8)",
+    "Dictionary.com, Bull market vs. bear market, https://www.dictionary.com/articles/bull-market-vs-bear-market: the origin of both names 'is uncertain'; one explanation: a bull attacks 'by throwing its horns upward', a bear 'by swiping downward'; a 20% decline 'is sometimes used as the threshold' (supports lines 3-5: said as a trick to remember, not as the true origin)",
+    "Arithmetic: $10 to $8 is a drop of $2, which is 20% of $10 (line 9)",
+    "No real index, prices or dates are used on screen. Every chart, the toy and its price are a hypothetical example. Nothing here predicts any price"
+   ],
+   "status": "produced",
+   "title": "Bull or bear: which one means prices fall? #shorts",
    "url": "",
-   "qc": ""
+   "qc": "APPROVED 2026-12-25 evening: topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (Investor.gov 20%/two-month definitions, Fidelity + Dictionary.com: name origin uncertain, taught as a memory trick) · original script 5/5 · chart examples correct 5/5 (top 140, -20% line 112, low 107; closing chart -26%) · visuals explain the idea 5/5 · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take, 33.8 s, timing imported with --times) · subtitles readable 5/5 · technically valid 5/5 (34.26 s, 1080x1920, 3.8 MB, -14.4 LUFS, audio present) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: 'Your guess?' chip hit the bull's horn and the bears quote (moved), chart headers named 'Bull market'/'Bear market' before the words (now 'Up for months'/'A long, big fall' until the term is said), small zone labels collided with the Hypothetical tag (replaced by large labels inside the zones), the -20% level chip collided with its bracket (shortened), 'Already happened' collided with the tag (view raised), the fog covered '1 candle = 1 week' (drawn after the fog)."
   }
  ]
 }
