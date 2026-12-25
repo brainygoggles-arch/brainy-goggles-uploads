@@ -735,9 +735,9 @@
     "Arithmetic: $10 to $8 is a drop of $2, which is 20% of $10 (line 9)",
     "No real index, prices or dates are used on screen. Every chart, the toy and its price are a hypothetical example. Nothing here predicts any price"
    ],
-   "status": "produced",
+   "status": "published",
    "title": "Bull or bear: which one means prices fall? #shorts",
-   "url": "",
+   "url": "https://www.youtube.com/shorts/gXNIf5f9X2s",
    "qc": "APPROVED 2026-12-25 evening: topic distinct 5/5 · clear objective 5/5 · accurate 5/5 (Investor.gov 20%/two-month definitions, Fidelity + Dictionary.com: name origin uncertain, taught as a memory trick) · original script 5/5 · chart examples correct 5/5 (top 140, -20% line 112, low 107; closing chart -26%) · visuals explain the idea 5/5 · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take, 33.8 s, timing imported with --times) · subtitles readable 5/5 · technically valid 5/5 (34.26 s, 1080x1920, 3.8 MB, -14.4 LUFS, audio present) · licensed assets only 5/5 · no advice/hype 5/5 · not repetitive 5/5. Fixed in QA: 'Your guess?' chip hit the bull's horn and the bears quote (moved), chart headers named 'Bull market'/'Bear market' before the words (now 'Up for months'/'A long, big fall' until the term is said), small zone labels collided with the Hypothetical tag (replaced by large labels inside the zones), the -20% level chip collided with its bracket (shortened), 'Already happened' collided with the tag (view raised), the fog covered '1 candle = 1 week' (drawn after the fog)."
   }
  ]
