@@ -1,0 +1,37 @@
+{
+  "title": "One chart says up, one says down. Which is right? #shorts",
+  "topic": "Same stock, two charts: one goes up, one goes down (timeframe: how much time one candle covers)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "TradingView Help Center, Time intervals: how much market activity each candle shows, https://in.tradingview.com/support/solutions/43000747934-time-intervals-how-much-market-activity-each-candle-shows/: 'A time interval (or timeframe) tells the chart how much time, or how much trading, goes into one bar or candle.' 'Pick 1 day, and each candle shows one day of trading.' (supports lines 6-7)",
+    "Fidelity Learning Center, How to read a crypto chart, https://www.fidelity.com/learning-center/trading-investing/crypto/how-to-read-a-crypto-chart: 'Each candle represents a timeframe. For example, if you are on a 1 hour chart, each candle represents 1 hour of price movement.' (supports lines 6-7)",
+    "For Dummies (Investing in Stocks), How to use multiple scales in trading, https://dummies.com/article/business-careers-money/personal-finance/investing/investment-vehicles/stocks/how-to-use-multiple-scales-in-trading-147756: 'each bar represents one day of trading activity' / 'a week of trading activity'; 'the market is in a downtrend on the daily chart but in an uptrend on the weekly chart'; 'The trend is relative to the time interval.' (supports lines 5, 8-10)",
+    "Nasdaq, Forex trading for beginners: multiple time frame analysis, https://www.nasdaq.com/articles/forex-trading-beginners-multiple-time-frame-analysis-2012-05-05: 'Looking at a daily chart, the trend may be an uptrend, however, on a 4-hour chart the trend may be down' (supports lines 1, 8-10)",
+    "TD Ameritrade (Schwab) Ticker Tape, Time and Perspective: Trading with Multiple Time Frames, https://tickertape.tdameritrade.com/trading/trading-several-time-frames-15774: 'Trends within a one-hour chart may look different from a longer-term perspective'; 'Past performance does not guarantee future results.' (supports lines 9-10)",
+    "No real company, prices, dates or statistics are used on screen. 'Maple Co.', the hiker and both charts are a hypothetical example. Nothing here predicts any price"
+  ],
+  "lines": [
+    { "text": "Same stock, same moment. Why is one chart up and one down?", "key": "one down" },
+    { "text": "Point at the one telling the truth.", "key": "telling the truth", "gap": 0.55 },
+    { "text": "Picture a hiker climbing a mountain.", "key": "mountain" },
+    { "text": "Right now, her path dips down a few steps.", "key": "dips down" },
+    { "text": "Up or down? Both. It depends how far back you look.", "key": "how far back" },
+    { "text": "Each bar on a chart, called a candle, covers a set time.", "key": "a set time" },
+    { "text": "A minute, a day, a week. That's the timeframe.", "key": "timeframe" },
+    { "text": "This chart uses days: weeks of climbing.", "key": "days" },
+    { "text": "This one uses five minutes: just today, sliding down.", "key": "five minutes" },
+    { "text": "Neither chart lies. And neither knows what comes next.", "key": "Neither chart lies" },
+    { "text": "So when someone says it's going up, what do you ask first?", "key": "ask first" }
+  ]
+}
