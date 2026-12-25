@@ -1000,6 +1000,22 @@
    },
    "day1": null,
    "final": null
+  },
+  {
+   "id": "f20cgSv0vVc",
+   "slug": "hum-nose-pinched",
+   "title": "Why Can't You Hum While Holding Your Nose? Try It",
+   "published": "2026-12-25T02:00:17Z",
+   "seconds": 29,
+   "test": "simple-first-second",
+   "opening": "face",
+   "series": null,
+   "script": "episodes/hum-nose-pinched",
+   "viral_check": 6,
+   "follow_up_of": "CfLzZBK4kQw",
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }

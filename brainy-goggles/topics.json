@@ -600,7 +600,7 @@
     "newt.phys.unsw.edu.au/jw/voice.html (UNSW Voice Acoustics: the energy to start and keep the vocal folds vibrating comes from the air flow through the larynx and the pressure difference across it; lowering the velum connects the nasal pathway)",
     "grunge.com/1162247 (humming always pushes air through the nose; producing sound requires passing air through the vocal cords)"
    ],
-   "status": "planned",
+   "status": "published",
    "slug": "hum-nose-pinched",
    "slot": "morning",
    "series": null,
@@ -609,7 +609,9 @@
    "opening": "face",
    "test": "simple-first-second",
    "voice": "ElevenLabs Mike Mills (take 2)",
-   "title": "Why Can't You Hum While Holding Your Nose? Try It #shorts"
+   "title": "Why Can't You Hum While Holding Your Nose? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/f20cgSv0vVc",
+   "retention_test": true
   }
  ]
 }
