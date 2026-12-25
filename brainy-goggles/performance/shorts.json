@@ -970,7 +970,14 @@
     "comments": 1,
     "note": "about the early middle (1,303); public count, read 24 Dec 12:56 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 23.0,
+    "views": 1482,
+    "likes": 16,
+    "comments": 1,
+    "source": "public count",
+    "note": "under the day-1 middle (1,580)"
+   },
    "final": null
   },
   {
@@ -984,7 +991,13 @@
    "series": null,
    "viral_check": 7,
    "script": "episodes/eye-floaters",
-   "early": null,
+   "early": {
+    "age_h": 11.0,
+    "views": 1688,
+    "likes": 32,
+    "comments": 2,
+    "note": "above the early middle (1,303); public count, read 25 Dec 00:57 UTC"
+   },
    "day1": null,
    "final": null
   }

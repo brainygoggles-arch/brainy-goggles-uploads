@@ -589,6 +589,19 @@
    "title": "Why Do You See Floaters? Stare at This Screen #shorts",
    "url": "https://www.youtube.com/shorts/sIcjQXaxFzE",
    "retention_test": true
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Why you can't hum with your nose pinched",
+   "premise": "hum with your mouth shut, pinch your nose and the hum dies within a second or two: a hum's air leaves through your nose; with the mouth shut and the nose pinched the air has nowhere to go, so the buzz stops",
+   "example": "(to be filled after the script)",
+   "sources": [],
+   "status": "planned",
+   "slug": "hum-nose-pinched",
+   "slot": "morning",
+   "series": null,
+   "viral_check": 6,
+   "follow_up_of": "CfLzZBK4kQw"
   }
  ]
 }
