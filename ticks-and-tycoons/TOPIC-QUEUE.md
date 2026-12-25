@@ -50,3 +50,7 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
 9. [x] 2026-12-22 **Why one trade should not be able to wipe you out.** **First line:** "Would you bet your whole lunch money on one coin flip?" Show a small loss and a huge loss side by side. Teach the idea only: no "risk X%" instruction, no advice.
    Distinct from tt-0003 (the math of getting back).
 10. [x] 2026-12-22 **Why do we buy at the top?** **First line:** "Everyone is buying it. So why do you suddenly want it too?" Fear of missing out: everyone is talking about it, so we rush in late. Careful: no made-up "X% of traders".
+11. [x] 2026-12-25 **Same stock, two charts: one goes up, one goes down. Which is right?** (queue was empty; picked by the 25 Dec morning run) **First line:** "Same stock, same moment. Why does one chart go up and the other go down?"
+   Timeframe: how much time one candle covers (one minute, one day, one week). Zoom out and you see the long climb; zoom in and you see the last few steps, which can go the other way. Example: a hiker on a mountain path that dips for a few steps.
+   Careful: neither view predicts what comes next; no "trade with the trend" advice. Distinct from tt-0013 (spotting an uptrend), tt-0000 (a trend break) and tt-0001 (one candle's parts).
+- Winner check 2026-12-25 (morning): median of the last 10 uploads about 84 views (3 times = 252); none at least 48 hours old reached it (best: 'Who Was Buying Above the High?' 173). No new winner, no follow-ups added.
