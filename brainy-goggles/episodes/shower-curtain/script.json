@@ -1,0 +1,175 @@
+{
+ "title": "Why Does Your Shower Curtain Attack You? #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "object",
+  "first_line": "Your shower curtain ATTACKS you!",
+  "rejected": [
+   "Why is this curtain hugging your leg? (a plain why question: the old opening that lost half the viewers)",
+   "This curtain WANTS you. Even in cold water. (two ideas in line 1, the feeling word is word 3 but the line runs past 2 s)"
+  ],
+  "learned_from": "Object's turn in the test (face 8, object 7). Knuckles' follow-ups Ring finger (7/7, 1,543 at 2 days) and Hum (6/7, 1,003 at 11 h) sit at or under the middle while Floaters (2,077 at 23 h) is above: strong demand is not enough, so the first 3 s must show the thing happening to YOU on a real object (the curtain slaps the hero's leg in frame 0) and the second surprise (cold water too) lands by about 3 s."
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Shower curtains for no reason😭 #shorts",
+    2278666
+   ],
+   [
+    "Why do you get attacked by the shower curtain?? 🛁",
+    387810
+   ],
+   [
+    "Why Your Shower Curtain Keeps Sticking to You (And How to Stop It!)",
+    5508
+   ],
+   [
+    "Why Does Your Shower Curtain Stick to You? 🚿",
+    2230
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why does the shower curtain blow in",
+  "notes": "two wordings ('why does the shower curtain blow in', 'why does the shower curtain stick to you'), titles and view counts only, published after 25 Jun 2025. One 1M+ Short (a skit, 2.28M) and one at 0.39M, so demand 1. Felt in 3 s: it happens in your own shower and the curtain slaps your leg on screen. That's me: the clingy cold curtain. Own angle: the cold-water test that rules out hot air, then the sideways whirl; titles alone cannot prove the 0.39M Short's reveal differs, so this part is a judgment. Also checked: stars when you stand up fast 4/7, eyes water when you yawn 5/7."
+ },
+ "sources": [
+  "Scientific American, Why Does the Shower Curtain Move Toward the Water?, scientificamerican.com/article/why-does-the-shower-curta/: David Schmidt, University of Massachusetts Amherst; 'the curtain will suck inward toward a cold shower, too'; 50,000 cells, 'ran the modified Fluent software for two weeks on my home computer' for 30 seconds of shower time; the spray 'drove a vortex', 'a bit like a sideways dust devil', its low-pressure center 'pulls the shower curtain in'; fix: 'sew weights in the bottom' or magnets with a metal tub",
+  "NPR, Arggh! Why Does the Shower Curtain Attack Me? (4 Nov 2006), npr.org/2006/11/04/6430581: the hot-air theory 'overlooks one important fact. The curtain does the same thing in a cold shower'; 'The pressure at the center of this vortex is very low'; the question is not settled",
+  "Popular Science, Why Do Shower Curtains Billow Inward?, popsci.com/why-do-shower-curtains-billow-inward-0/: Schmidt's 2001 computer model, 'a sideways dust devil' with low pressure in the eye; never tested in a real shower; Eastwell 2007: hot water gives a bigger effect than cold",
+  "Discover, The Tornado in the Shower (Oct 2001), discovermagazine.com/the-tornado-in-the-shower-14862: falling drops slow by drag and pull the air around them into a 'tornadolike vortex'"
+ ],
+ "lines": [
+  {
+   "text": "Your shower curtain ATTACKS you!"
+  },
+  {
+   "text": "Even in COLD water! So it's not hot air."
+  },
+  {
+   "text": "Best idea? Your shower makes a sideways tornado."
+  },
+  {
+   "text": "The falling drops drag air down with them."
+  },
+  {
+   "text": "It curls back up and spins, like a wheel."
+  },
+  {
+   "text": "The middle of that spin pushes less."
+  },
+  {
+   "text": "So the room air shoves your curtain in."
+  },
+  {
+   "text": "An engineer's computer took two weeks to show it."
+  },
+  {
+   "text": "Fix? Put weights or magnets on the bottom."
+  },
+  {
+   "text": "Does yours grab your leg? Mine does. Because..."
+  }
+ ],
+ "hook_chain": [
+  [
+   0.0,
+   0,
+   "frame 0: a huge grinning pink curtain already bulging onto the shocked hero in the shower, water falling: is that MY curtain?"
+  ],
+  [
+   1.12,
+   0,
+   "on 'ATTACKS' it lunges and slaps him, burst: what is it doing?"
+  ],
+  [
+   2.3,
+   1,
+   "close on the hero; the knob snaps to blue, a snowflake and COLD! on 'COLD' (2.52): second surprise, so it's not the heat?"
+  ],
+  [
+   3.65,
+   1,
+   "a big steam cloud HOT AIR? pops; a red X lands on 'hot' (4.44): then what IS it?"
+  ],
+  [
+   5.34,
+   2,
+   "side view of the shower, BEST IDEA tag on 'Best': what's the idea?"
+  ],
+  [
+   7.6,
+   2,
+   "a big spinning whirl pops between the water and the curtain on 'tornado' (7.84): a tornado in my shower?"
+  ],
+  [
+   8.84,
+   3,
+   "three big drops with faces fall; air arrows ride down with them from 'air' (10.08): where does the air go?"
+  ],
+  [
+   11.21,
+   4,
+   "the air path curls round into a loop, spins on 'spins' (12.32), a wheel pops on 'wheel' (13.55): so what does the spin do?"
+  ],
+  [
+   13.88,
+   5,
+   "very close on the loop; a weak little puff in its middle from 'middle' (14.04), LESS PUSH on 'less' (15.44): less push means...?"
+  ],
+  [
+   16.2,
+   6,
+   "outside the shower: a ROOM AIR cloud shoves arrows into the curtain from 'shoves' (17.04); it lunges onto the hero on 'in' (17.92)"
+  ],
+  [
+   18.46,
+   7,
+   "a computer runs the whirl; a calendar flips day 1 to 14, 2 WEEKS on 'two weeks' (20.08): someone really tested this?"
+  ],
+  [
+   21.58,
+   8,
+   "FIX: weights thud onto the hem on 'weights' (22.4), a magnet on 'magnets' (22.84), the curtain hangs still: how do I stop mine?"
+  ],
+  [
+   24.12,
+   9,
+   "hero squints at you 'Does yours grab your leg?' (comment); the curtain swoops on him, facepalm on 'Mine' (25.44)"
+  ],
+  [
+   26.36,
+   9,
+   "'Because...' cuts back to the frame-0 picture and runs into 'Your shower curtain ATTACKS you!'"
+  ]
+ ],
+ "hook_chain_note": "checked with the real word times after the import: the longest stretch with nothing new is about 2.2 s (11.2-13.5 s, while the air loop draws itself and spins). Second surprise at 2.52 s ('COLD'), the reveal ('tornado') at 7.84 s.",
+ "qa_fixed": [
+  "contact sheet 1: the COLD! tag sat over the hero's goggles and the knob was hidden behind the curtain: moved both left onto the curtain and drew them in front",
+  "a stray tiny arrow showed in the side-view shot before 'tornado' (the whirl at size zero): it now appears only from 'tornado'; whirl made bigger (r 170 -> 200) so it fills a third of the width",
+  "the falling drops were too small to read and their faces vanished: 2.1 -> 3.4",
+  "the 'curls back up' shot opened almost empty (a tiny arc): the loop now starts 40 % drawn",
+  "weights and magnet on the hem were tiny: 0.95 -> 1.35 and 0.85 -> 1.3",
+  "safe-zone sheet: the ROOM AIR cloud poked into the left band: moved right; the thumbs-up hero in the FIX shot stood in the bottom band with the caption over his face: moved him up onto the tub ledge; the arms-crossed hero in the HOT AIR shot had the caption beside his face: moved him up. Re-checked: faces, props, tags and captions inside x 100-880, y 220-1500"
+ ],
+ "md5": "6c66afcbd8869f00b467873f02b534a2"
+}

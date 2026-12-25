@@ -1,0 +1,70 @@
+{
+ "duration": 27.12,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your shower curtain ATTACKS you!",
+   "start": 0.14,
+   "end": 2.257
+  },
+  {
+   "i": 1,
+   "text": "Even in COLD water! So it's not hot air.",
+   "start": 2.277,
+   "end": 5.4
+  },
+  {
+   "i": 2,
+   "text": "Best idea? Your shower makes a sideways tornado.",
+   "start": 5.42,
+   "end": 8.8
+  },
+  {
+   "i": 3,
+   "text": "The falling drops drag air down with them.",
+   "start": 8.92,
+   "end": 11.267
+  },
+  {
+   "i": 4,
+   "text": "It curls back up and spins, like a wheel.",
+   "start": 11.287,
+   "end": 13.937
+  },
+  {
+   "i": 5,
+   "text": "The middle of that spin pushes less.",
+   "start": 13.957,
+   "end": 16.26
+  },
+  {
+   "i": 6,
+   "text": "So the room air shoves your curtain in.",
+   "start": 16.28,
+   "end": 18.52
+  },
+  {
+   "i": 7,
+   "text": "An engineer's computer took two weeks to show it.",
+   "start": 18.54,
+   "end": 21.64
+  },
+  {
+   "i": 8,
+   "text": "Fix? Put weights or magnets on the bottom.",
+   "start": 21.66,
+   "end": 24.177
+  },
+  {
+   "i": 9,
+   "text": "Does yours grab your leg? Mine does. Because...",
+   "start": 24.197,
+   "end": 27.12
+  }
+ ]
+}

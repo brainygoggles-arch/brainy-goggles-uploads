@@ -998,7 +998,14 @@
     "comments": 2,
     "note": "above the early middle (1,303); public count, read 25 Dec 00:57 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 2077,
+    "likes": 44,
+    "comments": 2,
+    "source": "public count",
+    "note": "above the day-1 middle (1,560)"
+   },
    "final": null
   },
   {
@@ -1013,7 +1020,13 @@
    "script": "episodes/hum-nose-pinched",
    "viral_check": 6,
    "follow_up_of": "CfLzZBK4kQw",
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1003,
+    "likes": 9,
+    "comments": 0,
+    "note": "under the early middle (1,306); viral check 6/7; public count, read 25 Dec 12:55 UTC"
+   },
    "day1": null,
    "final": null
   }

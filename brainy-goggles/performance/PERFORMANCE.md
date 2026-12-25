@@ -102,6 +102,7 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 25 Dec 2026: Knuckles' two follow-ups scored high in the viral check but sit at or under the middle (Ring finger 7/7: 1,543 at 2 days; Hum 6/7: 1,003 at 11 h, early middle 1,306), while Floaters (face opening, a test on your own eyes) is above it (2,077 at 23 h). Demand alone is not enough; look at the first 3 s.
 - 24 Dec 2026: Knuckles (object opening, a test on your own hand in second 1, try it twice) is the channel's biggest Short so far: 27,506 public views at 47 h (day-1 14,335), about 20x the middle. Its ears-pop sister (also try-it-now) was above the day-1 middle (2,015). New finals: Jerk 53.7 % engaged, Onions 57.8 %, Snot 64.6 %, Stomach 58.3 %; in Jerk, Onions and Snot the steepest drop was at about 4-6.5 s (a second line that adds words but no new picture, a number, a repeated beat), so the 4-6 s moment must be a second surprise on screen.
 - 21 Dec 2026, first final numbers for the two winners: Spit 54.3 % engaged, 95 % viewed; Voice 54.1 %, 98.7 %. Their sisters Brain 57.2 %, 88 % and Eyelids 59.0 %, 69 % had MORE engaged
   but far fewer views. A hint only (4 Shorts): here the share watched to the end (and again) went with the big view counts, not the first-second number. So loops and things to test on yourself matter as much as line 1.
