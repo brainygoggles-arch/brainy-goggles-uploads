@@ -1,0 +1,193 @@
+{
+ "title": "Why Can't You Hum While Holding Your Nose? Try It #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.08,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "face",
+  "first_line": "Your hum DIES. Pinch your nose!",
+  "rejected": [
+   "Your hum DIES when you pinch your nose. (take 1: open_check said line 1 ended at 2.62 s, want about 2 s; shortened for the one allowed retake)",
+   "You can't hum with your nose pinched. (the queue's line; a plain statement, no feeling word early)",
+   "Pinch your nose and hum. It DIES. (an instruction first; the feeling word comes as word 6)"
+  ],
+  "learned_from": "Face's turn in the test (7 face, 7 object). Floaters (face opening, a test on your own body) is above the early middle (1,688 at 11 h); Knuckles (try-it-now) is the biggest Short (27.7k). Jerk, Onions and Snot lost most viewers at 4-6.5 s on a setup or repeated beat, so line 3 (about 4.5 s) is a new surprise on screen: the hum pours out of the nose."
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Can You Hum While Holding Your Nose? Try It! #Shorts",
+    3850393
+   ],
+   [
+    "You cannot hum while holding your nose",
+    31896
+   ],
+   [
+    "ลองบีบจมูกแล้วฮัมเพลงดู ทำไม่ได้!",
+    27505
+   ],
+   [
+    "Duvido você fazer HMMM com o nariz tapado… testa aí",
+    23377
+   ],
+   [
+    "Why Can't You Hum While Holding Your Nose?",
+    19646
+   ],
+   [
+    "You can't hum while holding your nose",
+    17027
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why can't you hum while holding your nose",
+  "notes": "two wordings ('can you hum while holding your nose', 'why can't you hum with your nose plugged'), titles and view counts only, published after 25 Jun 2025. One 1M+ Short (3.85M), the rest under 32k, so demand 1. Own angle: the proof (keep pinching, open your mouth, the sound comes back) and 'your throat is a buzzer that runs on air'; titles alone cannot prove the reveals differ, so this part is a judgment. Last nose Shorts were 18-19 Dec, so not a day after another nose Short."
+ },
+ "hook_chain": [
+  [
+   0.0,
+   0,
+   "frame 0: one huge hero face, fingers pinching his nose, cheeks puffed, a dazed note beside him; no words on screen: is MY hum going to die?"
+  ],
+  [
+   0.64,
+   0,
+   "on 'DIES' the note gets X eyes and drops; 'Pinch your nose!' (1.4): you start the test"
+  ],
+  [
+   2.5,
+   1,
+   "'Try it': thumbs-up, then at 2.9 the hero hums with eyes shut and notes float up: you hum along"
+  ],
+  [
+   5.1,
+   1,
+   "on 'gone' the hand clamps his nose, the notes drop dead, '!': the second surprise, on you"
+  ],
+  [
+   6.4,
+   2,
+   "very close: notes pour OUT of his nostrils from 'comes' (7.4), NOSE! tag at 8.1: from my nose?"
+  ],
+  [
+   8.9,
+   3,
+   "a finger slides under his nose; wind puffs hit it on 'Hum' (10.2), FEEL IT at 10.8: you test it on your own finger"
+  ],
+  [
+   11.8,
+   4,
+   "a zipper zips his lips on 'shut' (12.0); an EXIT sign by his nose on 'only' (13.5): so what if the exit closes?"
+  ],
+  [
+   14.7,
+   5,
+   "the hand clamps on 'Pinch', cheeks balloon on 'trapped' (16.1), TRAPPED: then what happens to the hum?"
+  ],
+  [
+   17.0,
+   6,
+   "a buzzer with a face pops on his throat on 'buzzer' (17.7); air arrows rush up through it on 'air' (18.6), it buzzes: a buzzer that needs air?"
+  ],
+  [
+   19.3,
+   7,
+   "the arrows fade, the buzzer goes still and sad, NO AIR; red X on 'buzz' (20.7): so how do I get it back?"
+  ],
+  [
+   21.2,
+   8,
+   "still pinching, his mouth pops open on 'open' (22.2): will it work?"
+  ],
+  [
+   23.1,
+   9,
+   "notes burst out of his mouth, sparkles, BACK! on 'back' (24.0): the proof"
+  ],
+  [
+   24.6,
+   10,
+   "hero squints at you, a stopwatch ticks to 1 on 'one' (25.7): how long did yours last? (comment)"
+  ],
+  [
+   26.8,
+   11,
+   "hero shrugs 'Mine quit fast', then the frame-0 face on 'Because...' (27.9) runs into 'Your hum DIES. Pinch your nose!'"
+  ]
+ ],
+ "sources": [
+  "StudySmarter, Nasal Sound, studysmarter.co.uk/explanations/english/phonetics/nasal-sound/: 'A nasal sound is produced with a lowered velum, allowing air to flow through the nose'; '[m] is an example of a nasal consonant'; 'hum a [m] sound to yourself, and then hold your nose closed. The sound stops!'",
+  "Joe Wolfe, UNSW Voice Acoustics, newt.phys.unsw.edu.au/jw/voice.html: the energy to start and maintain the vocal folds' vibration 'is extracted from the energy of the air flow through the larynx and the pressure difference across it'; 'Lower the velum and you connect the nasal pathway to the mouth'",
+  "Grunge, Why It's Impossible To Hum When Holding Your Nose, grunge.com/1162247: 'humming, as opposed to singing, always pushes air through the nose'; 'Producing sound requires passing air through the vocal chords'"
+ ],
+ "lines": [
+  {
+   "text": "Your hum DIES. Pinch your nose!"
+  },
+  {
+   "text": "Try it. Mmmmm... gone!",
+   "caps": "try|it|mmmm=Mmmmm|gone"
+  },
+  {
+   "text": "Wait. Your hum comes out of your NOSE!"
+  },
+  {
+   "text": "Finger under your nose. Hum. Feel the wind?"
+  },
+  {
+   "text": "Lips shut? Your nose is the only way out."
+  },
+  {
+   "text": "Pinch it, and the air is trapped."
+  },
+  {
+   "text": "Your throat is a buzzer that runs on air."
+  },
+  {
+   "text": "No air moving? No buzz."
+  },
+  {
+   "text": "Keep pinching, and open your mouth."
+  },
+  {
+   "text": "The sound comes right back!"
+  },
+  {
+   "text": "Could you hum even one second?"
+  },
+  {
+   "text": "Mine quit fast. Because..."
+  }
+ ],
+ "hook_chain_note": "checked with the real word times after the import: nothing flat for more than 3 s (longest stretch without a new picture or reveal: 2.5-5.1 s, which is the hum the viewer does along with the hero). The second surprise lands at 5.1 s ('gone'), the reveal shot at 6.4 s.",
+ "qa_fixed": [
+  "open_check on take 1: line 1 ('Your hum DIES when you pinch your nose.') ended at 2.62 s (want about 2 s): shortened it to 'Your hum DIES. Pinch your nose!' and made the one allowed retake: now ends 1.20 s (open_check counts the first sentence), pause inside 0.16 s / 0.03 s, OPENING SOUND OK",
+  "first sheet: the pinching arm was a huge diagonal bar across the face and covered the mouth: redrew the hand smaller, coming in from the right edge, with the thumb above the mouth",
+  "open mouth (proof shots) was half under the thumb: moved the mouth down",
+  "the throat 'buzzer' sat on his belly: moved it up onto the neck and made it bigger (0.85 -> 1.25)",
+  "'No air moving' shot: the arm crossed the buzzer and the NO AIR pill: removed the pinch there, moved the pill and the red X clear",
+  "notes bursting out of the mouth flew up over his eyes: they now fly out sideways from the mouth",
+  "EXIT sign ran off the right edge (outside the safe zone) and was too small; then its arrow crossed his eye: moved it beside the nose, 1.25x, short arrow",
+  "stopwatch on the comment question was too small to read: 0.85 -> 1.7",
+  "safe-zone sheet: frame 0's cheek and the dying note, and the stopwatch shot's face, poked under the left band: shifted both right; re-checked, all faces, props, tags and captions inside x 100-880, y 220-1500"
+ ],
+ "md5": "9b24015f84aabc5b8836149c4c71c134"
+}

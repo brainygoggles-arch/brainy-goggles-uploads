@@ -593,15 +593,23 @@
   {
    "date": "2026-12-25",
    "topic": "Why you can't hum with your nose pinched",
-   "premise": "hum with your mouth shut, pinch your nose and the hum dies within a second or two: a hum's air leaves through your nose; with the mouth shut and the nose pinched the air has nowhere to go, so the buzz stops",
-   "example": "(to be filled after the script)",
-   "sources": [],
+   "premise": "hum with your lips shut and pinch your nose: the hum dies; a hum's air leaves through your nose (feel it on a finger under your nose); with the lips shut the nose is the only way out, so pinching traps the air; your throat is a buzzer that runs on air: no air moving, no buzz; keep pinching and open your mouth: the sound comes right back",
+   "example": "frame 0: one huge hero face, fingers pinching his nose, cheeks puffed, a dazed music note that dies (X eyes) and drops on 'DIES'; thumbs-up 'Try it'; hero hums with eyes shut, notes float up, the hand clamps on 'gone' and the notes drop dead; very close, notes pour out of his nostrils, NOSE! tag; a finger under his nose, wind puffs, FEEL IT; a zipper zips his lips, EXIT sign by the nose; the hand clamps, cheeks balloon, TRAPPED; a buzzer with a face on his throat, air arrows rush up through it; arrows fade, buzzer sad, NO AIR, red X; still pinching, mouth pops open; notes burst out of the mouth, BACK!; hero squints, stopwatch '1 SEC?'; shrug 'Mine quit fast'; back to the frame-0 face on 'Because...' (loop)",
+   "sources": [
+    "studysmarter.co.uk/explanations/english/phonetics/nasal-sound/ (a nasal sound is made with a lowered velum, air flows through the nose; [m] is a nasal consonant; hum an [m] and hold your nose closed: the sound stops)",
+    "newt.phys.unsw.edu.au/jw/voice.html (UNSW Voice Acoustics: the energy to start and keep the vocal folds vibrating comes from the air flow through the larynx and the pressure difference across it; lowering the velum connects the nasal pathway)",
+    "grunge.com/1162247 (humming always pushes air through the nose; producing sound requires passing air through the vocal cords)"
+   ],
    "status": "planned",
    "slug": "hum-nose-pinched",
    "slot": "morning",
    "series": null,
    "viral_check": 6,
-   "follow_up_of": "CfLzZBK4kQw"
+   "follow_up_of": "CfLzZBK4kQw",
+   "opening": "face",
+   "test": "simple-first-second",
+   "voice": "ElevenLabs Mike Mills (take 2)",
+   "title": "Why Can't You Hum While Holding Your Nose? Try It #shorts"
   }
  ]
 }
