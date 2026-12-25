@@ -86,8 +86,13 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: look at this white screen and squiggles drift by; they are INSIDE your eye, shadows of tiny clumps in the clear jelly, and they slide away when you try to look at one. Our angle: the white-screen test and the chase, not the "when to see a doctor" talks of the 1M+ Shorts.
    Careful: say "usually harmless"; no fear and no medical advice. Sources: my.clevelandclinic.org (eye floaters), aao.org (what are floaters and flashes), nei.nih.gov (floaters).
 
+13. [x] (2026-12-25) **Why your shower curtain blows in at you.** (new topic, evening run 25 Dec: no [ ] topic left and no series topic queued; viral check 6/7: "Shower curtains for no reason" 2.28M (skit), "Why do you get attacked by the shower curtain??" 0.39M; also checked: seeing stars when you stand up fast 4/7 (0.76M, 50k; no safe try-it), eyes water when you yawn 5/7 (0.48M, 0.10M; close to the yawn Short))
+   Surprise: it comes at you even with COLD water, so it's not hot air rising. Best idea: the falling spray drags air down and it spins in a sideways whirl (like a dust devil); the low-push middle lets the room air shove the curtain in. Careful: a computer model (Schmidt, UMass Amherst, 2001), never tested in a real shower; say "best idea". Fix: weights or magnets at the bottom.
+   Sources: scientificamerican.com/article/why-does-the-shower-curta/, npr.org/2006/11/04/6430581, popsci.com/why-do-shower-curtains-billow-inward-0/, discovermagazine.com/the-tornado-in-the-shower-14862.
+
 ## Ideas (not approved yet)
-- New candidates, 24 Dec 2026 (evening run; not checked yet): the shower curtain blows in at you · chapped lips in winter · seeing stars when you stand up fast · a side stitch when you run · your eyes water when you yawn
+- Checked 25 Dec 2026: seeing stars when you stand up fast 4/7 · eyes water when you yawn 5/7
+- New candidates, 24 Dec 2026 (evening run; not checked yet): chapped lips in winter · seeing stars when you stand up fast · a side stitch when you run · your eyes water when you yawn
 - Checked 23 Dec 2026: teeth chatter in the cold 4/7 (best similar Short 0.26M)
 - Checked 21 Dec 2026: eyelid twitch 5/7 (5.2M, 0.9M) · goosebumps 5/7 (9.1M, 0.45M)
 - Your sweat just quit (series; true danger is heatstroke, so hard to keep light) · snoring that does not wake you · embarrassing memories at night (mind topics have been average here: 1,200-1,600 views)

@@ -612,6 +612,21 @@
    "title": "Why Can't You Hum While Holding Your Nose? Try It #shorts",
    "url": "https://www.youtube.com/shorts/f20cgSv0vVc",
    "retention_test": true
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Why your shower curtain blows in at you (even with cold water; the spray's sideways whirl)",
+   "premise": "your shower curtain comes at you and sticks to your leg; it happens with cold water too, so it isn't hot air rising; best idea (a 2001 computer model): falling drops drag air down, it curls back and spins in a sideways whirl, the middle of the whirl has lower pressure so the room air pushes the curtain in; fix: weights or magnets at the bottom",
+   "example": "a doodle hero in a pastel bathroom; the curtain bulges in and slaps his leg; tap turned to cold, it still comes",
+   "status": "planned",
+   "style": "brainy-goggles",
+   "run": "evening",
+   "sources": [
+    "scientificamerican.com/article/why-does-the-shower-curta/",
+    "npr.org/2006/11/04/6430581/arggh-why-does-the-shower-curtain-attack-me",
+    "popsci.com/why-do-shower-curtains-billow-inward-0/",
+    "discovermagazine.com/the-tornado-in-the-shower-14862"
+   ]
   }
  ]
 }
