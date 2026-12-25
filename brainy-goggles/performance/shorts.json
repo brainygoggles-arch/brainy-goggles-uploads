@@ -1029,6 +1029,18 @@
    },
    "day1": null,
    "final": null
+  },
+  {
+   "id": "5AH61ECYQPw",
+   "title": "Why Does Your Shower Curtain Attack You?",
+   "published": "2026-12-25T14:00:17Z",
+   "early": null,
+   "day1": null,
+   "final": null,
+   "opening": "object",
+   "test": "simple-first-second",
+   "series": null,
+   "script": "brainy-goggles/episodes/shower-curtain/"
   }
  ]
 }
