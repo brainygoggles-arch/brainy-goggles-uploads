@@ -713,6 +713,25 @@
    "title": "One chart says up, one says down. Which is right? #shorts",
    "url": "https://www.youtube.com/shorts/BqYUXzNc37Q",
    "qc": "APPROVED (2026-12-25): topic distinct 5 (first Short on chart timeframes; tt-0013 teaches spotting an uptrend, tt-0000 a trend break, tt-0001 one candle's parts; none of the channel's other uploads covers timeframes) · clear objective 5 · accurate 5 (a candle covers a set time: TradingView Help Center + Fidelity; trend depends on the time interval: For Dummies + Nasdaq + TD Ameritrade Ticker Tape; no real prices, dates or statistics) · original script 5 · chart examples correct 5 (today's day candle is built from exactly the 5-minute candles shown; both hook tags always match; the day chart climbs, the 5-minute chart slides) · visuals explain the idea 5 (viewfinder zoom on the mountain and into the day candle) · narration clear 5 (ElevenLabs Mike Mills eLearning, one take, 103 words, 37.66 s, word times from the take) · subtitles readable 5 · technically valid 5 (1080x1920, 37.66 s, 3.6 MB, audio present, -14.4 LUFS integrated) · licensed assets only 5 (code-drawn, OFL fonts) · no advice/hype 5 (no buy/sell, targets or predictions; 'neither knows what comes next') · not repetitive 5. QA fixes: pen circles moved from the panels (they covered axis labels and chips) to the Up/Down chips; hook price tags made identical at every frame (A's newest candle is built from B's candles); more headroom so the hikers no longer touch the 'Hypothetical example' tag; 5-minute day now ends on falling candles; close-up arrow and 'Down' chip lifted off the hiker; 'Far back: up' and 'Up close: down' moved off the arrows and hiker; 'weeks of climbing' moved off the trend line; the empty 'window opening' replaced by a camera push into today's candle; 'sliding down' note replaced by an arrow timed to the candles; fog in the callback moved beside the newest candles instead of over them. Narration QC: right voice_id; captions = spoken words only; take = approved script (103 words, 11 lines, ElevenLabs word list matches); timing built from the take's own word times; final MP4 audio present and full length."
+  },
+  {
+   "id": "tt-0026",
+   "date": "2026-12-25",
+   "category": "terminology",
+   "topic": "Bull market and bear market (a long, big rise vs a long, big fall; many people call a fall of about 20% from the top a bear market)",
+   "subtopic": "bull vs bear market, the 20% rule of thumb, the horns-up / paws-down way to remember it",
+   "learning_objective": "Understand that a bull market means prices across the market rise for a long stretch and a bear market means they fall for a long stretch, that a common rule of thumb calls a drop of about 20% or more from a recent high a bear market (and a 20% rise from a low a bull market), that one easy way to remember the names is a bull's horns pushing up and a bear's paws swiping down, and that the labels describe the past and do not tell you when the move will end.",
+   "core_explanation": "",
+   "hook": "",
+   "example": "",
+   "chart_demo": "",
+   "visual_method": "",
+   "why_distinct": "tt-0021 explained what 'the market' number (an index) is; tt-0013 spotted an uptrend on one chart; tt-0018 was about swing size; tt-0025 was timeframes. None named the long, big market-wide rise or fall or taught the 20% rule of thumb.",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "qc": ""
   }
  ]
 }
