@@ -1,0 +1,184 @@
+{
+ "title": "Find Your Blind Spot: Make This Dot Vanish #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "object",
+  "first_line": "This dot can VANISH. Try it.",
+  "rejected": [
+   "You're blind in one spot. Right now. (face; a claim with nothing moving on screen)",
+   "Your brain is HIDING a hole from you. (the feeling word is word 4 but no picture can show it in second 1)"
+  ],
+  "learned_from": "Object's turn in the test (face 9, object 8). Floaters and Ears pop (a test on your own body in second 1) beat the middle while Hum and Shower curtain sat under it; Brain freeze's and Nose's finals show the steepest drop in the first 3 s, so line 1 is 4 words plus 'Try it', the dot is on screen and wobbling in frame 0, and the vanish happens on screen at about 8 s with the line staying whole."
+ },
+ "sources": [
+  "Scientific American, Mind the Gap (2008), scientificamerican.com/article/mind-the-gap-2008-05/: the optic disk is 'a small patch of retina ... devoid of receptors'; 'The region corresponding to the disk is \"filled in\" by the background color'; 'The missing segment of the line appears complete'; 'the other eye usually compensates'; filling-in is local",
+  "University of Colorado Physics Lab demo, The Blind Spot, physicslabs.colorado.edu/demos/optics/the-eye/the-eye/blind-spot/: 'the region where the optic nerve exits the retina with no photoreceptors'; 'close left eye, look at X, and the O disappears at the correct viewing distance'; 'the brain actively fills in missing visual information'",
+  "Hanover College ISLE, Blind Spot, isle.hanover.edu/Ch03Eye/Ch03BlindSpot.html: 'The optic disk is the part of the retina where the optic nerve leaves the eye and heads to the brain'; 'In the optic disk, there are no receptor cells'; 'the blind spot on the left eye does not correspond to the same region in space as the blind spot on the right eye'; 'Higher areas of visual processing \"fill in\" the blind spot'"
+ ],
+ "lines": [
+  {
+   "text": "This dot can VANISH. Try it."
+  },
+  {
+   "text": "Close your left eye. Stare at the X.",
+   "caps": "close|your|left|eye|stare|at|the|x"
+  },
+  {
+   "text": "Move your phone slowly closer."
+  },
+  {
+   "text": "Gone! But the line didn't break."
+  },
+  {
+   "text": "Your brain just drew it in."
+  },
+  {
+   "text": "That's because there's a hole in your eye."
+  },
+  {
+   "text": "It's where your eye's cable to your brain plugs in."
+  },
+  {
+   "text": "No seeing cells there. Not one."
+  },
+  {
+   "text": "So your brain quietly paints over it."
+  },
+  {
+   "text": "With both eyes open, each one covers the other's hole."
+  },
+  {
+   "text": "Did yours vanish? Look again."
+  }
+ ],
+ "hook_chain": [
+  [
+   0.0,
+   0,
+   "frame 0: the test card, X left, a red dot with a face on a line, wobbling: a dot that can vanish?"
+  ],
+  [
+   1.14,
+   0,
+   "'VANISH': the dot flickers see-through, gasps, '!' pops: wait, it really can?"
+  ],
+  [
+   1.94,
+   0,
+   "'Try it': the hero's head rises behind the card, smiling: what do I do?"
+  ],
+  [
+   2.87,
+   1,
+   "'Close': he squeezes his left eye shut (you copy him)"
+  ],
+  [
+   4.58,
+   1,
+   "'X': the X pulses, his open eye locks on it: stare..."
+  ],
+  [
+   5.0,
+   2,
+   "the card starts coming closer, arrows push in, the dot sweats on 'slowly' (6.18): it's about to go"
+  ],
+  [
+   7.86,
+   3,
+   "'Gone!': the dot poofs (and vanishes on YOUR screen): second surprise"
+  ],
+  [
+   8.94,
+   3,
+   "'line': the line glows, whole; NO GAP on 'break' (9.58): how is the line still there?"
+  ],
+  [
+   10.32,
+   4,
+   "a pink brain with a pencil draws the gap shut on 'drew' (11.02): my brain fakes it?"
+  ],
+  [
+   12.02,
+   5,
+   "giant eyeball; a black hole pops at its back on 'hole' (13.06): there's a HOLE in my eye?"
+  ],
+  [
+   14.09,
+   6,
+   "a spark races along the cable from eye to brain on 'cable' (14.9), it snaps in on 'plugs' (15.86)"
+  ],
+  [
+   16.66,
+   7,
+   "seeing cells with faces line up, a gap where the cable leaves; 0 pops on 'Not' (18.02)"
+  ],
+  [
+   18.9,
+   8,
+   "the brain rolls paint over a black hole on 'paints' (20.34): sneaky"
+  ],
+  [
+   21.38,
+   9,
+   "two view circles, a hole in each; they fill on 'covers' (23.14), the hero laughs"
+  ],
+  [
+   24.34,
+   10,
+   "back on the test card, '?' on 'vanish' (24.74), then the exact frame-0 card on 'Look again' -> 'This dot can VANISH.'"
+  ]
+ ],
+ "hook_chain_note": "checked with the real word times after the import: nothing flat for more than 3 s (longest stretch without a new picture or reveal: 5.0-7.86, the card coming closer with the arrows wiggling and the sweat drop at 6.18, so 1.7 s between visible changes). Second surprise: the dot vanishes at 7.86 s (the closer push starts at 5.0 s); 'Try it' brings the hero in at 1.94 s. The cause lines ride on pictures (brain with a pencil, hole popping, spark on the cable, a 0 among the cells, the paint roller).",
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "How To Find Your Blind Spot",
+    3080650
+   ],
+   [
+    "There's a Hole in Your Eye You've Never Noticed",
+    1421732
+   ],
+   [
+    "Ce canard va disparaître sous tes yeux (fais le test)",
+    638973
+   ],
+   [
+    "Can You Actually See Your Eye's Blind Spot?",
+    37648
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "find your blind spot",
+  "notes": "two wordings ('blind spot test eye', 'why do you have a blind spot in your eye'), short videos published after 26 Jun 2025, titles and view counts only (no videos watched). Two 1M+ Shorts on the same thing (3.08M, 1.42M), so demand 2. Felt on you: the test runs on YOUR eye from second 1 and the dot vanishes on your own screen. Own angle (a judgment from titles only): the line under the dot stays whole, so the brain draws it in, not only 'there is a hole'. Also checked: can't breathe while swallowing 5/7 (0.78M, 94k; too close to the ears-pop swallow test of 23 Dec) · water feels icy after mint gum 4/7 (4.86M POV skit; same reveal as the others, no try-it-now)."
+ },
+ "qa_fixed": [
+  "first sheet: the hero's whole body (closeup() draws him full length) stood in front of the test card and covered the X and the line in the 'close your eye' and 'Gone' shots: he is now drawn behind the card, so only his head peeks over it",
+  "frame 1.0 looked the same as frame 0 (retention check): added a '!' on 'VANISH' and the hero's head rising behind the card on 'Try it' (clipped so his legs never show under the card)",
+  "safe-zone sheet: the red dot (x 812, r 74) and the 'closer' push (zoom 0.12) put the dot under the app's right-hand buttons, which would spoil the real test: card re-laid out (X 165, dot 765), push 0.06, the dot stays inside x 100-880",
+  "safe-zone sheet: the eyeball's cornea (both eye shots), the right view circle and the last seeing cell sat under the right-hand band: eyeballs moved left and made smaller, circles r 250 -> 220, cells re-spaced, NO GAP and CABLE tags moved left",
+  "dot too small to read in frame 0 (r 56): r 74 with a bigger face (still small enough to fit inside the blind spot at phone distance)",
+  "brain and seeing cells too small: brain 0.95 -> 1.12, cells bigger"
+ ],
+ "narration_qc": "voice x2Mp3WLNhBEjiIBi4a4f (ElevenLabs Mike Mills, eleven_v4), one take (generation tXeuQOwRGrDYkQb7eQfA, 25.9 s); the take's own word list = script.json word for word (77 words, 11 lines; no Whisper model here); timing imported with --times; final MP4 has an AAC track 26.13 s, -14.6 LUFS, peak -0.9 dBFS; open_check on the final video: OPENING SOUND OK (line 1 ends 1.71 s, 200 Hz vs 140 Hz, +1.5 dB, first 2 s +1.9 dB).",
+ "md5": "0d7cdeda7ccea8765f83ac4925375a37"
+}
