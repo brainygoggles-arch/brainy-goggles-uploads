@@ -1,0 +1,64 @@
+{
+ "duration": 23.27,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "STOP licking! It makes your lips drier.",
+   "start": 0.23,
+   "end": 3.33
+  },
+  {
+   "i": 1,
+   "text": "Okay, lick them once. Now blow.",
+   "start": 3.554,
+   "end": 5.57
+  },
+  {
+   "i": 2,
+   "text": "Cold, right? That's your spit drying up.",
+   "start": 5.59,
+   "end": 8.402
+  },
+  {
+   "i": 3,
+   "text": "And it pulls water out of your lips.",
+   "start": 8.422,
+   "end": 10.69
+  },
+  {
+   "i": 4,
+   "text": "Worse, spit is made to break down food.",
+   "start": 10.71,
+   "end": 13.717
+  },
+  {
+   "i": 5,
+   "text": "So it nibbles at your lips too.",
+   "start": 13.737,
+   "end": 15.794
+  },
+  {
+   "i": 6,
+   "text": "Lip balm helps. Spit doesn't.",
+   "start": 15.814,
+   "end": 18.05
+  },
+  {
+   "i": 7,
+   "text": "Be honest. How many times did you just lick them?",
+   "start": 18.07,
+   "end": 20.85
+  },
+  {
+   "i": 8,
+   "text": "Dry lips just beg you to lick again.",
+   "start": 20.87,
+   "end": 23.21
+  }
+ ]
+}

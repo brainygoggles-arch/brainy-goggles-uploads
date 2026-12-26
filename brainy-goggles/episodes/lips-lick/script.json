@@ -1,0 +1,184 @@
+{
+ "title": "Why Does Licking Your Lips Make Them Drier? Try It #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "opening": {
+  "style": "face",
+  "first_line": "STOP licking! It makes your lips drier.",
+  "rejected": [
+   "Licking your lips makes them DRIER. (a plain statement; the feeling word is word 5)",
+   "Your lips are dry? Don't LICK them. (starts with a question; the result comes second)"
+  ],
+  "learned_from": "Face's turn in the test (8 face, 8 object). Floaters and Ears pop (face opening, a test on your own body in second 1) beat the early middle; Hum (6/7) and Shower curtain (6/7) sat under it: demand is not enough, so the test you feel (lick, blow: cold) lands at about 4 s, and Brain freeze's final shows its steepest drop in the first 3 s, so line 1 is short with STOP as word 1."
+ },
+ "sources": [
+  "Cleveland Clinic, Chapped Lips, my.clevelandclinic.org/health/diseases/22005-chapped-lips: 'your lips don't contain any oil glands'; frequent lip licking is a cause; 'wintertime can be especially brutal on your lips when the air is cold and dry'; lip balm or ointment and 'Avoiding licking, picking or biting at your lips'",
+  "Cleveland Clinic Health Essentials, How To Get Rid of Chapped Lips, health.clevelandclinic.org/how-to-get-rid-of-chapped-lips/: 'Once you put saliva on your lips, it actually makes them dry out faster and makes them drier overall'; 'enzymes in saliva that help you digest food can be irritating to your lips'",
+  "Healthline, Licking Lips, healthline.com/health/licking-lips: 'As the saliva quickly evaporates, lips will likely end up drier than before'; 'As saliva evaporates, it draws moisture away from the lips'; 'Saliva contains digestive enzymes, like amylase and maltase, which wear down the skin on the lips'; the lick-again 'vicious cycle'",
+  "Live Science, Why do lips get so chapped in winter?, livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter: enzymes in saliva 'can damage the lip skin itself'; lips have fewer oil glands and a thinner barrier",
+  "The Ohio State University Wexner Medical Center, Kiss chapped lips goodbye, health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye: 'Saliva doesn't add moisture to your skin, and frequent lip licking actually causes more irritation and worsens dryness'; saliva may 'contain some digestive enzymes that can aggravate the already-thin lip barrier'",
+  "UT Austin, Think Twice, sites.utexas.edu/think-twice/2019/06/25/does-licking-your-lips-make-them-drier/: licking helps only for a moment and 'might make things worse'; 'These enzymes can lead to additional dryness'",
+  "Wet skin feels cold when air moves over it because evaporating water takes heat with it (basic physics; the lick-and-blow test)"
+ ],
+ "lines": [
+  {
+   "text": "STOP licking! It makes your lips drier."
+  },
+  {
+   "text": "Okay, lick them once. Now blow."
+  },
+  {
+   "text": "Cold, right? That's your spit drying up."
+  },
+  {
+   "text": "And it pulls water out of your lips."
+  },
+  {
+   "text": "Worse, spit is made to break down food."
+  },
+  {
+   "text": "So it nibbles at your lips too."
+  },
+  {
+   "text": "Lip balm helps. Spit doesn't."
+  },
+  {
+   "text": "Be honest. How many times did you just lick them?"
+  },
+  {
+   "text": "Dry lips just beg you to lick again."
+  }
+ ],
+ "hook_chain": [
+  [
+   0.0,
+   0,
+   "frame 0: one huge hero face mid-lick, tongue swiping over cracked pink lips; no words on screen: why is he licking like that?"
+  ],
+  [
+   0.12,
+   0,
+   "the STOP sign slams in on 'STOP', the tongue darts back, eyes pop: why stop?"
+  ],
+  [
+   1.92,
+   0,
+   "extreme close on the lips; on 'drier' (2.46) the cracks spread and flakes pop: wait, licking does THAT?"
+  ],
+  [
+   3.47,
+   1,
+   "hero close, one tongue swipe on 'lick' (3.78), lips go shiny: you lick too"
+  ],
+  [
+   4.9,
+   1,
+   "on 'blow' he puckers, cheeks puff, cold puffs fly: what will I feel?"
+  ],
+  [
+   5.51,
+   2,
+   "very close: frost grows over his lips on 'Cold' (5.62), shiver, COLD! tag: the second surprise, felt on YOUR lips"
+  ],
+  [
+   7.18,
+   2,
+   "extreme close: wisps lift off the shiny lips on 'drying': where is the wet going?"
+  ],
+  [
+   8.34,
+   3,
+   "wisps tug blue water drops out of the lips from 'water' (9.3); lips shrink and crack on 'lips' (9.94): it STEALS water?"
+  ],
+  [
+   10.63,
+   4,
+   "'Worse': hero hands on cheeks, shocked: what could be worse?"
+  ],
+  [
+   11.26,
+   4,
+   "kitchen: three chomping spit drops eat a cracker; bites grow by 'food' (12.98): spit eats food?"
+  ],
+  [
+   13.66,
+   5,
+   "back on his lips: the same spit drops chomp the lip edge on 'nibbles' (14.1): gross, they eat MY lips"
+  ],
+  [
+   15.73,
+   6,
+   "a smiling lip balm tube swipes the lips on 'balm' (16.02), sparkles; a sad spit drop gets a red X on 'doesn't' (17.3)"
+  ],
+  [
+   17.99,
+   7,
+   "hero squints at you (sus); a tally counter clicks up from 'times' (19.34): how many times did YOU lick?"
+  ],
+  [
+   20.79,
+   8,
+   "extreme close cracked lips; the tongue sneaks out on 'beg' (21.94)"
+  ],
+  [
+   22.2,
+   8,
+   "on 'lick again' back to the frame-0 licking face: the loop into 'STOP licking!'"
+  ]
+ ],
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Stop Licking Your Lips. It Makes Them Drier",
+    585169
+   ],
+   [
+    "Do you know that licking your lips will make your lips more dry",
+    106943
+   ],
+   [
+    "Licking your lips makes it WORSE!?",
+    32949
+   ],
+   [
+    "Why Licking Your Lips Makes Them Drier?",
+    26766
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_in_3s": 2,
+   "thats_me_or_try": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why does licking your lips make them dry",
+  "notes": "two wordings ('why licking your lips makes them more chapped', 'why do lips get chapped in winter'), short videos published after 26 Jun 2025, titles and view counts only. No 1M+ Short; two with 100k+ (0.59M, 0.11M), so demand 1. Felt on you: your own lips, the lick-and-blow test by about 5 s. Own angle (a judgment from titles only): the cold test you feel at once, spit 'nibbling' your lips, and the lick-again loop. Also checked: orange juice after brushing 6/7 (2.08M, 1.26M, 0.93M) but our reveal would match theirs; a stubbed toe hurts a second late 5/7 (best 57k)."
+ },
+ "hook_chain_note": "checked with the real word times after the import: nothing flat for more than 3 s (longest stretch without a new picture or reveal: 17.99-19.34, the sus face before the counter starts, 1.35 s). Second surprise: frost and COLD! at 5.5-5.6 s (the blow puffs at 4.9 s lead into it). Cause lines ride on pictures (wisps pulling drops, chomping spit drops).",
+ "qa_fixed": [
+  "first sheet: the STOP sign (scale 1.25 at 740,430) sat on the hero's goggles: made it smaller and moved it up-right (0.92 at 762,345), face moved left to 440",
+  "COLD! tag at y 330 covered the goggles and forehead: moved it to the chest (y 1150), above the caption",
+  "vapor wisps rose straight up through the nose and eyes, and the water drops sat in his eyes like tears: wisps now leave the lip corners sideways, drops fly out sideways",
+  "nibble shot: the spit drops chewed air under his chin and the bites were too small to see: drops moved onto the lower lip edge, bites bigger",
+  "lip balm tube swiped across his neck: moved it to the lip line and made it bigger (1.35); sad spit drop and red X bigger",
+  "the lick shot framed the hero too small (r 280): closer (r 350)",
+  "tally counter too small to read: 1.05 -> 1.4, hero moved left",
+  "cracker and spit drops in the kitchen shot too small: cracker 1.25 -> 1.45, drops 1.25 -> 1.6",
+  "safe-zone sheet: in the four extreme lip close-ups his right eye sat under the app's right-hand buttons: head re-framed (r 560 -> 480, centre x 520 -> 440), eyes and lips now inside x 100-880"
+ ],
+ "narration_qc": "voice x2Mp3WLNhBEjiIBi4a4f (ElevenLabs Mike Mills, eleven_v4), one take (generation 1GmJmsEB8cse3QMIDPmh); the take's own word list = script.json word for word (66 words, 9 lines; no Whisper model here); timing imported with --times; final MP4 has an AAC track 23.25 s, -14.4 LUFS, peak -1.0 dBFS; open_check on the final video: OPENING SOUND OK (line 1 ends 1.30 s, 289 Hz vs 148 Hz, +2.5 dB, first 2 s +1.8 dB).",
+ "md5": "15d7da64526594e422d265f3412c5246"
+}
