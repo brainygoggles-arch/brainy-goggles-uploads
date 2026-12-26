@@ -758,9 +758,9 @@
         "Fidelity Learning Center, Simple Moving Average (SMA), https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/sma (average price over the period, smooths price data, lag)",
         "Arithmetic: (6+9+6)/3 = 7, (9+6+3)/3 = 6; all charts and scores hypothetical"
       ],
-      "status": "produced",
+      "status": "published",
       "title": "What's that smooth line on a stock chart? #shorts",
-      "url": "",
+      "url": "https://www.youtube.com/shorts/ZaMgQj0D4ME",
       "qc": "APPROVED (2026-12-26): topic distinct ✓ · clear objective ✓ · accurate (2 sources, arithmetic checked) ✓ · original script ✓ · chart examples correct (5-day average computed from the candles; line turns 3 candles after price) ✓ · visuals explain the idea ✓ · narration clear (ElevenLabs Mike Mills eLearning, one take; -14.3 LUFS) ✓ · subtitles readable ✓ · technically valid (37.96 s, 1080x1920, 3.7 MB, audio) ✓ · licensed assets only ✓ · no advice/hype ✓ · not repetitive ✓. Fixed in QA: 'Average 7/6' chips covering towers, '+ New' over the chart tag, 'Oldest' and 'Line: calmer' chips over candles, 'Line turns' over the price axis, struck-through label against the axis, end card giving away the answer and its chip over the hypothetical tag, header showing 'Six, nine, six' before it was said, the closing [pause] that the take dropped (0.35 s silence added, timing rebuilt)"
     }
   ]
