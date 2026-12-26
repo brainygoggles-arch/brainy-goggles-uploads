@@ -783,9 +783,9 @@
         "The Motley Fool, Rescuing Investors from Ignorance, SEC Suspends Trading in ZOOM Technologies, 26 Mar 2020, https://www.fool.com/investing/2020/03/26/recuing-investors-from-ignorance-sec-suspends-trad.aspx: the SEC temporarily suspended trading in ZOOM Technologies (ZOOM) over confusion with the similarly named Nasdaq-listed Zoom Video Communications (ZM) (lines 6-9)",
         "The app screen, the company 'Pebble Toys' (PBTY) and its chart are a hypothetical example. No real prices are shown. Nothing here suggests buying or selling any stock"
       ],
-      "status": "produced",
+      "status": "published",
       "title": "Why is Ford's stock just the letter F? #shorts",
-      "url": "",
+      "url": "https://www.youtube.com/shorts/Noqbxq8JHgM",
       "qc": "APPROVED (2026-12-26 evening). topic distinct: pass (no earlier Short on how a stock is named) · clear objective: pass · accurate: pass (Ford = F per Ford's shareholder site; ZM vs ZOOM and the 26 Mar 2020 SEC pause per Fortune and The Motley Fool; tape history per The Motley Fool) · original script: pass · chart examples correct: pass (hypothetical app + chart labelled, made-up companies) · visuals explain the idea: pass · narration clear: pass (ElevenLabs Mike Mills eLearning, one take, 0.55 s + 0.35 s pauses added, timing from the take's word times, all 105 words matched) · subtitles readable: pass · technically valid: pass (39.35 s, 1080x1920, 3.8 MB, -13.9 LUFS, audio present) · licensed assets only: pass (engine fonts OFL, code-drawn art, built-in music) · no advice/hype: pass · not repetitive: pass (new hook type, name squeeze + badge device). Fixed in QA: the hook's F fired on \"Ford's\" instead of \"F?\" (word-prefix match) so the circle was empty; company name clipped at both frame edges; label + stamp stayed put while the ZM/ZOOM cards swapped (wrong card); check mark collided with the watchdog line; 'Trading paused' stamp hid the word ZOOM; 'Tells you which stock' chip overlapped the hypothetical tag; teacher stepped forward over the ZOOM cards before the takeaway; tape panel empty for 1.3 s."
     }
   ]
