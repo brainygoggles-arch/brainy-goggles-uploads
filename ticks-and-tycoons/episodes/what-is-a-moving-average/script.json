@@ -1,0 +1,36 @@
+{
+  "title": "What's that smooth line on a stock chart? #shorts",
+  "topic": "What is a moving average (the smooth line on a chart is the average of the last few prices, updated every day)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.6,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "StockCharts ChartSchool, Moving Averages - Simple and Exponential, https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/moving-averages-simple-and-exponential: 'A simple moving average is formed by computing the average price of a security over a specific number of periods.' 'Old data is dropped as new data becomes available, causing the average to move along the time scale.' 'moving averages smooth the price data'; 'Because moving averages are based on past data, they tend to lag behind price data.'; 'A moving average doesn't predict price direction.' (supports lines 6-10)",
+    "Fidelity Learning Center, Simple Moving Average (SMA), https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/sma: 'It is simply the average price over the specified period.' 'SMAs are commonly used to smooth price data'; 'the more lag that is introduced between the SMA and the source' (supports lines 6, 8, 9)",
+    "Arithmetic: (6 + 9 + 6) / 3 = 7; (9 + 6 + 3) / 3 = 6 (lines 2-5)",
+    "No real stock, prices or dates are used. The quiz scores, every chart and its 5-day average are a hypothetical example. Nothing here predicts any price"
+  ],
+  "lines": [
+    { "text": "What's that smooth line following the price on a chart?", "key": "smooth line" },
+    { "text": "Start with your quiz scores.", "key": "quiz scores" },
+    { "text": "Six, nine, six. Guess the average!", "key": "Guess", "gap": 0.6 },
+    { "text": "Add them, divide by three: seven.", "key": "seven" },
+    { "text": "Next quiz, you get a three. The oldest score drops off.", "key": "drops off" },
+    { "text": "Nine, six, three. Now the average is six.", "key": "average is six" },
+    { "text": "That's a moving average: the average of the last few prices.", "key": "moving average" },
+    { "text": "Each day, a new price joins and the oldest leaves.", "key": "oldest leaves" },
+    { "text": "The line wiggles less than the price.", "key": "wiggles less" },
+    { "text": "But it's made of old prices, so it runs late.", "key": "runs late" },
+    { "text": "It shows where price has been, not where it's going.", "key": "has been", "gap": 0.45 },
+    { "text": "Which turns first: the price, or its line?", "key": "turns first" }
+  ]
+}

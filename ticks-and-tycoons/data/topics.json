@@ -747,17 +747,21 @@
       "topic": "What is a moving average (the smooth line on a chart is the average of the last few prices, updated every day)",
       "subtopic": "simple moving average: add the last few prices, divide by how many; each new day the oldest price drops off; smoother than price and always a little behind",
       "learning_objective": "Understand that the smooth line often drawn through a price chart is usually a moving average: the average of the last few prices (for example the last 5 days), recalculated every day as the newest price joins and the oldest drops off; that this makes it calmer than the price; and that because it is made of past prices it runs a little behind and does not show where price will go.",
-      "core_explanation": "",
-      "hook": "",
-      "example": "",
-      "chart_demo": "",
-      "visual_method": "",
+      "core_explanation": "The smooth line drawn through many price charts is often a moving average: add up the last few prices (for example the last 5 daily closes) and divide by how many there are. Each new day the newest price joins and the oldest drops off, so the average 'moves' along the chart (StockCharts ChartSchool; Fidelity). Averaging smooths the price, so the line wiggles less, but because it is made of past prices it lags behind price and does not predict where price goes next.",
+      "hook": "Before/after, asked as a beginner's question: 'What's that smooth line following the price on a chart?' (a pencil is already drawing a jumpy price line on graph paper in frame 0; an amber smooth line glides through it from 'smooth'; 'This smooth line?' chip on 'line', 'Price' chip on 'price')",
+      "example": "Hypothetical: quiz scores 6, 9, 6 (average 7); next quiz 3, the oldest 6 drops off, 9, 6, 3 (average 6); then a hypothetical daily chart with a 5-day moving average; a second hypothetical chart where price tops and the line turns 3 days later",
+      "chart_demo": "Hypothetical daily chart (1 candle = 1 day), 30 candles 100 -> 114 with an amber 5-day average line; the last 5 closes get dots and a 'Last 5 days' bracket that feed the line's newest point; a new candle forms ('+ New'), the oldest dot drops ('Oldest'), the line grows a point; pull back to the whole chart ('Price: jumpy' vs 'Line: calmer'). Second chart: climb to about 120, top, fall to 108; 'Price turns' at the top close, 'Line turns' 3 candles later, 'Later' bracket; 'Where price has been' arrow pointing left; 'Where it's going' struck through",
+      "visual_method": "leveling block towers as the main device (each quiz score is a tower of blocks; the tall tower's extra blocks hop onto the short ones until all are equally tall = the average; a new score card slides in and the oldest card tips over and drops off, then they level again); everyday objects = graph-paper notebook with spiral rings and a pencil drawing the price line (hook and closing loop), quiz score cards; on the chart: amber dots on the last 5 closes feeding the average point, 'New' / 'Oldest' chips; pen circles for price vs line turn; hook = pencil drawing on a notebook page with no headline (no animal heads, money-news banner, toy, viewfinder, hiker, twin charts, flags, plants, tags, coins, TV, phone, dots, coasters, yo-yos, chalk, fog); one wipe, one fade, no stamp",
       "why_distinct": "Queue empty, new basic lesson; no winner (median of last 10 uploads about 89 views, 3x = 267, none at least 48 h old reached it). No earlier Short (in this log or on the channel) covers any indicator or averages: tt-0013 spots an uptrend from peaks and dips, tt-0025 explains timeframes, tt-0023 percent change, tt-0018 swing size. This teaches what the averaged line is and why it lags.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "StockCharts ChartSchool, Moving Averages - Simple and Exponential, https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/moving-averages-simple-and-exponential (definition, old data dropped as new data arrives, smoothing, lag, does not predict)",
+        "Fidelity Learning Center, Simple Moving Average (SMA), https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/sma (average price over the period, smooths price data, lag)",
+        "Arithmetic: (6+9+6)/3 = 7, (9+6+3)/3 = 6; all charts and scores hypothetical"
+      ],
+      "status": "produced",
+      "title": "What's that smooth line on a stock chart? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-26): topic distinct ✓ · clear objective ✓ · accurate (2 sources, arithmetic checked) ✓ · original script ✓ · chart examples correct (5-day average computed from the candles; line turns 3 candles after price) ✓ · visuals explain the idea ✓ · narration clear (ElevenLabs Mike Mills eLearning, one take; -14.3 LUFS) ✓ · subtitles readable ✓ · technically valid (37.96 s, 1080x1920, 3.7 MB, audio) ✓ · licensed assets only ✓ · no advice/hype ✓ · not repetitive ✓. Fixed in QA: 'Average 7/6' chips covering towers, '+ New' over the chart tag, 'Oldest' and 'Line: calmer' chips over candles, 'Line turns' over the price axis, struck-through label against the axis, end card giving away the answer and its chip over the hypothetical tag, header showing 'Six, nine, six' before it was said, the closing [pause] that the take dropped (0.35 s silence added, timing rebuilt)"
     }
   ]
 }
