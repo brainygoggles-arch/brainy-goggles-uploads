@@ -61,3 +61,6 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
 13. [x] 2026-12-26 **What is that smooth line on a chart? (moving average)** (queue was empty; picked by the 26 Dec morning run) **First line:** "What's that smooth line following the price on a chart?"
    A moving average is the average of the last few prices, worked out again every day: the newest price joins, the oldest drops off. Example: your last three quiz scores.
    Careful: it is built from past prices, so it runs behind and predicts nothing; no crossover "signals", no advice. Distinct from tt-0013 (spotting an uptrend) and tt-0025 (timeframes).
+14. [x] 2026-12-26 **Why is a stock called by a few letters? (ticker symbol)** (queue was empty; picked by the 26 Dec evening run) **First line:** "Why does Ford's stock go by just one letter: F?"
+   A ticker symbol is a short code of letters for one stock, like a nickname on a scoreboard; your app shows it on every price and chart. Look-alike codes can be mixed up.
+   Careful: real tickers and any mix-up story only with sources (sec.gov, exchange pages); no hint to buy any of the named stocks. Distinct from tt-0007 (what a share is) and tt-0021 (what an index is).
