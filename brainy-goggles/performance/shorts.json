@@ -1074,7 +1074,14 @@
     "comments": 0,
     "note": "under the early middle (1,303); viral check 6/7; public count, read 26 Dec 00:55 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 1085,
+    "likes": 19,
+    "comments": 0,
+    "source": "public count",
+    "note": "under the day-1 middle (1,560); barely moved since 11 h (1,062)"
+   },
    "final": null,
    "opening": "object",
    "test": "simple-first-second",
@@ -1094,7 +1101,13 @@
    "series": null,
    "script": "episodes/lips-lick",
    "viral_check": 6,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1997,
+    "likes": 26,
+    "comments": 0,
+    "note": "above the early middle (1,290); face opening, lick-and-blow test; public count, read 26 Dec 12:54 UTC"
+   },
    "day1": null,
    "final": null
   }
