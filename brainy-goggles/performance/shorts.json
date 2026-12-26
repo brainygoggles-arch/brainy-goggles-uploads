@@ -1110,6 +1110,21 @@
    },
    "day1": null,
    "final": null
+  },
+  {
+   "id": "dqtiZxQ-Kas",
+   "slug": "blind-spot",
+   "title": "Find Your Blind Spot: Make This Dot Vanish",
+   "published": "2026-12-26T14:00:35Z",
+   "seconds": 26,
+   "test": "simple-first-second",
+   "opening": "object",
+   "series": null,
+   "script": "episodes/blind-spot",
+   "viral_check": 7,
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }
