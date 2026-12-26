@@ -1082,6 +1082,21 @@
    "script": "brainy-goggles/episodes/shower-curtain/",
    "slug": "shower-curtain",
    "viral_check": 6
+  },
+  {
+   "id": "T5_2Ia6xQu0",
+   "slug": "lips-lick",
+   "title": "Why Does Licking Your Lips Make Them Drier? Try It",
+   "published": "2026-12-26T02:00:29Z",
+   "seconds": 23,
+   "test": "simple-first-second",
+   "opening": "face",
+   "series": null,
+   "script": "episodes/lips-lick",
+   "viral_check": 6,
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }
