@@ -1,0 +1,36 @@
+{
+  "title": "Why is Ford's stock just the letter F? #shorts",
+  "topic": "What is a ticker symbol (the short code of letters that names one stock)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.6,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Ford Motor Company shareholder site, How to Buy Ford Stock, https://shareholder.ford.com/Information/How-to-Buy-Ford-Stock/default.aspx: 'Our stock is traded on the New York Stock Exchange (NYSE), under the ticker symbol F.' (line 1)",
+    "The Motley Fool, What Is a Stock Ticker?, https://www.fool.com/terms/s/stock-ticker/: 'Stock ticker codes or symbols were originally created to shorten publicly traded company names on ticker tape printed by brokerage houses.'; the ticker symbol is a stock's code of letters; tickers help avoid confusion between similar names (lines 2-5, 10)",
+    "Fortune, 'ZOOM' stock halted after investors confuse it with Zoom Video stock, 26 Mar 2020, https://fortune.com/2020/03/26/zoom-stock-halt-zm-ticker/: the SEC halted trading in Zoom Technologies (ticker symbol: ZOOM), a tiny over-the-counter stock, citing 'concerns about investors confusing this issuer with a similarly named Nasdaq-listed issuer'; Zoom Video Communications' ticker is ZM (lines 6-9)",
+    "The Motley Fool, Rescuing Investors from Ignorance, SEC Suspends Trading in ZOOM Technologies, 26 Mar 2020, https://www.fool.com/investing/2020/03/26/recuing-investors-from-ignorance-sec-suspends-trad.aspx: the SEC temporarily suspended trading in ZOOM Technologies (ZOOM) over confusion with the similarly named Nasdaq-listed Zoom Video Communications (ZM) (lines 6-9)",
+    "The app screen, the company 'Pebble Toys' (PBTY) and its chart are a hypothetical example. No real prices are shown. Nothing here suggests buying or selling any stock"
+  ],
+  "lines": [
+    { "text": "Why does Ford's stock go by just one letter: F?", "key": "one letter" },
+    { "text": "That letter is its ticker: a short code for one stock.", "key": "ticker" },
+    { "text": "Long ago, prices printed on paper tape. Short codes saved space.", "key": "saved space" },
+    { "text": "Today, your app shows the code on every price and chart.", "key": "every price" },
+    { "text": "The code tells you which stock you're looking at.", "key": "which stock" },
+    { "text": "Quick, guess! Z-M or ZOOM: which was the video-call company?", "key": "guess", "gap": 0.6 },
+    { "text": "It was Z-M. ZOOM was a different company.", "key": "different company" },
+    { "text": "In 2020, the market watchdog paused trading in ZOOM.", "key": "paused trading" },
+    { "text": "It worried people were mixing up the two.", "key": "mixing up" },
+    { "text": "A ticker is a stock's nickname. Read every letter.", "key": "every letter", "gap": 0.45 },
+    { "text": "If you had a ticker, what would yours be?", "key": "yours" }
+  ]
+}

@@ -770,17 +770,23 @@
       "topic": "What is a ticker symbol (the short code of letters that names one stock)",
       "subtopic": "Why stocks go by short codes; reading the code, not just the name",
       "learning_objective": "Understand that a ticker symbol is a short, unique code of letters for one stock on a market (Ford = F), used on every price list and chart; that it is a nickname, not the full name; and that codes that look alike can belong to totally different companies, so the code is what tells you which stock you are looking at.",
-      "core_explanation": "",
-      "hook": "",
-      "example": "",
-      "chart_demo": "",
-      "visual_method": "",
+      "core_explanation": "A ticker symbol is a short code of letters that stands for one stock (Ford's is F on the NYSE). Codes were first made short to save room on the paper ticker tape that printed trades; today every price and chart in an app is labelled with the code, so the code tells you which stock you are looking at. Codes can look alike: in 2020 the SEC paused trading in Zoom Technologies (ZOOM) over worries that investors were confusing it with Zoom Video Communications (ZM).",
+      "hook": "Puzzle on the screen, asked as a beginner's question: 'Why does Ford's stock go by just one letter: F?' (a paper ticker tape already scrolling across the top in frame 0; 'Ford Motor Company' squeezes down into its F, which grows into a huge amber F with a pen circle and '?')",
+      "example": "Real, sourced: Ford = F (NYSE); ZM (Zoom Video) vs ZOOM (Zoom Technologies) and the SEC trading pause of 26 Mar 2020. Hypothetical: a 'HELLO, my nickname is F' badge; paper tape with the long name vs the short code; an app watchlist of made-up companies (PBTY Pebble Toys, MPLC Maple Co., LMNC Lemon Co.) and a hypothetical daily chart of PBTY",
+      "chart_demo": "Hypothetical app: three rows of invented codes and prices, the codes circled on 'code', price chips pulse on 'every price', a hypothetical daily candle chart of PBTY forms below; the PBTY row is highlighted with 'Tells you which stock'",
+      "visual_method": "Name squeeze (a long serif company name collapses into its one-letter code) + a sticky 'HELLO, my nickname is' badge; paper tape strips (long name runs off the panel, short code, 'Saved space' bracket); a hypothetical app watchlist with a chart (the one wipe); two big real code cards ZM vs ZOOM with a guess and timer dots, a check, a 'Trading paused' stamp and a card shuffle on 'mixing'; fade to the centred teacher for the takeaway; the blank badge with a blinking cursor for 'what would yours be?'",
       "why_distinct": "No earlier Short covers how a stock is named. tt-0007 is what owning a share means; tt-0021 is an index (one number from many stocks); tt-0017 is company size. This teaches the code itself and the look-alike mix-up.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        "Ford Motor Company shareholder site, How to Buy Ford Stock, https://shareholder.ford.com/Information/How-to-Buy-Ford-Stock/default.aspx: 'Our stock is traded on the New York Stock Exchange (NYSE), under the ticker symbol F.' (line 1)",
+        "The Motley Fool, What Is a Stock Ticker?, https://www.fool.com/terms/s/stock-ticker/: 'Stock ticker codes or symbols were originally created to shorten publicly traded company names on ticker tape printed by brokerage houses.'; the ticker symbol is a stock's code of letters; tickers help avoid confusion between similar names (lines 2-5, 10)",
+        "Fortune, 'ZOOM' stock halted after investors confuse it with Zoom Video stock, 26 Mar 2020, https://fortune.com/2020/03/26/zoom-stock-halt-zm-ticker/: the SEC halted trading in Zoom Technologies (ticker symbol: ZOOM), a tiny over-the-counter stock, citing 'concerns about investors confusing this issuer with a similarly named Nasdaq-listed issuer'; Zoom Video Communications' ticker is ZM (lines 6-9)",
+        "The Motley Fool, Rescuing Investors from Ignorance, SEC Suspends Trading in ZOOM Technologies, 26 Mar 2020, https://www.fool.com/investing/2020/03/26/recuing-investors-from-ignorance-sec-suspends-trad.aspx: the SEC temporarily suspended trading in ZOOM Technologies (ZOOM) over confusion with the similarly named Nasdaq-listed Zoom Video Communications (ZM) (lines 6-9)",
+        "The app screen, the company 'Pebble Toys' (PBTY) and its chart are a hypothetical example. No real prices are shown. Nothing here suggests buying or selling any stock"
+      ],
+      "status": "produced",
+      "title": "Why is Ford's stock just the letter F? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2026-12-26 evening). topic distinct: pass (no earlier Short on how a stock is named) · clear objective: pass · accurate: pass (Ford = F per Ford's shareholder site; ZM vs ZOOM and the 26 Mar 2020 SEC pause per Fortune and The Motley Fool; tape history per The Motley Fool) · original script: pass · chart examples correct: pass (hypothetical app + chart labelled, made-up companies) · visuals explain the idea: pass · narration clear: pass (ElevenLabs Mike Mills eLearning, one take, 0.55 s + 0.35 s pauses added, timing from the take's word times, all 105 words matched) · subtitles readable: pass · technically valid: pass (39.35 s, 1080x1920, 3.8 MB, -13.9 LUFS, audio present) · licensed assets only: pass (engine fonts OFL, code-drawn art, built-in music) · no advice/hype: pass · not repetitive: pass (new hook type, name squeeze + badge device). Fixed in QA: the hook's F fired on \"Ford's\" instead of \"F?\" (word-prefix match) so the circle was empty; company name clipped at both frame edges; label + stamp stayed put while the ZM/ZOOM cards swapped (wrong card); check mark collided with the watchdog line; 'Trading paused' stamp hid the word ZOOM; 'Tells you which stock' chip overlapped the hypothetical tag; teacher stepped forward over the ZOOM cards before the takeaway; tape panel empty for 1.3 s."
     }
   ]
 }
