@@ -631,6 +631,20 @@
    "url": "https://www.youtube.com/shorts/5AH61ECYQPw",
    "retention_test": true,
    "viral_check": 6
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "Why licking your lips makes them drier (chapped lips)",
+   "premise": "lick your lips and blow on them: cold; the spit dries off fast and leaves the lips drier; spit is made to break down food so it irritates the lips; lips have no oil of their own; so you lick again, a loop",
+   "example": "(planned)",
+   "status": "planned",
+   "style": "brainy-goggles",
+   "run": "morning",
+   "sources": [
+    "aad.org (dermatologist tips for dry, chapped lips)",
+    "my.clevelandclinic.org (chapped lips)"
+   ],
+   "viral_check": 6
   }
  ]
 }

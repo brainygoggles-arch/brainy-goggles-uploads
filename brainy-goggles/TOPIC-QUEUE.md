@@ -90,7 +90,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: it comes at you even with COLD water, so it's not hot air rising. Best idea: the falling spray drags air down and it spins in a sideways whirl (like a dust devil); the low-push middle lets the room air shove the curtain in. Careful: a computer model (Schmidt, UMass Amherst, 2001), never tested in a real shower; say "best idea". Fix: weights or magnets at the bottom.
    Sources: scientificamerican.com/article/why-does-the-shower-curta/, npr.org/2006/11/04/6430581, popsci.com/why-do-shower-curtains-billow-inward-0/, discovermagazine.com/the-tornado-in-the-shower-14862.
 
+14. [x] (2026-12-26) **Why licking your lips makes them drier.** (new topic, morning run 26 Dec: no [ ] topic left; from the Ideas list "chapped lips in winter"; viral check 6/7: "Stop Licking Your Lips. It Makes Them Drier" 0.59M, "Do you know that licking your lips will make your lips more dry" 0.11M; also checked: orange juice after brushing your teeth 6/7 (2.1M, 1.3M, but the same reveal as those Shorts) · a stubbed toe hurts a second late 5/7 (best 57k))
+   Surprise: lick your lips, then blow on them: cold. The spit dries off fast and leaves them drier than before; spit is made to break down food, so it bugs your lips too; lips have no oil of their own. So you lick again: a loop. Our angle: the lick-and-blow test you feel at once, and the loop, not lip-balm tips.
+   Careful: no medical advice beyond "lip balm instead of spit"; say "can", not "always". Sources: aad.org (7 dermatologist tips for healing dry, chapped lips), my.clevelandclinic.org (chapped lips), plus one more.
+
 ## Ideas (not approved yet)
+- Checked 26 Dec 2026: orange juice tastes awful after brushing 6/7 (2.1M, 1.3M; our reveal would match theirs) · a stubbed toe hurts a second late 5/7 (best 57k)
 - Checked 25 Dec 2026: seeing stars when you stand up fast 4/7 · eyes water when you yawn 5/7
 - New candidates, 24 Dec 2026 (evening run; not checked yet): chapped lips in winter · seeing stars when you stand up fast · a side stitch when you run · your eyes water when you yawn
 - Checked 23 Dec 2026: teeth chatter in the cold 4/7 (best similar Short 0.26M)

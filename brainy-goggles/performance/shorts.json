@@ -808,7 +808,24 @@
     "source": "public count",
     "note": "under the day-1 middle (1,580); viral check 6/7"
    },
-   "final": null
+   "final": {
+    "views": 1090,
+    "engaged": 581,
+    "avg_pct": 88.44,
+    "likes": 14,
+    "comments": 0,
+    "shares": 1,
+    "read": "2026-12-26, analytics 20-25 Dec"
+   },
+   "hold": {
+    "1s": 0.98,
+    "3s": 0.87,
+    "5s": 0.82,
+    "8s": 0.74,
+    "half": 0.63,
+    "end": 0.32
+   },
+   "biggest_drop": "0-3 s: the opening itself ('OW! Brain FREEZE! But the cold is in your mouth.'); next 11-14 s (blood tubes pop open, pain alarm)"
   },
   {
    "id": "CfLzZBK4kQw",
@@ -868,6 +885,15 @@
     "likes": 18,
     "comments": 0,
     "source": "public count"
+   },
+   "final": {
+    "views": 1039,
+    "engaged": 581,
+    "avg_pct": 86.34,
+    "likes": 18,
+    "comments": 0,
+    "shares": 0,
+    "read": "2026-12-26, analytics 20-25 Dec"
    }
   },
   {
@@ -1027,20 +1053,35 @@
     "comments": 0,
     "note": "under the early middle (1,306); viral check 6/7; public count, read 25 Dec 12:55 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 1216,
+    "likes": 10,
+    "comments": 0,
+    "source": "public count",
+    "note": "under the day-1 middle (1,580); viral check 6/7"
+   },
    "final": null
   },
   {
    "id": "5AH61ECYQPw",
    "title": "Why Does Your Shower Curtain Attack You?",
    "published": "2026-12-25T14:00:17Z",
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1062,
+    "likes": 20,
+    "comments": 0,
+    "note": "under the early middle (1,303); viral check 6/7; public count, read 26 Dec 00:55 UTC"
+   },
    "day1": null,
    "final": null,
    "opening": "object",
    "test": "simple-first-second",
    "series": null,
-   "script": "brainy-goggles/episodes/shower-curtain/"
+   "script": "brainy-goggles/episodes/shower-curtain/",
+   "slug": "shower-curtain",
+   "viral_check": 6
   }
  ]
 }
