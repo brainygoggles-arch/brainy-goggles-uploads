@@ -94,7 +94,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: lick your lips, then blow on them: cold. The spit dries off fast and leaves them drier than before; spit is made to break down food, so it bugs your lips too; lips have no oil of their own. So you lick again: a loop. Our angle: the lick-and-blow test you feel at once, and the loop, not lip-balm tips.
    Careful: no medical advice beyond "lip balm instead of spit"; say "can", not "always". Sources: aad.org (7 dermatologist tips for healing dry, chapped lips), my.clevelandclinic.org (chapped lips), plus one more.
 
+15. [x] (2026-12-26) **Why you have a blind spot in each eye.** (new topic, evening run 26 Dec: no [ ] topic left and no series topic queued; viral check 7/7: "How To Find Your Blind Spot" 3.08M, "There's a Hole in Your Eye You've Never Noticed" 1.42M, French "ce canard va disparaître" 0.64M; also checked: can't breathe while swallowing 5/7 (0.78M; too close to the ears-pop swallow test of 23 Dec) · water feels icy after mint gum 4/7 (4.86M POV; same reveal as the others, no try-it-now))
+   Surprise: shut your left eye, stare at the X, bring the phone closer: the red dot vanishes, and the line under it stays whole: your brain draws it in. Our angle: the brain fixing the line, not only "there's a hole".
+   Careful: filling-in is local (a straight line or a plain color; not patterns); the vanishing distance differs per phone and person: say "slowly closer". Sources: scientificamerican.com/article/mind-the-gap-2008-05/, physicslabs.colorado.edu (blind spot demo), isle.hanover.edu (blind spot).
+
 ## Ideas (not approved yet)
+- Checked 26 Dec 2026 (evening): can't breathe while swallowing 5/7 (0.78M) · water feels icy after mint gum 4/7 (4.86M POV)
 - Checked 26 Dec 2026: orange juice tastes awful after brushing 6/7 (2.1M, 1.3M; our reveal would match theirs) · a stubbed toe hurts a second late 5/7 (best 57k)
 - Checked 25 Dec 2026: seeing stars when you stand up fast 4/7 · eyes water when you yawn 5/7
 - New candidates, 24 Dec 2026 (evening run; not checked yet): chapped lips in winter · seeing stars when you stand up fast · a side stitch when you run · your eyes water when you yawn
