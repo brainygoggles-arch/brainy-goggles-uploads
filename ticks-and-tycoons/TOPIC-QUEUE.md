@@ -57,3 +57,7 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
    A bull market is a long rise in prices; a bear market is a long, big fall, often called that after a drop of about 20% from the top. Memory trick: a bull's horns push up, a bear's paws swipe down.
    Careful: 20% is a rule of thumb, not a law; the name is only clear after the move; nobody knows when one ends; no predictions. Distinct from tt-0021 (what an index is) and tt-0013 (spotting an uptrend).
 - Winner check 2026-12-25 (morning): median of the last 10 uploads about 84 views (3 times = 252); none at least 48 hours old reached it (best: 'Who Was Buying Above the High?' 173). No new winner, no follow-ups added.
+- Winner check 2026-12-26 (morning): median of the last 10 uploads about 89 views (3 times = 267); none at least 48 hours old reached it (best: 'Who Was Buying Above the High?' 174). No new winner, no follow-ups added.
+13. [x] 2026-12-26 **What is that smooth line on a chart? (moving average)** (queue was empty; picked by the 26 Dec morning run) **First line:** "What's that smooth line following the price on a chart?"
+   A moving average is the average of the last few prices, worked out again every day: the newest price joins, the oldest drops off. Example: your last three quiz scores.
+   Careful: it is built from past prices, so it runs behind and predicts nothing; no crossover "signals", no advice. Distinct from tt-0013 (spotting an uptrend) and tt-0025 (timeframes).
