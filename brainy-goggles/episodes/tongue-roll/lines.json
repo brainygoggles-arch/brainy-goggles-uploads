@@ -1,0 +1,76 @@
+{
+ "duration": 26.7,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Roll your tongue. Can't? It's NOT just genes.",
+   "start": 0.27,
+   "end": 3.85
+  },
+  {
+   "i": 1,
+   "text": "Twins with the exact same genes?",
+   "start": 3.87,
+   "end": 6.29
+  },
+  {
+   "i": 2,
+   "text": "One rolls. The other can't!",
+   "start": 6.35,
+   "end": 8.41
+  },
+  {
+   "i": 3,
+   "text": "That happened in seven of thirty-three pairs.",
+   "start": 8.43,
+   "end": 11.13
+  },
+  {
+   "i": 4,
+   "text": "But schools still teach the one-gene story.",
+   "start": 11.15,
+   "end": 13.93
+  },
+  {
+   "i": 5,
+   "text": "Even the scientist who started it",
+   "start": 13.95,
+   "end": 15.85
+  },
+  {
+   "i": 6,
+   "text": "later said he was embarrassed!",
+   "start": 15.87,
+   "end": 17.65
+  },
+  {
+   "i": 7,
+   "text": "Good news: some people learn it by practicing.",
+   "start": 17.932,
+   "end": 20.49
+  },
+  {
+   "i": 8,
+   "text": "Kids learn it easier. Some grown-ups too.",
+   "start": 20.51,
+   "end": 23.21
+  },
+  {
+   "i": 9,
+   "text": "So, roller or not? Tell me.",
+   "start": 23.23,
+   "end": 25.45
+  },
+  {
+   "i": 10,
+   "text": "Now try once more.",
+   "start": 25.47,
+   "end": 26.89
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "title": "Can You Roll Your Tongue? It's Not Just Genes #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.0,
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "test": "try-in-3s",
+ "opening": {
+  "style": "face",
+  "first_line": "Roll your tongue. Can't? It's NOT just genes.",
+  "rejected": [
+   "Can you roll your tongue? Your teacher was wrong. (opens with a plain question; the surprise comes second)",
+   "Tongue rolling is NOT in your genes. (too strong: genes may still play a part; and no test for the viewer)"
+  ],
+  "learned_from": "Test 'simple-first-second' ended with no clear difference; the last four object openings were all under the middles while face openings with a test on your own body (Ears, Floaters, Lips) and Knuckles' try-it-now did best, so: face opening, the viewer tries it in second 1, the surprise ('NOT just genes') in the same line; Knuckles' and Brain freeze's steepest drop was the first 2-3 s, so line 1 is 8 words with the feeling word ROLL first."
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Perché è orribile nascere con una lingua che non si arrotola",
+    128771
+   ],
+   [
+    "Dimple vs Cleft Chin vs Tongue Roller - Explained!",
+    115174
+   ],
+   [
+    "Only 30% of people can't do this #shorts #tongueroll #genetics",
+    28539
+   ],
+   [
+    "Were you taught tongue rolling is one gene? (it isn't, but your earwax really is) #shorts",
+    27875
+   ],
+   [
+    "Can You Roll Your Tongue? Your Teacher Lied (Check Yours)",
+    25882
+   ],
+   [
+    "Can You Roll Your Tongue Into a Tube? #shorts",
+    25416
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_in_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "can you roll your tongue",
+  "also_checked": {
+   "mouth waters when you imagine a lemon": "5/7 (demand 0: best similar Short 4,242 views)"
+  },
+  "queries": [
+   "why can some people roll their tongue",
+   "can you roll your tongue genetics"
+  ],
+  "note": "queue had no [ ] topic; new topic by the Topic rule"
+ },
+ "hook_chain": [
+  [
+   0.27,
+   0,
+   "can I do it? and if it's not genes, what is it?"
+  ],
+  [
+   3.87,
+   1,
+   "twins with the same genes: so what happens?"
+  ],
+  [
+   6.35,
+   2,
+   "WAIT: same genes, one rolls, one can't (second surprise)"
+  ],
+  [
+   8.43,
+   3,
+   "how often? a real number pops"
+  ],
+  [
+   11.15,
+   4,
+   "then why does school still say one gene?"
+  ],
+  [
+   13.95,
+   5,
+   "who started the story?"
+  ],
+  [
+   15.87,
+   6,
+   "the twist: he was embarrassed (joke)"
+  ],
+  [
+   17.93,
+   7,
+   "so can I learn it?"
+  ],
+  [
+   20.51,
+   8,
+   "even me, a grown-up?"
+  ],
+  [
+   23.23,
+   9,
+   "your answer: roller or not?"
+  ],
+  [
+   25.47,
+   10,
+   "try again, and it loops into line 1"
+  ]
+ ],
+ "sources": [
+  "PBS NewsHour (Catherine Woods, 5 Aug 2015), pbs.org/newshour/science/genetic-myth-textbooks-get-wrong: 'In 1940, the prominent geneticist Alfred Sturtevant published a paper saying the ability to roll one's tongue is based on a dominant gene'; Philip Matlock 1952: 'seven out of 33 identical twins didn't share their sibling's gift'; Sturtevant, A History of Genetics (1965): 'I am embarrassed to see it listed in some current works as an established Mendelian case'; McDonald (Univ. of Delaware): 'More than one gene could contribute... But there isn't a single dominant gene'",
+  "Wikipedia, Tongue rolling, en.wikipedia.org/wiki/Tongue_rolling: Matlock 1952, 33 identical twin pairs, 21% discordant; 'In some cases, the ability can be learned by practice, more easily by children, but also by adults'; prevalence 65-81%",
+  "BBC Science Focus (Hayley Bennett, 13 Jul 2026), sciencefocus.com/the-human-body/tongue-rolling-genetics-myth: the one-gene idea from Sturtevant 'was disproved as early as the 1950s by studies of identical twins'; 'with consistent practice, anyone can learn' (a small study; we say 'some people')",
+  "John McDonald, University of Delaware, Myths of Human Genetics: udel.edu/~mcdonald/mythtongueroll.html (cited by PBS and Wikipedia; page now redirects, not read directly)"
+ ],
+ "careful": [
+  "say 'NOT just genes', never 'not genes at all' (more than one gene may play a part)",
+  "'some people learn it by practicing', not 'anyone' (one small study)",
+  "no age percentages (no source found)"
+ ],
+ "lines": [
+  {
+   "text": "Roll your tongue. Can't? It's NOT just genes."
+  },
+  {
+   "text": "Twins with the exact same genes?"
+  },
+  {
+   "text": "One rolls. The other can't!"
+  },
+  {
+   "text": "That happened in seven of thirty-three pairs.",
+   "caps": "that|happened|in|7=seven|of|33=thirty-three|pairs"
+  },
+  {
+   "text": "But schools still teach the one-gene story."
+  },
+  {
+   "text": "Even the scientist who started it"
+  },
+  {
+   "text": "later said he was embarrassed!"
+  },
+  {
+   "text": "Good news: some people learn it by practicing."
+  },
+  {
+   "text": "Kids learn it easier. Some grown-ups too."
+  },
+  {
+   "text": "So, roller or not? Tell me."
+  },
+  {
+   "text": "Now try once more."
+  }
+ ],
+ "hook_chain_check": "re-checked with the take's real word times: longest stretch between new pending beats 2.8 s (line 4, 11.15-13.95 s); second surprise on screen from 5.2 s ('same': the left twin's tongue starts to roll) and said at 6.4-8.2 s",
+ "qa_fixes": [
+  "tongue drawing: its flat top edge cut across the mouth; now rounded with the upper lip drawn over it",
+  "safe zone: the right twin's eyes, the right column of the 7/33 grid and the big head in the kids shot sat under the app's right-side buttons; moved and narrowed inside x 100-880",
+  "frame 1.0 s added nothing new over frame 0; a burst + sparkles now land on the tube on 'tongue'",
+  "twin-pair grid and chalkboard tongue doodle were too small to read on a phone; enlarged",
+  "the right twin now wobbles his tongue from 'same' so the 4-6 s stretch keeps moving",
+  "audio true peak was +0.7 dBFS; limited to -1.4 dBFS (-14.6 LUFS)"
+ ],
+ "measured": {
+  "take_seconds": 26.59,
+  "video_seconds": 26.7,
+  "words": 69,
+  "open_check": "OPENING SOUND OK (voice 0.13 s, 'Roll your tongue.' ends 1.10 s, pitch 250 Hz vs 166 Hz, +2.4 dB; video first 2 s +1.2 dB)",
+  "loudness": "-14.6 LUFS, peak -1.4 dBFS"
+ }
+}
