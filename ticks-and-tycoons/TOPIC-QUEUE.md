@@ -64,3 +64,6 @@ At most one a day. Added 2026-12-17: median of the last 10 Shorts was about 130 
 14. [x] 2026-12-26 **Why is a stock called by a few letters? (ticker symbol)** (queue was empty; picked by the 26 Dec evening run) **First line:** "Why does Ford's stock go by just one letter: F?"
    A ticker symbol is a short code of letters for one stock, like a nickname on a scoreboard; your app shows it on every price and chart. Look-alike codes can be mixed up.
    Careful: real tickers and any mix-up story only with sources (sec.gov, exchange pages); no hint to buy any of the named stocks. Distinct from tt-0007 (what a share is) and tt-0021 (what an index is).
+15. [x] 2026-12-27 **How does a company get onto the stock market? (IPO)** (queue was empty; picked by the 27 Dec morning run) **First line:** "How does a company even get onto the stock market?"
+   An IPO (initial public offering) is the first time a company sells its shares to the public, usually to raise money to grow. After that, the shares trade between people on the market, so when you buy later your money usually goes to another owner, not the company.
+   Careful: sources investor.gov / SEC; no IPO "pop" hype, no hint to buy any IPO; a price can fall after day one. Distinct from tt-0007 (what a share is) and tt-0009 (who is on the other side of a sale).
