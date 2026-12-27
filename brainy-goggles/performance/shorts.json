@@ -982,7 +982,25 @@
     "source": "public count",
     "note": "above the day-1 middle (1,580)"
    },
-   "final": null
+   "final": {
+    "read": "2026-12-27",
+    "views": 2188,
+    "engagedViews": 1311,
+    "engaged_pct": 59.9,
+    "averageViewPercentage": 76.45,
+    "likes": 28,
+    "comments": 0,
+    "shares": 0
+   },
+   "hold": {
+    "1s": 97.5,
+    "3s": 90.3,
+    "5s": 81.6,
+    "8s": 64.3,
+    "half": 49.3,
+    "end": 27.7
+   },
+   "biggest_drop": "4.4-8 s: the cause starts ('That was a secret door. A tiny tunnel runs from your throat to your ear.'); hold 85% -> 64%"
   },
   {
    "id": "owvYCKV-F2E",
@@ -1010,7 +1028,17 @@
     "source": "public count",
     "note": "under the day-1 middle (1,580); barely moved since the early check (961)"
    },
-   "final": null
+   "final": {
+    "read": "2026-12-27",
+    "views": 1038,
+    "engagedViews": 691,
+    "engaged_pct": 66.6,
+    "averageViewPercentage": 62.62,
+    "likes": 15,
+    "comments": 1,
+    "shares": 0,
+    "note": "3.95 days old at the read; analytics may still add a little"
+   }
   },
   {
    "id": "EOA3Bb6y5OE",
@@ -1171,7 +1199,14 @@
     "comments": 4,
     "note": "under the early middle; 4 comments; public count, read 27 Dec 00:56 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 1247,
+    "likes": 7,
+    "comments": 4,
+    "source": "public count",
+    "note": "under the day-1 middle (1,560); read 27 Dec 12:55 UTC"
+   },
    "final": null
   },
   {
@@ -1185,7 +1220,13 @@
    "series": null,
    "script": "episodes/tongue-roll",
    "viral_check": 6,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1222,
+    "likes": 17,
+    "comments": 1,
+    "note": "just under the early middle (1,290); first try-in-3s Short; public count, read 27 Dec 12:55 UTC"
+   },
    "day1": null,
    "final": null
   }

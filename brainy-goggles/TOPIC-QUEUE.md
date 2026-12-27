@@ -102,7 +102,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: roll your tongue right now; can't? It's NOT just genes: identical twins with the same genes, one rolls and one can't (7 of 33 pairs, Matlock 1952); the scientist who started the one-gene story (Sturtevant 1940) wrote in 1965 he was embarrassed it was still taught; some people learn it by practice, kids more easily. Our angle: the twins and the embarrassed scientist, plus try-it-now.
    Careful: genes may still play a part (more than one gene could); say "not just genes", never "not genes at all". No age percentages (no source found). Sources: pbs.org/newshour/science/genetic-myth-textbooks-get-wrong, en.wikipedia.org/wiki/Tongue_rolling, udel.edu/~mcdonald/mythtongueroll.html.
 
+17. [x] (2026-12-27) **Why your breath feels cold AND warm.** (new topic, evening run 27 Dec: no [ ] topic left and no series topic queued; viral check 5/7: demand 0 (best same-topic Shorts "The Science of Your Breath: Warm or Cold?" 89k, "Is Your Breath Hot or Cold?" 23k), felt on you 2, try-it-now 1, search phrase 1, own angle 1 (the room-air "hitchhikers"); also considered: noticing your socks (too close to 16 Dec "brain stopped ignoring"))
+   Surprise: blow on your hand through pursed lips: cool; open wide and go "haaa": warm. Same breath. Cause: a fast thin jet drags room air along, so most of what hits your hand is cooler room air; the fast wind also blows away the warm air on your skin. Slow "haaa" stays your warm breath. Blow on soup, haaa on cold hands.
+   Careful: the breath starts at about the same temperature both ways; not "the air expands and cools". Sources: sciencefocus.com (blowing hard vs breathing on hands), thenakedscientists.com (why your breath is sometimes warm and sometimes cold), cbsnews.com Pittsburgh "Hey Ray" (hot and cold breath), sciencetimes.com (Aug 2026).
+
 ## Ideas (not approved yet)
+- Checked 27 Dec 2026 (evening): breath cold and warm 5/7 (taken; best similar Short 89k)
 - Checked 27 Dec 2026 (morning): mouth waters when you imagine a lemon 5/7 (best similar Short 4k; demand 0) · roll your tongue 6/7 (taken)
 - Checked 26 Dec 2026 (evening): can't breathe while swallowing 5/7 (0.78M) · water feels icy after mint gum 4/7 (4.86M POV)
 - Checked 26 Dec 2026: orange juice tastes awful after brushing 6/7 (2.1M, 1.3M; our reveal would match theirs) · a stubbed toe hurts a second late 5/7 (best 57k)

@@ -695,6 +695,15 @@
    "opening": "face",
    "voice": "ElevenLabs Mike Mills x2Mp3WLNhBEjiIBi4a4f",
    "route": "github uploader"
+  },
+  {
+   "slug": "breath-hot-cold",
+   "topic": "Why your breath feels cold AND warm (blow vs haaa: the fast jet drags in room air)",
+   "status": "planned",
+   "date": "2026-12-27",
+   "style": "brainy-goggles",
+   "example": "blow on your hand through pursed lips (cool) then open wide and haaa (warm); room-air hitchhikers grab the fast jet; soup vs cold hands",
+   "sources": []
   }
  ]
 }
