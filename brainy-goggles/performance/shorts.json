@@ -1173,6 +1173,21 @@
    },
    "day1": null,
    "final": null
+  },
+  {
+   "id": "NIQlMtvw6uo",
+   "slug": "tongue-roll",
+   "title": "Can You Roll Your Tongue? It's Not Just Genes",
+   "published": "2026-12-27T02:00:36Z",
+   "seconds": 27,
+   "test": "try-in-3s",
+   "opening": "face",
+   "series": null,
+   "script": "episodes/tongue-roll",
+   "viral_check": 6,
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }

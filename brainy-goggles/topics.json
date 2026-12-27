@@ -676,11 +676,25 @@
    "date": "2026-12-27",
    "topic": "Why some people can't roll their tongue (it's not just one gene)",
    "premise": "roll your tongue right now; can't? it's not just genes: identical twins differ, the one-gene scientist was later embarrassed, some people learn it by practice",
-   "example": "frame 0: huge hero face with his tongue rolled into a tube; twin heroes, one rolls, one can't; chalkboard '1 GENE' crossed out; hero practicing at a mirror",
-   "sources": [],
-   "status": "planned",
+   "example": "frame 0: one huge hero face with his tongue rolled into a tube, eyes on it, a burst on 'tongue'; tongue drops flat + shocked DNA twist on 'NOT'; identical twin heads, SAME pill, one rolls, one can't (sweat); 33 tiny twin pairs, 7 light up, 7 / 33 pill; chalkboard '1 GENE' + MYTH stamp; old 1940 page; facepalm + blush, 1965 pill; practicing at a mirror with a DAY counter; kid head rolls, then the grown-up; ROLLER? tag; back to the frame-0 face (loop)",
+   "sources": [
+    "pbs.org/newshour/science/genetic-myth-textbooks-get-wrong (Sturtevant 1940; Matlock 1952: 7 of 33 identical twin pairs differed; Sturtevant 1965 'I am embarrassed...')",
+    "en.wikipedia.org/wiki/Tongue_rolling (33 pairs, 21% discordant; can be learned by practice, more easily by children, but also by adults)",
+    "sciencefocus.com/the-human-body/tongue-rolling-genetics-myth (disproved in the 1950s by identical-twin studies; practice)"
+   ],
+   "status": "published",
    "style": "brainy-goggles",
-   "slot": "morning"
+   "slot": "morning",
+   "slug": "tongue-roll",
+   "run": "morning",
+   "title": "Can You Roll Your Tongue? It's Not Just Genes #shorts",
+   "url": "https://www.youtube.com/shorts/NIQlMtvw6uo",
+   "viral_check": 6,
+   "retention_test": true,
+   "test": "try-in-3s",
+   "opening": "face",
+   "voice": "ElevenLabs Mike Mills x2Mp3WLNhBEjiIBi4a4f",
+   "route": "github uploader"
   }
  ]
 }
