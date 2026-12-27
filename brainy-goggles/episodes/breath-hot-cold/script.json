@@ -1,0 +1,198 @@
+{
+ "title": "Why Is Your Breath Warm AND Cold? Try It #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "test": "try-in-3s",
+ "sources": [
+  "BBC Science Focus, Why does blowing hard on our hands cool them, but just breathing on them warm them?: sciencefocus.com/science/why-does-blowing-hard-on-our-hands-cool-them-but-just-breathing-on-them-warm-them - the fast-moving column of air draws in ('entrains') the air around it, which tends to be cooler than our breath; slow breath gives warmth time to transfer to the hands",
+  "The Naked Scientists (Univ. of Cambridge), Why your breath is sometimes warm and sometimes cold: thenakedscientists.com/get-naked/experiments/why-your-breath-sometimes-warm-and-sometimes-cold - a fast jet drags the still air along with it, stronger the faster the jet; with pursed lips most of what reaches your hand is colder room air",
+  "CBS News Pittsburgh, Hey Ray: Hot and cold breath: cbsnews.com/pittsburgh/news/hot-and-cold-breath-hey-ray - 'your breath is initially the same temperature when it comes out of your mouth'; blowing hard pulls in more of the surrounding air",
+  "Science Times (Aug 2026), Why does blowing air fast feel cool while huffing air slowly feels warm: sciencetimes.com/articles/62327 - both start at roughly similar temperatures; the narrow stream mixes with surrounding air; the difference comes from airflow and heat exchange"
+ ],
+ "viral_check": {
+  "score": 5,
+  "demand": [
+   [
+    "The Science of Your Breath: Warm or Cold?",
+    88833
+   ],
+   [
+    "Is Your Breath Hot or Cold?",
+    22540
+   ],
+   [
+    "The Science Of Your Breath: Hot Or Cold?",
+    23388
+   ],
+   [
+    "Body Glitch #8: You're About to Breathe Hot and Cold",
+    14249
+   ],
+   [
+    "Why Does Blowing Feel Cold But Breathing Feels Warm?",
+    10395
+   ]
+  ],
+  "parts": {
+   "demand": 0,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why is your breath warm and cold",
+  "note": "two wordings searched (why is your breath hot and cold; why does blowing feel cold but breathing on your hands feels warm), short, last 18 months, by views; no same-topic Short over 100k. Own angle: the room-air hitchhikers riding the fast jet, judged by titles only"
+ },
+ "opening": {
+  "style": "face",
+  "first_line": "Blow on your hand. COLD, right?",
+  "rejected": [
+   "Your breath is HOT and COLD. Try it.",
+   "Same breath. Two temperatures. Blow on your hand."
+  ],
+  "learned_from": "27 Dec: no object opening for the next 3 Shorts (the last four object openings sat under the middles; face openings with a test on your own body held three of the best four); try-in-3s test: the viewer starts the test in second 1"
+ },
+ "hook_chain": [
+  [
+   0.08,
+   0,
+   "does my hand really feel cold? (blow now)"
+  ],
+  [
+   2.4,
+   1,
+   "what happens if I go haaa?"
+  ],
+  [
+   4.96,
+   2,
+   "WARM: how can one breath be both?"
+  ],
+  [
+   8.0,
+   3,
+   "who cooled it?"
+  ],
+  [
+   10.0,
+   4,
+   "hitchhikers?? what hitchhikers?"
+  ],
+  [
+   11.33,
+   5,
+   "how does breath grab air?"
+  ],
+  [
+   14.08,
+   6,
+   "where does the ride end?"
+  ],
+  [
+   16.2,
+   7,
+   "so what really hits my hand?"
+  ],
+  [
+   17.6,
+   8,
+   "not me! then why is haaa warm?"
+  ],
+  [
+   19.72,
+   9,
+   "slow: does the trick fail?"
+  ],
+  [
+   21.92,
+   10,
+   "payoff: just warm you"
+  ],
+  [
+   24.0,
+   11,
+   "that's me: soup and cold hands"
+  ],
+  [
+   27.17,
+   12,
+   "answer: did yours get cold?"
+  ],
+  [
+   28.48,
+   13,
+   "loop: blow again (line 1)"
+  ]
+ ],
+ "hook_chain_note": "explanation is carried by the hitchhiker joke and picture (PERFORMANCE 3b: Ears pop's biggest drop was at 4.4-8 s, when the cause started as a plain line)",
+ "loop": "'Now one more time.' -> 'Blow on your hand. COLD, right?'",
+ "lines": [
+  {
+   "text": "Blow on your hand. COLD, right?"
+  },
+  {
+   "text": "Now open wide. Go haaa.",
+   "caps": "now|open|wide|go|haaa"
+  },
+  {
+   "text": "WARM! Same breath. Same lungs."
+  },
+  {
+   "text": "So who cooled it down?"
+  },
+  {
+   "text": "Hitchhikers."
+  },
+  {
+   "text": "Blow fast, and your breath grabs the room air."
+  },
+  {
+   "text": "It drags that air along for the ride."
+  },
+  {
+   "text": "So most of what hits your hand"
+  },
+  {
+   "text": "is cool room air, not you."
+  },
+  {
+   "text": "Go haaa, and it's slow."
+  },
+  {
+   "text": "No hitchhikers. Just warm you."
+  },
+  {
+   "text": "Blow on soup. Haaa on cold hands."
+  },
+  {
+   "text": "Did yours get cold?"
+  },
+  {
+   "text": "Now one more time."
+  }
+ ],
+ "hook_chain_check": "re-checked with the take's word times: longest stretch 24.0-27.2 s, broken at 25.2 s by the soup-to-cold-hands cut on 'Haaa'; nothing else over 2.8 s",
+ "qa_fixed": [
+  "a floating prop hand sat next to the hero's own arms (extra hands) in 6 shots: switched to his own raised 'wave' hand and 'scared' hands-up pose, with frost and warm-glow overlays",
+  "the cold puffs crossed his cheek in frame 0: the stream now starts at the cheek's edge",
+  "face, raised hand, room-air buddies and soup bowl touched the app's covered bands in 9 shots: reframed (safe-zone sheet clean)",
+  "the side-view hero was cut off at the left edge and the fast jet ran off-screen: moved in and shortened"
+ ],
+ "render": {
+  "file": "breath-hot-cold.mp4",
+  "seconds": 29.85,
+  "md5": "b9c2d488f0f7fc57f8c9cbdf9951bef4",
+  "loudness_lufs": -14.7
+ }
+}

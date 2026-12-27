@@ -1,0 +1,94 @@
+{
+ "duration": 29.85,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Blow on your hand. COLD, right?",
+   "start": 0.16,
+   "end": 2.46
+  },
+  {
+   "i": 1,
+   "text": "Now open wide. Go haaa.",
+   "start": 2.48,
+   "end": 4.82
+  },
+  {
+   "i": 2,
+   "text": "WARM! Same breath. Same lungs.",
+   "start": 5.04,
+   "end": 8.06
+  },
+  {
+   "i": 3,
+   "text": "So who cooled it down?",
+   "start": 8.08,
+   "end": 10.02
+  },
+  {
+   "i": 4,
+   "text": "Hitchhikers.",
+   "start": 10.08,
+   "end": 10.98
+  },
+  {
+   "i": 5,
+   "text": "Blow fast, and your breath grabs the room air.",
+   "start": 11.413,
+   "end": 14.14
+  },
+  {
+   "i": 6,
+   "text": "It drags that air along for the ride.",
+   "start": 14.16,
+   "end": 16.26
+  },
+  {
+   "i": 7,
+   "text": "So most of what hits your hand",
+   "start": 16.28,
+   "end": 17.66
+  },
+  {
+   "i": 8,
+   "text": "is cool room air, not you.",
+   "start": 17.68,
+   "end": 19.78
+  },
+  {
+   "i": 9,
+   "text": "Go haaa, and it's slow.",
+   "start": 19.8,
+   "end": 21.98
+  },
+  {
+   "i": 10,
+   "text": "No hitchhikers. Just warm you.",
+   "start": 22.0,
+   "end": 24.06
+  },
+  {
+   "i": 11,
+   "text": "Blow on soup. Haaa on cold hands.",
+   "start": 24.08,
+   "end": 27.228
+  },
+  {
+   "i": 12,
+   "text": "Did yours get cold?",
+   "start": 27.248,
+   "end": 28.54
+  },
+  {
+   "i": 13,
+   "text": "Now one more time.",
+   "start": 28.56,
+   "end": 29.94
+  }
+ ]
+}
