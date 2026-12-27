@@ -811,6 +811,25 @@
    "title": "How does a company get on the stock market? #shorts",
    "url": "https://www.youtube.com/shorts/9bdaWCmW-o0",
    "qc": "APPROVED (2026-12-27 morning run). topic distinct: yes (no earlier Short covers an IPO or where the money goes; tt-0007 share, tt-0009 counterparty) · clear objective: yes · accurate: yes (investor.gov glossary + SEC investor bulletin + Motley Fool secondary market, checked before the voice; 'usually' kept for later share sales) · original script: yes · chart examples correct: yes (hypothetical tag; first-sale line at 20; rise, fall, partly back) · visuals explain the idea: yes (money trail) · narration clear: yes (ElevenLabs Mike Mills eLearning FGr8QGkaG37Ub1YI8tEG, eleven_v4, one take, 99/99 words matched by --times, 3 pauses added, 34.52 s) · subtitles readable: yes · technically valid: yes (1080x1920, 34.52 s, 3.6 MB, audio present, -13.9 LUFS, true peak -0.8 dBTP) · licensed assets only: yes (all drawn in code, OFL fonts) · no advice/hype: yes · not repetitive: yes (new hook type, new device). QA fixes: guess scene labels collided with the trails and '?' (labels moved above the figures, trails re-routed, 'Usually not' moved next to the X); 'First sale price' label covered the last candles (chart widened, label moved under the line); 'Day 1' clipped at the panel edge (camera widened left); frame-0 truck mostly off screen (starts further in); lane 1 panel sat under the presenter (moved down); crowd nudged up off the 'The public' chip."
+  },
+  {
+   "id": "tt-0030",
+   "date": "2026-12-27",
+   "category": "risk management",
+   "topic": "Why people say don't put all your eggs in one basket (diversification: spreading your money over many different things)",
+   "subtopic": "One company's bad surprise vs a mix of different companies; a mix can still fall when everything falls",
+   "learning_objective": "Understand that diversification means spreading money over many different investments, so a bad surprise at one company hurts only a small part of the whole; that it works best when the things do not all go down for the same reason (umbrellas and ice cream); and that it does not promise a profit or protect against loss: when the whole market falls, most things fall together.",
+   "core_explanation": "",
+   "hook": "",
+   "example": "",
+   "chart_demo": "",
+   "visual_method": "",
+   "why_distinct": "Queue empty, new basic lesson (the 27 Dec morning winner check found no new winner). tt-0019 is about how much of your money one trade risks, one trade after another (lunch money on a coin flip); tt-0021 explains an index as one number made from many stocks; tt-0017 is company size. None teaches owning many different things at the same time so one bad surprise hurts only a part, or its limit (everything can fall together).",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "qc": ""
   }
  ]
 }
