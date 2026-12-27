@@ -1,0 +1,34 @@
+{
+  "title": "How does a company get on the stock market? #shorts",
+  "topic": "What is an IPO (how a company gets onto the stock market: its first sale of shares to the public)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.6,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (U.S. SEC), Glossary: Initial Public Offering (IPO), https://www.investor.gov/introduction-investing/investing-basics/glossary/initial-public-offering-ipo: an IPO 'generally refers to when a company first sells its shares to the public.' (lines 3-5)",
+    "Investor.gov (U.S. SEC), Investor Bulletin: Investing in an IPO (14 Oct 2022), https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-investing-ipo: 'the first time a company offers its shares of capital stock to the general public'; a company 'is seeking to access the capital markets in order to fund future growth and expansion'; individual investors more commonly 'purchase the shares when they are resold in the public market in the days following the IPO'; 'it is not uncommon for the closing price of the shares shortly after the IPO to be well above or below the offering price' (lines 4-9)",
+    "The Motley Fool, Secondary Market, https://www.fool.com/terms/s/secondary-market: 'Secondary markets allow trading between investors, bypassing the original issuer'; 'most investors will only be able to buy and sell shares on the secondary market'; companies may still sell new stock later (hence 'usually') (lines 6-8)",
+    "The taco truck business, its pieces, the people and the price chart are a hypothetical example. No real company or price is shown. Nothing here suggests buying or selling any stock or IPO"
+  ],
+  "lines": [
+    { "text": "How does a company get onto the stock market?", "key": "get onto" },
+    { "text": "Picture a taco truck that wants a second truck.", "key": "second truck" },
+    { "text": "So she sells tiny pieces of it to the public.", "key": "tiny pieces" },
+    { "text": "A company's first sale like this is called an IPO.", "key": "IPO" },
+    { "text": "Initial public offering. The money helps it grow.", "key": "helps it grow" },
+    { "text": "Guess: you buy a share next week. Who gets your money?", "key": "Guess", "gap": 0.6 },
+    { "text": "Usually not the company. Whoever sold it to you.", "key": "Whoever sold it" },
+    { "text": "The IPO is the first sale. After that, people trade with each other.", "key": "first sale" },
+    { "text": "And its price can rise or fall from day one.", "key": "rise or fall" },
+    { "text": "Which shop near you would you want a piece of?", "key": "a piece", "gap": 0.45 }
+  ]
+}
