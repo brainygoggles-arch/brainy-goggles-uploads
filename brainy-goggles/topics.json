@@ -699,11 +699,21 @@
   {
    "slug": "breath-hot-cold",
    "topic": "Why your breath feels cold AND warm (blow vs haaa: the fast jet drags in room air)",
-   "status": "planned",
+   "status": "published",
    "date": "2026-12-27",
    "style": "brainy-goggles",
-   "example": "blow on your hand through pursed lips (cool) then open wide and haaa (warm); room-air hitchhikers grab the fast jet; soup vs cold hands",
-   "sources": []
+   "example": "frame 0: one huge hero face, cheeks puffed, blowing cold puffs onto his own raised hand, frost sparkles; close-up frosty hand, COLD!; mouth wide, haaa, a warm cloud with a face rolls onto the hand; shocked hero + glowing warm puff, WARM!; a cool and a warm puff from one mouth, '=' SAME; sus hero vs a sly cool puff, '?'; three room-air buddies with hitchhiker thumbs, ROOM AIR; side view: a thin fast jet yanks them in; they ride the jet, WHEE!; buddies pile onto a big frosty hand, ROOM AIR, red X by a tiny warm puff; slow haaa cloud, buddies doze; buddies left behind, sad; thumbs-up + warm puff; soup bowl he blows on; snowy window, haaa on his hands; sus hero '?'; back to frame 0 (loop)",
+   "sources": [
+    "sciencefocus.com/science/why-does-blowing-hard-on-our-hands-cool-them-but-just-breathing-on-them-warm-them",
+    "thenakedscientists.com/get-naked/experiments/why-your-breath-sometimes-warm-and-sometimes-cold",
+    "cbsnews.com/pittsburgh/news/hot-and-cold-breath-hey-ray",
+    "sciencetimes.com/articles/62327"
+   ],
+   "title": "Why Is Your Breath Warm AND Cold? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/zCWtekJCXwc",
+   "retention_test": true,
+   "viral_check": 5,
+   "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)"
   }
  ]
 }

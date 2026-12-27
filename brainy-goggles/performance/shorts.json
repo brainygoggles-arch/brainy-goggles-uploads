@@ -1229,6 +1229,21 @@
    },
    "day1": null,
    "final": null
+  },
+  {
+   "id": "zCWtekJCXwc",
+   "slug": "breath-hot-cold",
+   "title": "Why Is Your Breath Warm AND Cold? Try It",
+   "published": "2026-12-27T14:00:01Z",
+   "seconds": 30,
+   "test": "try-in-3s",
+   "opening": "face",
+   "series": null,
+   "script": "episodes/breath-hot-cold",
+   "viral_check": 5,
+   "early": null,
+   "day1": null,
+   "final": null
   }
  ]
 }
