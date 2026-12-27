@@ -1,0 +1,38 @@
+{
+  "title": "Why not put all your eggs in one basket? #shorts",
+  "topic": "Why people say don't put all your eggs in one basket (diversification: spreading your money over many different things)",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.12,
+  "outro": 0.6,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (U.S. SEC), Diversify Your Investments, https://www.investor.gov/introduction-investing/basics/save-invest/diversify-your-investments: 'Diversification can be neatly summed up as, \"Don't put all your eggs in one basket.\"'; 'if one investment loses money, the other investments will make up for those losses'; 'Diversification can't guarantee that your investments won't suffer if the market drops.' (lines 1, 7, 8, 10-11)",
+    "Investor.gov (U.S. SEC), Asset Allocation and Diversification, https://www.investor.gov/introduction-investing/getting-started/asset-allocation: diversification is 'the practice of spreading money among different investments to reduce risk'; 'Factors or market conditions that may cause one asset class to perform poorly may improve returns for another asset class' (lines 7-8; the umbrella / ice cream stands illustrate this)",
+    "FINRA, Asset Allocation and Diversification, https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification: 'Diversification is the spreading of your investments both among and within different asset classes'; it 'reduces the risk of major losses that can result from over-emphasizing a single security' (lines 8-9)",
+    "Investor.gov (U.S. SEC), What is diversification? (classroom resource), https://www.investor.gov/outreach/teachers/classroom-resources/what-diversification: 'your overall holdings will not be wiped out if one investment fails' (line 9)",
+    "FINRA, Concentrate on Concentration Risk, https://www.finra.org/investors/insights/concentration-risk: investments in the same industry 'tend to be highly correlated, meaning that what happens to one investment is likely to happen to the others' (lines 10-11: a mix can fall too)",
+    "The stands, the eggs, the made-up companies and every chart are a hypothetical example. No real company or price is shown. Nothing here tells you what to buy or how many stocks to own"
+  ],
+  "lines": [
+    { "text": "Why do people say: don't put all your eggs in one basket?", "key": "one basket" },
+    { "text": "Drop that one basket, and every egg breaks.", "key": "every egg" },
+    { "text": "Now picture a kid who sells only umbrellas.", "key": "only umbrellas" },
+    { "text": "A sunny week? Nobody buys one.", "key": "Nobody buys" },
+    { "text": "Her friend sells umbrellas and ice cream.", "key": "ice cream" },
+    { "text": "Guess: who still sells something, rain or shine?", "key": "Guess", "gap": 0.55 },
+    { "text": "The friend. When one thing is slow, the other can help.", "key": "the other can help" },
+    { "text": "With stocks, spreading your money over many different things is called diversification.", "key": "diversification" },
+    { "text": "Then one company's bad news hurts only a small part.", "key": "a small part" },
+    { "text": "But a mix is no promise.", "key": "no promise" },
+    { "text": "If the whole market falls, your mix can fall too.", "key": "fall too" },
+    { "text": "So which stand would you rather run?", "key": "which stand", "gap": 0.45 }
+  ]
+}
