@@ -853,7 +853,15 @@
     "source": "public count",
     "note": "10x the day-1 middle (1,439): likely winner, the 48 h winner check is due on 24 Dec; a try-it-now morning Short with an object opening"
    },
-   "final": null,
+   "final": {
+    "views": 27721,
+    "engaged": 14300,
+    "avg_pct": 104.55,
+    "likes": 31,
+    "comments": 1,
+    "shares": 3,
+    "read": "2026-12-27, analytics 15-26 Dec"
+   },
    "note": "object opening chosen by the 3b action: the last three face openings were all under the day-1 middle",
    "note_35h": {
     "age_h": 34.9,
@@ -869,7 +877,16 @@
     "comments": 1,
     "source": "public count",
     "note": "WINNER (48 h, about 20x the channel middle): 2 follow-ups added to the queue 24 Dec (F5 made 24 Dec morning, F6 waiting)"
-   }
+   },
+   "hold": {
+    "1s": 0.94,
+    "3s": 0.86,
+    "5s": 0.8,
+    "8s": 0.71,
+    "half": 0.58,
+    "end": 0.44
+   },
+   "biggest_drop": "0-2.4 s: the opening itself ('CRACK! Now crack that knuckle again.'); 104.5 % viewed = people watched it again"
   },
   {
    "id": "STMKLGFTlXA",
@@ -919,7 +936,25 @@
     "likes": 32,
     "comments": 0,
     "source": "public count"
-   }
+   },
+   "final": {
+    "views": 2051,
+    "engaged": 1213,
+    "avg_pct": 60.4,
+    "likes": 35,
+    "comments": 0,
+    "shares": 0,
+    "read": "2026-12-27, analytics 15-26 Dec"
+   },
+   "hold": {
+    "1s": 0.97,
+    "3s": 0.88,
+    "5s": 0.82,
+    "8s": 0.65,
+    "half": 0.44,
+    "end": 0.24
+   },
+   "biggest_drop": "3.9-6.2 s: 'You yell. Nothing. He looks right at you.' (short beats, no new surprise picture)"
   },
   {
    "id": "UH8244WCTKg",
@@ -1108,7 +1143,14 @@
     "comments": 0,
     "note": "above the early middle (1,290); face opening, lick-and-blow test; public count, read 26 Dec 12:54 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 2337,
+    "likes": 27,
+    "comments": 0,
+    "source": "public count",
+    "note": "above the day-1 middle"
+   },
    "final": null
   },
   {
@@ -1122,7 +1164,13 @@
    "series": null,
    "script": "episodes/blind-spot",
    "viral_check": 7,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1128,
+    "likes": 7,
+    "comments": 4,
+    "note": "under the early middle; 4 comments; public count, read 27 Dec 00:56 UTC"
+   },
    "day1": null,
    "final": null
   }

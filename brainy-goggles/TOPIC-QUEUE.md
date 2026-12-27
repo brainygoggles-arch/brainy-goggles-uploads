@@ -98,7 +98,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: shut your left eye, stare at the X, bring the phone closer: the red dot vanishes, and the line under it stays whole: your brain draws it in. Our angle: the brain fixing the line, not only "there's a hole".
    Careful: filling-in is local (a straight line or a plain color; not patterns); the vanishing distance differs per phone and person: say "slowly closer". Sources: scientificamerican.com/article/mind-the-gap-2008-05/, physicslabs.colorado.edu (blind spot demo), isle.hanover.edu (blind spot).
 
+16. [x] (2026-12-27) **Why some people can't roll their tongue.** (new topic, morning run 27 Dec: no [ ] topic left; viral check 6/7: "Perché è orribile nascere con una lingua che non si arrotola" 0.13M, "Dimple vs Cleft Chin vs Tongue Roller - Explained!" 0.12M, the rest under 32k; also checked: mouth waters when you imagine a lemon 5/7 (best 4k))
+   Surprise: roll your tongue right now; can't? It's NOT just genes: identical twins with the same genes, one rolls and one can't (7 of 33 pairs, Matlock 1952); the scientist who started the one-gene story (Sturtevant 1940) wrote in 1965 he was embarrassed it was still taught; some people learn it by practice, kids more easily. Our angle: the twins and the embarrassed scientist, plus try-it-now.
+   Careful: genes may still play a part (more than one gene could); say "not just genes", never "not genes at all". No age percentages (no source found). Sources: pbs.org/newshour/science/genetic-myth-textbooks-get-wrong, en.wikipedia.org/wiki/Tongue_rolling, udel.edu/~mcdonald/mythtongueroll.html.
+
 ## Ideas (not approved yet)
+- Checked 27 Dec 2026 (morning): mouth waters when you imagine a lemon 5/7 (best similar Short 4k; demand 0) · roll your tongue 6/7 (taken)
 - Checked 26 Dec 2026 (evening): can't breathe while swallowing 5/7 (0.78M) · water feels icy after mint gum 4/7 (4.86M POV)
 - Checked 26 Dec 2026: orange juice tastes awful after brushing 6/7 (2.1M, 1.3M; our reveal would match theirs) · a stubbed toe hurts a second late 5/7 (best 57k)
 - Checked 25 Dec 2026: seeing stars when you stand up fast 4/7 · eyes water when you yawn 5/7

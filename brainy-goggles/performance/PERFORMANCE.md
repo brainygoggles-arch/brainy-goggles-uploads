@@ -83,7 +83,14 @@ Write the action in the report (line 3). Use public counts at the early/day-1 ch
 | a topic scored 6-7 in the viral check but stayed at the wall | note it: demand alone is not enough; look at its first 3 s |
 | nothing new | say "no action" in one line |
 
-## 4. Current test: "Simple first second" (started 16 Dec 2026)
+## 4. Current test: "Try it in the first 3 seconds" (started 27 Dec 2026)
+"Simple first second" ENDED on 27 Dec 2026 with 8 of 8 final numbers: middle engaged +1.6 points against the old Shorts = **no clear difference**
+(face 55.3 % from 4, object 53.4 % from 4: under 7 points, noise). Keep following "First second" above as the house style.
+New test, the next 8 short ones (22-32 s): line 1 or 2 gives the viewer a safe test on their OWN body that they can start by 3 s
+(why: Knuckles 27.7k, Lips 2,337, Floaters 2,537, Ears 2,015 at day 1 all did this; one each, a hint only). Give each `"test": "try-in-3s"`.
+Change nothing else on purpose; compare engaged % and average % viewed with the 16 "simple-first-second" Shorts by the rules in section 2.
+
+## 4a. Old test: "Simple first second" (16-27 Dec 2026, ended: no clear difference)
 The next 8 short ones (22-32 s; normally the morning run's) count for this test. Series Shorts follow "First second" too but do not count. They all follow "First second" above and take turns, whatever the time of day:
 - **face**: one big face with a strong feeling + the line people feel ("That voice you hate? Your mom loves it.")
 - **object**: one big everyday thing already doing the surprising thing
@@ -102,6 +109,7 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 27 Dec 2026: new finals: Knuckles 51.6 % engaged but 104.5 % viewed (27,721 views; people watched it again; steepest drop 0-2.4 s, the opening), Voice (series) 59.1 %, 60.4 % (steepest drop 3.9-6.2 s, short beats with no new picture). Test "simple-first-second" ended: +1.6 points, no clear difference. The last four object openings (Funny bone 969, Ring finger 1,482, Shower curtain 1,085 at day 1; Blind spot 1,128 at 11 h) are all under the middles, while the last four face openings on your own body (Ears 2,015, Floaters 2,077, Hum 1,216, Lips 2,337) hold three of the best four. Action: no object opening for the next 3 Shorts.
 - 26 Dec 2026 (evening): Lips (face opening, a lick-and-blow test on your own lips by 5 s) 1,997 at 11 h, the best early number since Floaters (early middle 1,290); Shower curtain (object, world topic, no test) 1,085 at day 1, flat since 11 h. The try-it-on-your-own-body pattern holds again (one Short each, a hint only).
 - 26 Dec 2026: new finals: Brain freeze 53.3 % engaged, 88.4 % viewed (1,090 views; steepest drop 0-3 s, the opening itself), Metal recut 55.9 %, 86.3 %. Hum (6/7) 1,216 at day 1 and Shower curtain (6/7) 1,062 at 11 h, both under the middles (1,560 / 1,290), while the face-opening tests on your own body (Floaters 2,220, Ears 2,209) are the two best non-winners this week.
 - 25 Dec 2026: Knuckles' two follow-ups scored high in the viral check but sit at or under the middle (Ring finger 7/7: 1,543 at 2 days; Hum 6/7: 1,003 at 11 h, early middle 1,306), while Floaters (face opening, a test on your own eyes) is above it (2,077 at 23 h). Demand alone is not enough; look at the first 3 s.
