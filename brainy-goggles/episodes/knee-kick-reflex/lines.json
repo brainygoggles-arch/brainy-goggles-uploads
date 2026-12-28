@@ -1,0 +1,82 @@
+{
+ "duration": 25.72,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your leg KICKS by itself.",
+   "start": 0.1,
+   "end": 2.16
+  },
+  {
+   "i": 1,
+   "text": "Tap just under your kneecap.",
+   "start": 2.26,
+   "end": 4.16
+  },
+  {
+   "i": 2,
+   "text": "Your brain didn't even get a vote.",
+   "start": 4.18,
+   "end": 6.24
+  },
+  {
+   "i": 3,
+   "text": "The message doesn't wait for your head.",
+   "start": 6.26,
+   "end": 8.24
+  },
+  {
+   "i": 4,
+   "text": "It zips to your back and turns right around.",
+   "start": 8.26,
+   "end": 10.88
+  },
+  {
+   "i": 5,
+   "text": "Your back yells at the leg: KICK!",
+   "start": 10.9,
+   "end": 13.28
+  },
+  {
+   "i": 6,
+   "text": "It's faster than you could ever decide.",
+   "start": 13.3,
+   "end": 15.68
+  },
+  {
+   "i": 7,
+   "text": "Now hook your fingers together and pull.",
+   "start": 15.7,
+   "end": 18.0
+  },
+  {
+   "i": 8,
+   "text": "Tap again. The kick gets BIGGER!",
+   "start": 18.02,
+   "end": 20.4
+  },
+  {
+   "i": 9,
+   "text": "Your busy brain stops getting in the way.",
+   "start": 20.42,
+   "end": 23.088
+  },
+  {
+   "i": 10,
+   "text": "Did yours kick?",
+   "start": 23.108,
+   "end": 24.08
+  },
+  {
+   "i": 11,
+   "text": "No? Try one more time.",
+   "start": 24.1,
+   "end": 25.8
+  }
+ ]
+}

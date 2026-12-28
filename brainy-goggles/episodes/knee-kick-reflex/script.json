@@ -1,0 +1,177 @@
+{
+ "title": "Why Does Your Knee Kick When Tapped? Try It #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "test": "try-in-3s",
+ "sources": [
+  "Backyard Brains, Experiment: The Patellar Reflex and Reaction (docs.backyardbrains.com/Retired/Experiments/Musclekneejerk): 'Many important motor reflexes are processed by the spinal cord and occur without any input from our brain'; 'it takes 15-30 milliseconds for the stretch stimulus to produce a muscle contraction'; voluntary reaction 'from 130 - 200 ms'; doctors use it 'as a quick test to determine spinal pathway health'",
+  "Cleveland Clinic, Deep Tendon Reflexes (my.clevelandclinic.org/health/diagnostics/deep-tendon-reflexes-dtrs): nerves 'tell those muscles to move or twitch without you thinking about it'; Jendrassik maneuver: 'lock your fingers together' and 'Pull your hands apart'; 'Your brain sometimes interferes with your natural reflexes', the maneuver 'occupies your brain'; 'You might have naturally bigger or smaller reflexes than usual, even if nothing is wrong'",
+  "MSD Manual Professional, How To Assess Reflexes (msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes): reflex testing 'evaluates afferent nerves, synaptic connections within the spinal cord, motor nerves'; 'The patient locks the hands together and pulls vigorously apart as a tendon in the lower extremity is tapped', used 'to augment hypoactive reflexes'"
+ ],
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Why Does Your Knee Jerk When Tapped? Surgeon Reacts",
+    1550563
+   ],
+   [
+    "Deep Tendon Reflexes in 8 Seconds",
+    344930
+   ],
+   [
+    "the knee test",
+    276812
+   ],
+   [
+    "Reflex Testing Medical ASMR",
+    158316
+   ],
+   [
+    "Der Kniereflex: Dein Bein tritt, ohne dein Gehirn zu fragen",
+    77548
+   ],
+   [
+    "Why Your Leg Kicks When the Doctor Taps Your Knee",
+    2541
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why does your leg kick when the doctor taps your knee",
+  "note": "two wordings (why does your leg kick when the doctor hits your knee; knee reflex test why), short, last 18 months, by views; one same-topic Short over 1M. Our angle: the finger-hook pull makes the kick bigger (busy brain), not in the top titles. Also checked: can't move your eyes smoothly 5/7 (best 0.10M, same reveal). Judged by titles only."
+ },
+ "opening": {
+  "style": "object",
+  "first_line": "Your leg KICKS by itself.",
+  "rejected": [
+   "Tap under your kneecap. It KICKS!",
+   "Your knee has a secret button. Tap it."
+  ],
+  "learned_from": "28 Dec check: Hum's steepest drop was 4.4-6.9 s (a pause after 'gone' with no new picture) and Ears/Ring finger also dropped at 4-7 s, so 2-7 s here is a fast chain (no vote -> doesn't wait -> zips) with a new picture each line and no pause; the object ban (27 Dec) has run its 3 Shorts, and perf.py says object is next"
+ },
+ "hook_chain": [
+  [
+   0.08,
+   0,
+   "my leg kicked by itself? (leg already mid-kick in frame 0)"
+  ],
+  [
+   2.24,
+   1,
+   "tap now: will mine kick? (HERE target)"
+  ],
+  [
+   4.16,
+   2,
+   "who decided then, if not my brain? (NO VOTE)"
+  ],
+  [
+   6.24,
+   3,
+   "where does the message go, if not my head? (envelope runs)"
+  ],
+  [
+   8.24,
+   4,
+   "zips to my BACK? then what? (U-turn)"
+  ],
+  [
+   10.88,
+   5,
+   "the back yells KICK! (leg kicks)"
+  ],
+  [
+   13.28,
+   6,
+   "how fast? 0.02 s vs 0.17 s"
+  ],
+  [
+   15.68,
+   7,
+   "new test: hook fingers and pull, what happens?"
+  ],
+  [
+   18.0,
+   8,
+   "BIGGER? why? (huge kick)"
+  ],
+  [
+   20.4,
+   9,
+   "busy brain lets go (gate lifts)"
+  ],
+  [
+   23.09,
+   10,
+   "did yours kick? (answer)"
+  ],
+  [
+   24.08,
+   11,
+   "No? try again -> loops into line 1"
+  ]
+ ],
+ "lines": [
+  {
+   "text": "Your leg KICKS by itself."
+  },
+  {
+   "text": "Tap just under your kneecap."
+  },
+  {
+   "text": "Your brain didn't even get a vote."
+  },
+  {
+   "text": "The message doesn't wait for your head."
+  },
+  {
+   "text": "It zips to your back and turns right around."
+  },
+  {
+   "text": "Your back yells at the leg: KICK!"
+  },
+  {
+   "text": "It's faster than you could ever decide."
+  },
+  {
+   "text": "Now hook your fingers together and pull."
+  },
+  {
+   "text": "Tap again. The kick gets BIGGER!"
+  },
+  {
+   "text": "Your busy brain stops getting in the way."
+  },
+  {
+   "text": "Did yours kick?"
+  },
+  {
+   "text": "No? Try one more time."
+  }
+ ],
+ "hook_chain_note": "checked with the real word times: longest stretch with nothing new pending is under 2.7 s (every line 1.0-2.6 s, each with a new picture or tag)",
+ "take": {
+  "file": "take1.mp3",
+  "duration_s": 25.6,
+  "words": "take1.words.txt",
+  "credits": 262
+ },
+ "loop": "'No? Try one more time.' -> 'Your leg KICKS by itself.'; last frame = the frame-0 leg mid-kick"
+}
