@@ -1,0 +1,35 @@
+{
+  "title": "Can you just walk in and buy a stock? #shorts",
+  "topic": "How do you actually buy a stock? A broker sends your order to the market for you",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "FINRA, Buying and Selling, https://www.finra.org/investors/investing/investing-basics/buying-and-selling: to buy or sell 'you typically must first open a brokerage or other investment account'; 'your brokerage firm does the actual buying and selling'; 'it's still your brokerage firm that's responsible for handling' 'execution and settlement' (lines 1-7)",
+    "SEC, Broker-dealers, https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/broker-dealers: 'A broker is any person engaged in the business of buying or selling securities for the account of others' (line 5)",
+    "FINRA, Brokerage Accounts, https://www.finra.org/investors/investing/investment-accounts/brokerage-accounts: 'Brokerage accounts allow investors to buy and sell numerous types of investments'; 'Generally, in brokerage accounts, you make the investment choices' (lines 6, 8-9)",
+    "Investor.gov (SEC), Investor Bulletin: How to Open a Brokerage Account, https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-how-open-brokerage-account: 'In a brokerage account, you will generally make your own investment decisions'; SIPC 'does not protect you against losses caused by a decline in the market value of your securities' (lines 8-9)",
+    "The burger, the delivery app, the made-up stock, its prices and the chart are a hypothetical example. No real broker, company or price is shown. Nothing here says which broker or stock to use or buy"
+  ],
+  "lines": [
+    { "text": "Can you just walk into the stock market and buy one share?", "key": "walk into", "gap": 0.45 },
+    { "text": "Not really. Think of ordering a burger on an app.", "key": "ordering a burger" },
+    { "text": "You can't walk into the kitchen. A driver goes in for you.", "key": "goes in for you" },
+    { "text": "Stocks are like that. The driver is a broker.", "key": "broker" },
+    { "text": "A broker is a company that buys and sells stocks for you.", "key": "buys and sells stocks for you" },
+    { "text": "You open an account with one, then tap buy.", "key": "account" },
+    { "text": "It sends your order to the market to meet a seller.", "key": "meet a seller" },
+    { "text": "But a broker doesn't pick your stock or set its price.", "key": "doesn't pick your stock" },
+    { "text": "You choose. And the price can still go down.", "key": "can still go down" },
+    { "text": "So when you tap buy, who really goes into the market?", "key": "who really goes", "gap": 0.45 }
+  ]
+}
