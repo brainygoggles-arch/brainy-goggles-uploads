@@ -990,7 +990,9 @@
     "averageViewPercentage": 76.45,
     "likes": 28,
     "comments": 0,
-    "shares": 0
+    "shares": 0,
+    "engaged": 1311,
+    "avg_pct": 76.45
    },
    "hold": {
     "1s": 97.5,
@@ -1037,7 +1039,9 @@
     "likes": 15,
     "comments": 1,
     "shares": 0,
-    "note": "3.95 days old at the read; analytics may still add a little"
+    "note": "3.95 days old at the read; analytics may still add a little",
+    "engaged": 691,
+    "avg_pct": 62.62
    }
   },
   {
@@ -1067,7 +1071,25 @@
     "source": "public count",
     "note": "under the day-1 middle (1,580)"
    },
-   "final": null
+   "final": {
+    "views": 1585,
+    "engaged": 904,
+    "avg_pct": 75.35,
+    "likes": 16,
+    "comments": 1,
+    "shares": 0,
+    "read": "2026-12-28, analytics 20-28 Dec",
+    "note": "3.95 days old at the read; analytics may still add a little"
+   },
+   "hold": {
+    "1s": 99.5,
+    "3s": 92.4,
+    "5s": 84.0,
+    "8s": 73.3,
+    "half": 51.0,
+    "end": 27.1
+   },
+   "biggest_drop": "4.3-6.8 s: the how-to instruction ('Fold your middle finger under, like this. Pointer lifts.'); hold 89% -> 76%"
   },
   {
    "id": "sIcjQXaxFzE",
@@ -1227,7 +1249,14 @@
     "comments": 1,
     "note": "just under the early middle (1,290); first try-in-3s Short; public count, read 27 Dec 12:55 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.9,
+    "views": 1308,
+    "likes": 19,
+    "comments": 1,
+    "source": "public count",
+    "note": "under the day-1 middle (1,560); read 28 Dec 00:55 UTC"
+   },
    "final": null
   },
   {
@@ -1241,7 +1270,13 @@
    "series": null,
    "script": "episodes/breath-hot-cold",
    "viral_check": 5,
-   "early": null,
+   "early": {
+    "age_h": 10.9,
+    "views": 1206,
+    "likes": 19,
+    "comments": 0,
+    "note": "under the early middle (1,290); try-in-3s, face; public count, read 28 Dec 00:55 UTC"
+   },
    "day1": null,
    "final": null
   }

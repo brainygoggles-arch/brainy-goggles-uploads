@@ -714,6 +714,20 @@
    "retention_test": true,
    "viral_check": 5,
    "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)"
+  },
+  {
+   "slug": "ears-rumble-muscles",
+   "topic": "Why you hear a rumble when you plug your ears (it's your arm muscles: a steady pull is many tiny tugs)",
+   "status": "planned",
+   "date": "2026-12-28",
+   "style": "brainy-goggles",
+   "example": "(planned) hero plugs his ears, rumble; his arm muscle buzzes; Wollaston's far-off wagons",
+   "sources": [
+    "jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107209/ (Wollaston 1810)",
+    "en.wikipedia.org/wiki/Mechanomyogram",
+    "iflscience.com/health-and-medicine/whats-that-rumbling-noise-you-can-sometimes-hear-in-your-head/"
+   ],
+   "viral_check": 5
   }
  ]
 }
