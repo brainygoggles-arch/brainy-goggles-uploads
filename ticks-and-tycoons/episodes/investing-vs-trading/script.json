@@ -1,0 +1,36 @@
+{
+  "title": "Kept a toy car 40 years. Is that trading? #shorts",
+  "topic": "Investing vs trading: the big difference is how long you keep it",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Fidelity Learning Center, What is the difference between investing and trading?, https://www.fidelity.com/learning-center/personal-finance/difference-between-investing-and-trading: investing: 'you typically buy shares ... then keep them for a long period of time'; trading: 'you usually buy and sell shares frequently'; 'The big difference is the timeline' ('Long term—years, decades' vs 'Short term—daily, weekly, monthly'); 'you can always lose money' (lines 5-7, 10)",
+    "Ally, Trading vs. investing, https://www.ally.com/stories/invest/trading-vs-investing/: trading is 'buying and selling stocks over a short-term time horizon — minutes to weeks'; investing is 'buying assets you expect to grow in value over years'; 'timing is the biggest difference between investing and trading'; trading 'can be risky because you can lose money'; investing involves 'taking on any risk of loss as well' (lines 5-7, 10)",
+    "BMO Learning Centre, Trading vs. investing, https://bmo.com/en-ca/main/personal/investments/learning-centre/trading-vs-investing: trading is 'the frequent buying and selling of financial assets'; investors 'typically operate with a longer time horizon (often more than a year)'; 'there's always a risk you will lose your money' (lines 6-7, 10)",
+    "Grandpa, Sam, the toy cars, the made-up stock and the chart are a hypothetical example. No real company or price is shown. Nothing here says which way is better or what to buy"
+  ],
+  "lines": [
+    { "text": "Grandpa kept one toy car for forty years. Was he trading?", "key": "forty years" },
+    { "text": "Guess now: yes or no?", "key": "yes or no", "gap": 0.5 },
+    { "text": "Sam buys toy cars on Saturday morning,", "key": "Saturday morning" },
+    { "text": "and sells them again by lunch.", "key": "by lunch" },
+    { "text": "It's not what you buy. It's how long you keep it.", "key": "how long you keep it" },
+    { "text": "Investing means buying something and keeping it for years.", "key": "Investing" },
+    { "text": "Trading means buying and selling often: weeks, days, even minutes.", "key": "Trading" },
+    { "text": "Here, the investor buys once and holds.", "key": "buys once" },
+    { "text": "The trader steps in and out, again and again.", "key": "in and out" },
+    { "text": "Neither one is a sure win. Both can lose money.", "key": "Both can lose money" },
+    { "text": "So, was Grandpa trading? Nope. That's more like investing.", "key": "more like investing" },
+    { "text": "Which one sounds more like you: Grandpa, or Sam?", "key": "Grandpa, or Sam", "gap": 0.45 }
+  ]
+}
