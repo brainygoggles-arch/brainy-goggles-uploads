@@ -1,0 +1,76 @@
+{
+ "duration": 25.51,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Plug your ears. Hear that RUMBLE?",
+   "start": 0.15,
+   "end": 2.45
+  },
+  {
+   "i": 1,
+   "text": "That's not your blood. It's your ARM.",
+   "start": 2.47,
+   "end": 5.09
+  },
+  {
+   "i": 2,
+   "text": "Your arm is holding your fingers in.",
+   "start": 5.11,
+   "end": 7.33
+  },
+  {
+   "i": 3,
+   "text": "And it's secretly shaking.",
+   "start": 7.35,
+   "end": 9.29
+  },
+  {
+   "i": 4,
+   "text": "A muscle doesn't pull just once.",
+   "start": 9.337,
+   "end": 11.357
+  },
+  {
+   "i": 5,
+   "text": "It tugs in tiny jerks, twenty to thirty a second.",
+   "start": 11.377,
+   "end": 14.77
+  },
+  {
+   "i": 6,
+   "text": "Your fingers carry that buzz right into your ear.",
+   "start": 14.79,
+   "end": 17.65
+  },
+  {
+   "i": 7,
+   "text": "A scientist heard this back in eighteen ten.",
+   "start": 17.67,
+   "end": 20.29
+  },
+  {
+   "i": 8,
+   "text": "He said it sounded like wagons far away.",
+   "start": 20.31,
+   "end": 22.93
+  },
+  {
+   "i": 9,
+   "text": "What does yours sound like?",
+   "start": 22.95,
+   "end": 24.37
+  },
+  {
+   "i": 10,
+   "text": "Try it one more time.",
+   "start": 24.39,
+   "end": 25.61
+  }
+ ]
+}

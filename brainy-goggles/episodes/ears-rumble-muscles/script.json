@@ -1,0 +1,178 @@
+{
+ "title": "Plug Your Ears: Why the Rumble? It's Your Arm #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "test": "try-in-3s",
+ "sources": [
+  "W. H. Wollaston, The Croonian Lecture: On the Duration of Muscular Action, Philosophical Transactions vol. 100 (1810), OCR at jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107209/ - a sound is perceived 'upon inserting the extremity of the finger into the ear' that 'resembles most nearly that of carriages at a great distance'; 'each effort, apparently single, consists in reality of a great number of contractions repeated at extremely short intervals'; the vibrations 'appeared to be in general between 20 and 30 in a second'; 'when the ear is stopped with great force without the presence of muscular action, no such sound is produced'",
+  "Wikipedia, Mechanomyogram: en.wikipedia.org/wiki/Mechanomyogram - 'a low frequency vibration that may be observed when a muscle is contracted'; vibrations 'due to oscillations of the muscle fibres'; Wollaston 1810 cited",
+  "IFLScience (J. Felton, Feb 2021), What's that rumbling noise you can sometimes hear in your head: iflscience.com/health-and-medicine/whats-that-rumbling-noise-you-can-sometimes-hear-in-your-head/ - 'Contracting this muscle produces vibration and sound'; the sound can be simulated by 'placing a different contracted muscle next to your ear' ('A clenched fist should do the trick')",
+  "Scientific American, Muscle Sounds: scientificamerican.com/article/muscle-sounds/ - 'Contracting muscle generates distinct sounds that are not heard only because the human ear is insensitive to low frequencies'"
+ ],
+ "viral_check": {
+  "score": 5,
+  "demand": [
+   [
+    "Why your ears rumble when you tense up",
+    3809
+   ],
+   [
+    "Why Do You Hear Thunder When You Plug Your Ears?",
+    2315
+   ],
+   [
+    "Why Do Your Ears RUMBLE When You Yawn?",
+    2013
+   ],
+   [
+    "Put Your Thumbs In Your Ears and Make a Fist",
+    1352
+   ],
+   [
+    "Plug Your Ears. You'll Hear Your MUSCLES",
+    1127
+   ]
+  ],
+  "parts": {
+   "demand": 0,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do I hear a rumble when I plug my ears",
+  "note": "two wordings searched (why do I hear rumbling when I plug my ears; fingers in ears rumble sound muscles), short, last 18 months, by views; nothing over 4k. Also checked: can't see your eyes move in a mirror 5/7 (best 30k; needs a mirror), words go weird when repeated 4/7 (one 216k). Judged by titles only."
+ },
+ "opening": {
+  "style": "face",
+  "first_line": "Plug your ears. Hear that RUMBLE?",
+  "rejected": [
+   "Your arm is making a noise. Plug your ears.",
+   "Stick your fingers in your ears. That's your ARM."
+  ],
+  "learned_from": "27 Dec: no object opening for 3 Shorts (this is the third face opening); 28 Dec check: Ring finger's steepest drop was 4.3-6.8 s on a how-to instruction line, so the test here is 3 words, done by 1 s, and 2-5 s is a surprise (your ARM) with a new picture"
+ },
+ "hook_chain": [
+  [
+   0.08,
+   0,
+   "do I hear it? (plug now)"
+  ],
+  [
+   2.4,
+   1,
+   "not blood? my ARM makes noise? how?"
+  ],
+  [
+   4.24,
+   1,
+   "ARM! tag, the arm glows and buzzes"
+  ],
+  [
+   5.04,
+   2,
+   "arm holding fingers in... a window opens: a muscle inside"
+  ],
+  [
+   7.28,
+   3,
+   "SHAKING? I can't see it shake"
+  ],
+  [
+   9.27,
+   4,
+   "then how does a muscle pull? (1 PULL, red X)"
+  ],
+  [
+   11.31,
+   5,
+   "tiny fibers tug in turn"
+  ],
+  [
+   13.04,
+   5,
+   "a number: 20-30 TUGS, stopwatch"
+  ],
+  [
+   14.72,
+   6,
+   "so that's the rumble (payoff) - buzz runs up the arm"
+  ],
+  [
+   16.96,
+   6,
+   "BUZZ! back in bed"
+  ],
+  [
+   17.6,
+   7,
+   "1810? who?"
+  ],
+  [
+   20.24,
+   8,
+   "wagons? (joke picture)"
+  ],
+  [
+   22.88,
+   9,
+   "what does MINE sound like? (answer)"
+  ],
+  [
+   24.32,
+   10,
+   "try again -> loops into line 1"
+  ]
+ ],
+ "lines": [
+  {
+   "text": "Plug your ears. Hear that RUMBLE?"
+  },
+  {
+   "text": "That's not your blood. It's your ARM."
+  },
+  {
+   "text": "Your arm is holding your fingers in."
+  },
+  {
+   "text": "And it's secretly shaking."
+  },
+  {
+   "text": "A muscle doesn't pull just once."
+  },
+  {
+   "text": "It tugs in tiny jerks, twenty to thirty a second.",
+   "caps": "it|tugs|in|tiny|jerks|20=twenty|to|30=thirty|a|second"
+  },
+  {
+   "text": "Your fingers carry that buzz right into your ear."
+  },
+  {
+   "text": "A scientist heard this back in eighteen ten.",
+   "caps": "a|scientist|heard|this|back|in|1810=eighteen"
+  },
+  {
+   "text": "He said it sounded like wagons far away."
+  },
+  {
+   "text": "What does yours sound like?"
+  },
+  {
+   "text": "Try it one more time."
+  }
+ ],
+ "hook_chain_note": "checked against the take word times: longest stretch with nothing new on screen or pending is 2.6 s",
+ "retention_check": "frames 0.0, 1.0, 4.5, 8.0 looked at full size; 0.0/0.5/1.0 at 270 px wide; safe-zone sheet checked",
+ "final_md5": "8de792e5b4729f25a5437798d623411f"
+}
