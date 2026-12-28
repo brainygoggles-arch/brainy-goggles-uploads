@@ -718,16 +718,21 @@
   {
    "slug": "ears-rumble-muscles",
    "topic": "Why you hear a rumble when you plug your ears (it's your arm muscles: a steady pull is many tiny tugs)",
-   "status": "planned",
+   "status": "published",
    "date": "2026-12-28",
    "style": "brainy-goggles",
-   "example": "(planned) hero plugs his ears, rumble; his arm muscle buzzes; Wollaston's far-off wagons",
+   "example": "frame 0: hero in bed at night, blanket to his chin, fists at his ears, zigzag rumble lines, shocked, RUMBLE?; a blood drop shakes its head, red X; zoom on his forearm, it glows, ARM!; a round window shows a pink muscle inside the arm, straining; the muscle fills the frame, sly, starts to jitter, SHAKING; one big pull on a rope, 1 PULL + red X; five tiny fibers tug their ropes in turn, TUG!; stopwatch 1 SEC + 20-30 TUGS; yellow buzz pulses run up the arm; back in bed, happy, BUZZ!; sepia portrait with a top hat and finger in ear, 1810; thought cloud with little wagons rattling over cobbles; sus hero '?'; back to frame 0 (loop)",
    "sources": [
-    "jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107209/ (Wollaston 1810)",
+    "W. H. Wollaston, Croonian Lecture, Phil. Trans. 100 (1810): jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107209/",
     "en.wikipedia.org/wiki/Mechanomyogram",
-    "iflscience.com/health-and-medicine/whats-that-rumbling-noise-you-can-sometimes-hear-in-your-head/"
+    "iflscience.com/health-and-medicine/whats-that-rumbling-noise-you-can-sometimes-hear-in-your-head/",
+    "scientificamerican.com/article/muscle-sounds/"
    ],
-   "viral_check": 5
+   "viral_check": 5,
+   "title": "Plug Your Ears: Why the Rumble? It's Your Arm #shorts",
+   "url": "https://www.youtube.com/shorts/soqB_KhPL9U",
+   "retention_test": true,
+   "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)"
   }
  ]
 }
