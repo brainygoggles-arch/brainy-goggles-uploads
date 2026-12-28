@@ -737,7 +737,7 @@
   {
    "slug": "knee-kick-reflex",
    "topic": "Why your leg kicks when the doctor taps your knee (the spinal cord shortcut; hook your fingers and the kick gets bigger)",
-   "status": "planned",
+   "status": "published",
    "date": "2026-12-28",
    "style": "brainy-goggles",
    "sources": [
@@ -745,7 +745,15 @@
     "my.clevelandclinic.org/health/diagnostics/deep-tendon-reflexes-dtrs",
     "msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes"
    ],
-   "viral_check": 6
+   "viral_check": 6,
+   "title": "Why Does Your Knee Kick When Tapped? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/_p6gYTB9ZI0",
+   "retention_test": true,
+   "example": "frame 0: one huge doodle leg (blue shorts, teal sneaker) mid-kick on a chair, a cute triangle reflex hammer just tapped, motion lines; close-up knee with a HERE target, tap + kick on 'kneecap'; hero head sus beside a sad ballot box, NO VOTE; route scene: a yellow envelope with a face runs from the knee along a nerve to a bone-block spine (BACK), the hero waits up top (HEAD?), U-turn, the spine yells KICK! and the leg kicks; stopwatches KICK 0.02 s vs the thinking hero 0.17 s; two hooked hands straining apart (PULL); the leg kicks BIGGER!; hero head BUSY, a striped gate on the nerve lifts and the envelope zooms through; hero face 'Did yours kick?' with the hammer; sus 'No?'; back to frame 0 (loop)",
+   "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)",
+   "seconds": 25.7,
+   "test": "try-in-3s",
+   "opening": "object"
   }
  ]
 }
