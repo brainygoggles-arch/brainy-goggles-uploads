@@ -861,6 +861,25 @@
    "title": "Kept a toy car 40 years. Is that trading? #shorts",
    "url": "https://www.youtube.com/shorts/4h3XAGFXnz4",
    "qc": "APPROVED (2026-12-28 morning run). topic distinct: yes (first Short on investing vs trading; tt-0025 is chart timeframe, tt-0019 how much one trade risks, tt-0020 FOMO, tt-0030 diversification) · clear objective: yes · accurate: yes (Fidelity Learning Center, Ally, BMO learning pages: 'The big difference is the timeline', trading 'minutes to weeks' vs investing 'years', both can lose money; checked before the voice; no real numbers, companies or prices) · original script: yes · chart examples correct: yes (hypothetical tags on the candle chart and both mini charts; one Buy dot + one long Investor ribbon on 'buys once and holds'; six short Trader ribbons on rises and drops so no win is implied; both mini charts fall on 'lose') · visuals explain the idea: yes (keep-time ribbons: one long amber, many short cool) · narration clear: yes (ElevenLabs Mike Mills eLearning FGr8QGkaG37Ub1YI8tEG, eleven_v4, one take, 103/103 words timed by --times, the pause after the guess kept, 39.83 s) · subtitles readable: yes · technically valid: yes (1080x1920, 39.83 s, 3.7 MB, audio present, -14.5 LUFS) · licensed assets only: yes (all drawn in code, OFL fonts, built-in music) · no advice/hype: yes (no 'which is better', 'Neither one is a sure win. Both can lose money.' said and shown) · not repetitive: yes (new hook: question + yes/no guess over a flipping calendar; new main device). QA fixes: the 'Kept' ribbon ran through Grandpa's body (moved into the floor band, Grandpa and shelf re-laid out); the calendar sat under the teacher bubble in the answer shot (moved left); 'Bought' / 'Sold' chips covered the cars' roofs (raised); '3 hours' sat on the empty track line (moved under it); the 'Years' chip covered its own ribbon (ribbon starts after the chip); the 'Buy' label collided with candles (room added left of the chart, label moved up-left); a dashed connector crossed the 'Investor' label (removed); the closing pen circle ran past the safe area (narrowed). Narration QC: right voice_id; captions = spoken words only; take = approved script (103 words, 12 lines, ElevenLabs word list matches); pauses survived in the timing; timing built from the take's own word times, no replacement take; final MP4 audio present and full length."
+  },
+  {
+   "id": "tt-0032",
+   "date": "2026-12-28",
+   "category": "how trades work",
+   "topic": "How do you actually buy a stock? (a broker: the company that sends your order to the market for you)",
+   "subtopic": "Most people can't trade on an exchange directly; a broker (often an app) places the order, where it meets a seller",
+   "learning_objective": "Understand that most people cannot buy shares straight from a stock exchange; they open an account with a broker, a company that sends their buy or sell order to the market for them (today usually through an app), where it is matched with someone on the other side; and that the broker carries the order but does not set the price, pick the stock for you, or stop a stock from losing value.",
+   "core_explanation": "",
+   "hook": "",
+   "example": "",
+   "chart_demo": "",
+   "visual_method": "",
+   "why_distinct": "Queue empty, new basic lesson (28 Dec morning winner check: no new winner). tt-0009 is WHO is on the other side of a sale; tt-0010 is market vs limit orders; tt-0029 is the IPO (the company's first sale). None explains the middleman that carries your order to the market: the broker and the brokerage account.",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "qc": ""
   }
  ]
 }
