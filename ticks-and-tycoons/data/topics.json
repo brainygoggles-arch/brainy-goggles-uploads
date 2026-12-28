@@ -837,6 +837,25 @@
    "title": "Why not put all your eggs in one basket? #shorts",
    "url": "https://www.youtube.com/shorts/_2Ex4KS2qU4",
    "qc": "APPROVED (2026-12-27 evening run). topic distinct: yes (first Short on diversification; tt-0019 is how much one trade risks over a series of trades, tt-0021 an index as one number, tt-0017 company size) · clear objective: yes · accurate: yes (Investor.gov 'Diversify Your Investments' + 'Asset Allocation and Diversification', FINRA 'Asset Allocation and Diversification' + 'Concentration Risk', Investor.gov classroom page; checked before the voice; 'can help' / 'can fall too' kept; no numbers or real companies) · original script: yes · chart examples correct: yes (hypothetical tags on the sales week, the Kites chart and the mini charts; Kites drop matches 'bad news'; all four mini charts fall on 'whole market falls') · visuals explain the idea: yes (eggs = money, cracks = loss, shelf = whole market) · narration clear: yes (ElevenLabs Mike Mills eLearning FGr8QGkaG37Ub1YI8tEG, eleven_v4, one take, 105/105 words timed by --times, natural pauses kept, 38.82 s) · subtitles readable: yes · technically valid: yes (1080x1920, 38.82 s, 4.2 MB, audio present, -13.8 LUFS) · licensed assets only: yes (all drawn in code, OFL fonts, built-in music) · no advice/hype: yes (no buy/sell, no 'own X stocks', 'no promise' said and shown) · not repetitive: yes (new hook type: cold open; new main device). QA fixes: 'Sold: 0' chip covered the stand's sign (moved onto the table front); 'Broken n/12' counter collided with the fallen basket (moved up); weather icon in the guess was too small (enlarged); check mark sat on the 'Both things' label (moved); 'Sunny: slow' chip sat on Wednesday's bar and 'Ice cream helps' pointed at the rainy day (both moved); 'Bad news' note ran into the price tag (moved left of the candle); the kid's face was hidden behind the umbrellas (kid raised); the teacher stepped forward over the mini charts during 'your mix can fall too' (now only after the cut); pen circle on the closing stands touched the 'Your pick?' chip (lowered). Narration QC: right voice_id; captions = spoken words only; take = approved script (105 words, 12 lines, ElevenLabs word list matches); pauses survived in the timing; timing built from the take's own word times; final MP4 audio present and full length."
+  },
+  {
+   "id": "tt-0031",
+   "date": "2026-12-28",
+   "category": "terminology",
+   "topic": "Investing vs trading: the big difference is how long you keep it (investing = buy and keep for years; trading = buy and sell often, over weeks, days or even minutes)",
+   "subtopic": "Same thing bought, different holding time; neither is a sure win, both can lose money",
+   "learning_objective": "Understand that investing and trading both mean buying things like stocks, but the big difference is time: investing usually means buying and keeping for years, while trading means buying and selling often, over weeks, days or even minutes; and that neither one is a sure win: both can lose money.",
+   "core_explanation": "It's not what you buy, it's how long you keep it. An investor buys and holds for years. A trader buys and sells often, stepping in and out of short moves. Both can lose money.",
+   "hook": "Beginner question + yes/no guess over two clocks: 'Grandpa kept one toy car for forty years. Was he trading?' (frame 0: a toy car on a shelf in its open box with a wall calendar whose year flips 1986 -> 2026), then 'Guess now: yes or no?' with Yes / No chips",
+   "example": "Hypothetical: Grandpa's toy car kept on a shelf for 40 years vs Sam, who buys toy cars at a Saturday swap meet in the morning and sells them by lunch (a clock runs 9:00 -> 12:00); then one hypothetical candle chart of a made-up stock with a long amber 'Investor: buy once, hold' ribbon and several short cool 'Trader: in / out' ribbons",
+   "chart_demo": "Hypothetical daily candles with ups and downs; one long amber holding ribbon under the whole chart from a single buy point; six short cool-blue holding ribbons (in / out markers) spread over the same chart, some on rises and some on drops so no win is implied",
+   "visual_method": "(set after the build)",
+   "why_distinct": "Queue empty, new basic lesson (28 Dec morning winner check: median of the last 10 uploads about 99 views, no new winner). tt-0025 is chart timeframe (how much time one candle covers), not how long a person holds; tt-0019 is how much one trade risks; tt-0020 is buying late from FOMO; tt-0030 is diversification. None explains the difference between investing and trading.",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "qc": ""
   }
  ]
 }
