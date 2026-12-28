@@ -733,6 +733,19 @@
    "url": "https://www.youtube.com/shorts/soqB_KhPL9U",
    "retention_test": true,
    "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)"
+  },
+  {
+   "slug": "knee-kick-reflex",
+   "topic": "Why your leg kicks when the doctor taps your knee (the spinal cord shortcut; hook your fingers and the kick gets bigger)",
+   "status": "planned",
+   "date": "2026-12-28",
+   "style": "brainy-goggles",
+   "sources": [
+    "docs.backyardbrains.com/Retired/Experiments/Musclekneejerk",
+    "my.clevelandclinic.org/health/diagnostics/deep-tendon-reflexes-dtrs",
+    "msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes"
+   ],
+   "viral_check": 6
   }
  ]
 }

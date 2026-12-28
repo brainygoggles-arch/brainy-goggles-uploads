@@ -1117,7 +1117,26 @@
     "source": "public count",
     "note": "above the day-1 middle (1,560)"
    },
-   "final": null
+   "final": {
+    "read": "2026-12-28, analytics 20-28 Dec",
+    "views": 2519,
+    "engaged": 1458,
+    "engaged_pct": 57.9,
+    "avg_pct": 79.2,
+    "likes": 47,
+    "comments": 4,
+    "shares": 4,
+    "note": "3.96 days old at the read; analytics may still add a little"
+   },
+   "hold": {
+    "1s": 95,
+    "3s": 87,
+    "5s": 79,
+    "8s": 70,
+    "half": 52,
+    "end": 30
+   },
+   "biggest_drop": "0.3-2.8 s: the opening itself ('There's stuff FLOATING in your eyes! Stare at this white screen.'); hold 98% -> 86%"
   },
   {
    "id": "f20cgSv0vVc",
@@ -1146,7 +1165,25 @@
     "source": "public count",
     "note": "under the day-1 middle (1,580); viral check 6/7"
    },
-   "final": null
+   "final": {
+    "read": "2026-12-28, analytics 20-28 Dec",
+    "views": 1221,
+    "engaged": 684,
+    "engaged_pct": 56.0,
+    "avg_pct": 80.67,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0
+   },
+   "hold": {
+    "1s": 96,
+    "3s": 89,
+    "5s": 80,
+    "8s": 65,
+    "half": 55,
+    "end": 31
+   },
+   "biggest_drop": "4.4-6.9 s: 'Mmmmm... gone! Wait.': a 1.2 s pause after 'gone' with no new picture, before the cause; hold 81% -> 65%"
   },
   {
    "id": "5AH61ECYQPw",
@@ -1277,7 +1314,14 @@
     "comments": 0,
     "note": "under the early middle (1,290); try-in-3s, face; public count, read 28 Dec 00:55 UTC"
    },
-   "day1": null,
+   "day1": {
+    "age_h": 22.95,
+    "views": 1296,
+    "likes": 19,
+    "comments": 0,
+    "source": "public count",
+    "note": "under the day-1 middle (1,560); read 28 Dec 12:57 UTC"
+   },
    "final": null
   },
   {
@@ -1290,9 +1334,16 @@
    "opening": "face",
    "series": null,
    "viral_check": 5,
-   "early": null,
+   "early": {
+    "age_h": 10.95,
+    "views": 963,
+    "likes": 17,
+    "comments": 0,
+    "note": "under the early middle (1,290); try-in-3s, face; public count, read 28 Dec 12:57 UTC"
+   },
    "day1": null,
-   "final": null
+   "final": null,
+   "script": "episodes/ears-rumble-muscles"
   }
  ]
 }
