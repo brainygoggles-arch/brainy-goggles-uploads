@@ -758,12 +758,25 @@
     {
       "slug": "finger-sausage",
       "topic": "Why you see a floating sausage between your fingers (each eye sees the fingers from a different spot; your brain stacks the two pictures)",
-      "status": "planned",
+      "status": "published",
       "date": "2026-12-29",
       "style": "brainy-goggles",
       "premise": "hold your pointer fingers tip to tip, look past them at the wall: a little floating finger-sausage appears; close one eye and it's gone",
       "viral_check": 6,
-      "test": "try-in-3s"
+      "test": "try-in-3s",
+      "title": "See the Floating Finger Sausage? Try It #shorts",
+      "url": "https://www.youtube.com/shorts/6zl8BhoC4Xk",
+      "retention_test": true,
+      "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)",
+      "seconds": 28.3,
+      "opening": "object",
+      "sources": [
+        "michaelbach.de/ot/sze-Frankfurter/",
+        "digfir-published.macmillanusa.com/pel3e/asset/ch05/c05_fig22.html",
+        "amagicclassroom.com/uploads/3/4/5/2/34528828/finger_sausage_illusion.pdf",
+        "scientificamerican.com/article/seeing-in-stereo"
+      ],
+      "example": "frame 0: two huge doodle pointer fingers, a pink sausage with a face floating between the tips, burst; hero head behind his hands, tips slide together (ALMOST), on 'past' the fingers blur and the sausage pops up; sausage floats, hero shuts one eye; puff, GONE! pill, empty gap, it pops back; two little cameras over the hero's eyes glare at each other; LEFT / RIGHT cards with blue and orange fingers in different spots; see-through blue and orange copies of the fingers slide APART; a pink brain stacks the two cards; the overlap of the two copies glows and becomes the sausage; hands move away, sausage shrinks (SMALLER, sad); back to frame 0 (loop)"
     }
   ]
 }
