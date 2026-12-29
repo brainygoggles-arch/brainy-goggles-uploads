@@ -886,6 +886,25 @@
    "title": "Can you just walk in and buy a stock? #shorts",
    "url": "https://www.youtube.com/shorts/PMfO5bAXXCs",
    "qc": "APPROVED (2026-12-28 evening run). topic distinct: yes (first Short on the broker / brokerage account; tt-0009 is who is on the other side of a sale, tt-0010 market vs limit orders, tt-0029 the IPO) · clear objective: yes · accurate: yes (FINRA Buying and Selling: 'you typically must first open a brokerage or other investment account', 'your brokerage firm does the actual buying and selling'; SEC: a broker buys or sells securities 'for the account of others'; FINRA Brokerage Accounts / Investor.gov: in a brokerage account you generally make your own investment decisions; SIPC does not protect against market losses; checked before the voice; no real broker, company or price) · original script: yes · chart examples correct: yes ('Hypothetical example' tag on the candle chart; the app is labelled 'pretend app' / 'Made-up Co.'; the last candles fall on 'can still go down') · visuals explain the idea: yes (order slip and its runner: kitchen -> stock market, three-station trip, crossed-out 'Pick your stock?' / 'Set the price?') · narration clear: yes (ElevenLabs Mike Mills eLearning, one take 32.08 s, 106/106 words timed from the take and matching the script; integrated loudness -14.5 LUFS, audio track present, full length) · subtitles readable: yes · technically valid: yes (1080x1920, 32.42 s, 3.1 MB; CHECK OK; contact sheet, 17 full-size key frames and 3 stills from the final MP4 looked at) · licensed assets only: yes (code-drawn, OFL fonts) · no advice/hype: yes (no broker named, no 'open an account' advice, says the price can still go down) · not repetitive: yes (hook = puzzle on the screen; last two were cold open and yes/no guess). Fixed in QA: the thumb covered the button label and reached into the subtitle band (label moved to an 'Amount: 1 share' line, thumb shortened); 'You' label touched the burger phone (phone moved up); the door's amber X stayed under the driver (now fades when he arrives) and the driver / 'For you' chip crowded the door (moved left); the closing pen circle ran into the 'Stock market' sign (shorter walk, bigger figure); frame 0 now already shows the order slip printing."
+  },
+  {
+   "id": "tt-0033",
+   "date": "2026-12-29",
+   "category": "terminology",
+   "topic": "What is an ETF? (one fund share that holds a tiny bit of many stocks)",
+   "subtopic": "A fund pools money from many people and buys many stocks; its shares trade on the stock market like one stock; it can still fall",
+   "learning_objective": "Understand that an ETF (exchange-traded fund) is a fund: one pot of money from many people that buys many stocks (sometimes hundreds); that you buy and sell its shares on the stock market like one stock; that your share is a small piece of the fund, which owns the stocks; and that it promises nothing: if most of what it holds falls, it falls too.",
+   "core_explanation": "",
+   "hook": "Cold-open moment: a scoop already digging into a bag of trail mix in frame 0, line 1 'Can you get a tiny bit of a hundred companies at once?'",
+   "example": "Hypothetical: one scoop of trail mix holds a bit of everything in the bag; a made-up fund holding many made-up companies",
+   "chart_demo": "",
+   "visual_method": "",
+   "why_distinct": "Queue empty, new basic lesson (29 Dec morning winner check: no new winner). tt-0030 teaches the idea of spreading money (diversification), not what a fund is or how it is bought; tt-0021 explains an index as one number (not something you buy); tt-0007 is one share of one company; tt-0032 is the broker. No earlier Short explains what a fund or an ETF is.",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "qc": ""
   }
  ]
 }
