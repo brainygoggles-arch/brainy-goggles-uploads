@@ -1,0 +1,182 @@
+{
+ "title": "See the Floating Finger Sausage? Try It #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "sources": [
+  "Michael Bach, Univ. of Freiburg, 'The notorious Frankfurter Illusion' (michaelbach.de/ot/sze-Frankfurter/): looking far away, the near fingers no longer land on matching spots in the two eyes, so 'the images are no longer merged and can appear double'; at each fingertip 'In one eye the finger ends, in the other it continues'",
+  "Myers, Psychology (Macmillan), fig. 5.22 caption (digfir-published.macmillanusa.com/pel3e/asset/ch05/c05_fig22.html): 'Hold your two index fingers about 5 inches in front of your eyes, with their tips half an inch apart. Now look beyond them'; tied to retinal disparity; 'Move your fingers out farther, and the retinal disparity—and the finger sausage—will shrink'",
+  "A Magic Classroom, Finger sausage illusion sheet (amagicclassroom.com/uploads/3/4/5/2/34528828/finger_sausage_illusion.pdf): 'look through your fingers, into the distance behind them'; 'Close one eye or the other and the illusion will disappear'; it is only there when you look at something farther than your fingers",
+  "Scientific American, 'Seeing in Stereo: Illusions of Depth' (scientificamerican.com/article/seeing-in-stereo): the eyes 'are separated horizontally so that they look at the world from two slightly different vantage points'"
+ ],
+ "lines": [
+  {
+   "text": "There's a SAUSAGE between your fingers!"
+  },
+  {
+   "text": "Try it. Tips almost touching. Look past them."
+  },
+  {
+   "text": "See it float? Now close one eye."
+  },
+  {
+   "text": "GONE! Open it... it's back."
+  },
+  {
+   "text": "You have two cameras. And they disagree."
+  },
+  {
+   "text": "Each eye sees your fingers from its own spot."
+  },
+  {
+   "text": "Look far away, and the two pictures slide apart."
+  },
+  {
+   "text": "Your brain stacks them anyway."
+  },
+  {
+   "text": "Where the fingertips cross over? Sausage."
+  },
+  {
+   "text": "Move your hands farther away. It shrinks."
+  },
+  {
+   "text": "Did yours float? Look again."
+  }
+ ],
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "test": "try-in-3s",
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "HCV sir explaining concept of floating fingers",
+    1248524
+   ],
+   [
+    "Floating Finger Illusion",
+    41183
+   ],
+   [
+    "Why You See a Floating Finger",
+    24065
+   ],
+   [
+    "Your eyes are about 6 cm apart, and that's enough to make a sausage float in mid-air",
+    19634
+   ],
+   [
+    "Você consegue ver a salsicha entre os dedos?",
+    12503
+   ],
+   [
+    "Why Is There a SAUSAGE Between Your Fingers?",
+    5466
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "floating finger sausage",
+  "note": "two wordings (floating finger sausage illusion; why do I see a floating finger), short, last 18 months, by views; one same-topic Short over 1M (a classroom lecture clip). 'I Tried the Magnetic Finger Illusion' 14.9M and the one-eye pencil illusions are different tricks, not counted. Our angle: the close-one-eye test (gone/back) plus the two-camera pictures that slide apart. Also checked: can't touch your fingertips with one eye closed 5/7 (demand 0: best same-topic Shorts 32k, 21k). Judged by titles only."
+ },
+ "opening": {
+  "style": "object",
+  "first_line": "There's a SAUSAGE between your fingers!",
+  "rejected": [
+   "Put your fingertips together. See the sausage?",
+   "A tiny sausage is floating in front of you."
+  ],
+  "learned_from": "29 Dec check: the last three face openings (Tongue 1,308, Breath 1,296 at day 1; Ears rumble 974 at 23 h) are all under the day-1 middle (1,400), so no face opening for the next 3 Shorts (3b); Hum's drop at a pause after 'gone' -> here 'GONE!' cuts straight on with a puff, a GONE! pill and the sausage popping back within 2 s"
+ },
+ "hook_chain": [
+  [
+   0.08,
+   0,
+   "a sausage between MY fingers? (sausage with a face already in frame 0)"
+  ],
+  [
+   2.24,
+   1,
+   "try it now: tips slide together, ALMOST"
+  ],
+  [
+   4.8,
+   1,
+   "look past: the sausage pops up between the hero's blurry fingers"
+  ],
+  [
+   5.6,
+   2,
+   "it floats; what happens if I close one eye?"
+  ],
+  [
+   8.0,
+   3,
+   "GONE! (puff) why did it vanish?"
+  ],
+  [
+   9.96,
+   3,
+   "it's back! so what makes it?"
+  ],
+  [
+   10.62,
+   4,
+   "two cameras on his eyes: why do they disagree?"
+  ],
+  [
+   13.52,
+   5,
+   "LEFT and RIGHT pictures differ: then what?"
+  ],
+  [
+   16.32,
+   6,
+   "the pictures slide APART: where's the sausage from?"
+  ],
+  [
+   19.2,
+   7,
+   "a brain stacks the two cards: and?"
+  ],
+  [
+   20.96,
+   8,
+   "the overlap glows... SAUSAGE (pop)"
+  ],
+  [
+   23.6,
+   9,
+   "proof: hands farther away, it shrinks (SMALLER)"
+  ],
+  [
+   26.37,
+   10,
+   "did yours float? look again -> line 1"
+  ]
+ ],
+ "hook_chain_note": "checked with the real word times of take2: longest stretch with nothing new pending is 2.9 s (10.62-13.52, the cameras glare at 12.56 inside it)",
+ "take": {
+  "file": "take2.mp3",
+  "duration_s": 28.29,
+  "words": "take2.words.txt",
+  "credits": 266,
+  "note": "take1 (262 credits) failed open_check (line 1 ended 2.45 s, 0.31 s pause inside); replaced once by take2 with an [excited, quick] tag, same words"
+ },
+ "loop": "'Did yours float? Look again.' -> 'There's a SAUSAGE between your fingers!'; last frame = the frame-0 fingers and sausage (first/last frame mean difference 4.7 of 255)"
+}

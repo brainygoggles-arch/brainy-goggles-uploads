@@ -1,0 +1,76 @@
+{
+ "duration": 28.29,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take2.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's a SAUSAGE between your fingers!",
+   "start": 0.15,
+   "end": 2.29
+  },
+  {
+   "i": 1,
+   "text": "Try it. Tips almost touching. Look past them.",
+   "start": 2.31,
+   "end": 5.65
+  },
+  {
+   "i": 2,
+   "text": "See it float? Now close one eye.",
+   "start": 5.67,
+   "end": 8.05
+  },
+  {
+   "i": 3,
+   "text": "GONE! Open it... it's back.",
+   "start": 8.07,
+   "end": 10.674
+  },
+  {
+   "i": 4,
+   "text": "You have two cameras. And they disagree.",
+   "start": 10.694,
+   "end": 13.53
+  },
+  {
+   "i": 5,
+   "text": "Each eye sees your fingers from its own spot.",
+   "start": 13.59,
+   "end": 16.37
+  },
+  {
+   "i": 6,
+   "text": "Look far away, and the two pictures slide apart.",
+   "start": 16.39,
+   "end": 19.25
+  },
+  {
+   "i": 7,
+   "text": "Your brain stacks them anyway.",
+   "start": 19.27,
+   "end": 21.01
+  },
+  {
+   "i": 8,
+   "text": "Where the fingertips cross over? Sausage.",
+   "start": 21.03,
+   "end": 23.61
+  },
+  {
+   "i": 9,
+   "text": "Move your hands farther away. It shrinks.",
+   "start": 23.67,
+   "end": 26.423
+  },
+  {
+   "i": 10,
+   "text": "Did yours float? Look again.",
+   "start": 26.443,
+   "end": 28.37
+  }
+ ]
+}

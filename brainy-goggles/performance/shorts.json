@@ -1,1364 +1,1377 @@
 {
- "about": "One entry per public Short of Brainy Goggles. How to fill it in: PERFORMANCE.md. test 'baseline' = the 10 Shorts before any change.",
- "shorts": [
-  {
-   "id": "-s-gyA_RYg0",
-   "title": "These Shooting Stars Come From a Rock",
-   "published": "2026-12-09T20:51:38Z",
-   "seconds": 34,
-   "test": "baseline",
-   "final": {
-    "views": 1426,
-    "engaged": 747,
-    "avg_pct": 83.2,
-    "likes": 18,
-    "comments": 0,
-    "shares": 5
-   },
-   "script": "transcripts.json"
-  },
-  {
-   "id": "VcImeVyQATA",
-   "title": "Why Cold Makes You Need to Pee",
-   "published": "2026-12-10T02:30:43Z",
-   "seconds": 32,
-   "test": "baseline",
-   "final": {
-    "views": 1392,
-    "engaged": 745,
-    "avg_pct": 68.0,
-    "likes": 13,
-    "comments": 0,
-    "shares": 0
-   },
-   "script": "transcripts.json"
-  },
-  {
-   "id": "WLFhFgVHaug",
-   "title": "Why You Can See Your Breath in the Cold",
-   "published": "2026-12-10T08:41:10Z",
-   "seconds": 33,
-   "test": "baseline",
-   "final": {
-    "views": 1228,
-    "engaged": 643,
-    "avg_pct": 62.5,
-    "likes": 17,
-    "comments": 0,
-    "shares": 0
-   },
-   "script": "transcripts.json"
-  },
-  {
-   "id": "rtF9kRaXsOs",
-   "title": "Why Are Scientists Sending Wood Into Space?",
-   "published": "2026-12-10T14:30:36Z",
-   "seconds": 35,
-   "test": "baseline",
-   "final": {
-    "views": 1258,
-    "engaged": 623,
-    "avg_pct": 75.8,
-    "likes": 19,
-    "comments": 0,
-    "shares": 0
-   },
-   "script": "transcripts.json"
-  },
-  {
-   "id": "ar6gMGW0jCo",
-   "title": "Why Sunsets Are Already Getting Later",
-   "published": "2026-12-11T05:20:47Z",
-   "seconds": 34,
-   "test": "baseline",
-   "final": {
-    "views": 1420,
-    "engaged": 762,
-    "avg_pct": 51.0,
-    "likes": 12,
-    "comments": 0,
-    "shares": 0
-   },
-   "script": "transcripts.json"
-  },
-  {
-   "id": "lbnDsujajtY",
-   "title": "Why Is Venus So Bright?",
-   "published": "2026-12-11T15:23:40Z",
-   "seconds": 31,
-   "test": "baseline",
-   "final": {
-    "views": 1208,
-    "engaged": 596,
-    "avg_pct": 50.7,
-    "likes": 16,
-    "comments": 0,
-    "shares": 0
-   },
-   "script": "transcripts.json"
-  },
-  {
-   "id": "BfIolQ3Kt40",
-   "title": "Why Cold Water Slows Your Heart",
-   "published": "2026-12-12T04:51:02Z",
-   "seconds": 38,
-   "test": "baseline",
-   "final": {
-    "views": 1204,
-    "engaged": 689,
-    "avg_pct": 71.4,
-    "likes": 17,
-    "comments": 0,
-    "shares": 0
-   },
-   "hold": {
-    "1s": 0.97,
-    "3s": 0.95,
-    "5s": 0.88,
-    "8s": 0.63,
-    "half": 0.47,
-    "end": 0.31
-   },
-   "biggest_drop": "5-8 s: the explanation starts ('a hidden switch called the diving reflex, and every mammal has one')",
-   "script": "transcripts.json"
-  },
-  {
-   "id": "kKFRUv-_R64",
-   "title": "Why Do Snowflakes Have Six Sides?",
-   "published": "2026-12-12T06:14:10Z",
-   "seconds": 37,
-   "test": "baseline",
-   "final": {
-    "views": 1241,
-    "engaged": 634,
-    "avg_pct": 75.0,
-    "likes": 12,
-    "comments": 0,
-    "shares": 0
-   },
-   "script": "transcripts.json"
-  },
-  {
-   "id": "quDC7th-6eI",
-   "title": "Why Does Ice Float? The Clue Is Inside the Cube.",
-   "published": "2026-12-12T18:01:19Z",
-   "seconds": 26,
-   "test": "baseline",
-   "final": {
-    "views": 1214,
-    "engaged": 528,
-    "avg_pct": 64.3,
-    "likes": 11,
-    "comments": 0,
-    "shares": 0
-   },
-   "hold": {
-    "1s": 0.99,
-    "3s": 0.95,
-    "5s": 0.89,
-    "8s": 0.69,
-    "half": 0.41,
-    "end": 0.26
-   },
-   "biggest_drop": "8-11 s: the explanation starts ('To see why, zoom in on the water')",
-   "script": "references/why-ice-floats"
-  },
-  {
-   "id": "KyLZ2zAehyI",
-   "title": "Why Does a Spoon Flip Your Face?",
-   "published": "2026-12-13T02:00:09Z",
-   "seconds": 50,
-   "test": "baseline",
-   "final": {
-    "views": 1331,
-    "engaged": 721,
-    "avg_pct": 40.8,
-    "likes": 13,
-    "comments": 0,
-    "shares": 1
-   },
-   "script": "references/why-spoons-flip-your-face"
-  },
-  {
-   "id": "-tMahffkaHw",
-   "title": "Earth Has a Secret Second Moon?",
-   "published": "2026-12-15T02:00:42Z",
-   "seconds": 32,
-   "early": {
-    "age_h": 11.0,
-    "views": 1175,
-    "likes": 13
-   },
-   "script": "transcripts.json",
-   "final": {
-    "views": 1167,
-    "engaged": 551,
-    "avg_pct": 73.6,
-    "likes": 13
-   }
-  },
-  {
-   "id": "AivRdxgnQFY",
-   "title": "This Bird Outlived the Man Who Tagged Her",
-   "published": "2026-12-15T08:19:17Z",
-   "seconds": 36,
-   "script": "transcripts.json",
-   "late_check": {
-    "age_h": 52.6,
-    "views": 1531,
-    "likes": 46,
-    "source": "public count, late"
-   },
-   "final": {
-    "views": 1526,
-    "engaged": 715,
-    "avg_pct": 174.05,
-    "likes": 46,
-    "comments": 0,
-    "shares": 1,
-    "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
-   }
-  },
-  {
-   "id": "0c_3uNmusac",
-   "title": "Why Does Your Arm Go Dead in Bed? (the user's own reel)",
-   "published": "2026-12-15T20:00:15Z",
-   "seconds": 26,
-   "script": "transcripts.json",
-   "final": {
-    "views": 1277,
-    "engaged": 585,
-    "avg_pct": 63.69,
-    "likes": 16,
-    "comments": 0,
-    "shares": 0,
-    "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
-   }
-  },
-  {
-   "id": "BBa2VtMZieo",
-   "title": "Try Not to Yawn Before This Ends",
-   "published": "2026-12-16T02:00:44Z",
-   "seconds": 26,
-   "script": "episodes/yawns-spread",
-   "day1": {
-    "age_h": 36.5,
-    "views": 1203,
-    "likes": 11,
-    "source": "public count; it had only 346 at 15 h"
-   },
-   "final": {
-    "views": 1205,
-    "engaged": 571,
-    "avg_pct": 84.06,
-    "likes": 11,
-    "comments": 0,
-    "shares": 0,
-    "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
-   }
-  },
-  {
-   "id": "fRwFktzdllU",
-   "title": "Why Do You Sound So Weird in Videos?",
-   "published": "2026-12-16T14:01:49Z",
-   "seconds": 28,
-   "note": "at 2.8 h YouTube Studio showed 1,553 views and 813 engaged (52%), stayed to watch 69.7%; public count 1,157 views, 37 likes",
-   "early": {
-    "age_h": 10.9,
-    "views": 2229,
-    "likes": 53
-   },
-   "script": "episodes/voice-in-recordings",
-   "day1": {
-    "age_h": 18.9,
-    "views": 5500,
-    "likes": 87,
-    "stayed_pct": 78.7,
-    "subs": 7,
-    "watch_h": 25.0,
-    "source": "YouTube Studio, sent by the user"
-   },
-   "day1b": {
-    "age_h": 22.9,
-    "views": 6698,
-    "likes": 109,
-    "comments": 2,
-    "source": "public count"
-   },
-   "public_2026_12_18": {
-    "age_h": 52.8,
-    "views": 12931,
-    "likes": 162,
-    "comments": 3
-   },
-   "final": {
-    "views": 13401,
-    "engaged": 7248,
-    "avg_pct": 98.68,
-    "likes": 162,
-    "comments": 3,
-    "shares": 1,
-    "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
-   },
-   "hold": {
-    "1s": 0.93,
-    "3s": 0.83,
-    "5s": 0.78,
-    "8s": 0.7,
-    "half": 0.62,
-    "end": 0.4
-   },
-   "biggest_drop": "after the opening: 3-6 s ('That weird voice in your videos? That's closer to what SHE hears.')"
-  },
-  {
-   "id": "hyApXDqtJRk",
-   "title": "Your Brain Just Stopped Ignoring Things (series It Just Stopped)",
-   "published": "2026-12-16T15:30:22Z",
-   "seconds": 58,
-   "early": {
-    "age_h": 9.4,
-    "views": 1310,
-    "likes": 28
-   },
-   "script": "episodes/brain-stops-ignoring",
-   "day1": {
-    "age_h": 23.0,
-    "views": 1601,
-    "likes": 35,
-    "source": "public count"
-   },
-   "final": {
-    "views": 2597,
-    "engaged": 1486,
-    "avg_pct": 88.09,
-    "likes": 41,
-    "comments": 0,
-    "shares": 1,
-    "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
-   },
-   "hold": {
-    "1s": 0.96,
-    "3s": 0.87,
-    "5s": 0.82,
-    "8s": 0.78,
-    "half": 0.57,
-    "end": 0.35
-   },
-   "biggest_drop": "after the opening: 3.5-6 s, small ('It's right there. It was always there.')"
-  },
-  {
-   "id": "V6TjgO6RRAY",
-   "title": "Your Eyelids Just Quit. Now What? (series It Just Stopped)",
-   "published": "2026-12-16T17:00:10Z",
-   "seconds": 57,
-   "test": null,
-   "early": {
-    "age_h": 9.0,
-    "views": 1358,
-    "likes": 24
-   },
-   "script": "episodes/eyelids-quit",
-   "day1": {
-    "age_h": 21.5,
-    "views": 1560,
-    "likes": 25,
-    "source": "public count"
-   },
-   "final": {
-    "views": 1787,
-    "engaged": 1054,
-    "avg_pct": 68.64,
-    "likes": 30,
-    "comments": 1,
-    "shares": 0,
-    "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
-   },
-   "hold": {
-    "1s": 0.93,
-    "3s": 0.84,
-    "5s": 0.79,
-    "8s": 0.7,
-    "half": 0.5,
-    "end": 0.26
-   },
-   "biggest_drop": "after the opening: 5-7 s: a countdown, then the explanation starts ('Ten seconds. It starts to sting. The thin layer of tears')"
-  },
-  {
-   "id": "F1irviDS6M4",
-   "title": "Your Spit Just Stopped. Big Problem. (series It Just Stopped)",
-   "published": "2026-12-16T18:30:11Z",
-   "seconds": 57,
-   "test": null,
-   "script": "episodes/spit-stops",
-   "day1": {
-    "age_h": 14.4,
-    "views": 14400,
-    "likes": 179,
-    "stayed_pct": 88.4,
-    "subs": 19,
-    "watch_h": 142.7,
-    "source": "YouTube Studio, sent by the user"
-   },
-   "day1b": {
-    "age_h": 18.4,
-    "views": 18430,
-    "likes": 283,
-    "comments": 6,
-    "source": "public count"
-   },
-   "public_2026_12_18": {
-    "age_h": 48.3,
-    "views": 27942,
-    "likes": 302,
-    "comments": 6
-   },
-   "final": {
-    "views": 28076,
-    "engaged": 15237,
-    "avg_pct": 95.06,
-    "likes": 304,
-    "comments": 5,
-    "shares": 1,
-    "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
-   },
-   "hold": {
-    "1s": 0.93,
-    "3s": 0.82,
-    "5s": 0.78,
-    "8s": 0.72,
-    "half": 0.59,
-    "end": 0.28
-   },
-   "biggest_drop": "after the opening: 5-7 s, small (5 points) ('And it stays dust. You chew.')"
-  },
-  {
-   "id": "T2bsWHyYAgg",
-   "title": "Ugh, Why Is That Song Stuck in Your Head?",
-   "published": "2026-12-17T02:00:16Z",
-   "seconds": 30,
-   "test": "simple-first-second",
-   "opening": "face",
-   "script": "episodes/stuck-song",
-   "early": {
-    "age_h": 10.9,
-    "views": 1561,
-    "likes": 26,
-    "comments": 2
-   },
-   "day1": {
-    "age_h": 23.0,
-    "views": 1626,
-    "likes": 26,
-    "comments": 2
-   },
-   "final": {
-    "views": 1690,
-    "engaged": 918,
-    "avg_pct": 80.17,
-    "likes": 26,
-    "comments": 2,
-    "shares": 0,
-    "source": "YouTube Analytics 15-21 Dec, read 22 Dec morning run"
-   },
-   "hold": {
-    "1s": 0.95,
-    "3s": 0.86,
-    "5s": 0.81,
-    "8s": 0.7,
-    "half": 0.56,
-    "end": 0.34
-   },
-   "biggest_drop": "4-6.5 s: setup after the opening ('maybe twenty seconds, on repeat. Here, try mine.')"
-  },
-  {
-   "id": "Z0uZiCHRDFo",
-   "title": "Your Burps Just Quit. Uh-Oh. (series It Just Stopped)",
-   "published": "2026-12-17T14:00:18Z",
-   "seconds": 56,
-   "test": null,
-   "series": "it-just-stopped",
-   "script": "episodes/burps-quit",
-   "early": {
-    "age_h": 11.0,
-    "views": 1802,
-    "likes": 29,
-    "comments": 1
-   },
-   "day1": {
-    "age_h": 28.6,
-    "views": 2008,
-    "likes": 29,
-    "comments": 1,
-    "source": "public count"
-   },
-   "final": {
-    "views": 2380,
-    "engaged": 1477,
-    "avg_pct": 72.34,
-    "likes": 32,
-    "comments": 2,
-    "shares": 2,
-    "source": "YouTube Analytics 15-21 Dec, read 22 Dec morning run"
-   },
-   "hold": {
-    "1s": 0.94,
-    "3s": 0.85,
-    "5s": 0.81,
-    "8s": 0.76,
-    "half": 0.56,
-    "end": 0.29
-   },
-   "biggest_drop": "1-3.5 s: right after line 1 ('You chug a soda. The gas wants out.')"
-  },
-  {
-   "id": "SXIrV7eSznU",
-   "title": "Breathe In. One Side Is Blocked, Right?",
-   "published": "2026-12-18T01:59:55Z",
-   "seconds": 23,
-   "test": "simple-first-second",
-   "opening": "object",
-   "script": "episodes/nose-takes-turns",
-   "early": {
-    "age_h": 10.9,
-    "views": 1674,
-    "likes": 14,
-    "comments": 1
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1819,
-    "likes": 15,
-    "comments": 1,
-    "source": "public count"
-   },
-   "final": {
-    "views": 1885,
-    "engaged": 1008,
-    "avg_pct": 90.17,
-    "likes": 15,
-    "comments": 1,
-    "shares": 0,
-    "source": "YouTube Analytics 15-22 Dec, read 22 Dec evening run"
-   },
-   "hold": {
-    "1s": 0.94,
-    "3s": 0.79,
-    "5s": 0.73,
-    "8s": 0.65,
-    "half": 0.57,
-    "end": 0.38
-   },
-   "biggest_drop": "0-3 s: the opening itself ('Breathe in. ONE side's blocked, right?'); next steepest 8-9 s when the cause starts ('The inside of one side puffs up')"
-  },
-  {
-   "id": "MuLeC_67RgQ",
-   "title": "Why You Jerk Awake Just as You Fall Asleep",
-   "published": "2026-12-18T14:00:25Z",
-   "seconds": 29,
-   "test": "simple-first-second",
-   "opening": "face",
-   "series": null,
-   "early": {
-    "age_h": 10.9,
-    "views": 1117,
-    "likes": 36,
-    "comments": 0,
-    "note": "viral check 7/7 (demand 18.3M) but under the early middle (1,561): demand alone is not enough; its first 3 s were a face and two short lines before anything happened on an object"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1317,
-    "likes": 38,
-    "comments": 0,
-    "source": "public count"
-   },
-   "final": {
-    "views": 1376,
-    "engaged": 739,
-    "avg_pct": 70.58,
-    "likes": 39,
-    "comments": 0,
-    "shares": 0,
-    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
-   },
-   "script": "episodes/jerk-awake/",
-   "hold": {
-    "1s": 0.98,
-    "3s": 0.89,
-    "5s": 0.8,
-    "8s": 0.68,
-    "half": 0.52,
-    "end": 0.24
-   },
-   "biggest_drop": "3-6 s: second line, more words about the fall instead of a new picture ('But your bed never moved. Some people even hear a BANG.')"
-  },
-  {
-   "id": "nU-fTXYhlMM",
-   "title": "Why Onions Make You Cry: They Shoot You",
-   "published": "2026-12-19T02:00:29Z",
-   "seconds": 25,
-   "test": "simple-first-second",
-   "opening": "object",
-   "series": null,
-   "early": {
-    "age_h": 10.9,
-    "views": 950,
-    "likes": 14,
-    "comments": 0
-   },
-   "day1": {
-    "age_h": 23.1,
-    "views": 945,
-    "likes": 14,
-    "comments": 0,
-    "source": "public count"
-   },
-   "final": {
-    "views": 1116,
-    "engaged": 645,
-    "avg_pct": 66.9,
-    "likes": 19,
-    "comments": 0,
-    "shares": 0,
-    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
-   },
-   "script": "episodes/onions-shoot/",
-   "hold": {
-    "1s": 0.97,
-    "3s": 0.86,
-    "5s": 0.72,
-    "8s": 0.57,
-    "half": 0.47,
-    "end": 0.26
-   },
-   "biggest_drop": "4-6.5 s: a number and the cause start ('times faster than your knife. Your knife squeezes')"
-  },
-  {
-   "id": "f25pbQwfRGc",
-   "title": "Why You Need Snot: Your Snot Just Stopped (series It Just Stopped)",
-   "published": "2026-12-19T14:00:32Z",
-   "seconds": 57,
-   "test": null,
-   "series": "it-just-stopped",
-   "opening": "object",
-   "early": {
-    "age_h": 11.1,
-    "views": 1119,
-    "likes": 33,
-    "comments": 0
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1127,
-    "likes": 33,
-    "comments": 0,
-    "source": "public count"
-   },
-   "final": {
-    "views": 1140,
-    "engaged": 737,
-    "avg_pct": 64.92,
-    "likes": 33,
-    "comments": 0,
-    "shares": 0,
-    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
-   },
-   "script": "episodes/snot-stopped/",
-   "hold": {
-    "1s": 0.97,
-    "3s": 0.89,
-    "5s": 0.85,
-    "8s": 0.74,
-    "half": 0.51,
-    "end": 0.21
-   },
-   "biggest_drop": "4-6.5 s: the same beat repeated ('Not even a little. You sniff harder. Still nothing.')"
-  },
-  {
-   "id": "lL2c0Y1X93A",
-   "slug": "stomach-growl",
-   "title": "Why Your Stomach Growls: It's Cleaning",
-   "published": "2026-12-20T02:00:20Z",
-   "test": "simple-first-second",
-   "opening": "face",
-   "early": {
-    "age_h": 10.9,
-    "views": 1069,
-    "likes": 19,
-    "comments": 0
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1283,
-    "likes": 19,
-    "comments": 0,
-    "source": "public count"
-   },
-   "final": {
-    "views": 1374,
-    "engaged": 801,
-    "avg_pct": 72.19,
-    "likes": 20,
-    "comments": 0,
-    "shares": 0,
-    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
-   },
-   "hold": {
-    "1s": 0.97,
-    "3s": 0.84,
-    "5s": 0.77,
-    "8s": 0.63,
-    "half": 0.52,
-    "end": 0.21
-   },
-   "biggest_drop": "0-2.6 s: the opening itself ('Your stomach just GROWLED! Everyone heard.')",
-   "seconds": 29
-  },
-  {
-   "id": "Ny0n-A1Jj00",
-   "title": "Why You Can't Tickle Yourself (the user's own reel)",
-   "published": "2026-12-19T20:00:33Z",
-   "test": null,
-   "user_reel": true,
-   "early": null,
-   "day1": null,
-   "final": {
-    "views": 1455,
-    "engaged": 686,
-    "avg_pct": 84.92,
-    "likes": 10,
-    "comments": 2,
-    "shares": 0,
-    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
-   }
-  },
-  {
-   "id": "-ynaojchYoM",
-   "title": "Why Do Mosquitoes Always Bite You? (the user's own reel)",
-   "published": "2026-12-18T20:00:19Z",
-   "test": null,
-   "user_reel": true,
-   "early": null,
-   "day1": null,
-   "final": {
-    "views": 1119,
-    "engaged": 443,
-    "avg_pct": 78.96,
-    "likes": 12,
-    "comments": 0,
-    "shares": 1,
-    "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
-   }
-  },
-  {
-   "id": "POcW-uxmpE0",
-   "slug": "hiccup-door",
-   "title": "Why Do We Hiccup? Your Throat Slams a Door",
-   "published": "2026-12-20T14:00:22Z",
-   "seconds": 30,
-   "test": "simple-first-second",
-   "opening": "face",
-   "series": null,
-   "script": "episodes/hiccup-door",
-   "viral_check": 7,
-   "early": {
-    "age_h": 10.9,
-    "views": 1236,
-    "likes": 29,
-    "comments": 1,
-    "note": "viral check 7/7 but under the early middle: demand alone is not enough"
-   },
-   "day1": null,
-   "final": {
-    "views": 1420,
-    "engaged": 798,
-    "avg_pct": 76.87,
-    "likes": 28,
-    "comments": 1,
-    "shares": 2,
-    "read": "2026-12-24, analytics 20-24 Dec"
-   },
-   "hold": {
-    "1s": 0.97,
-    "3s": 0.86,
-    "5s": 0.79,
-    "8s": 0.64,
-    "half": 0.49,
-    "end": 0.31
-   },
-   "biggest_drop": "6.5-9 s: the cause starts ('A big muscle under your lungs kicks by itself. You gulp air.')"
-  },
-  {
-   "id": "UCrhlaDqJck",
-   "slug": "brain-freeze",
-   "title": "Why Do You Get Brain Freeze? It's Your Mouth",
-   "published": "2026-12-21T02:00:33Z",
-   "seconds": 29,
-   "test": "simple-first-second",
-   "opening": "object",
-   "series": null,
-   "script": "episodes/brain-freeze",
-   "viral_check": 6,
-   "early": null,
-   "day1": {
-    "age_h": 22.9,
-    "views": 959,
-    "likes": 13,
-    "comments": 0,
-    "source": "public count",
-    "note": "under the day-1 middle (1,580); viral check 6/7"
-   },
-   "final": {
-    "views": 1090,
-    "engaged": 581,
-    "avg_pct": 88.44,
-    "likes": 14,
-    "comments": 0,
-    "shares": 1,
-    "read": "2026-12-26, analytics 20-25 Dec"
-   },
-   "hold": {
-    "1s": 0.98,
-    "3s": 0.87,
-    "5s": 0.82,
-    "8s": 0.74,
-    "half": 0.63,
-    "end": 0.32
-   },
-   "biggest_drop": "0-3 s: the opening itself ('OW! Brain FREEZE! But the cold is in your mouth.'); next 11-14 s (blood tubes pop open, pain alarm)"
-  },
-  {
-   "id": "CfLzZBK4kQw",
-   "slug": "knuckle-reload",
-   "title": "Why Do Knuckles Crack? Now Try It Twice",
-   "published": "2026-12-22T02:00:22Z",
-   "seconds": 27,
-   "test": "simple-first-second",
-   "opening": "object",
-   "series": null,
-   "script": "episodes/knuckle-reload",
-   "viral_check": 7,
-   "early": {
-    "age_h": 10.9,
-    "views": 1276,
-    "likes": 12,
-    "comments": 0,
-    "note": "about the early middle (1,273); viral check 7/7"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 14335,
-    "likes": 43,
-    "comments": 1,
-    "source": "public count",
-    "note": "10x the day-1 middle (1,439): likely winner, the 48 h winner check is due on 24 Dec; a try-it-now morning Short with an object opening"
-   },
-   "final": {
-    "views": 27721,
-    "engaged": 14300,
-    "avg_pct": 104.55,
-    "likes": 31,
-    "comments": 1,
-    "shares": 3,
-    "read": "2026-12-27, analytics 15-26 Dec"
-   },
-   "note": "object opening chosen by the 3b action: the last three face openings were all under the day-1 middle",
-   "note_35h": {
-    "age_h": 34.9,
-    "views": 27342,
-    "likes": 30,
-    "comments": 1,
-    "note": "about 20x the channel middle; not yet 48 h old, so not yet a 'winner' by the shared/NARRATION.md rule; check again at 48 h"
-   },
-   "h48": {
-    "age_h": 48.0,
-    "views": 27581,
-    "likes": 31,
-    "comments": 1,
-    "source": "public count",
-    "note": "WINNER (48 h, about 20x the channel middle): 2 follow-ups added to the queue 24 Dec (F5 made 24 Dec morning, F6 waiting)"
-   },
-   "hold": {
-    "1s": 0.94,
-    "3s": 0.86,
-    "5s": 0.8,
-    "8s": 0.71,
-    "half": 0.58,
-    "end": 0.44
-   },
-   "biggest_drop": "0-2.4 s: the opening itself ('CRACK! Now crack that knuckle again.'); 104.5 % viewed = people watched it again"
-  },
-  {
-   "id": "STMKLGFTlXA",
-   "title": "Why Does This Cold Pan Melt Ice Faster? (metal recut, made 15 Dec, made public 21 Dec)",
-   "published": "2026-12-21T20:00:38Z",
-   "test": null,
-   "opening": null,
-   "script": "episodes/metal-recut",
-   "early": null,
-   "day1": {
-    "age_h": 16.9,
-    "views": 997,
-    "likes": 18,
-    "comments": 0,
-    "source": "public count"
-   },
-   "final": {
-    "views": 1039,
-    "engaged": 581,
-    "avg_pct": 86.34,
-    "likes": 18,
-    "comments": 0,
-    "shares": 0,
-    "read": "2026-12-26, analytics 20-25 Dec"
-   }
-  },
-  {
-   "id": "jSDu4IeOKiQ",
-   "title": "What If You Lost Your Voice for a Day? (series It Just Stopped)",
-   "published": "2026-12-22T14:00:27Z",
-   "seconds": 56,
-   "test": null,
-   "series": "it-just-stopped",
-   "opening": "face",
-   "script": "episodes/voice-quit",
-   "viral_check": 7,
-   "early": {
-    "age_h": 10.9,
-    "views": 1303,
-    "likes": 31,
-    "comments": 0,
-    "note": "about the early middle (1,276); series"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1916,
-    "likes": 32,
-    "comments": 0,
-    "source": "public count"
-   },
-   "final": {
-    "views": 2051,
-    "engaged": 1213,
-    "avg_pct": 60.4,
-    "likes": 35,
-    "comments": 0,
-    "shares": 0,
-    "read": "2026-12-27, analytics 15-26 Dec"
-   },
-   "hold": {
-    "1s": 0.97,
-    "3s": 0.88,
-    "5s": 0.82,
-    "8s": 0.65,
-    "half": 0.44,
-    "end": 0.24
-   },
-   "biggest_drop": "3.9-6.2 s: 'You yell. Nothing. He looks right at you.' (short beats, no new surprise picture)"
-  },
-  {
-   "id": "UH8244WCTKg",
-   "slug": "ears-pop",
-   "title": "Why Do Your Ears Pop? Swallow Right Now",
-   "published": "2026-12-23T02:00:39Z",
-   "seconds": 29,
-   "test": "simple-first-second",
-   "opening": "face",
-   "series": null,
-   "script": "episodes/ears-pop",
-   "viral_check": 7,
-   "early": {
-    "age_h": 10.9,
-    "views": 1906,
-    "likes": 27,
-    "comments": 0,
-    "note": "above the early middle (1,290); public count, read 23 Dec 12:55 UTC"
-   },
-   "day1": {
-    "age_h": 23.0,
-    "views": 2015,
-    "likes": 27,
-    "comments": 0,
-    "source": "public count",
-    "note": "above the day-1 middle (1,580)"
-   },
-   "final": {
-    "read": "2026-12-27",
-    "views": 2188,
-    "engagedViews": 1311,
-    "engaged_pct": 59.9,
-    "averageViewPercentage": 76.45,
-    "likes": 28,
-    "comments": 0,
-    "shares": 0,
-    "engaged": 1311,
-    "avg_pct": 76.45
-   },
-   "hold": {
-    "1s": 97.5,
-    "3s": 90.3,
-    "5s": 81.6,
-    "8s": 64.3,
-    "half": 49.3,
-    "end": 27.7
-   },
-   "biggest_drop": "4.4-8 s: the cause starts ('That was a secret door. A tiny tunnel runs from your throat to your ear.'); hold 85% -> 64%"
-  },
-  {
-   "id": "owvYCKV-F2E",
-   "slug": "funny-bone-zap",
-   "title": "Why Does Hitting Your Funny Bone Zap Your Pinky?",
-   "published": "2026-12-23T14:00:23Z",
-   "seconds": 27,
-   "test": "simple-first-second",
-   "opening": "object",
-   "series": null,
-   "script": "episodes/funny-bone-zap",
-   "viral_check": 6,
-   "early": {
-    "age_h": 11.0,
-    "views": 961,
-    "likes": 14,
-    "comments": 0,
-    "note": "under the early middle (1,303); viral check 6/7; public count, read 24 Dec 00:58 UTC"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 969,
-    "likes": 14,
-    "comments": 0,
-    "source": "public count",
-    "note": "under the day-1 middle (1,580); barely moved since the early check (961)"
-   },
-   "final": {
-    "read": "2026-12-27",
-    "views": 1038,
-    "engagedViews": 691,
-    "engaged_pct": 66.6,
-    "averageViewPercentage": 62.62,
-    "likes": 15,
-    "comments": 1,
-    "shares": 0,
-    "note": "3.95 days old at the read; analytics may still add a little",
-    "engaged": 691,
-    "avg_pct": 62.62
-   }
-  },
-  {
-   "id": "EOA3Bb6y5OE",
-   "slug": "ring-finger-stuck",
-   "title": "Why Can't You Lift Your Ring Finger? Try It",
-   "published": "2026-12-24T02:00:05Z",
-   "seconds": 31,
-   "test": "simple-first-second",
-   "opening": "object",
-   "series": null,
-   "script": "episodes/ring-finger-stuck",
-   "viral_check": 7,
-   "follow_up_of": "CfLzZBK4kQw",
-   "early": {
-    "age_h": 10.9,
-    "views": 1342,
-    "likes": 13,
-    "comments": 1,
-    "note": "about the early middle (1,303); public count, read 24 Dec 12:56 UTC"
-   },
-   "day1": {
-    "age_h": 23.0,
-    "views": 1482,
-    "likes": 16,
-    "comments": 1,
-    "source": "public count",
-    "note": "under the day-1 middle (1,580)"
-   },
-   "final": {
-    "views": 1585,
-    "engaged": 904,
-    "avg_pct": 75.35,
-    "likes": 16,
-    "comments": 1,
-    "shares": 0,
-    "read": "2026-12-28, analytics 20-28 Dec",
-    "note": "3.95 days old at the read; analytics may still add a little"
-   },
-   "hold": {
-    "1s": 99.5,
-    "3s": 92.4,
-    "5s": 84.0,
-    "8s": 73.3,
-    "half": 51.0,
-    "end": 27.1
-   },
-   "biggest_drop": "4.3-6.8 s: the how-to instruction ('Fold your middle finger under, like this. Pointer lifts.'); hold 89% -> 76%"
-  },
-  {
-   "id": "sIcjQXaxFzE",
-   "slug": "eye-floaters",
-   "title": "Why Do You See Floaters? Stare at This Screen",
-   "published": "2026-12-24T14:00:18Z",
-   "seconds": 29,
-   "test": "simple-first-second",
-   "opening": "face",
-   "series": null,
-   "viral_check": 7,
-   "script": "episodes/eye-floaters",
-   "early": {
-    "age_h": 11.0,
-    "views": 1688,
-    "likes": 32,
-    "comments": 2,
-    "note": "above the early middle (1,303); public count, read 25 Dec 00:57 UTC"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 2077,
-    "likes": 44,
-    "comments": 2,
-    "source": "public count",
-    "note": "above the day-1 middle (1,560)"
-   },
-   "final": {
-    "read": "2026-12-28, analytics 20-28 Dec",
-    "views": 2519,
-    "engaged": 1458,
-    "engaged_pct": 57.9,
-    "avg_pct": 79.2,
-    "likes": 47,
-    "comments": 4,
-    "shares": 4,
-    "note": "3.96 days old at the read; analytics may still add a little"
-   },
-   "hold": {
-    "1s": 95,
-    "3s": 87,
-    "5s": 79,
-    "8s": 70,
-    "half": 52,
-    "end": 30
-   },
-   "biggest_drop": "0.3-2.8 s: the opening itself ('There's stuff FLOATING in your eyes! Stare at this white screen.'); hold 98% -> 86%"
-  },
-  {
-   "id": "f20cgSv0vVc",
-   "slug": "hum-nose-pinched",
-   "title": "Why Can't You Hum While Holding Your Nose? Try It",
-   "published": "2026-12-25T02:00:17Z",
-   "seconds": 29,
-   "test": "simple-first-second",
-   "opening": "face",
-   "series": null,
-   "script": "episodes/hum-nose-pinched",
-   "viral_check": 6,
-   "follow_up_of": "CfLzZBK4kQw",
-   "early": {
-    "age_h": 10.9,
-    "views": 1003,
-    "likes": 9,
-    "comments": 0,
-    "note": "under the early middle (1,306); viral check 6/7; public count, read 25 Dec 12:55 UTC"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1216,
-    "likes": 10,
-    "comments": 0,
-    "source": "public count",
-    "note": "under the day-1 middle (1,580); viral check 6/7"
-   },
-   "final": {
-    "read": "2026-12-28, analytics 20-28 Dec",
-    "views": 1221,
-    "engaged": 684,
-    "engaged_pct": 56.0,
-    "avg_pct": 80.67,
-    "likes": 10,
-    "comments": 0,
-    "shares": 0
-   },
-   "hold": {
-    "1s": 96,
-    "3s": 89,
-    "5s": 80,
-    "8s": 65,
-    "half": 55,
-    "end": 31
-   },
-   "biggest_drop": "4.4-6.9 s: 'Mmmmm... gone! Wait.': a 1.2 s pause after 'gone' with no new picture, before the cause; hold 81% -> 65%"
-  },
-  {
-   "id": "5AH61ECYQPw",
-   "title": "Why Does Your Shower Curtain Attack You?",
-   "published": "2026-12-25T14:00:17Z",
-   "early": {
-    "age_h": 10.9,
-    "views": 1062,
-    "likes": 20,
-    "comments": 0,
-    "note": "under the early middle (1,303); viral check 6/7; public count, read 26 Dec 00:55 UTC"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1085,
-    "likes": 19,
-    "comments": 0,
-    "source": "public count",
-    "note": "under the day-1 middle (1,560); barely moved since 11 h (1,062)"
-   },
-   "final": null,
-   "opening": "object",
-   "test": "simple-first-second",
-   "series": null,
-   "script": "brainy-goggles/episodes/shower-curtain/",
-   "slug": "shower-curtain",
-   "viral_check": 6
-  },
-  {
-   "id": "T5_2Ia6xQu0",
-   "slug": "lips-lick",
-   "title": "Why Does Licking Your Lips Make Them Drier? Try It",
-   "published": "2026-12-26T02:00:29Z",
-   "seconds": 23,
-   "test": "simple-first-second",
-   "opening": "face",
-   "series": null,
-   "script": "episodes/lips-lick",
-   "viral_check": 6,
-   "early": {
-    "age_h": 10.9,
-    "views": 1997,
-    "likes": 26,
-    "comments": 0,
-    "note": "above the early middle (1,290); face opening, lick-and-blow test; public count, read 26 Dec 12:54 UTC"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 2337,
-    "likes": 27,
-    "comments": 0,
-    "source": "public count",
-    "note": "above the day-1 middle"
-   },
-   "final": null
-  },
-  {
-   "id": "dqtiZxQ-Kas",
-   "slug": "blind-spot",
-   "title": "Find Your Blind Spot: Make This Dot Vanish",
-   "published": "2026-12-26T14:00:35Z",
-   "seconds": 26,
-   "test": "simple-first-second",
-   "opening": "object",
-   "series": null,
-   "script": "episodes/blind-spot",
-   "viral_check": 7,
-   "early": {
-    "age_h": 10.9,
-    "views": 1128,
-    "likes": 7,
-    "comments": 4,
-    "note": "under the early middle; 4 comments; public count, read 27 Dec 00:56 UTC"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1247,
-    "likes": 7,
-    "comments": 4,
-    "source": "public count",
-    "note": "under the day-1 middle (1,560); read 27 Dec 12:55 UTC"
-   },
-   "final": null
-  },
-  {
-   "id": "NIQlMtvw6uo",
-   "slug": "tongue-roll",
-   "title": "Can You Roll Your Tongue? It's Not Just Genes",
-   "published": "2026-12-27T02:00:36Z",
-   "seconds": 27,
-   "test": "try-in-3s",
-   "opening": "face",
-   "series": null,
-   "script": "episodes/tongue-roll",
-   "viral_check": 6,
-   "early": {
-    "age_h": 10.9,
-    "views": 1222,
-    "likes": 17,
-    "comments": 1,
-    "note": "just under the early middle (1,290); first try-in-3s Short; public count, read 27 Dec 12:55 UTC"
-   },
-   "day1": {
-    "age_h": 22.9,
-    "views": 1308,
-    "likes": 19,
-    "comments": 1,
-    "source": "public count",
-    "note": "under the day-1 middle (1,560); read 28 Dec 00:55 UTC"
-   },
-   "final": null
-  },
-  {
-   "id": "zCWtekJCXwc",
-   "slug": "breath-hot-cold",
-   "title": "Why Is Your Breath Warm AND Cold? Try It",
-   "published": "2026-12-27T14:00:01Z",
-   "seconds": 30,
-   "test": "try-in-3s",
-   "opening": "face",
-   "series": null,
-   "script": "episodes/breath-hot-cold",
-   "viral_check": 5,
-   "early": {
-    "age_h": 10.9,
-    "views": 1206,
-    "likes": 19,
-    "comments": 0,
-    "note": "under the early middle (1,290); try-in-3s, face; public count, read 28 Dec 00:55 UTC"
-   },
-   "day1": {
-    "age_h": 22.95,
-    "views": 1296,
-    "likes": 19,
-    "comments": 0,
-    "source": "public count",
-    "note": "under the day-1 middle (1,560); read 28 Dec 12:57 UTC"
-   },
-   "final": null
-  },
-  {
-   "id": "soqB_KhPL9U",
-   "slug": "ears-rumble-muscles",
-   "title": "Plug Your Ears: Why the Rumble? It's Your Arm",
-   "published": "2026-12-28T02:00:20Z",
-   "seconds": 26,
-   "test": "try-in-3s",
-   "opening": "face",
-   "series": null,
-   "viral_check": 5,
-   "early": {
-    "age_h": 10.95,
-    "views": 963,
-    "likes": 17,
-    "comments": 0,
-    "note": "under the early middle (1,290); try-in-3s, face; public count, read 28 Dec 12:57 UTC"
-   },
-   "day1": null,
-   "final": null,
-   "script": "episodes/ears-rumble-muscles"
-  },
-  {
-   "id": "_p6gYTB9ZI0",
-   "slug": "knee-kick-reflex",
-   "title": "Why Does Your Knee Kick When Tapped? Try It",
-   "published": "2026-12-28T14:00:08Z",
-   "seconds": 26,
-   "test": "try-in-3s",
-   "opening": "object",
-   "series": null,
-   "script": "episodes/knee-kick-reflex",
-   "viral_check": 6,
-   "early": null,
-   "day1": null,
-   "final": null
-  }
- ]
+  "about": "One entry per public Short of Brainy Goggles. How to fill it in: PERFORMANCE.md. test 'baseline' = the 10 Shorts before any change.",
+  "shorts": [
+    {
+      "id": "-s-gyA_RYg0",
+      "title": "These Shooting Stars Come From a Rock",
+      "published": "2026-12-09T20:51:38Z",
+      "seconds": 34,
+      "test": "baseline",
+      "final": {
+        "views": 1426,
+        "engaged": 747,
+        "avg_pct": 83.2,
+        "likes": 18,
+        "comments": 0,
+        "shares": 5
+      },
+      "script": "transcripts.json"
+    },
+    {
+      "id": "VcImeVyQATA",
+      "title": "Why Cold Makes You Need to Pee",
+      "published": "2026-12-10T02:30:43Z",
+      "seconds": 32,
+      "test": "baseline",
+      "final": {
+        "views": 1392,
+        "engaged": 745,
+        "avg_pct": 68.0,
+        "likes": 13,
+        "comments": 0,
+        "shares": 0
+      },
+      "script": "transcripts.json"
+    },
+    {
+      "id": "WLFhFgVHaug",
+      "title": "Why You Can See Your Breath in the Cold",
+      "published": "2026-12-10T08:41:10Z",
+      "seconds": 33,
+      "test": "baseline",
+      "final": {
+        "views": 1228,
+        "engaged": 643,
+        "avg_pct": 62.5,
+        "likes": 17,
+        "comments": 0,
+        "shares": 0
+      },
+      "script": "transcripts.json"
+    },
+    {
+      "id": "rtF9kRaXsOs",
+      "title": "Why Are Scientists Sending Wood Into Space?",
+      "published": "2026-12-10T14:30:36Z",
+      "seconds": 35,
+      "test": "baseline",
+      "final": {
+        "views": 1258,
+        "engaged": 623,
+        "avg_pct": 75.8,
+        "likes": 19,
+        "comments": 0,
+        "shares": 0
+      },
+      "script": "transcripts.json"
+    },
+    {
+      "id": "ar6gMGW0jCo",
+      "title": "Why Sunsets Are Already Getting Later",
+      "published": "2026-12-11T05:20:47Z",
+      "seconds": 34,
+      "test": "baseline",
+      "final": {
+        "views": 1420,
+        "engaged": 762,
+        "avg_pct": 51.0,
+        "likes": 12,
+        "comments": 0,
+        "shares": 0
+      },
+      "script": "transcripts.json"
+    },
+    {
+      "id": "lbnDsujajtY",
+      "title": "Why Is Venus So Bright?",
+      "published": "2026-12-11T15:23:40Z",
+      "seconds": 31,
+      "test": "baseline",
+      "final": {
+        "views": 1208,
+        "engaged": 596,
+        "avg_pct": 50.7,
+        "likes": 16,
+        "comments": 0,
+        "shares": 0
+      },
+      "script": "transcripts.json"
+    },
+    {
+      "id": "BfIolQ3Kt40",
+      "title": "Why Cold Water Slows Your Heart",
+      "published": "2026-12-12T04:51:02Z",
+      "seconds": 38,
+      "test": "baseline",
+      "final": {
+        "views": 1204,
+        "engaged": 689,
+        "avg_pct": 71.4,
+        "likes": 17,
+        "comments": 0,
+        "shares": 0
+      },
+      "hold": {
+        "1s": 0.97,
+        "3s": 0.95,
+        "5s": 0.88,
+        "8s": 0.63,
+        "half": 0.47,
+        "end": 0.31
+      },
+      "biggest_drop": "5-8 s: the explanation starts ('a hidden switch called the diving reflex, and every mammal has one')",
+      "script": "transcripts.json"
+    },
+    {
+      "id": "kKFRUv-_R64",
+      "title": "Why Do Snowflakes Have Six Sides?",
+      "published": "2026-12-12T06:14:10Z",
+      "seconds": 37,
+      "test": "baseline",
+      "final": {
+        "views": 1241,
+        "engaged": 634,
+        "avg_pct": 75.0,
+        "likes": 12,
+        "comments": 0,
+        "shares": 0
+      },
+      "script": "transcripts.json"
+    },
+    {
+      "id": "quDC7th-6eI",
+      "title": "Why Does Ice Float? The Clue Is Inside the Cube.",
+      "published": "2026-12-12T18:01:19Z",
+      "seconds": 26,
+      "test": "baseline",
+      "final": {
+        "views": 1214,
+        "engaged": 528,
+        "avg_pct": 64.3,
+        "likes": 11,
+        "comments": 0,
+        "shares": 0
+      },
+      "hold": {
+        "1s": 0.99,
+        "3s": 0.95,
+        "5s": 0.89,
+        "8s": 0.69,
+        "half": 0.41,
+        "end": 0.26
+      },
+      "biggest_drop": "8-11 s: the explanation starts ('To see why, zoom in on the water')",
+      "script": "references/why-ice-floats"
+    },
+    {
+      "id": "KyLZ2zAehyI",
+      "title": "Why Does a Spoon Flip Your Face?",
+      "published": "2026-12-13T02:00:09Z",
+      "seconds": 50,
+      "test": "baseline",
+      "final": {
+        "views": 1331,
+        "engaged": 721,
+        "avg_pct": 40.8,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1
+      },
+      "script": "references/why-spoons-flip-your-face"
+    },
+    {
+      "id": "-tMahffkaHw",
+      "title": "Earth Has a Secret Second Moon?",
+      "published": "2026-12-15T02:00:42Z",
+      "seconds": 32,
+      "early": {
+        "age_h": 11.0,
+        "views": 1175,
+        "likes": 13
+      },
+      "script": "transcripts.json",
+      "final": {
+        "views": 1167,
+        "engaged": 551,
+        "avg_pct": 73.6,
+        "likes": 13
+      }
+    },
+    {
+      "id": "AivRdxgnQFY",
+      "title": "This Bird Outlived the Man Who Tagged Her",
+      "published": "2026-12-15T08:19:17Z",
+      "seconds": 36,
+      "script": "transcripts.json",
+      "late_check": {
+        "age_h": 52.6,
+        "views": 1531,
+        "likes": 46,
+        "source": "public count, late"
+      },
+      "final": {
+        "views": 1526,
+        "engaged": 715,
+        "avg_pct": 174.05,
+        "likes": 46,
+        "comments": 0,
+        "shares": 1,
+        "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
+      }
+    },
+    {
+      "id": "0c_3uNmusac",
+      "title": "Why Does Your Arm Go Dead in Bed? (the user's own reel)",
+      "published": "2026-12-15T20:00:15Z",
+      "seconds": 26,
+      "script": "transcripts.json",
+      "final": {
+        "views": 1277,
+        "engaged": 585,
+        "avg_pct": 63.69,
+        "likes": 16,
+        "comments": 0,
+        "shares": 0,
+        "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
+      }
+    },
+    {
+      "id": "BBa2VtMZieo",
+      "title": "Try Not to Yawn Before This Ends",
+      "published": "2026-12-16T02:00:44Z",
+      "seconds": 26,
+      "script": "episodes/yawns-spread",
+      "day1": {
+        "age_h": 36.5,
+        "views": 1203,
+        "likes": 11,
+        "source": "public count; it had only 346 at 15 h"
+      },
+      "final": {
+        "views": 1205,
+        "engaged": 571,
+        "avg_pct": 84.06,
+        "likes": 11,
+        "comments": 0,
+        "shares": 0,
+        "source": "YouTube Analytics 14-19 Dec, read 19 Dec evening run"
+      }
+    },
+    {
+      "id": "fRwFktzdllU",
+      "title": "Why Do You Sound So Weird in Videos?",
+      "published": "2026-12-16T14:01:49Z",
+      "seconds": 28,
+      "note": "at 2.8 h YouTube Studio showed 1,553 views and 813 engaged (52%), stayed to watch 69.7%; public count 1,157 views, 37 likes",
+      "early": {
+        "age_h": 10.9,
+        "views": 2229,
+        "likes": 53
+      },
+      "script": "episodes/voice-in-recordings",
+      "day1": {
+        "age_h": 18.9,
+        "views": 5500,
+        "likes": 87,
+        "stayed_pct": 78.7,
+        "subs": 7,
+        "watch_h": 25.0,
+        "source": "YouTube Studio, sent by the user"
+      },
+      "day1b": {
+        "age_h": 22.9,
+        "views": 6698,
+        "likes": 109,
+        "comments": 2,
+        "source": "public count"
+      },
+      "public_2026_12_18": {
+        "age_h": 52.8,
+        "views": 12931,
+        "likes": 162,
+        "comments": 3
+      },
+      "final": {
+        "views": 13401,
+        "engaged": 7248,
+        "avg_pct": 98.68,
+        "likes": 162,
+        "comments": 3,
+        "shares": 1,
+        "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
+      },
+      "hold": {
+        "1s": 0.93,
+        "3s": 0.83,
+        "5s": 0.78,
+        "8s": 0.7,
+        "half": 0.62,
+        "end": 0.4
+      },
+      "biggest_drop": "after the opening: 3-6 s ('That weird voice in your videos? That's closer to what SHE hears.')"
+    },
+    {
+      "id": "hyApXDqtJRk",
+      "title": "Your Brain Just Stopped Ignoring Things (series It Just Stopped)",
+      "published": "2026-12-16T15:30:22Z",
+      "seconds": 58,
+      "early": {
+        "age_h": 9.4,
+        "views": 1310,
+        "likes": 28
+      },
+      "script": "episodes/brain-stops-ignoring",
+      "day1": {
+        "age_h": 23.0,
+        "views": 1601,
+        "likes": 35,
+        "source": "public count"
+      },
+      "final": {
+        "views": 2597,
+        "engaged": 1486,
+        "avg_pct": 88.09,
+        "likes": 41,
+        "comments": 0,
+        "shares": 1,
+        "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
+      },
+      "hold": {
+        "1s": 0.96,
+        "3s": 0.87,
+        "5s": 0.82,
+        "8s": 0.78,
+        "half": 0.57,
+        "end": 0.35
+      },
+      "biggest_drop": "after the opening: 3.5-6 s, small ('It's right there. It was always there.')"
+    },
+    {
+      "id": "V6TjgO6RRAY",
+      "title": "Your Eyelids Just Quit. Now What? (series It Just Stopped)",
+      "published": "2026-12-16T17:00:10Z",
+      "seconds": 57,
+      "test": null,
+      "early": {
+        "age_h": 9.0,
+        "views": 1358,
+        "likes": 24
+      },
+      "script": "episodes/eyelids-quit",
+      "day1": {
+        "age_h": 21.5,
+        "views": 1560,
+        "likes": 25,
+        "source": "public count"
+      },
+      "final": {
+        "views": 1787,
+        "engaged": 1054,
+        "avg_pct": 68.64,
+        "likes": 30,
+        "comments": 1,
+        "shares": 0,
+        "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
+      },
+      "hold": {
+        "1s": 0.93,
+        "3s": 0.84,
+        "5s": 0.79,
+        "8s": 0.7,
+        "half": 0.5,
+        "end": 0.26
+      },
+      "biggest_drop": "after the opening: 5-7 s: a countdown, then the explanation starts ('Ten seconds. It starts to sting. The thin layer of tears')"
+    },
+    {
+      "id": "F1irviDS6M4",
+      "title": "Your Spit Just Stopped. Big Problem. (series It Just Stopped)",
+      "published": "2026-12-16T18:30:11Z",
+      "seconds": 57,
+      "test": null,
+      "script": "episodes/spit-stops",
+      "day1": {
+        "age_h": 14.4,
+        "views": 14400,
+        "likes": 179,
+        "stayed_pct": 88.4,
+        "subs": 19,
+        "watch_h": 142.7,
+        "source": "YouTube Studio, sent by the user"
+      },
+      "day1b": {
+        "age_h": 18.4,
+        "views": 18430,
+        "likes": 283,
+        "comments": 6,
+        "source": "public count"
+      },
+      "public_2026_12_18": {
+        "age_h": 48.3,
+        "views": 27942,
+        "likes": 302,
+        "comments": 6
+      },
+      "final": {
+        "views": 28076,
+        "engaged": 15237,
+        "avg_pct": 95.06,
+        "likes": 304,
+        "comments": 5,
+        "shares": 1,
+        "source": "YouTube Analytics 10-21 Dec, read 21 Dec morning run"
+      },
+      "hold": {
+        "1s": 0.93,
+        "3s": 0.82,
+        "5s": 0.78,
+        "8s": 0.72,
+        "half": 0.59,
+        "end": 0.28
+      },
+      "biggest_drop": "after the opening: 5-7 s, small (5 points) ('And it stays dust. You chew.')"
+    },
+    {
+      "id": "T2bsWHyYAgg",
+      "title": "Ugh, Why Is That Song Stuck in Your Head?",
+      "published": "2026-12-17T02:00:16Z",
+      "seconds": 30,
+      "test": "simple-first-second",
+      "opening": "face",
+      "script": "episodes/stuck-song",
+      "early": {
+        "age_h": 10.9,
+        "views": 1561,
+        "likes": 26,
+        "comments": 2
+      },
+      "day1": {
+        "age_h": 23.0,
+        "views": 1626,
+        "likes": 26,
+        "comments": 2
+      },
+      "final": {
+        "views": 1690,
+        "engaged": 918,
+        "avg_pct": 80.17,
+        "likes": 26,
+        "comments": 2,
+        "shares": 0,
+        "source": "YouTube Analytics 15-21 Dec, read 22 Dec morning run"
+      },
+      "hold": {
+        "1s": 0.95,
+        "3s": 0.86,
+        "5s": 0.81,
+        "8s": 0.7,
+        "half": 0.56,
+        "end": 0.34
+      },
+      "biggest_drop": "4-6.5 s: setup after the opening ('maybe twenty seconds, on repeat. Here, try mine.')"
+    },
+    {
+      "id": "Z0uZiCHRDFo",
+      "title": "Your Burps Just Quit. Uh-Oh. (series It Just Stopped)",
+      "published": "2026-12-17T14:00:18Z",
+      "seconds": 56,
+      "test": null,
+      "series": "it-just-stopped",
+      "script": "episodes/burps-quit",
+      "early": {
+        "age_h": 11.0,
+        "views": 1802,
+        "likes": 29,
+        "comments": 1
+      },
+      "day1": {
+        "age_h": 28.6,
+        "views": 2008,
+        "likes": 29,
+        "comments": 1,
+        "source": "public count"
+      },
+      "final": {
+        "views": 2380,
+        "engaged": 1477,
+        "avg_pct": 72.34,
+        "likes": 32,
+        "comments": 2,
+        "shares": 2,
+        "source": "YouTube Analytics 15-21 Dec, read 22 Dec morning run"
+      },
+      "hold": {
+        "1s": 0.94,
+        "3s": 0.85,
+        "5s": 0.81,
+        "8s": 0.76,
+        "half": 0.56,
+        "end": 0.29
+      },
+      "biggest_drop": "1-3.5 s: right after line 1 ('You chug a soda. The gas wants out.')"
+    },
+    {
+      "id": "SXIrV7eSznU",
+      "title": "Breathe In. One Side Is Blocked, Right?",
+      "published": "2026-12-18T01:59:55Z",
+      "seconds": 23,
+      "test": "simple-first-second",
+      "opening": "object",
+      "script": "episodes/nose-takes-turns",
+      "early": {
+        "age_h": 10.9,
+        "views": 1674,
+        "likes": 14,
+        "comments": 1
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1819,
+        "likes": 15,
+        "comments": 1,
+        "source": "public count"
+      },
+      "final": {
+        "views": 1885,
+        "engaged": 1008,
+        "avg_pct": 90.17,
+        "likes": 15,
+        "comments": 1,
+        "shares": 0,
+        "source": "YouTube Analytics 15-22 Dec, read 22 Dec evening run"
+      },
+      "hold": {
+        "1s": 0.94,
+        "3s": 0.79,
+        "5s": 0.73,
+        "8s": 0.65,
+        "half": 0.57,
+        "end": 0.38
+      },
+      "biggest_drop": "0-3 s: the opening itself ('Breathe in. ONE side's blocked, right?'); next steepest 8-9 s when the cause starts ('The inside of one side puffs up')"
+    },
+    {
+      "id": "MuLeC_67RgQ",
+      "title": "Why You Jerk Awake Just as You Fall Asleep",
+      "published": "2026-12-18T14:00:25Z",
+      "seconds": 29,
+      "test": "simple-first-second",
+      "opening": "face",
+      "series": null,
+      "early": {
+        "age_h": 10.9,
+        "views": 1117,
+        "likes": 36,
+        "comments": 0,
+        "note": "viral check 7/7 (demand 18.3M) but under the early middle (1,561): demand alone is not enough; its first 3 s were a face and two short lines before anything happened on an object"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1317,
+        "likes": 38,
+        "comments": 0,
+        "source": "public count"
+      },
+      "final": {
+        "views": 1376,
+        "engaged": 739,
+        "avg_pct": 70.58,
+        "likes": 39,
+        "comments": 0,
+        "shares": 0,
+        "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+      },
+      "script": "episodes/jerk-awake/",
+      "hold": {
+        "1s": 0.98,
+        "3s": 0.89,
+        "5s": 0.8,
+        "8s": 0.68,
+        "half": 0.52,
+        "end": 0.24
+      },
+      "biggest_drop": "3-6 s: second line, more words about the fall instead of a new picture ('But your bed never moved. Some people even hear a BANG.')"
+    },
+    {
+      "id": "nU-fTXYhlMM",
+      "title": "Why Onions Make You Cry: They Shoot You",
+      "published": "2026-12-19T02:00:29Z",
+      "seconds": 25,
+      "test": "simple-first-second",
+      "opening": "object",
+      "series": null,
+      "early": {
+        "age_h": 10.9,
+        "views": 950,
+        "likes": 14,
+        "comments": 0
+      },
+      "day1": {
+        "age_h": 23.1,
+        "views": 945,
+        "likes": 14,
+        "comments": 0,
+        "source": "public count"
+      },
+      "final": {
+        "views": 1116,
+        "engaged": 645,
+        "avg_pct": 66.9,
+        "likes": 19,
+        "comments": 0,
+        "shares": 0,
+        "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+      },
+      "script": "episodes/onions-shoot/",
+      "hold": {
+        "1s": 0.97,
+        "3s": 0.86,
+        "5s": 0.72,
+        "8s": 0.57,
+        "half": 0.47,
+        "end": 0.26
+      },
+      "biggest_drop": "4-6.5 s: a number and the cause start ('times faster than your knife. Your knife squeezes')"
+    },
+    {
+      "id": "f25pbQwfRGc",
+      "title": "Why You Need Snot: Your Snot Just Stopped (series It Just Stopped)",
+      "published": "2026-12-19T14:00:32Z",
+      "seconds": 57,
+      "test": null,
+      "series": "it-just-stopped",
+      "opening": "object",
+      "early": {
+        "age_h": 11.1,
+        "views": 1119,
+        "likes": 33,
+        "comments": 0
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1127,
+        "likes": 33,
+        "comments": 0,
+        "source": "public count"
+      },
+      "final": {
+        "views": 1140,
+        "engaged": 737,
+        "avg_pct": 64.92,
+        "likes": 33,
+        "comments": 0,
+        "shares": 0,
+        "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+      },
+      "script": "episodes/snot-stopped/",
+      "hold": {
+        "1s": 0.97,
+        "3s": 0.89,
+        "5s": 0.85,
+        "8s": 0.74,
+        "half": 0.51,
+        "end": 0.21
+      },
+      "biggest_drop": "4-6.5 s: the same beat repeated ('Not even a little. You sniff harder. Still nothing.')"
+    },
+    {
+      "id": "lL2c0Y1X93A",
+      "slug": "stomach-growl",
+      "title": "Why Your Stomach Growls: It's Cleaning",
+      "published": "2026-12-20T02:00:20Z",
+      "test": "simple-first-second",
+      "opening": "face",
+      "early": {
+        "age_h": 10.9,
+        "views": 1069,
+        "likes": 19,
+        "comments": 0
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1283,
+        "likes": 19,
+        "comments": 0,
+        "source": "public count"
+      },
+      "final": {
+        "views": 1374,
+        "engaged": 801,
+        "avg_pct": 72.19,
+        "likes": 20,
+        "comments": 0,
+        "shares": 0,
+        "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+      },
+      "hold": {
+        "1s": 0.97,
+        "3s": 0.84,
+        "5s": 0.77,
+        "8s": 0.63,
+        "half": 0.52,
+        "end": 0.21
+      },
+      "biggest_drop": "0-2.6 s: the opening itself ('Your stomach just GROWLED! Everyone heard.')",
+      "seconds": 29
+    },
+    {
+      "id": "Ny0n-A1Jj00",
+      "title": "Why You Can't Tickle Yourself (the user's own reel)",
+      "published": "2026-12-19T20:00:33Z",
+      "test": null,
+      "user_reel": true,
+      "early": null,
+      "day1": null,
+      "final": {
+        "views": 1455,
+        "engaged": 686,
+        "avg_pct": 84.92,
+        "likes": 10,
+        "comments": 2,
+        "shares": 0,
+        "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+      }
+    },
+    {
+      "id": "-ynaojchYoM",
+      "title": "Why Do Mosquitoes Always Bite You? (the user's own reel)",
+      "published": "2026-12-18T20:00:19Z",
+      "test": null,
+      "user_reel": true,
+      "early": null,
+      "day1": null,
+      "final": {
+        "views": 1119,
+        "engaged": 443,
+        "avg_pct": 78.96,
+        "likes": 12,
+        "comments": 0,
+        "shares": 1,
+        "source": "YouTube Analytics 15-23 Dec, read 24 Dec morning run"
+      }
+    },
+    {
+      "id": "POcW-uxmpE0",
+      "slug": "hiccup-door",
+      "title": "Why Do We Hiccup? Your Throat Slams a Door",
+      "published": "2026-12-20T14:00:22Z",
+      "seconds": 30,
+      "test": "simple-first-second",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/hiccup-door",
+      "viral_check": 7,
+      "early": {
+        "age_h": 10.9,
+        "views": 1236,
+        "likes": 29,
+        "comments": 1,
+        "note": "viral check 7/7 but under the early middle: demand alone is not enough"
+      },
+      "day1": null,
+      "final": {
+        "views": 1420,
+        "engaged": 798,
+        "avg_pct": 76.87,
+        "likes": 28,
+        "comments": 1,
+        "shares": 2,
+        "read": "2026-12-24, analytics 20-24 Dec"
+      },
+      "hold": {
+        "1s": 0.97,
+        "3s": 0.86,
+        "5s": 0.79,
+        "8s": 0.64,
+        "half": 0.49,
+        "end": 0.31
+      },
+      "biggest_drop": "6.5-9 s: the cause starts ('A big muscle under your lungs kicks by itself. You gulp air.')"
+    },
+    {
+      "id": "UCrhlaDqJck",
+      "slug": "brain-freeze",
+      "title": "Why Do You Get Brain Freeze? It's Your Mouth",
+      "published": "2026-12-21T02:00:33Z",
+      "seconds": 29,
+      "test": "simple-first-second",
+      "opening": "object",
+      "series": null,
+      "script": "episodes/brain-freeze",
+      "viral_check": 6,
+      "early": null,
+      "day1": {
+        "age_h": 22.9,
+        "views": 959,
+        "likes": 13,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,580); viral check 6/7"
+      },
+      "final": {
+        "views": 1090,
+        "engaged": 581,
+        "avg_pct": 88.44,
+        "likes": 14,
+        "comments": 0,
+        "shares": 1,
+        "read": "2026-12-26, analytics 20-25 Dec"
+      },
+      "hold": {
+        "1s": 0.98,
+        "3s": 0.87,
+        "5s": 0.82,
+        "8s": 0.74,
+        "half": 0.63,
+        "end": 0.32
+      },
+      "biggest_drop": "0-3 s: the opening itself ('OW! Brain FREEZE! But the cold is in your mouth.'); next 11-14 s (blood tubes pop open, pain alarm)"
+    },
+    {
+      "id": "CfLzZBK4kQw",
+      "slug": "knuckle-reload",
+      "title": "Why Do Knuckles Crack? Now Try It Twice",
+      "published": "2026-12-22T02:00:22Z",
+      "seconds": 27,
+      "test": "simple-first-second",
+      "opening": "object",
+      "series": null,
+      "script": "episodes/knuckle-reload",
+      "viral_check": 7,
+      "early": {
+        "age_h": 10.9,
+        "views": 1276,
+        "likes": 12,
+        "comments": 0,
+        "note": "about the early middle (1,273); viral check 7/7"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 14335,
+        "likes": 43,
+        "comments": 1,
+        "source": "public count",
+        "note": "10x the day-1 middle (1,439): likely winner, the 48 h winner check is due on 24 Dec; a try-it-now morning Short with an object opening"
+      },
+      "final": {
+        "views": 27721,
+        "engaged": 14300,
+        "avg_pct": 104.55,
+        "likes": 31,
+        "comments": 1,
+        "shares": 3,
+        "read": "2026-12-27, analytics 15-26 Dec"
+      },
+      "note": "object opening chosen by the 3b action: the last three face openings were all under the day-1 middle",
+      "note_35h": {
+        "age_h": 34.9,
+        "views": 27342,
+        "likes": 30,
+        "comments": 1,
+        "note": "about 20x the channel middle; not yet 48 h old, so not yet a 'winner' by the shared/NARRATION.md rule; check again at 48 h"
+      },
+      "h48": {
+        "age_h": 48.0,
+        "views": 27581,
+        "likes": 31,
+        "comments": 1,
+        "source": "public count",
+        "note": "WINNER (48 h, about 20x the channel middle): 2 follow-ups added to the queue 24 Dec (F5 made 24 Dec morning, F6 waiting)"
+      },
+      "hold": {
+        "1s": 0.94,
+        "3s": 0.86,
+        "5s": 0.8,
+        "8s": 0.71,
+        "half": 0.58,
+        "end": 0.44
+      },
+      "biggest_drop": "0-2.4 s: the opening itself ('CRACK! Now crack that knuckle again.'); 104.5 % viewed = people watched it again"
+    },
+    {
+      "id": "STMKLGFTlXA",
+      "title": "Why Does This Cold Pan Melt Ice Faster? (metal recut, made 15 Dec, made public 21 Dec)",
+      "published": "2026-12-21T20:00:38Z",
+      "test": null,
+      "opening": null,
+      "script": "episodes/metal-recut",
+      "early": null,
+      "day1": {
+        "age_h": 16.9,
+        "views": 997,
+        "likes": 18,
+        "comments": 0,
+        "source": "public count"
+      },
+      "final": {
+        "views": 1039,
+        "engaged": 581,
+        "avg_pct": 86.34,
+        "likes": 18,
+        "comments": 0,
+        "shares": 0,
+        "read": "2026-12-26, analytics 20-25 Dec"
+      }
+    },
+    {
+      "id": "jSDu4IeOKiQ",
+      "title": "What If You Lost Your Voice for a Day? (series It Just Stopped)",
+      "published": "2026-12-22T14:00:27Z",
+      "seconds": 56,
+      "test": null,
+      "series": "it-just-stopped",
+      "opening": "face",
+      "script": "episodes/voice-quit",
+      "viral_check": 7,
+      "early": {
+        "age_h": 10.9,
+        "views": 1303,
+        "likes": 31,
+        "comments": 0,
+        "note": "about the early middle (1,276); series"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1916,
+        "likes": 32,
+        "comments": 0,
+        "source": "public count"
+      },
+      "final": {
+        "views": 2051,
+        "engaged": 1213,
+        "avg_pct": 60.4,
+        "likes": 35,
+        "comments": 0,
+        "shares": 0,
+        "read": "2026-12-27, analytics 15-26 Dec"
+      },
+      "hold": {
+        "1s": 0.97,
+        "3s": 0.88,
+        "5s": 0.82,
+        "8s": 0.65,
+        "half": 0.44,
+        "end": 0.24
+      },
+      "biggest_drop": "3.9-6.2 s: 'You yell. Nothing. He looks right at you.' (short beats, no new surprise picture)"
+    },
+    {
+      "id": "UH8244WCTKg",
+      "slug": "ears-pop",
+      "title": "Why Do Your Ears Pop? Swallow Right Now",
+      "published": "2026-12-23T02:00:39Z",
+      "seconds": 29,
+      "test": "simple-first-second",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/ears-pop",
+      "viral_check": 7,
+      "early": {
+        "age_h": 10.9,
+        "views": 1906,
+        "likes": 27,
+        "comments": 0,
+        "note": "above the early middle (1,290); public count, read 23 Dec 12:55 UTC"
+      },
+      "day1": {
+        "age_h": 23.0,
+        "views": 2015,
+        "likes": 27,
+        "comments": 0,
+        "source": "public count",
+        "note": "above the day-1 middle (1,580)"
+      },
+      "final": {
+        "read": "2026-12-27",
+        "views": 2188,
+        "engagedViews": 1311,
+        "engaged_pct": 59.9,
+        "averageViewPercentage": 76.45,
+        "likes": 28,
+        "comments": 0,
+        "shares": 0,
+        "engaged": 1311,
+        "avg_pct": 76.45
+      },
+      "hold": {
+        "1s": 97.5,
+        "3s": 90.3,
+        "5s": 81.6,
+        "8s": 64.3,
+        "half": 49.3,
+        "end": 27.7
+      },
+      "biggest_drop": "4.4-8 s: the cause starts ('That was a secret door. A tiny tunnel runs from your throat to your ear.'); hold 85% -> 64%"
+    },
+    {
+      "id": "owvYCKV-F2E",
+      "slug": "funny-bone-zap",
+      "title": "Why Does Hitting Your Funny Bone Zap Your Pinky?",
+      "published": "2026-12-23T14:00:23Z",
+      "seconds": 27,
+      "test": "simple-first-second",
+      "opening": "object",
+      "series": null,
+      "script": "episodes/funny-bone-zap",
+      "viral_check": 6,
+      "early": {
+        "age_h": 11.0,
+        "views": 961,
+        "likes": 14,
+        "comments": 0,
+        "note": "under the early middle (1,303); viral check 6/7; public count, read 24 Dec 00:58 UTC"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 969,
+        "likes": 14,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,580); barely moved since the early check (961)"
+      },
+      "final": {
+        "read": "2026-12-27",
+        "views": 1038,
+        "engagedViews": 691,
+        "engaged_pct": 66.6,
+        "averageViewPercentage": 62.62,
+        "likes": 15,
+        "comments": 1,
+        "shares": 0,
+        "note": "3.95 days old at the read; analytics may still add a little",
+        "engaged": 691,
+        "avg_pct": 62.62
+      }
+    },
+    {
+      "id": "EOA3Bb6y5OE",
+      "slug": "ring-finger-stuck",
+      "title": "Why Can't You Lift Your Ring Finger? Try It",
+      "published": "2026-12-24T02:00:05Z",
+      "seconds": 31,
+      "test": "simple-first-second",
+      "opening": "object",
+      "series": null,
+      "script": "episodes/ring-finger-stuck",
+      "viral_check": 7,
+      "follow_up_of": "CfLzZBK4kQw",
+      "early": {
+        "age_h": 10.9,
+        "views": 1342,
+        "likes": 13,
+        "comments": 1,
+        "note": "about the early middle (1,303); public count, read 24 Dec 12:56 UTC"
+      },
+      "day1": {
+        "age_h": 23.0,
+        "views": 1482,
+        "likes": 16,
+        "comments": 1,
+        "source": "public count",
+        "note": "under the day-1 middle (1,580)"
+      },
+      "final": {
+        "views": 1585,
+        "engaged": 904,
+        "avg_pct": 75.35,
+        "likes": 16,
+        "comments": 1,
+        "shares": 0,
+        "read": "2026-12-28, analytics 20-28 Dec",
+        "note": "3.95 days old at the read; analytics may still add a little"
+      },
+      "hold": {
+        "1s": 99.5,
+        "3s": 92.4,
+        "5s": 84.0,
+        "8s": 73.3,
+        "half": 51.0,
+        "end": 27.1
+      },
+      "biggest_drop": "4.3-6.8 s: the how-to instruction ('Fold your middle finger under, like this. Pointer lifts.'); hold 89% -> 76%"
+    },
+    {
+      "id": "sIcjQXaxFzE",
+      "slug": "eye-floaters",
+      "title": "Why Do You See Floaters? Stare at This Screen",
+      "published": "2026-12-24T14:00:18Z",
+      "seconds": 29,
+      "test": "simple-first-second",
+      "opening": "face",
+      "series": null,
+      "viral_check": 7,
+      "script": "episodes/eye-floaters",
+      "early": {
+        "age_h": 11.0,
+        "views": 1688,
+        "likes": 32,
+        "comments": 2,
+        "note": "above the early middle (1,303); public count, read 25 Dec 00:57 UTC"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 2077,
+        "likes": 44,
+        "comments": 2,
+        "source": "public count",
+        "note": "above the day-1 middle (1,560)"
+      },
+      "final": {
+        "read": "2026-12-28, analytics 20-28 Dec",
+        "views": 2519,
+        "engaged": 1458,
+        "engaged_pct": 57.9,
+        "avg_pct": 79.2,
+        "likes": 47,
+        "comments": 4,
+        "shares": 4,
+        "note": "3.96 days old at the read; analytics may still add a little"
+      },
+      "hold": {
+        "1s": 95,
+        "3s": 87,
+        "5s": 79,
+        "8s": 70,
+        "half": 52,
+        "end": 30
+      },
+      "biggest_drop": "0.3-2.8 s: the opening itself ('There's stuff FLOATING in your eyes! Stare at this white screen.'); hold 98% -> 86%"
+    },
+    {
+      "id": "f20cgSv0vVc",
+      "slug": "hum-nose-pinched",
+      "title": "Why Can't You Hum While Holding Your Nose? Try It",
+      "published": "2026-12-25T02:00:17Z",
+      "seconds": 29,
+      "test": "simple-first-second",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/hum-nose-pinched",
+      "viral_check": 6,
+      "follow_up_of": "CfLzZBK4kQw",
+      "early": {
+        "age_h": 10.9,
+        "views": 1003,
+        "likes": 9,
+        "comments": 0,
+        "note": "under the early middle (1,306); viral check 6/7; public count, read 25 Dec 12:55 UTC"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1216,
+        "likes": 10,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,580); viral check 6/7"
+      },
+      "final": {
+        "read": "2026-12-28, analytics 20-28 Dec",
+        "views": 1221,
+        "engaged": 684,
+        "engaged_pct": 56.0,
+        "avg_pct": 80.67,
+        "likes": 10,
+        "comments": 0,
+        "shares": 0
+      },
+      "hold": {
+        "1s": 96,
+        "3s": 89,
+        "5s": 80,
+        "8s": 65,
+        "half": 55,
+        "end": 31
+      },
+      "biggest_drop": "4.4-6.9 s: 'Mmmmm... gone! Wait.': a 1.2 s pause after 'gone' with no new picture, before the cause; hold 81% -> 65%"
+    },
+    {
+      "id": "5AH61ECYQPw",
+      "title": "Why Does Your Shower Curtain Attack You?",
+      "published": "2026-12-25T14:00:17Z",
+      "early": {
+        "age_h": 10.9,
+        "views": 1062,
+        "likes": 20,
+        "comments": 0,
+        "note": "under the early middle (1,303); viral check 6/7; public count, read 26 Dec 00:55 UTC"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1085,
+        "likes": 19,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,560); barely moved since 11 h (1,062)"
+      },
+      "final": null,
+      "opening": "object",
+      "test": "simple-first-second",
+      "series": null,
+      "script": "brainy-goggles/episodes/shower-curtain/",
+      "slug": "shower-curtain",
+      "viral_check": 6
+    },
+    {
+      "id": "T5_2Ia6xQu0",
+      "slug": "lips-lick",
+      "title": "Why Does Licking Your Lips Make Them Drier? Try It",
+      "published": "2026-12-26T02:00:29Z",
+      "seconds": 23,
+      "test": "simple-first-second",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/lips-lick",
+      "viral_check": 6,
+      "early": {
+        "age_h": 10.9,
+        "views": 1997,
+        "likes": 26,
+        "comments": 0,
+        "note": "above the early middle (1,290); face opening, lick-and-blow test; public count, read 26 Dec 12:54 UTC"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 2337,
+        "likes": 27,
+        "comments": 0,
+        "source": "public count",
+        "note": "above the day-1 middle"
+      },
+      "final": null
+    },
+    {
+      "id": "dqtiZxQ-Kas",
+      "slug": "blind-spot",
+      "title": "Find Your Blind Spot: Make This Dot Vanish",
+      "published": "2026-12-26T14:00:35Z",
+      "seconds": 26,
+      "test": "simple-first-second",
+      "opening": "object",
+      "series": null,
+      "script": "episodes/blind-spot",
+      "viral_check": 7,
+      "early": {
+        "age_h": 10.9,
+        "views": 1128,
+        "likes": 7,
+        "comments": 4,
+        "note": "under the early middle; 4 comments; public count, read 27 Dec 00:56 UTC"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1247,
+        "likes": 7,
+        "comments": 4,
+        "source": "public count",
+        "note": "under the day-1 middle (1,560); read 27 Dec 12:55 UTC"
+      },
+      "final": null
+    },
+    {
+      "id": "NIQlMtvw6uo",
+      "slug": "tongue-roll",
+      "title": "Can You Roll Your Tongue? It's Not Just Genes",
+      "published": "2026-12-27T02:00:36Z",
+      "seconds": 27,
+      "test": "try-in-3s",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/tongue-roll",
+      "viral_check": 6,
+      "early": {
+        "age_h": 10.9,
+        "views": 1222,
+        "likes": 17,
+        "comments": 1,
+        "note": "just under the early middle (1,290); first try-in-3s Short; public count, read 27 Dec 12:55 UTC"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 1308,
+        "likes": 19,
+        "comments": 1,
+        "source": "public count",
+        "note": "under the day-1 middle (1,560); read 28 Dec 00:55 UTC"
+      },
+      "final": null
+    },
+    {
+      "id": "zCWtekJCXwc",
+      "slug": "breath-hot-cold",
+      "title": "Why Is Your Breath Warm AND Cold? Try It",
+      "published": "2026-12-27T14:00:01Z",
+      "seconds": 30,
+      "test": "try-in-3s",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/breath-hot-cold",
+      "viral_check": 5,
+      "early": {
+        "age_h": 10.9,
+        "views": 1206,
+        "likes": 19,
+        "comments": 0,
+        "note": "under the early middle (1,290); try-in-3s, face; public count, read 28 Dec 00:55 UTC"
+      },
+      "day1": {
+        "age_h": 22.95,
+        "views": 1296,
+        "likes": 19,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,560); read 28 Dec 12:57 UTC"
+      },
+      "final": null
+    },
+    {
+      "id": "soqB_KhPL9U",
+      "slug": "ears-rumble-muscles",
+      "title": "Plug Your Ears: Why the Rumble? It's Your Arm",
+      "published": "2026-12-28T02:00:20Z",
+      "seconds": 26,
+      "test": "try-in-3s",
+      "opening": "face",
+      "series": null,
+      "viral_check": 5,
+      "early": {
+        "age_h": 10.95,
+        "views": 963,
+        "likes": 17,
+        "comments": 0,
+        "note": "under the early middle (1,290); try-in-3s, face; public count, read 28 Dec 12:57 UTC"
+      },
+      "day1": {
+        "age_h": 22.9,
+        "views": 974,
+        "likes": 18,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,400); barely moved since 11 h (963); read 29 Dec 00:55 UTC"
+      },
+      "final": null,
+      "script": "episodes/ears-rumble-muscles"
+    },
+    {
+      "id": "_p6gYTB9ZI0",
+      "slug": "knee-kick-reflex",
+      "title": "Why Does Your Knee Kick When Tapped? Try It",
+      "published": "2026-12-28T14:00:08Z",
+      "seconds": 26,
+      "test": "try-in-3s",
+      "opening": "object",
+      "series": null,
+      "script": "episodes/knee-kick-reflex",
+      "viral_check": 6,
+      "early": {
+        "age_h": 10.9,
+        "views": 1101,
+        "likes": 3,
+        "comments": 0,
+        "note": "under the early middle (1,236); try-in-3s, object; public count, read 29 Dec 00:55 UTC"
+      },
+      "day1": null,
+      "final": null
+    }
+  ]
 }
