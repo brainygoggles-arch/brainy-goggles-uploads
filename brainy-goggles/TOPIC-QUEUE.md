@@ -118,7 +118,11 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: tips of your pointer fingers together, look past them at the far wall: a tiny floating finger-sausage appears between them. Close one eye: gone. Cause: your eyes are a few centimeters apart, each sees your fingers from its own spot; you're focused far away, so the two pictures don't line up and your brain lays them on top of each other: the overlapping fingertips make the sausage.
    Careful: say "about" for eye distance; not "your brain is broken". Sources: checked this run, see episodes/finger-sausage/script.json.
 
+21. [x] (2026-12-29) **Why crossed fingers give you two noses.** (new topic, evening run 29 Dec: no [ ] topic left and no series topic queued; viral check 6/7: demand 1 ("ไขว้นิ้วแตะจมูก แล้วจมูกงอกเป็น 2 อัน?!" 1.28M, "I bet you can't do this" 0.12M, "Why You Feel Two Noses With Crossed Fingers" 93k), felt on you 2, try-in-3s 1, search phrase 1 ("cross your fingers touch your nose"), own angle 1 (your brain still uses the uncrossed finger map, and Aristotle noticed it about 2,300 years ago); also checked: circle your foot and draw a 6, 5/7 (demand 0: best 34k) · nose runs in the cold 4/7 (781k, but no try-it-now and the third nose Short in two weeks))
+   Surprise: cross your middle finger over your pointer, rub the tip of your nose with both tips: it feels like two noses. Uncross: one again. Cause: those two finger sides are never side by side, so the brain decides two things are touching. Careful: check every fact on a reliable source this run; not everyone feels it as strongly: say "most people". Sources: see episodes/two-noses/script.json.
+
 ## Ideas (not approved yet)
+- Checked 29 Dec 2026 (evening): crossed fingers, two noses 6/7 (taken) · circle your foot and draw a 6, 5/7 (best 34k) · nose runs in the cold 4/7
 - Checked 29 Dec 2026 (morning): floating finger sausage 6/7 (taken) · can't touch your fingertips with one eye closed 5/7 (best 32k)
 - Checked 28 Dec 2026 (evening): knee reflex 6/7 (taken) · can't move your eyes smoothly 5/7 (best 0.10M)
 - Checked 28 Dec 2026 (morning): plug your ears rumble 5/7 (taken) · eyes in a mirror 5/7 (best 30k) · words go weird when repeated 4/7 (216k)

@@ -777,6 +777,16 @@
         "scientificamerican.com/article/seeing-in-stereo"
       ],
       "example": "frame 0: two huge doodle pointer fingers, a pink sausage with a face floating between the tips, burst; hero head behind his hands, tips slide together (ALMOST), on 'past' the fingers blur and the sausage pops up; sausage floats, hero shuts one eye; puff, GONE! pill, empty gap, it pops back; two little cameras over the hero's eyes glare at each other; LEFT / RIGHT cards with blue and orange fingers in different spots; see-through blue and orange copies of the fingers slide APART; a pink brain stacks the two cards; the overlap of the two copies glows and becomes the sausage; hands move away, sausage shrinks (SMALLER, sad); back to frame 0 (loop)"
+    },
+    {
+      "slug": "two-noses",
+      "topic": "Why crossed fingers give you two noses (the Aristotle illusion: your brain still uses the uncrossed finger map)",
+      "status": "planned",
+      "date": "2026-12-29",
+      "style": "brainy-goggles",
+      "premise": "cross your middle finger over your pointer and rub your nose tip with both tips: it feels like two noses; uncross and it's one",
+      "viral_check": 6,
+      "test": "try-in-3s"
     }
   ]
 }
