@@ -114,7 +114,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: tap below your kneecap: the leg kicks and you didn't decide it. The message only goes to your back (spinal cord) and straight back to the thigh muscle, in about 15-30 thousandths of a second, while a choice takes 130-200. Hook your fingers and pull: the kick gets bigger, because a busy brain stops holding the reflex back.
    Careful: some healthy people have small reflexes; no medical advice; say "about". Sources: docs.backyardbrains.com (patellar reflex and reaction), my.clevelandclinic.org/health/diagnostics/deep-tendon-reflexes-dtrs, msdmanuals.com (how to assess reflexes).
 
+20. [x] (2026-12-29) **Why you see a floating sausage between your fingers.** (new topic, morning run 29 Dec: no [ ] topic left; viral check 6/7: demand 1 ("HCV sir explaining concept of floating fingers" 1.25M; the rest under 42k: "Floating Finger Illusion" 41k, "Why You See a Floating Finger" 24k), felt on you 2, try-in-3s 1, search phrase 1 ("floating finger sausage"), own angle 1 (close one eye: it's gone; each eye's picture is shifted); also checked: can't touch your fingertips with one eye closed 5/7 (demand 0: best same-topic Shorts 32k, 21k))
+   Surprise: tips of your pointer fingers together, look past them at the far wall: a tiny floating finger-sausage appears between them. Close one eye: gone. Cause: your eyes are a few centimeters apart, each sees your fingers from its own spot; you're focused far away, so the two pictures don't line up and your brain lays them on top of each other: the overlapping fingertips make the sausage.
+   Careful: say "about" for eye distance; not "your brain is broken". Sources: checked this run, see episodes/finger-sausage/script.json.
+
 ## Ideas (not approved yet)
+- Checked 29 Dec 2026 (morning): floating finger sausage 6/7 (taken) · can't touch your fingertips with one eye closed 5/7 (best 32k)
 - Checked 28 Dec 2026 (evening): knee reflex 6/7 (taken) · can't move your eyes smoothly 5/7 (best 0.10M)
 - Checked 28 Dec 2026 (morning): plug your ears rumble 5/7 (taken) · eyes in a mirror 5/7 (best 30k) · words go weird when repeated 4/7 (216k)
 - Checked 27 Dec 2026 (evening): breath cold and warm 5/7 (taken; best similar Short 89k)
