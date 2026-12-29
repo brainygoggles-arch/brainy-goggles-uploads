@@ -1,0 +1,195 @@
+{
+ "title": "Why Do You Feel Two Noses? Cross Your Fingers #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "sources": [
+  "Scientific American, 'Touching Illusions' (scientificamerican.com/article/touching-illusions-2008-05/): 'Cross your left middle finger over your left index finger... close your eyes and place the V formed by the fingers on your nose'; 'many people... report a distinct feeling of having two noses'; 'the only way the left side of your left middle finger will be stimulated simultaneously with the right side of your left index finger is when they are touching two objects. So the brain interprets the tactile experience as \"I must have two noses.\"'",
+  "Hanover College ISLE (Schwartz & Krantz), Aristotle illusion (isle.hanover.edu/Ch14Touch/Ch14Aristotle.html): 'you are touching the outsides of each finger. These sides face away from each other. Usually when they are touched, it is by two different objects'; uncrossed you feel one pen, crossed 'most of you will feel two touches'; it helps to close your eyes",
+  "Illusions Index, Aristotle's Illusion (illusionsindex.org/i/aristotle-s-illusion): cross your fingers and touch a small round object with the inside of the crossed fingers, 'you should feel as if your fingers are touching two objects'; 'The effect is more salient if you close your eyes'; the brain 'assumes' the usual situation; first recorded by Aristotle (384-322 BC)",
+  "Gustavus Adolphus College, Psychological Science blog, 'A Hands-Down Simple Illusion: The Aristotle Illusion' (2020): cross your middle finger over your pointer finger; 'Most people feel two'; 'you may also try crossing your fingers and reaching up to touch your nose'",
+  "Popular Science, head-trip Aristotle illusion (popsci.com/story/science/head-trip-aristotle-illusion): close your eyes and hold your nose or a pen between two crossed fingers; 'The resulting sensation feels like two separate objects'; the brain 'isn't used to the opposite sides of your fingers touching the same thing'",
+  "Indiana Public Media, A Moment of Science, 'Don't believe your fingers': middle finger over the index finger, tips reversed from their normal arrangement; 'Your fingertips may give you the impression that you have two noses'"
+ ],
+ "lines": [
+  {
+   "text": "You have TWO noses. Feel it."
+  },
+  {
+   "text": "Cross these two fingers. Rub your nose tip."
+  },
+  {
+   "text": "Two noses, right? Uncross them. One."
+  },
+  {
+   "text": "See these two sides? They're strangers."
+  },
+  {
+   "text": "Normally, they only touch two different things."
+  },
+  {
+   "text": "Now cross them. They both touch one nose."
+  },
+  {
+   "text": "Your brain thinks: two sides, two things."
+  },
+  {
+   "text": "Nobody told your brain you crossed them!"
+  },
+  {
+   "text": "So it counts two noses."
+  },
+  {
+   "text": "Eyes closed, it's even stronger. Try a pen."
+  },
+  {
+   "text": "So... how many noses do you have?"
+  }
+ ],
+ "test": "try-in-3s",
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "ไขว้นิ้วแตะจมูก แล้วจมูกงอกเป็น 2 อัน?! ลองดูเลย",
+    1277635
+   ],
+   [
+    "I bet you can't do this",
+    120366
+   ],
+   [
+    "Why You Feel Two Noses With Crossed Fingers",
+    93237
+   ],
+   [
+    "Cross Your Fingers, Touch Your Nose (Two Noses?)",
+    40794
+   ],
+   [
+    "Cross Your Fingers and Touch Your Nose — Watch What Your Brain Does!",
+    40005
+   ],
+   [
+    "You Have 2 Noses Try This!",
+    39054
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "two noses crossed fingers (cross your fingers touch your nose)",
+  "note": "two wordings (cross your fingers touch your nose two noses; aristotle illusion two noses), short, last 18 months, by views; one same-topic Short over 1M (Thai), one more over 100k. Judged by titles only. Our angle: the two finger sides are 'strangers' that normally only touch two different things, and nobody told your brain you crossed them; uncross test. Also checked: circle your foot and draw a 6, 5/7 (demand 0: best 34k); nose runs in the cold 4/7 (781k; no try-it-now, third nose Short in two weeks)."
+ },
+ "opening": {
+  "style": "object",
+  "first_line": "You have TWO noses. Feel it.",
+  "rejected": [
+   "Cross your fingers. Touch your nose. Two?",
+   "Your fingers say you have two noses."
+  ],
+  "learned_from": "29 Dec evening check: Shower curtain's steepest drop (8.8-11.5 s) came when the cause was told as plain lines, so here every cause line rides on a picture joke (the two 'stranger' finger sides with faces, a brain that never got told); object opening #2 of 3 after the face-opening ban; line 1 is 6 words with the feeling word 3rd"
+ },
+ "hook_chain": [
+  [
+   0.15,
+   0,
+   "two noses? on ME? (two noses with faces already sitting on crossed fingertips in frame 0; they wobble apart on 'TWO')"
+  ],
+  [
+   1.59,
+   0,
+   "'Feel it': the hand rubs, sparkles at the tips"
+  ],
+  [
+   2.58,
+   1,
+   "try it now: hero's fingers CROSS (2.6), then rub his nose (3.8)"
+  ],
+  [
+   5.15,
+   2,
+   "his nose doubles: 2! then 'Uncross' (6.6) ... ONE (7.4): second surprise"
+  ],
+  [
+   8.15,
+   3,
+   "two finger sides light up with faces (8.7); 'strangers' (9.7): why strangers?"
+  ],
+  [
+   11.15,
+   4,
+   "a pencil taps one side (11.6), a mug the other (12.3): 2 THINGS"
+  ],
+  [
+   13.67,
+   5,
+   "they cross (13.8), '!', then ONE nose drops into the V (15.5-15.8)"
+  ],
+  [
+   16.68,
+   6,
+   "glow dots fly up into the brain: 1 + 1 (17.8) = 2 THINGS (18.6)"
+  ],
+  [
+   19.35,
+   7,
+   "the brain dreams of an uncrossed hand (joke); the real crossed hand pops in with ! on 'crossed' (20.7)"
+  ],
+  [
+   21.43,
+   8,
+   "hero laughs with two noses: 2 NOSES (22.1)"
+  ],
+  [
+   23.19,
+   9,
+   "eyes shut (23.5), sparkles on 'stronger' (24.5), the pen doubles on 'pen' (25.6)"
+  ],
+  [
+   26.64,
+   10,
+   "how many noses do you have? -> frame-0 picture, line 1"
+  ]
+ ],
+ "hook_chain_note": "checked with the real word times of take1: the longest stretch with nothing new on screen is about 1.6 s (cue gaps), never over 3 s",
+ "take": {
+  "file": "take1.mp3",
+  "duration_s": 28.48,
+  "words": "take1.words.txt",
+  "credits": 268,
+  "note": "one take, accepted; open_check OK (line 1 ends 1.39 s, pause inside 0.12 s, 300 Hz vs 149 Hz, +2.6 dB)"
+ },
+ "loop": "'So... how many noses do you have?' -> 'You have TWO noses. Feel it.'; last frame = the frame-0 hand and noses (first/last frame mean difference 5.1 of 255)",
+ "qa_fixes": [
+  "frame 0: the two noses floated above the fingertips -> moved down so the crossed tips touch them; noses bigger, eyes bigger",
+  "S06: after crossing, the two side-faces piled up in the V -> they fade out on 'cross' and a '!' pops instead; the glow lines crossed in an X -> kept to the fingertips",
+  "S06: the single nose stopped short of the tips -> it now lands in the V",
+  "S07: the hand sat under the caption -> raised, pills and dots moved up",
+  "S02: the CROSS label overlapped the goggles -> moved beside the hand; S09: the 2 NOSES label sat in the top band of the safe zone -> moved under the face",
+  "safe zone: the '!' in S08 and the mug handle in S05 reached the right band -> moved inside; S03 count pill moved in",
+  "thumb shortened (looked like a bar across the fist)"
+ ],
+ "final": {
+  "file": "renders/two-noses.mp4",
+  "seconds": 28.67,
+  "md5": "3c98d64afdec62070ef5e7c4e4d7c647",
+  "bytes": 6255494,
+  "loudness": "-14.7 LUFS, true peak -0.9 dBTP"
+ }
+}

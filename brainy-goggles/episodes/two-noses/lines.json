@@ -1,0 +1,76 @@
+{
+ "duration": 28.67,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "You have TWO noses. Feel it.",
+   "start": 0.15,
+   "end": 2.557
+  },
+  {
+   "i": 1,
+   "text": "Cross these two fingers. Rub your nose tip.",
+   "start": 2.577,
+   "end": 5.13
+  },
+  {
+   "i": 2,
+   "text": "Two noses, right? Uncross them. One.",
+   "start": 5.15,
+   "end": 8.13
+  },
+  {
+   "i": 3,
+   "text": "See these two sides? They're strangers.",
+   "start": 8.15,
+   "end": 10.65
+  },
+  {
+   "i": 4,
+   "text": "Normally, they only touch two different things.",
+   "start": 11.15,
+   "end": 13.65
+  },
+  {
+   "i": 5,
+   "text": "Now cross them. They both touch one nose.",
+   "start": 13.67,
+   "end": 16.663
+  },
+  {
+   "i": 6,
+   "text": "Your brain thinks: two sides, two things.",
+   "start": 16.683,
+   "end": 19.33
+  },
+  {
+   "i": 7,
+   "text": "Nobody told your brain you crossed them!",
+   "start": 19.35,
+   "end": 21.41
+  },
+  {
+   "i": 8,
+   "text": "So it counts two noses.",
+   "start": 21.43,
+   "end": 23.17
+  },
+  {
+   "i": 9,
+   "text": "Eyes closed, it's even stronger. Try a pen.",
+   "start": 23.19,
+   "end": 26.57
+  },
+  {
+   "i": 10,
+   "text": "So... how many noses do you have?",
+   "start": 26.643,
+   "end": 28.73
+  }
+ ]
+}
