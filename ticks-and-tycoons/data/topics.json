@@ -933,10 +933,10 @@
     "PIMCO, Bonds 101: comparing stocks and bonds, https://www.pimco.com/us/en/resources/education/bonds-101-comparing-stocks-and-bonds: stocks: 'The investor owns part of the company'; dividends 'paid at the discretion of the company'; 'may lose capital through a decreased stock price'; bonds: 'they become lenders to the company' (lines 6-7, 8)",
     "The lemonade stand, the friend, the deals, the made-up company and every price and chart are a hypothetical example. No real company, bond or fund is named. Nothing here says to buy any stock or bond"
    ],
-   "status": "produced",
+   "status": "published",
    "title": "Stocks and bonds: the same thing? #shorts",
-   "url": "",
-   "qc": ""
+   "url": "https://www.youtube.com/shorts/qLRQwADvbTQ",
+   "qc": "APPROVED (2026-12-29): topic distinct 5/5 (first Short on what a bond is and owner vs lender; tt-0007 is what a share is, tt-0024 dividends, tt-0033 ETF) · clear objective 5/5 · accurate 5/5 (4 sources: Investor.gov Bonds FAQ, FINRA Bonds, Vanguard, PIMCO; checked before the voice; 'nothing is promised' for stocks, 'promises can break' and 'a bond's price can change' for bonds) · original script 5/5 · chart examples correct 5/5 (all hypothetical, tagged; red/green only for price direction; bond price line in cool blue) · visuals explain the idea 5/5 (two papers for one stand: puzzle piece vs IOU note, new device; myth-to-bust hook differs from the last two) · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, eleven_v4, one take (39.2 s), word times given with the take (110/110 words match the script; Whisper unavailable, no transcript cross-check), pauses after line 1 and the guess kept · subtitles readable 5/5 · technically valid 5/5 (39.5 s, 1080x1920, 4.2 MB, -14.3 LUFS, audio present; lip sync from Rhubarb 1.13) · licensed assets only 5/5 (code-drawn, OFL fonts, built-in music bed) · no advice/hype 5/5 (no bond or company named, no 'which is better') · not repetitive 5/5. QA fixes: the empty jar sat on top of the cups (moved left); old and new headers overlapped while switching in the guess shot (now one fades out before the other fades in); the 'Bond' tag dropped through the teacher's bubble (now a short drop with a fade); 'or' label crossed an arrow (removed, it is in the narration and captions); the promise header shrank to two small lines (shortened to 'Back on a set day')."
   }
  ]
 }
