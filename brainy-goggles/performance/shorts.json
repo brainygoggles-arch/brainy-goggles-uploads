@@ -1418,6 +1418,21 @@
       },
       "day1": null,
       "final": null
+    },
+    {
+      "id": "VwYwCrGO9nk",
+      "slug": "two-noses",
+      "title": "Why Do You Feel Two Noses? Cross Your Fingers",
+      "published": "2026-12-29T14:00:49Z",
+      "seconds": 29,
+      "test": "try-in-3s",
+      "opening": "object",
+      "series": null,
+      "script": "episodes/two-noses",
+      "viral_check": 6,
+      "early": null,
+      "day1": null,
+      "final": null
     }
   ]
 }

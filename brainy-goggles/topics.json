@@ -781,12 +781,26 @@
     {
       "slug": "two-noses",
       "topic": "Why crossed fingers give you two noses (the Aristotle illusion: your brain still uses the uncrossed finger map)",
-      "status": "planned",
+      "status": "published",
       "date": "2026-12-29",
       "style": "brainy-goggles",
       "premise": "cross your middle finger over your pointer and rub your nose tip with both tips: it feels like two noses; uncross and it's one",
       "viral_check": 6,
-      "test": "try-in-3s"
+      "test": "try-in-3s",
+      "title": "Why Do You Feel Two Noses? Cross Your Fingers #shorts",
+      "url": "https://www.youtube.com/shorts/VwYwCrGO9nk",
+      "example": "frame 0: a huge crossed hand rising from the bottom, two noses with faces sitting on its fingertips; hero crosses his fingers and rubs his nose; his nose doubles, uncross: one; the two finger sides glow with little faces, 'strangers' looking away; a pencil and a mug each touch one side (2 THINGS); cross: one nose drops into the V; a pink brain counts 1 + 1 = 2 THINGS; the brain dreams of an uncrossed hand; hero laughs with two noses; eyes shut, a pen doubles; back to frame 0",
+      "sources": [
+        "Scientific American, 'Touching Illusions' (scientificamerican.com/article/touching-illusions-2008-05/): 'Cross your left middle finger over your left index finger... close your eyes and place the V formed by the fingers on your nose'; 'many people... report a distinct feeling of having two noses'; 'the only way the left side of your left middle finger will be stimulated simultaneously with the right side of your left index finger is when they are touching two objects. So the brain interprets the tactile experience as \"I must have two noses.\"'",
+        "Hanover College ISLE (Schwartz & Krantz), Aristotle illusion (isle.hanover.edu/Ch14Touch/Ch14Aristotle.html): 'you are touching the outsides of each finger. These sides face away from each other. Usually when they are touched, it is by two different objects'; uncrossed you feel one pen, crossed 'most of you will feel two touches'; it helps to close your eyes",
+        "Illusions Index, Aristotle's Illusion (illusionsindex.org/i/aristotle-s-illusion): cross your fingers and touch a small round object with the inside of the crossed fingers, 'you should feel as if your fingers are touching two objects'; 'The effect is more salient if you close your eyes'; the brain 'assumes' the usual situation; first recorded by Aristotle (384-322 BC)",
+        "Gustavus Adolphus College, Psychological Science blog, 'A Hands-Down Simple Illusion: The Aristotle Illusion' (2020): cross your middle finger over your pointer finger; 'Most people feel two'; 'you may also try crossing your fingers and reaching up to touch your nose'",
+        "Popular Science, head-trip Aristotle illusion (popsci.com/story/science/head-trip-aristotle-illusion): close your eyes and hold your nose or a pen between two crossed fingers; 'The resulting sensation feels like two separate objects'; the brain 'isn't used to the opposite sides of your fingers touching the same thing'",
+        "Indiana Public Media, A Moment of Science, 'Don't believe your fingers': middle finger over the index finger, tips reversed from their normal arrangement; 'Your fingertips may give you the impression that you have two noses'"
+      ],
+      "retention_test": true,
+      "voice": "ElevenLabs Mike Mills – Engaging Social Media (x2Mp3WLNhBEjiIBi4a4f), eleven_v4",
+      "opening": "object"
     }
   ]
 }
