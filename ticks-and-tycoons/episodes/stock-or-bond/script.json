@@ -1,0 +1,38 @@
+{
+  "title": "Stocks and bonds: the same thing? #shorts",
+  "topic": "Stock or bond: a stock makes you a part owner, a bond is a loan you give",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), Bonds - FAQs, https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds: 'When you buy a bond, you are lending to the issuer, which may be a government, municipality, or corporation'; 'the issuer promises to pay you a specified rate of interest during the life of the bond and to repay the principal ... when it matures'; 'Credit risk. The issuer may fail to timely make interest or principal payments and thus default'; 'If sold before maturity, the bond may be worth more or less than the face value' (lines 8-11)",
+    "FINRA, Bonds, https://www.finra.org/investors/investing/investment-products/Bonds: 'the borrower agrees to pay interest in exchange for the capital raised'; default risk is 'the risk that a bond issuer will fail to make interest payments or to pay back your principal'; 'If you sell a bond before it matures, you may not receive the full principal amount'; bond prices 'often driven by changing interest rates' (lines 8-11)",
+    "Vanguard, What is a bond?, https://investor.vanguard.com/investor-resources-education/understanding-investment-types/what-is-a-bond: 'While stocks represent part ownership in a company, bonds represent a loan with the promise to repay any borrowed money, along with a set amount of interest'; 'return the full principal amount on the maturity date' (lines 6, 8-10, 12)",
+    "PIMCO, Bonds 101: comparing stocks and bonds, https://www.pimco.com/us/en/resources/education/bonds-101-comparing-stocks-and-bonds: stocks: 'The investor owns part of the company'; dividends 'paid at the discretion of the company'; 'may lose capital through a decreased stock price'; bonds: 'they become lenders to the company' (lines 6-7, 8)",
+    "The lemonade stand, the friend, the deals, the made-up company and every price and chart are a hypothetical example. No real company, bond or fund is named. Nothing here says to buy any stock or bond"
+  ],
+  "lines": [
+    { "text": "Stocks and bonds. Aren't they the same thing?", "key": "the same thing", "gap": 0.45 },
+    { "text": "Your friend needs ten dollars for her lemonade stand.", "key": "ten dollars" },
+    { "text": "Deal one: a piece of her stand.", "key": "a piece" },
+    { "text": "Deal two: she pays you back, plus a dollar.", "key": "pays you back" },
+    { "text": "Guess: which deal is a stock?", "key": "which deal", "gap": 0.5 },
+    { "text": "Deal one! A stock makes you a part owner.", "key": "part owner" },
+    { "text": "Nothing is promised. It can go up or down.", "key": "Nothing is promised" },
+    { "text": "A bond is deal two: a loan to a company or government.", "key": "a loan" },
+    { "text": "They promise your money back on a set day,", "key": "a set day", "gap": 0.15 },
+    { "text": "plus a little extra, called interest.", "key": "interest" },
+    { "text": "But promises can break, and a bond's price can change.", "key": "promises can break" },
+    { "text": "Stock: you're an owner. Bond: you're a lender.", "key": "a lender" },
+    { "text": "Is a bond a piece, or a loan?", "key": "a piece, or a loan", "gap": 0.45 }
+  ]
+}
