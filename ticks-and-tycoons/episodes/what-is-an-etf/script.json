@@ -1,0 +1,37 @@
+{
+  "title": "A tiny bit of 100 companies at once? #shorts",
+  "topic": "What is an ETF? A fund of many stocks whose shares you buy on the stock market like one stock",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), Exchange-Traded Funds (ETFs), https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2: 'ETFs pool money from many investors and invest the money in stocks, bonds' (lines 4-7); 'ETF investors can trade their shares on the market at the market price whenever the market is open' and 'work through a brokerage account to trade shares on an exchange' (line 8); 'Each ETF share represents an investor's part ownership of the ETF's portfolio' (line 9); 'Many ETFs invest in a range of companies and industries' but some 'may have fewer investments' (line 7); 'You may lose some or all of the money you invest because the securities held by a fund can go down in value'; not guaranteed or FDIC insured (line 10)",
+    "Investor.gov (SEC), Investor Bulletin: Characteristics of Mutual Funds and Exchange-Traded Funds (ETFs), https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/characteristics-mutual-funds-exchange-traded-funds: funds 'allow multiple investors to pool their money into a single fund that invests in stocks, bonds' (line 6); 'Retail investors can buy and sell ETF shares only in market transactions (i.e., on a national stock exchange)' (line 8); 'Each fund share represents an investor's proportionate ownership of the fund's portfolio' (line 9)",
+    "FINRA, Exchange-Traded Funds and Products, https://www.finra.org/investors/investing/investment-products/exchange-traded-funds-and-products: ETFs are 'pooled investment products' with 'baskets of stocks, bonds and other assets'; shares 'can be bought or sold throughout the trading day at fluctuating prices' (lines 4-8)",
+    "Vanguard, Choosing between funds and individual securities, https://investor.vanguard.com/investor-resources-education/understanding-investment-types/choosing-between-funds-individual-securities: 'An ETF can hold hundreds or thousands of stocks, bonds, or both'; 'Buying shares of an ETF is a way to indirectly own the stocks or bonds held by the fund' (lines 1, 7, 9)",
+    "State Street Global Advisors, ETFs vs stocks, https://www.ssga.com/us/en/individual/resources/education/etfs-vs-stocks-a-guide-to-similarities-and-differences: 'When you buy shares of an ETF, you own a fraction of the underlying pool of investments'; 'access to many companies or investments in one trade' (lines 1, 9)",
+    "The trail mix, the made-up fund, its made-up companies, prices and the chart are a hypothetical example. No real fund or company is named. Nothing here says to buy any fund or stock"
+  ],
+  "lines": [
+    { "text": "Can you get a tiny bit of a hundred companies at once?", "key": "a hundred companies", "gap": 0.45 },
+    { "text": "Look at one scoop of trail mix. Count the kinds.", "key": "Count the kinds" },
+    { "text": "Nuts, raisins, chocolate. A bit of everything, in one scoop.", "key": "one scoop" },
+    { "text": "An ETF is like that bag, but filled with stocks.", "key": "ETF" },
+    { "text": "ETF means exchange-traded fund.", "key": "exchange-traded fund" },
+    { "text": "A fund is money from many people, put together.", "key": "money from many people" },
+    { "text": "That money buys many stocks, sometimes hundreds.", "key": "many stocks" },
+    { "text": "You buy its shares on the stock market, just like a stock.", "key": "just like a stock" },
+    { "text": "So yes! Your share is one scoop of the whole bag.", "key": "one scoop" },
+    { "text": "But no promise: if most of them fall, it falls too.", "key": "it falls too" },
+    { "text": "So when you buy one ETF share, what's in your scoop?", "key": "what's in your scoop", "gap": 0.45 }
+  ]
+}
