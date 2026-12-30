@@ -1,0 +1,40 @@
+{
+  "title": "How can you tell a company makes money? #shorts",
+  "topic": "What is an earnings report: profit (earnings) is money in minus money out, shared usually every three months",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), Glossary: Form 10-Q, https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-q: 'quarterly reports on Form 10-Q'; 'The report must be filed for each of the first three fiscal quarters of the company's fiscal year'; 'You'll find a company's Form 10-Q filings in the SEC's EDGAR database' (lines 5, 8, 9)",
+    "Charles Schwab, How to read an earnings report, https://www.schwab.com/learn/story/how-to-read-an-earnings-report: 'An earnings report is an official document issued by a publicly traded company'; 'Quarterly earnings reports, called 10-Qs, and annual reports, called 10-Ks'; income statement 'details a company's revenues and expenses, showing how it arrived at its profit or loss'; 'Earnings calls can sometimes move a stock price dramatically' (lines 5, 7, 9, 10)",
+    "Nasdaq, Understanding Earnings: A Beginner's Dictionary, https://www.nasdaq.com/articles/understanding-earnings-beginners-dictionary-2015-04-29: the report shows 'the amount of money the company brought in, the amount it spent, and the profit left after expenses'; 'Bottom Line: This is the total profit booked after operating and other expenses are deducted from revenue' (lines 4-7)",
+    "Corporate Finance Institute, Earnings report, https://corporatefinanceinstitute.com/resources/accounting/earnings-report: 'an official financial document issued by a public company that shows expenses, earnings, and overall profit'; 'one of the largest catalysts for variations in stock prices' (lines 5, 10)",
+    "Investor.gov (SEC), Using EDGAR to Research Investments, https://www.investor.gov/edgar: 'The EDGAR database provides free public access to corporate information'; 'Domestic public companies file annual and quarterly reports' (lines 7-8); SEC, About EDGAR, https://www.sec.gov/about/about-edgar: 'Access to EDGAR's public database is free' (line 8)",
+    "Cornell LII Wex, Net loss, https://www.law.cornell.edu/wex/net_loss: 'A net loss is when expenses exceed revenue over a period of time' (line 9); CFI, Net loss, https://corporatefinanceinstitute.com/resources/accounting/net-loss/ (line 9)",
+    "'Usually' every three months: the SEC proposed on 5 May 2026 to let companies choose semiannual reports instead of 10-Qs (still a proposed rule; https://www.sec.gov/rules-regulations/2026/05/s7-2026-15; Cooley and Deloitte summaries), so the script says 'usually'",
+    "Maya, the car wash, the cars, the prices, the costs, the made-up company and every chart are a hypothetical example. No real company is named. Nothing here says to buy or sell any stock"
+  ],
+  "lines": [
+    { "text": "How can you tell if a company is really making money?", "key": "really making money", "gap": 0.45 },
+    { "text": "Maya's car wash: ten cars, ten dollars each.", "key": "ten dollars each" },
+    { "text": "Quick, guess: how much did she make?", "key": "how much", "gap": 0.5 },
+    { "text": "A hundred came in. But soap and towels cost forty.", "key": "cost forty" },
+    { "text": "So she kept sixty. That's her profit.", "key": "profit" },
+    { "text": "Big companies show this in an earnings report.", "key": "earnings report" },
+    { "text": "Earnings is just another word for profit.", "key": "another word for profit" },
+    { "text": "Usually every three months: money in, money out, what's left.", "key": "every three months" },
+    { "text": "In the US, anyone can read it for free.", "key": "for free" },
+    { "text": "If more goes out than comes in, that's a loss.", "key": "a loss" },
+    { "text": "On report day, the price can jump, or drop.", "key": "jump, or drop" },
+    { "text": "Which would you check first: money in, or what's left?", "key": "what's left", "gap": 0.45 }
+  ]
+}
