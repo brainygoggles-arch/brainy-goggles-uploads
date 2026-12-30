@@ -986,9 +986,9 @@
     "Earnings = profit: Nasdaq, Understanding Earnings: A Beginner's Dictionary, https://www.nasdaq.com/articles/understanding-earnings-beginners-dictionary-2015-04-29 ('the profit left after expenses'), as in tt-0035 (line 6)",
     "The gumball machines, their prices and profits, the made-up company and every chart are a hypothetical example. No real company is named. Nothing here says to buy or sell any stock"
    ],
-   "status": "produced",
+   "status": "published",
    "title": "Is a $100 stock expensive? #shorts",
-   "url": "",
+   "url": "https://www.youtube.com/shorts/rJrsn5HKOD8",
    "qc": "APPROVED (30 Dec 2026 evening run): topic distinct 5/5 (no earlier P/E lesson; price vs profit, not company size like tt-0017) · clear objective 5/5 · accurate 5/5 (P/E = price / earnings per share, years-of-profit reading only 'if profit stays the same', high P/E may mean expected growth: CFI, Morningstar, Kiplinger) · original script 5/5 · chart examples correct 5/5 (hypothetical, tagged; 100/10 = 10, 30/1 = 30) · visuals explain the idea 5/5 (coins = years) · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take; the sentence 'It can't say where the price goes next.' cut at its pauses to stay under 42 s; timing re-imported with --times after the cut) · subtitles readable 5/5 · technically valid 5/5 (40.4 s, 1080x1920, 3.9 MB, AAC audio, -14.2 LUFS) · licensed assets only 5/5 (code-drawn, OFL fonts, built-in music) · no advice/hype 5/5 (no real company, no buy/sell, 'a hope, not a promise') · not repetitive 5/5 (new hook type 'what would you do', split-flap board, gumball machines, coin stacks). Fixed in QA: header showed '$100' before the price was said; near-empty frame on 'Divide the price' (formula now big and centred, then moves up); equations colliding with the moving formula; 'Pricier!' stamp covering the top coins; '$30 a share' label covering the last candles; a stray dashed stroke in the high-P/E scene; subtitle key lit both 'thirty's"
   }
  ]
