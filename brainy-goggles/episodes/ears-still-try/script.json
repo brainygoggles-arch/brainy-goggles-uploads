@@ -1,0 +1,158 @@
+{
+ "title": "Can't Wiggle Your Ears? They Still Try #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.08,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "test": "try-in-3s",
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "por que poucas pessoas conseguem mexer as orelhas?",
+    922972
+   ],
+   [
+    "Can you wiggle your ears?! #kidslearning",
+    521305
+   ],
+   [
+    "Can you wiggle your ears? #kidslearning",
+    394235
+   ],
+   [
+    "Can You Wiggle Your Ears? Try It! #shorts",
+    201278
+   ],
+   [
+    "why only some people can move their ears?",
+    125033
+   ],
+   [
+    "Почему некоторые люди могут шевелить ушами",
+    107315
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "can't wiggle your ears (can you wiggle your ears)",
+  "note": "two wordings ('why can some people wiggle their ears', 'can you wiggle your ears'), short, last 18 months, by views; none over 1M on the same thing (best 0.92M, Portuguese), several over 100k. Judged by titles only. Our angle: your ear muscles still twitch toward a sound you notice and work harder when you listen hard (2020 and 2025 studies). Also checked: pinch your elbow skin, can't feel it 4/7 (demand 0: best 17k; elbow again after the funny bone Short); circle your foot and draw a 6 was 5/7 on 29 Dec (best 34k)."
+ },
+ "opening": {
+  "style": "object",
+  "first_line": "Wiggle your ears! Can't? They still TRY.",
+  "rejected": [
+   "Try to wiggle your ears right now.",
+   "Your ears still turn toward sounds. Secretly."
+  ],
+  "learned_from": "30 Dec check: Lips' final (58.8 % engaged, 95.8 % viewed) lost most at its separate closing-question beat ('Be honest...'), so here the question is folded into the loop line with no lead-in; object opening #3 of 3 after the face-opening ban (Ears rumble, Breath, Tongue under the middle); line 1 is 7 words, the feeling word TRY last but the try-it 'Wiggle' first"
+ },
+ "hook_chain": [
+  [
+   0.19,
+   0,
+   "can't wiggle mine... wait, they TRY? how? (big ear straining, twitch lines)"
+  ],
+  [
+   4.11,
+   1,
+   "which sound? (a phone rings on the left)"
+  ],
+  [
+   5.88,
+   2,
+   "the ear twitches toward it by itself, by 4.5 s: second surprise"
+  ],
+  [
+   8.67,
+   3,
+   "dog ear swings huge vs our tiny twitch: joke, so why do we have them?"
+  ],
+  [
+   11.79,
+   4,
+   "cause rides on a picture: a cat-eared great-great-grandpa doodle swiveling ears"
+  ],
+  [
+   15.6,
+   5,
+   "25,000,000 counter flies: so why still there?"
+  ],
+  [
+   18.41,
+   6,
+   "joke: wires still plugged into the ear, sparks: does it still work?"
+  ],
+  [
+   20.59,
+   7,
+   "proof: whisper, the top muscle glows brighter: really?"
+  ],
+  [
+   23.71,
+   8,
+   "sensor stickers + a jumping line: who proved it? then: can anyone move them?"
+  ],
+  [
+   26.56,
+   9,
+   "are YOU one? try again -> loops to line 1"
+  ]
+ ],
+ "sources": [
+  "Strauss et al., 'Vestigial auriculomotor activity indicates the direction of auditory attention in humans', eLife 2020 (elifesciences.org/articles/54536), plain digest 'Perk up your ears' (elifesciences.org/digests/54536/perk-up-your-ears): 'Dogs, cats, monkeys and other animals perk their ears in the direction of sounds they are interested in'; humans 'appear to have lost this ability'; tiny involuntary movements in the muscles around the ear closest to the sound the person listens to, recorded as electrical activity in the ear muscles; 'Some humans are able to wiggle their ears, suggesting that some of the brain circuits and muscles ... are still present'",
+  "Frontiers science news, 31 Jan 2025, on Schröer et al., Frontiers in Neuroscience (doi 10.3389/fnins.2024.1462507), Saarland University (frontiersin.org/news/2025/01/31/ear-muscle-wiggling-ears-activates-listening-frontiers-neuroscience): 'our ancestors lost this ability about 25 million years ago'; electrodes on 20 people; 'the more difficult it was for participants to hear the audiobook, the more the superior auricular muscles activated'; movements 'so minuscule that there is probably no perceivable benefit'; three large muscles connect the ear to the skull and scalp",
+  "EurekAlert news release 1071009 (eurekalert.org/news-releases/1071009), same 2025 study: superior auricular muscles more active in the hardest listening mode; 20 participants",
+  "NPR, 'Your ears can't prick up, but your ear muscles sure try' (npr.org/transcripts/nx-s1-5277096, Feb 2025): 'we lost this ability about 25 million years ago'; twenty volunteers; recorded the muscle that raises the ear and the one that pulls it back; the muscles go unused except by people who can wiggle their ears as a party trick"
+ ],
+ "lines": [
+  {
+   "text": "Wiggle your ears! Can't? They still TRY."
+  },
+  {
+   "text": "Hear a sound on your left?"
+  },
+  {
+   "text": "Tiny muscles by your left ear twitch toward it."
+  },
+  {
+   "text": "Like a dog. Just way too tiny to see."
+  },
+  {
+   "text": "Long ago, our animal family turned their ears to listen."
+  },
+  {
+   "text": "We lost that about twenty-five million years ago.",
+   "caps": "we|lost|that|about|25=twenty-five|million|years|ago"
+  },
+  {
+   "text": "But the wires are still plugged in."
+  },
+  {
+   "text": "Listen hard, and the top muscle works harder."
+  },
+  {
+   "text": "Scientists caught it with sensors by the ear."
+  },
+  {
+   "text": "Some people still can. Are you one? Try again."
+  }
+ ],
+ "hook_chain_note": "checked with the real word times (take2): every line opens a new picture or joke; longest line 3.9 s (line 0) carries three beats inside it (strain at 0 s, ? on Can't 1.6 s, muscles light on TRY 3.4 s); line 4 (3.8 s) has the critter's ears turning on 'turned' at 13.8 s",
+ "voice_take": "take2.mp3 (take1 failed open_check: line 1 loudness -1.1 dB against the rest; one retake with a louder tag on line 1)"
+}

@@ -1,0 +1,70 @@
+{
+ "duration": 29.51,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take2.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Wiggle your ears! Can't? They still TRY.",
+   "start": 0.19,
+   "end": 4.09
+  },
+  {
+   "i": 1,
+   "text": "Hear a sound on your left?",
+   "start": 4.11,
+   "end": 5.81
+  },
+  {
+   "i": 2,
+   "text": "Tiny muscles by your left ear twitch toward it.",
+   "start": 5.883,
+   "end": 8.65
+  },
+  {
+   "i": 3,
+   "text": "Like a dog. Just way too tiny to see.",
+   "start": 8.67,
+   "end": 11.77
+  },
+  {
+   "i": 4,
+   "text": "Long ago, our animal family turned their ears to listen.",
+   "start": 11.79,
+   "end": 15.583
+  },
+  {
+   "i": 5,
+   "text": "We lost that about twenty-five million years ago.",
+   "start": 15.603,
+   "end": 18.387
+  },
+  {
+   "i": 6,
+   "text": "But the wires are still plugged in.",
+   "start": 18.407,
+   "end": 20.57
+  },
+  {
+   "i": 7,
+   "text": "Listen hard, and the top muscle works harder.",
+   "start": 20.59,
+   "end": 23.69
+  },
+  {
+   "i": 8,
+   "text": "Scientists caught it with sensors by the ear.",
+   "start": 23.71,
+   "end": 26.543
+  },
+  {
+   "i": 9,
+   "text": "Some people still can. Are you one? Try again.",
+   "start": 26.563,
+   "end": 29.57
+  }
+ ]
+}
