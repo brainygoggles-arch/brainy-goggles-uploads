@@ -805,12 +805,26 @@
     {
       "slug": "ears-still-try",
       "topic": "Why you can't wiggle your ears, but your ear muscles still try (leftover ear muscles twitch toward sounds you notice and work harder when you listen hard)",
-      "status": "planned",
+      "status": "published",
       "date": "2026-12-30",
       "style": "brainy-goggles",
       "premise": "try to wiggle your ears: most can't, yet tiny muscles by the ear nearest a sound you notice twitch toward it, and the top one works harder when listening is hard; our animal family lost ear-turning about 25 million years ago but the wiring stayed",
       "viral_check": 6,
-      "test": "try-in-3s"
+      "test": "try-in-3s",
+      "title": "Can't Wiggle Your Ears? They Still Try #shorts",
+      "url": "https://www.youtube.com/shorts/N1_EGiCqHXM",
+      "example": "frame 0: one giant ear with a face straining to wiggle (> < eyes, strain lines); ? on 'Can't'; its three muscles light up on 'TRY'; hero head, phone rings on the left, his left ear twitches; close on the ear: the back muscle glows, twitch marks; a dog's ears shoot up (BIG) vs a magnifier on his ear (TINY); old framed picture of a monkey-like critter turning its ears (LONG AGO); 25,000,000 YEARS counter, critter's ears shrink, hero shrugs; a cable from his ear plugged into a wall outlet (STILL ON); whisper speaker, top muscle glows, effort meter fills (HARDER); sensor stickers + monitor spike (GOTCHA); hero wiggles his ears (PARTY TRICK); back to the giant ear",
+      "sources": [
+        "eLife 2020, Strauss et al., Vestigial auriculomotor activity indicates the direction of auditory attention in humans (elifesciences.org/articles/54536) + digest elifesciences.org/digests/54536/perk-up-your-ears",
+        "Frontiers science news 31 Jan 2025 on Schröer et al., Frontiers in Neuroscience, doi 10.3389/fnins.2024.1462507 (frontiersin.org/news/2025/01/31/ear-muscle-wiggling-ears-activates-listening-frontiers-neuroscience)",
+        "EurekAlert news release 1071009",
+        "NPR transcript nx-s1-5277096 (Feb 2025)"
+      ],
+      "retention_test": true,
+      "opening": "object",
+      "seconds": 29.5,
+      "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f), take2",
+      "route": "github uploader"
     }
   ]
 }
