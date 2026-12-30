@@ -1,0 +1,76 @@
+{
+ "duration": 26.53,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your foot's gonna DISOBEY you.",
+   "start": 0.17,
+   "end": 2.63
+  },
+  {
+   "i": 1,
+   "text": "Spin your right foot in circles.",
+   "start": 2.65,
+   "end": 4.47
+  },
+  {
+   "i": 2,
+   "text": "Now draw a six with your right hand.",
+   "start": 4.49,
+   "end": 6.742
+  },
+  {
+   "i": 3,
+   "text": "It FLIPPED! And you never told it to.",
+   "start": 6.762,
+   "end": 9.35
+  },
+  {
+   "i": 4,
+   "text": "Your hand and foot on one side are best buddies.",
+   "start": 9.37,
+   "end": 12.447
+  },
+  {
+   "i": 5,
+   "text": "They like to spin the same way.",
+   "start": 12.467,
+   "end": 14.27
+  },
+  {
+   "i": 6,
+   "text": "A six spins the other way round.",
+   "start": 14.29,
+   "end": 16.847
+  },
+  {
+   "i": 7,
+   "text": "So your foot gives up and copies it.",
+   "start": 16.867,
+   "end": 19.27
+  },
+  {
+   "i": 8,
+   "text": "In a lab, people tried to keep them opposite.",
+   "start": 19.29,
+   "end": 21.99
+  },
+  {
+   "i": 9,
+   "text": "Speed up, and the foot slipped right back.",
+   "start": 22.01,
+   "end": 24.614
+  },
+  {
+   "i": 10,
+   "text": "Did yours flip? Spin it again.",
+   "start": 24.634,
+   "end": 26.63
+  }
+ ]
+}

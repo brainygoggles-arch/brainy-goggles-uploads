@@ -1,0 +1,183 @@
+{
+ "title": "Why Your Foot Flips When You Draw a 6 #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.06,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "test": "try-in-3s",
+ "viral_check": {
+  "score": 5,
+  "demand": [
+   [
+    "Try This: Circle Your Foot, Draw a 6",
+    33946
+   ],
+   [
+    "Body glitch: your foot switches direction (foot circle 6 trick)",
+    24651
+   ],
+   [
+    "Circle Your Foot. Now Draw a 6. Did It Flip? #shorts",
+    5068
+   ],
+   [
+    "Why You Can't Circle Your Foot and Draw a 6",
+    2872
+   ],
+   [
+    "Try to Circle Your Foot and Draw a 6 #shorts",
+    1726
+   ],
+   [
+    "Try This: Spin Your Foot & Draw a 6 (You Can't!) #shorts",
+    1392
+   ]
+  ],
+  "parts": {
+   "demand": 0,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "circle your foot and draw a 6 (why does my foot change direction)",
+  "note": "two wordings ('why can't you draw a 6 while moving your foot', 'circle your foot and draw a 6 trick'), short, last 18 months, by views; judged by titles only; no same-topic Short over 100k (an unrelated football trick at 5.0M ignored). Our angle: the same-side buddies rule and the lab test where going opposite falls apart once you speed up. Re-check of the 29 Dec candidate (5/7 then); queue empty, no series topic queued."
+ },
+ "opening": {
+  "style": "face",
+  "first_line": "Your foot's gonna DISOBEY you.",
+  "rejected": [
+   "Spin your foot. Now draw a six.",
+   "Your hand just bossed your foot around.",
+   "Your foot's gonna DISOBEY. (take2 retake: measured worse, see VOICE-DIRECTION.md)"
+  ],
+  "learned_from": "30 Dec evening check: Blind spot's final (56.7 % engaged, 76.9 % viewed) lost most at 9.1-11.7 s, right after the payoff, when the cause began as plain lines ('Your brain just drew it in. That's because there's a hole in your eye.'); so here the cause rides on a picture joke (hand and foot as best buddies) with no 'that's because' line and no beat after FLIPPED; face opening after three object openings (perf.py: face next); line 1 is 5 words, the feeling word DISOBEY fourth, the try-it starts in line 2 by about 2 s"
+ },
+ "hook_chain": [
+  [
+   0.17,
+   0,
+   "my foot will disobey? how? (huge shocked face looking down, a swirl starts)"
+  ],
+  [
+   2.65,
+   1,
+   "doing it now: my foot is circling (big cute foot on a dashed circle)"
+  ],
+  [
+   4.49,
+   2,
+   "what happens when I draw? (a hand traces a 6 in the air)"
+  ],
+  [
+   6.76,
+   3,
+   "it flipped by itself, why? (foot arrow reverses, burst, foot's shocked face)"
+  ],
+  [
+   9.37,
+   4,
+   "joke picture: hand and foot hug like buddies; so what do buddies do?"
+  ],
+  [
+   12.47,
+   5,
+   "they spin in sync, happy; but a six?"
+  ],
+  [
+   14.29,
+   6,
+   "the six's arrow goes the OTHER way: who wins?"
+  ],
+  [
+   16.87,
+   7,
+   "the foot sighs and copies: can you fight it?"
+  ],
+  [
+   19.29,
+   8,
+   "lab: did people manage to keep them opposite?"
+  ],
+  [
+   22.01,
+   9,
+   "stopwatch speeds up, the foot snaps back: SNAP"
+  ],
+  [
+   24.63,
+   10,
+   "your turn again -> loops into line 1"
+  ]
+ ],
+ "sources": [
+  "Baldissera F, Cavallari P, Civaschi P, 'Preferential coupling between voluntary movements of ipsilateral limbs', Neuroscience Letters 34:95-100, 1982 (pubmed.ncbi.nlm.nih.gov/7162702): hand movements are 'immediately and naturally coupled with the same movements of the foot only if the extremities follow simultaneously the same direction'; for opposite directions 'great care and attention are required' and the association 'tends to reverse spontaneously to the easy pattern'",
+  "Baldissera F, Cavallari P, Marini G, Tassone G, 'Differential control of in-phase and anti-phase coupling of rhythmic movements of ipsilateral hand and foot', Experimental Brain Research 83:375-380, 1991 (link.springer.com/article/10.1007/BF00231161): 10 subjects; same-direction ('easy') coupling held up to 2.0-2.5 Hz; opposite-direction ('difficult') coupling broke down above 0.7-1.7 Hz 'because of an inevitable reversal to the in-phase movement', not fatigue",
+  "Upworthy, Annie Reneau, 6 Dec 2024 (upworthy.com/simple-trick-causes-foot-to-change-direction-ex1): the trick as usually done: sitting, right foot circling clockwise, draw a 6 with the right hand, the foot changes direction (popular write-up only; its 'left brain' explanation is not used)",
+  "Matthew Cobb, Why Evolution Is True, 2 Feb 2014 (whyevolutionistrue.com/2014/02/02/you-are-a-quadruped/): the trick works on many but 'effects can be variable', so the script asks 'Did yours flip?' instead of promising it",
+  "Geometry (no source needed): a 6 written the usual way starts at the top and curls down the left side and round, i.e. counterclockwise as you see it, the opposite of a clockwise foot circle"
+ ],
+ "careful": [
+  "no claim that the other-side hand makes it easier (sources conflict)",
+  "no 'the left side of the brain can't do two directions' (no study)",
+  "not everyone flips every time: the closing line asks"
+ ],
+ "lines": [
+  {
+   "text": "Your foot's gonna DISOBEY you."
+  },
+  {
+   "text": "Spin your right foot in circles."
+  },
+  {
+   "text": "Now draw a six with your right hand.",
+   "caps": "now|draw|a|6=six|with|your|right|hand"
+  },
+  {
+   "text": "It FLIPPED! And you never told it to."
+  },
+  {
+   "text": "Your hand and foot on one side are best buddies."
+  },
+  {
+   "text": "They like to spin the same way."
+  },
+  {
+   "text": "A six spins the other way round.",
+   "caps": "a|6=six|spins|the|other|way|round"
+  },
+  {
+   "text": "So your foot gives up and copies it."
+  },
+  {
+   "text": "In a lab, people tried to keep them opposite."
+  },
+  {
+   "text": "Speed up, and the foot slipped right back."
+  },
+  {
+   "text": "Did yours flip? Spin it again."
+  }
+ ],
+ "hook_chain_checked": "with the real word times of take1 (lead 0.06): longest stretch with nothing new pending is under 3 s (every line opens the next question or rides on a picture; FLIPPED lands at 6.9 s, the cause rides on the best-buddies joke from 9.4 s)",
+ "seconds": 26.5,
+ "qa_fixed": [
+  "open_check FIX on take1 (line 1 ended 2.24 s): one retake (take2) measured worse (3 FIX), so take1 kept with lead 0.06 s -> OPENING SOUND OK (voice 0.10 s, line 1 ends 2.20 s)",
+  "the pointing hand had its finger in the middle of the fist (could read as a rude gesture): redrawn as a clear pointer (finger on the thumb side, three curled knuckles)",
+  "hero's full body overlapped the foot prop in S01, S05, S10: hero cropped at the chin (head-only, as ears-still-try)",
+  "red direction rings cluttered the 6 in S08 and S09: rings made bigger and lighter so the 6 reads",
+  "stopwatch in S11 too small: enlarged",
+  "frame 0 face enlarged for the thumbnail (head radius 285 -> 330)",
+  "S12 pointing hand reached into the right-side button band (safe_zone sheet): hero moved left and smaller"
+ ]
+}
