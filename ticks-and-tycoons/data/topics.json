@@ -937,6 +937,25 @@
    "title": "Stocks and bonds: the same thing? #shorts",
    "url": "https://www.youtube.com/shorts/qLRQwADvbTQ",
    "qc": "APPROVED (2026-12-29): topic distinct 5/5 (first Short on what a bond is and owner vs lender; tt-0007 is what a share is, tt-0024 dividends, tt-0033 ETF) · clear objective 5/5 · accurate 5/5 (4 sources: Investor.gov Bonds FAQ, FINRA Bonds, Vanguard, PIMCO; checked before the voice; 'nothing is promised' for stocks, 'promises can break' and 'a bond's price can change' for bonds) · original script 5/5 · chart examples correct 5/5 (all hypothetical, tagged; red/green only for price direction; bond price line in cool blue) · visuals explain the idea 5/5 (two papers for one stand: puzzle piece vs IOU note, new device; myth-to-bust hook differs from the last two) · narration: ElevenLabs FGr8QGkaG37Ub1YI8tEG, eleven_v4, one take (39.2 s), word times given with the take (110/110 words match the script; Whisper unavailable, no transcript cross-check), pauses after line 1 and the guess kept · subtitles readable 5/5 · technically valid 5/5 (39.5 s, 1080x1920, 4.2 MB, -14.3 LUFS, audio present; lip sync from Rhubarb 1.13) · licensed assets only 5/5 (code-drawn, OFL fonts, built-in music bed) · no advice/hype 5/5 (no bond or company named, no 'which is better') · not repetitive 5/5. QA fixes: the empty jar sat on top of the cups (moved left); old and new headers overlapped while switching in the guess shot (now one fades out before the other fades in); the 'Bond' tag dropped through the teacher's bubble (now a short drop with a fade); 'or' label crossed an arrow (removed, it is in the narration and captions); the promise header shrank to two small lines (shortened to 'Back on a set day')."
+  },
+  {
+   "id": "tt-0035",
+   "date": "2026-12-30",
+   "category": "terminology",
+   "topic": "What is an earnings report? (how you can tell if a company is really making money)",
+   "subtopic": "Money in, money out, what's left: earnings is another word for profit; reports usually come every three months and anyone can read them",
+   "learning_objective": "Understand that a company's profit (its earnings) is what is left after the money it spends is taken from the money that comes in, so money coming in is not the same as money made; that public companies share these numbers in an earnings report, usually every three months, which anyone can read for free (in the US on the SEC's EDGAR site); that if more goes out than comes in it is a loss; and that the price can jump or drop around report day, either way, with no sure direction.",
+   "core_explanation": "Maya's car wash: ten cars at ten dollars each brings in a hundred, but soap and towels cost forty, so she keeps sixty: that is her profit. Big companies show the same thing in an earnings report (earnings means profit), usually every three months: money in, money out, what's left. In the US anyone can read it for free. If more goes out than comes in, it's a loss. On report day the price can jump or drop.",
+   "hook": "Puzzle with numbers that don't match, asked as a beginner's question: 'How can you tell if a company is really making money?' (frame 0: a car wash already scrubbing a car, bubbles rising, a '$10 a car' sign), then 'Quick, guess: how much did she make?' with a tally of 10 cars and a '$?' counter",
+   "example": "Hypothetical: Maya's car wash, 10 cars x $10 = $100 in, soap and towels $40 out, $60 left (profit); a made-up company's earnings report with the same three rows; a loss version (in 100, out 120); a hypothetical candle chart of a made-up stock with a 'Report day' marker and two possible paths (jump / drop)",
+   "chart_demo": "Hypothetical candle chart of a made-up company drifting sideways into a 'Report day' line, then two dotted possible paths (one up, one down), 'Hypothetical example' tag",
+   "visual_method": "(planned) Car-wash hook; a three-row 'report card' sheet (Money in / Money out / What's left) as the main device; a year strip of four blocks with a report sheet dropping at each; a public notice board with a $0 tag; report-day candle chart with possibleFuture paths",
+   "why_distinct": "Queue empty, new basic lesson (30 Dec morning winner check: no new winner). tt-0015 is about prices moving on news compared with expectations (birthday example), not what an earnings report is or what profit means; tt-0002 (Enron) explained a balance sheet, not profit; tt-0017 market value; tt-0024 dividends. No earlier Short explains profit = money in minus money out, or what an earnings report is.",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "qc": ""
   }
  ]
 }
