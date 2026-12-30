@@ -125,7 +125,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: wiggle your ears; can't? Tiny muscles by the ear nearest a sound you notice still twitch toward it (Strauss et al., eLife 2020, Saarland); listen hard and the top muscle works harder (Schröer et al., Frontiers in Neuroscience 2025, 20 people); lost about 25 million years ago; movements too tiny to help.
    Careful: say "about 25 million"; "probably no benefit"; no claim on why some people can wiggle them (no source). Sources: see episodes/ears-still-try/script.json.
 
+23. [x] (2026-12-30) **Why your foot flips when you draw a 6.** (new topic, evening run 30 Dec: no [ ] topic left and no series topic queued; viral check 5/7: demand 0 (best same-topic Shorts "Try This: Circle Your Foot, Draw a 6" 34k, "Body glitch: your foot switches direction" 25k, the rest under 6k), felt on you 2, try-in-3s 1, search phrase 1 ("circle your foot and draw a 6"), own angle 1 (the lab test: going opposite falls apart once you speed up; no 1M+ Short exists))
+   Surprise: spin your right foot in circles, draw a 6 with your right hand: the foot flips direction by itself. Cause: the hand and foot on the same side couple easily in the same direction; opposite directions need great care and slip back to the easy pattern, inevitably once faster (Baldissera et al. 1982, 1991). A 6 is drawn the other way round.
+   Careful: no claim that the other-side hand makes it easier (sources conflict); no "the left brain can't do two directions" (no study); not everyone flips every time: ask "did yours flip?". Sources: see episodes/foot-flips-six/script.json.
+
 ## Ideas (not approved yet)
+- Checked 30 Dec 2026 (evening): circle your foot and draw a 6, 5/7 again (taken; best 34k)
 - Checked 30 Dec 2026 (morning): ears still try 6/7 (taken) · pinch your elbow skin 4/7 (best 17k)
 - Checked 29 Dec 2026 (evening): crossed fingers, two noses 6/7 (taken) · circle your foot and draw a 6, 5/7 (best 34k) · nose runs in the cold 4/7
 - Checked 29 Dec 2026 (morning): floating finger sausage 6/7 (taken) · can't touch your fingertips with one eye closed 5/7 (best 32k)

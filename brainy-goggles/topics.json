@@ -1,830 +1,840 @@
 {
-  "about": "Brainy Goggles topic ledger. Read every entry before choosing; compare premise and example, not just the title. Add the entry right after selection. status: planned | review | published | rejected. 'review' counts as used.",
-  "topics": [
-    {
-      "date": "2026-12-10",
-      "topic": "Geminid meteor shower comes from asteroid 3200 Phaethon, not a comet",
-      "premise": "",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "These Shooting Stars Come From a Rock #shorts",
-      "url": "https://www.youtube.com/shorts/-s-gyA_RYg0"
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "Why cold weather makes you need to pee",
-      "premise": "cold diuresis",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "Why Cold Makes You Need to Pee #shorts",
-      "url": "https://www.youtube.com/shorts/VcImeVyQATA"
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "Why you can see your breath in the cold",
-      "premise": "condensation, tiny cloud",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "Why You Can See Your Breath in the Cold #shorts",
-      "url": "https://www.youtube.com/shorts/WLFhFgVHaug"
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "Why scientists are sending wood into space",
-      "premise": "wooden satellites burn up cleanly; LignoSat, ArboSat ISS test",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "Why Are Scientists Sending Wood Into Space? #shorts",
-      "url": "https://www.youtube.com/shorts/rtF9kRaXsOs"
-    },
-    {
-      "date": "2026-12-11",
-      "topic": "Why sunsets get later before the shortest day",
-      "premise": "earliest sunset ~2 weeks before the solstice; solar noon slips ~30 s/day in December from Earth's elliptical orbit and tilt",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "Why Sunsets Are Already Getting Later #shorts",
-      "url": "https://www.youtube.com/shorts/ar6gMGW0jCo"
-    },
-    {
-      "date": "2026-12-11",
-      "topic": "Why Venus is so bright",
-      "premise": "sulfuric acid clouds reflect ~75% of sunlight, closest planet; also hottest planet, ~475 C, hotter than Mercury",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "Why Is Venus So Bright? #shorts",
-      "url": "https://www.youtube.com/shorts/lbnDsujajtY"
-    },
-    {
-      "date": "2026-12-12",
-      "topic": "Why cold water on your face slows your heart",
-      "premise": "the diving reflex: heart slows 10-25%, blood shifts to heart and brain, spleen releases red cells; seals 125 to 10 bpm",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "Why Cold Water Slows Your Heart #shorts",
-      "url": "https://www.youtube.com/shorts/BfIolQ3Kt40"
-    },
-    {
-      "date": "2026-12-12",
-      "topic": "Why snowflakes have six sides",
-      "premise": "water molecules freeze into hexagonal rings; a flake starts on a dust speck, falls 10 min to over an hour, temperature and humidity shape its arms, ~a quintillion molecules, odds of two identical flakes virtually zero",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "Why Do Snowflakes Have Six Sides? #shorts",
-      "url": "https://www.youtube.com/shorts/kKFRUv-_R64"
-    },
-    {
-      "date": "2026-12-12",
-      "topic": "Why ice floats",
-      "premise": "ice cube in a glass, molecule spacing and density, then a pond and the glass callback",
-      "example": "Ice cube in a glass; molecule spacing and density; pond, then glass callback",
-      "sources": [],
-      "status": "published",
-      "title": "Why Does Ice Float? The Clue Is Inside the Cube. #shorts",
-      "url": "https://www.youtube.com/shorts/quDC7th-6eI"
-    },
-    {
-      "date": "2026-12-13",
-      "topic": "Why a spoon flips your face",
-      "premise": "distance-dependent reflection in the spoon's bowl, then the convex back",
-      "example": "Reflection in the spoon's bowl changes with distance; then the convex back",
-      "sources": [],
-      "status": "published",
-      "title": "Why Does a Spoon Flip Your Face? #shorts",
-      "url": "https://www.youtube.com/shorts/KyLZ2zAehyI"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Earth's quasi-moon Kamo'oalewa",
-      "premise": "orbits the Sun alongside Earth so it seems to circle us, companion for over a century, spins every ~28 min, may be a chunk of our Moon; China's Tianwen-2 touched down and sampled it Dec 5, 2026",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "Earth Has a Secret Second Moon? #shorts",
-      "url": "https://www.youtube.com/shorts/-tMahffkaHw"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Wisdom the Laysan albatross, world's oldest known wild bird",
-      "premise": "ringed on Midway in 1956 by Chandler Robbins, who found her again decades later and lived to 98; at least 75 now, millions of miles flown, back in Dec 2026 with a new mate",
-      "example": "",
-      "sources": [],
-      "status": "published",
-      "title": "This Bird Outlived the Man Who Tagged Her #shorts",
-      "url": "https://www.youtube.com/shorts/AivRdxgnQFY"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Why metal feels colder than wood",
-      "premise": "Same temperature; your hand feels how fast heat leaves, and metal carries heat far better than wood",
-      "example": "Hand on an aluminum pan and a wooden board; thermometers agree; ice cube race, the pan melts it first; pan as a heat thief",
-      "sources": [
-        "Exploratorium Cold Metal",
-        "APS Getting warmer, getting colder",
-        "HyperPhysics conductivity table"
-      ],
-      "status": "review",
-      "title": "Why Does This Cold Pan Melt Ice Faster? #shorts (29 s recut; a 48 s first version is also private)",
-      "url": "https://www.youtube.com/shorts/STMKLGFTlXA (private, for review)",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Why you can't tickle yourself",
-      "premise": "your brain predicts your own touch and turns the feeling down; a small delay makes it ticklier",
-      "example": "Feather on own ribs, then someone else's hand; tickling machine with a delay",
-      "sources": [],
-      "status": "review",
-      "title": "Why You Can’t Tickle Yourself",
-      "url": "",
-      "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Why a chip bag is half empty",
-      "premise": "the puffy bag cushions the chips; nitrogen replaces much of the oxygen so oils go stale slower",
-      "example": "Flat bag and puffy bag get squashed; compare the weight on two labels",
-      "sources": [],
-      "status": "review",
-      "title": "Why Is Your Chip Bag Half Empty?",
-      "url": "",
-      "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Why mosquitoes always pick you",
-      "premise": "breath trail, then skin smell; favorites tended to have more of certain skin chemicals",
-      "example": "Two friends in a backyard; scent test with two people's socks; served as dinner",
-      "sources": [],
-      "status": "review",
-      "title": "Why Do Mosquitoes Always Pick You?",
-      "url": "",
-      "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Why your arm goes dead in bed",
-      "premise": "pressure on a nerve interrupts its signals; pins and needles as feeling returns",
-      "example": "Waking with a rubber arm; nerve as a wire being pressed",
-      "sources": [],
-      "status": "review",
-      "title": "Why Does Your Arm Go Dead in Bed?",
-      "url": "",
-      "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Why you forget why you walked into a room",
-      "premise": "the brain keeps scenes, a doorway can act like a cut; studies disagree on how strong it is",
-      "example": "Kitchen and scissors, film strip, viewer memory test at the end",
-      "sources": [],
-      "status": "review",
-      "title": "Why Did You Walk Into This Room?",
-      "url": "",
-      "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "Why fingers wrinkle in the shower",
-      "premise": "nerves signal, tiny blood vessels narrow, less volume under the skin so it folds; grip benefit is disputed",
-      "example": "Wrinkly fingertips in the shower; a sleeve with less arm in it; wet soap",
-      "sources": [],
-      "status": "review",
-      "title": "Why Do Fingers Wrinkle in the Shower?",
-      "url": "",
-      "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "Why your voice sounds weird in recordings",
-      "premise": "you hear yourself through the air and through your skull bones; bone adds deep sound; a recording has only the air part, so it is closer to what others hear",
-      "example": "Deep HELLO (in your head) against thin hello (on video); plug-your-ears hello test; see-through head; phone without the bone part; Mom loves the thin one",
-      "sources": [
-        "University of Tokyo, Why does your own voice sound strange when you hear it played back?, u-tokyo.ac.jp/focus/en/features/z1304_00237.html: you hear yourself through air and bone; a recording is air sound only, which is what other people hear; you still hear yourself through bone with ears covered",
-        "Scientific American, scientificamerican.com/article/why-does-my-voice-sound-different: the head enhances deeper, lower vibrations; a recording drops the bone path",
-        "WHYY / physicist William Hartmann, whyy.org/segments/why-do-our-recorded-voices-sound-strange-to-us: boost in low frequencies that only you get when you listen to yourself",
-        "The Conversation in Popular Science, popsci.com/science/why-your-voice-sounds-weird-on-recordings: recorded voice can sound thinner and higher; we may sound more like the recording to others",
-        "Frontiers for Young Minds 2025, kids.frontiersin.org/articles/10.3389/frym.2025.1480846: only the air part is recorded; microphones and speakers also change it a little (so the script says 'closer to' and 'pretty much')",
-        "Royal Society Open Science 2023, pmc.ncbi.nlm.nih.gov/articles/PMC9929504: own voice travels through the skull; we hear it as lower",
-        "ETS Montreal, etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect: with ears plugged your voice sounds more booming"
-      ],
-      "status": "published",
-      "title": "Why Do You Sound So Weird in Videos? #shorts",
-      "url": "https://www.youtube.com/shorts/fRwFktzdllU",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "Why yawns spread (contagious yawning)",
-      "premise": "trying to hold a yawn in can make you want it more (one study, 36 adults); chimps and maybe dogs catch yawns; nobody knows for sure why",
-      "example": "The yawn is a sleepy lavender puff that hops from face to face on a couch at night; hero tries to hold it in; the word YAWN yawns",
-      "sources": [
-        "University of Nottingham press release, 31 Aug 2017, nottingham.ac.uk/news/pressreleases/2017/august/yawning-why-is-it-so-contagious-and-why-should-it-matter.aspx (study in Current Biology): 36 adults; 'our urge to yawn is increased if we are instructed to resist yawning'; chimpanzees and dogs do it too; suggests an automatic reflex in the brain's movement area (so the script says 'one idea')",
-        "TIME, time.com/4923855/resisting-urge-to-yawn: same study; people told to resist had fewer full yawns, more stifled yawns and stronger urges (so the script says 'want it more', not 'yawn more')",
-        "Robert Provine, Yawning, American Scientist 2005, americanscientist.org/sites/americanscientist.org/files/200510314450_646.pdf: 55% yawned while watching yawn videos; 30% of people who read about yawning for 5 minutes yawned, against 11% who read about hiccups",
-        "National Geographic, nationalgeographic.com/science/article/dogs-catch-yawns-from-humans: 21 of 29 dogs yawned after a person yawned; chimps catch yawns too",
-        "Scientific American, scientificamerican.com/blog/thoughtful-animal/searching-for-the-social-in-contagious-yawning: not every dog study found it (so the script says 'may'); the reason is still debated",
-        "University of Washington, faculty.washington.edu/chudler/yawnc.html: 'the reason why yawns are catching is unknown'"
-      ],
-      "status": "published",
-      "title": "Try Not to Yawn Before This Ends #shorts",
-      "url": "https://www.youtube.com/shorts/BBa2VtMZieo",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "What if your brain stopped filtering out boring signals",
-      "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
-      "example": "nose, socks, tongue, noise, eye-movement blur, the eye's own blood vessels, a friend's voice, a text; brain as a cleaner; callback to the nose",
-      "sources": [
-        "Live Science, Why don't you usually see your nose? (Michael Webster, Univ. of Nevada, Reno): livescience.com/health/why-dont-you-usually-see-your-nose - you can see your nose, you are just not aware of it; your eye's own blood vessels are cancelled out, 'like seeing the world through dead branches'",
-        "Indiana Public Media, A Moment of Science, Saccadic suppression: indianapublicmedia.org/amomentofscience/saccadic-suppression - vision is suppressed before and during fast eye movements, so the world looks steady",
-        "PBS, Why You Can't Smell Yourself (sensory adaptation, clothes on skin): pbs.org/video/why-you-cant-smell-yourself-r2pmcm"
-      ],
-      "status": "review",
-      "title": "Your Brain Just Stopped Ignoring Things #shorts",
-      "url": "https://www.youtube.com/shorts/hyApXDqtJRk",
-      "format_test": "it-just-stopped",
-      "note": "scheduled in YouTube: public at 9:00 PM IST 16 Dec. New 55-58 s format test, series \"It Just Stopped\"."
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "What if you could not blink",
-      "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
-      "example": "sting, tears that run, missed blinks, dust, wind, shampoo, night, dry cornea; blink counter 15,000 a day; car wash",
-      "sources": [
-        "Cleveland Clinic, Blinking: my.clevelandclinic.org/health/articles/blinking - 14 to 17 blinks a minute, about 13,440 to 16,320 a day awake",
-        "EyeWiki (American Academy of Ophthalmology), Exposure Keratopathy: eyewiki.aao.org/Exposure_Keratopathy - ulcers, infection and scarring when eyes can't close",
-        "StatPearls, Assessment of the Watery Eye: reflex tearing from corneal exposure",
-        "British Journal of Ophthalmology 2002, 10.1136/bjo.86.4.479: between blinks the tear film thins and may break up; a blink restores it"
-      ],
-      "status": "review",
-      "title": "Your Eyelids Just Quit. Now What? #shorts",
-      "url": "https://www.youtube.com/shorts/V6TjgO6RRAY",
-      "format_test": "it-just-stopped",
-      "note": "scheduled in YouTube: public at 10:30 PM IST 16 Dec. New 55-58 s format test, series \"It Just Stopped\"."
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "What if your mouth stopped making saliva",
-      "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
-      "example": "cracker dust, stuck food, no taste, stuck tongue, water loop, breath, 3 a.m. lips, teeth; six cups a day",
-      "sources": [
-        "Cleveland Clinic, Saliva: my.clevelandclinic.org/health/body/saliva - 0.5 to 1.5 liters (2 to 6.3 cups) a day; swallowing would be almost impossible without moisture",
-        "EUFIC, Saliva: eufic.org/en/healthy-living/article/saliva-more-than-just-water-in-your-mouth - taste needs food dissolved in saliva",
-        "NIH News in Health, Spit Happens: newsinhealth.nih.gov/2024/01/spit-happens - blocks germs, protects teeth, talking needs moisture",
-        "BDJ Team 2015 (Nature), dry mouth: trouble speaking, tasting, swallowing, progressing to tooth decay"
-      ],
-      "status": "review",
-      "title": "Your Spit Just Stopped. Big Problem. #shorts",
-      "url": "https://www.youtube.com/shorts/F1irviDS6M4",
-      "format_test": "it-just-stopped",
-      "note": "scheduled in YouTube: public at 12:00 AM IST 17 Dec. New 55-58 s format test, series \"It Just Stopped\"."
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "Why a song gets stuck in your head (earworms)",
-      "premise": "only a tiny piece of a song loops in your head; chewing gum can help",
-      "example": "a pink note that rides the hero's head; Wobbly Waffle, a made-up singing waffle; gum quiets the stage in his head; nine of ten people in theater seats; callback to the note",
-      "sources": [
-        "Cleveland Clinic (2025), health.clevelandclinic.org/songs-get-stuck-head: 'Most earworms are just a portion of a song running 15 to 30 seconds'; nearly 90% of people in one study get them at least once a week; chewing gum can reduce musical thoughts by interfering with verbal memory; hard to pinpoint exactly what starts one",
-        "Harvard Gazette (2021), news.harvard.edu/gazette/story/2021/12/harvard-scientist-on-why-that-song-is-stuck-in-your-head: a looped piece of music, 'usually about 20 seconds long'",
-        "University of Reading study (Beaman et al., 2015) via ScienceDaily, sciencedaily.com/releases/2015/04/150428082010.htm: three experiments; 'gum-chewing reduced the number of times the tune was consciously experienced'; chewing is like the silent inner voice; tapping helped less",
-        "The Conversation in ScienceAlert (2025), sciencealert.com/why-do-songs-get-stuck-in-your-head-a-psychologist-explains-earworms: Finnish study, more than 90% get earworms at least weekly; British researchers: gum uses the same muscles as the inner voice. Sources disagree on playing the whole song, so it is left out"
-      ],
-      "status": "published",
-      "retention_test": true,
-      "title": "Ugh, Why Is That Song Stuck in Your Head? #shorts",
-      "url": "https://www.youtube.com/shorts/T2bsWHyYAgg"
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "What if you could not burp",
-      "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse; gas wants out of your throat and can't, so it gurgles and leaves by the other door",
-      "example": "a burp dies behind a CLOSED sign; soda gas as green buddies banging on a grumpy throat gate; frog in the throat; BLORP in a quiet meeting, blames the chair; burger, balloon belly, flying button; BACK DOOR, elevator with six people; the dog moves out; one can fills three cans",
-      "sources": [
-        "Yale Medicine, R-CPD / No-Burp Syndrome: yalemedicine.org/conditions/retrograde-cricopharyngeus-dysfunction-r-cpdno-burp-syndrome - a muscle at the top of the food pipe 'does not open to allow air to exit'; 'loud gurgling noises from the neck and chest'; 'with each bite of food and sip of a beverage, some air also gets swallowed'; doctors and researchers don't know the cause",
-        "Cleveland Clinic, RCPD: health.clevelandclinic.org/rcpd-retrograde-cricopharyngeus-dysfunction - loud gurgling from chest and lower neck, swollen belly, farting a lot; exact cause unknown",
-        "Johns Hopkins Medicine (Jan 2025), No-Burp Syndrome: hopkinsmedicine.org/news/articles/2025/01/no-burp-syndrome-bringing-back-the-burp - patients embarrassed because other people could hear the noises",
-        "Harvard Health, Letting the air out: health.harvard.edu/staying-healthy/letting-the-air-out - the trapped gas leaves the other way, often a lot; eating fast makes you gulp more air",
-        "Live Science on a 199-person survey (Neurogastroenterology & Motility 2023): livescience.com/health/viruses-infections-disease/no-burp-syndrome-causes-causes-flatulence-awkward-gurgling - around 90% report gurgling or a lot of gas",
-        "University of Florida IFAS, FS379: ask.ifas.ufl.edu/publication/FS379 - most soft drinks hold 3 to 3.5 times their own volume of gas; a Coca-Cola letter quoted at hypertextbook.com/facts/2000/SeemaMeraj.shtml says 3.7 (so the script says 'about three cans')"
-      ],
-      "status": "published",
-      "title": "Your Burps Just Quit. Uh-Oh. #shorts",
-      "url": "https://www.youtube.com/shorts/Z0uZiCHRDFo",
-      "format_test": "it-just-stopped",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-18",
-      "topic": "Why one side of your nose is often blocked (the nasal cycle)",
-      "premise": "your nose often takes turns: one side swells a bit and lets less air through, the other opens, and they swap every few hours without you noticing",
-      "example": "frame 0: one huge nose, left nostril pulls in air, right one puffed shut; a racing wall clock; on 'OTHER' the swelling jumps sides (SWITCHED!); nose ping-pongs while the hero gasps; extreme close-up of one nostril puffing up; thin trickle (LESS AIR) and a wide-open side; hero on his phone, no idea; an air meter that stays full while the sides swap; night, hero on a pillow, the nose turned sideways and the LOW SIDE swells; callback sniff; LEFT? RIGHT?",
-      "sources": [
-        "Cleveland Clinic, Why Do I Sometimes Get Stuffy in One Nostril? (Oct 2023), health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril: 'every four to six hours, one side of the nose becomes more congested, and the other side decongests'; the turbinates 'swell and shrink alternately in each nostril'; 'you shouldn't even notice'; stuffiness in the nostril facing down on the pillow when you sleep on your side is common",
-        "Live Science, livescience.com/breathing-nose-sides: 'one nostril becomes congested and thus contributes less to airflow, while the other becomes decongested'; switches about every 2 hours (small 2016 PLOS One study); lying on your right side, gravity makes the lower (right) nostril more congested; 'No one is sure why the nasal cycle occurs'",
-        "UTMB Health, Little-known nose facts (2018), utmb.edu/mdnews/podcast/episode/little-known-nose-facts: 'your body knows to switch to the other nostril every few hours'; controlled by the autonomic nervous system; the body sends more blood to tissue in the nose to make it bigger",
-        "Hasegawa & Kern, The human nasal cycle, Mayo Clinic Proceedings 1977, pubmed.ncbi.nlm.nih.gov/609283/: 72% of 50 subjects had a clear nasal cycle (so the script says 'often' and 'may'); people are not usually aware of it 'because the total nasal resistance usually remains fairly constant'",
-        "The Conversation via ScienceAlert (Mar 2026), sciencealert.com/one-nostril-is-more-dominant-than-the-other-heres-why: switch 'as frequently as every two hours while we're awake', less often asleep; automatic; more blood flow to the nose's vessels on the blocked side; some people have no nasal cycle; when you lie down, blood pools in the nose tissue and the nostril nearest the pillow gets more",
-        "Timing differs between sources (2 h to 6 h), so the script says 'a few hours'"
-      ],
-      "status": "published",
-      "title": "Breathe In. One Side Is Blocked, Right? #shorts",
-      "url": "https://www.youtube.com/shorts/SXIrV7eSznU",
-      "retention_test": true,
-      "opening": "object"
-    },
-    {
-      "date": "2026-12-18",
-      "topic": "Why you jerk awake while falling asleep (hypnic jerk / sleep start)",
-      "premise": "you are almost asleep, feel like you fall, and your whole body jumps; most people get it, it is normally harmless, more likely when very tired, stressed or after coffee; the cause is not proven",
-      "example": "frame 0: the hero on his back in bed, sleepy, z's rising; the bed drops into the dark and he jolts with hands up on FALL; side view: the bed with a calm face never moved; head close-up: a BANG burst, then a white flash and sparkles; 10 little beds, 7 jump ('7 IN 10'); shrug; ONE IDEA: he goes floppy; he tumbles through a sky (the dream); SNAP back in bed; thumbs-up 'normal', droopy 'tired', facepalm 'stressed', a jittery coffee mug; 'ARM? LEG?' pills; eyes close again = frame 0 (loop)",
-      "sources": [
-        "sleepfoundation.org/parasomnias/hypnic-jerks",
-        "livescience.com/39225-why-people-twitch-falling-asleep.html",
-        "rnz.co.nz (hypnic jerk explainer)",
-        "time.com/5008693/sleep-start-hypnic-jerk/"
-      ],
-      "status": "published",
-      "slot": "evening",
-      "retention_test": true,
-      "title": "Why You Jerk Awake Just as You Fall Asleep #shorts",
-      "url": "https://www.youtube.com/shorts/MuLeC_67RgQ",
-      "viral_check": 7
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "Why onions make you cry (the onion sprays you)",
-      "premise": "cutting presses the onion's skin layers until they burst: tiny drops shoot out much faster than the knife moves and carry an eye-stinging chemical; a sharp knife and slow cuts make fewer drops",
-      "example": "frame 0: a big angry onion with a knife sunk in its top, a mist of drops already flying at the camera and growing; the hero's face as drops zip past; a race lane: a creeping knife vs a drop lapping it, 40× FASTER; cut-side half onion with its outer layer's cells squashing under the knife; the same knife on a straining water balloon; POP! the skin breaks and a spray jumps out; onion on the board, mist fountain up to the hero's face, 2 FT arrow; green drops drift into his eyes, STING!; crying waterfalls while the onion laughs; SHARP + SLOW knife glides down; DULL vs SHARP side by side (lots of fast drops vs a few slow ones); 'is your knife sharp?' with a '?'; the knife comes down again = frame 0 (loop)",
-      "sources": [
-        "news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
-        "arxiv.org/abs/2505.06016 (Wu et al., PNAS 2025 preprint)",
-        "physicsworld.com/a/the-physics-behind-why-cutting-onions-makes-us-cry/",
-        "loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
-      ],
-      "status": "published",
-      "slot": "morning",
-      "viral_check": 7,
-      "title": "Why Onions Make You Cry: They Shoot You #shorts",
-      "url": "https://www.youtube.com/shorts/nU-fTXYhlMM",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "What if your snot stopped (series It Just Stopped)",
-      "premise": "one day with no snot: you can't smell (smells must soak into snot to reach your smell sensors), dust and germs fly straight in (snot is the sticky trap), the inside of your nose burns and itches when dry; your airways make over a quart of this slime a day and you swallow it without noticing",
-      "example": "frame 0: a big tissue at his nose (honk) comes away DRY; he sniffs a smiling rose: nothing, petals sucked off; inside the nose: smell puffs sink into a slime floor and wake a sensor, then bounce off a dry cracked floor (NO SMELL); TRY IT: sniff your sleeve; shaking a rug, dust bunnies slide WHEE through a dry nose vs stuck in slime (TRAP); snow wind, red glowing nose (OW), sandpaper buddy, slime makes it WET; bus sneeze, germs fly at the camera and up his nose vs caught in a slime NET; itchy night, clock to 3 am; quick guess, a quart jug fills (1 QUART+), gulp; smells he'd miss (rose, cookie, pizza, rain); 'Gross? Sure. Until the day...' and the tissue rises back = frame 0",
-      "sources": [
-        "opentext.uoregon.edu/neurobiology/chapter/olfactory-system/",
-        "scientificamerican.com/article/colds-bring-lots-of-snot-but-just-how-much",
-        "livescience.com/54745-why-do-i-have-so-much-snot.html",
-        "face.meei.harvard.edu/dry-nasal-passages",
-        "allergyasthmanetwork.org/news/your-nose-the-ultimate-air-cleaner/"
-      ],
-      "status": "published",
-      "slot": "evening",
-      "series": "it-just-stopped",
-      "viral_check": 6,
-      "title": "Why You Need Snot: Your Snot Just Stopped #shorts",
-      "url": "https://www.youtube.com/shorts/f25pbQwfRGc",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-20",
-      "topic": "Why your stomach growls (the cleaning wave)",
-      "premise": "growling is not only hunger: when you haven't eaten for a while your gut runs a squeezing cleaning wave that sweeps leftovers and germs along; gas and liquid squeezed through make the noise; it can come from the small intestine too and can happen after eating; eating stops the wave",
-      "example": "a growl in a silent library; the stomach grabs a broom; inside the gut a squeeze ring sweeps crumbs and germs, air bubbles go GLUG GLUG; a zoom lens shows the curly gut lower down growling; a sandwich bite makes the stomach drop the broom",
-      "sources": [
-        "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
-        "https://time.com/3966643/stomach-growling/"
-      ],
-      "status": "published",
-      "slug": "stomach-growl",
-      "title": "Why Your Stomach Growls: It's Cleaning #shorts",
-      "url": "https://www.youtube.com/shorts/lL2c0Y1X93A",
-      "retention_test": true,
-      "viral_check": 6,
-      "route": "github uploader"
-    },
-    {
-      "date": "2026-12-20",
-      "topic": "Why we hiccup (the throat door slams)",
-      "premise": "a hiccup is a big muscle under your lungs kicking by itself; you gulp air and a flap in your throat slams shut, which is the hic sound; you did it in the womb from about nine weeks; soda, a big meal or excitement can start it; most stop in minutes, the record is 68 years; nobody knows for sure why we have them",
-      "example": "frame 0: huge face mid-HIC, water jumps out of his glass; a little door in his throat slams; a baby doodle hiccups inside a round belly-bubble; the floor muscle under two lung balloons kicks; soda/meal/party icons; an old farmer with a calendar flipping to 68 YEARS",
-      "sources": [
-        "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
-        "https://www.eurekalert.org/news-releases/563888",
-        "https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877",
-        "https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/hiccups"
-      ],
-      "status": "published",
-      "slug": "hiccup-door",
-      "retention_test": true,
-      "viral_check": 7,
-      "title": "Why Do We Hiccup? Your Throat Slams a Door #shorts",
-      "url": "https://www.youtube.com/shorts/POcW-uxmpE0",
-      "route": "github uploader"
-    },
-    {
-      "date": "2026-12-21",
-      "topic": "Why you get brain freeze (pain at the wrong address)",
-      "premise": "something cold touches the roof of your mouth; tiny blood vessels tighten, then open fast; that sets off a pain signal in a nerve that also reaches the forehead, so the forehead hurts, not the mouth; best theory so far; pressing your tongue up there warms the spot",
-      "example": "a giant ice cream bite and an ice block round his head; inside a pink mouth cave; try it: push your tongue up; blood tubes with faces squeeze, then pop wide; an alarm with a wire to the forehead; a PAIN parcel at the wrong door; ice cream or slushie",
-      "sources": [
-        "https://www.hopkinsmedicine.org/health/articles-and-answers/wellbeing/how-to-ease-brain-freeze",
-        "https://my.clevelandclinic.org/health/diseases/21478-brain-freeze",
-        "https://www.eurekalert.org/news-releases/816505"
-      ],
-      "status": "published",
-      "slug": "brain-freeze",
-      "slot": "morning",
-      "retention_test": true,
-      "viral_check": 6,
-      "title": "Why Do You Get Brain Freeze? It's Your Mouth #shorts",
-      "url": "https://www.youtube.com/shorts/UCrhlaDqJck",
-      "route": "github uploader"
-    },
-    {
-      "date": "2026-12-22",
-      "topic": "What if you lost your voice (series It Just Stopped)",
-      "premise": "your voice quits for a day; hand on your throat and say zzzz to feel the buzz; two tiny flaps in your throat buzz to make your voice; a cold or yelling can puff them up so they can't buzz; they buzz over a hundred times a second when you talk",
-      "example": "frame 0: huge yelling face with an EMPTY bubble, red X on 'quit'; backyard dog steals a sandwich and eats it staring at you; a hand on his throat, z's fly out; two cute flaps in a throat tube buzz, then puff up red; drive-through speaker can't hear; fish sandwich; breathing at the boss on the phone; germ and yell bolts puff the flaps; silent scream at a giant cute spider; 1 SEC stopwatch with 100+; morning cheer; phone with three contacts; yelling HI! all day back to frame 0",
-      "sources": [
-        "Cleveland Clinic, Losing Your Voice? What's Going On (Mar 2025), health.clevelandclinic.org/losing-your-voice-whats-going-on-in-your-body: laryngitis is 'when the tissue covering your vocal cords becomes inflamed or swollen' and can mean 'not have a voice at all'; causes include colds and 'Talking loudly, yelling or cheering'; it usually clears 'in a week or two'",
-        "University of Minnesota Lions Voice Clinic, Physiology, med.umn.edu/ent/patient-care/lions-voice-clinic/about-the-voice/how-it-works/physiology: 'The air makes the vocal folds vibrate'; men average about 115 Hz and women about 200 Hz in conversation",
-        "Weill Cornell Voice Center, Normal Voice Function, voice.weill.cornell.edu/voice-evaluation/normal-voice-function: two folds ('a pair of pliable shelves of tissue'); they 'vibrate in excess of 100 times per second during voicing'; 'Hoarseness is the result of irregularity of mucosal vibration'",
-        "The Voice Foundation, Understanding Voice Production, voicefoundation.org/health-science/voice-disorders/anatomy-physiology-of-voice-production/understanding-voice-production/: 110 cycles per second (men), 180-220 (women); swelling of the folds produces hoarseness",
-        "Essentials of Linguistics, 2.2 How Humans Produce Speech, open.maricopa.edu/essentialsoflinguistics/chapter/2-2-how-humans-produce-speech/: 'You can feel your larynx vibrate on \"ZZZZZ\" but not on \"SSSSS\"' with a hand on the front of the larynx",
-        "UNC, Some low-tech means of observing your articulators, users.castle.unc.edu/~moreton/Materials/Observing.html: 'Put your left hand on your throat ... [ssssssssss zzzzzzzz]'"
-      ],
-      "status": "published",
-      "slug": "voice-quit",
-      "slot": "evening",
-      "series": "it-just-stopped",
-      "viral_check": 7,
-      "note": "planned by the 21 Dec evening run, which stopped before making it (nothing uploaded); taken again by the 22 Dec evening run",
-      "title": "What If You Lost Your Voice for a Day? #shorts",
-      "url": "https://www.youtube.com/shorts/jSDu4IeOKiQ",
-      "route": "github uploader",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-22",
-      "topic": "Why your knuckles crack (and why the same one won't crack again for about 20 minutes)",
-      "premise": "you crack a knuckle and try again: nothing; pulling the joint opens a gap in the slippery joint juice and gas comes out as a bubble with a pop; scientists filmed it in an MRI; the joint needs about 20 minutes to reset, but the knuckle next to it is ready",
-      "example": "frame 0: a giant hand with a knuckle mid-CRACK; the second try does nothing (a sad dud); a 20-minute timer; a see-through knuckle on the real hand: juice, gap, bubble POP; a scanner shot of a finger; the next knuckle 'loaded'; which knuckle first?",
-      "sources": [
-        "pmc.ncbi.nlm.nih.gov/articles/PMC4398549 (Kawchuk et al., PLoS ONE 2015)",
-        "ualberta.ca (Pull my finger, 2015)",
-        "cedars-sinai.org (Ask a Doc: Is knuckle cracking bad?)",
-        "discovermagazine.com (Why do knuckles crack, 2018)",
-        "health.harvard.edu (Knuckle cracking: annoying and harmful?)"
-      ],
-      "status": "published",
-      "slug": "knuckle-reload",
-      "slot": "morning",
-      "series": null,
-      "viral_check": 7,
-      "title": "Why Do Knuckles Crack? Now Try It Twice #shorts",
-      "url": "https://www.youtube.com/shorts/CfLzZBK4kQw",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-23",
-      "topic": "Why your ears pop (swallow and hear a tiny click: the tube from the back of your nose to your ear opens)",
-      "premise": "swallow now and you may hear a click; a tiny tube from the back of your nose to your middle ear stays shut and pops open for a moment when you swallow, yawn or chew, letting air in or out so the pressure on both sides of your eardrum stays the same; on a plane the air pressure changes fast, the tube stays shut, the eardrum gets pushed and sounds go muffled until a big swallow pops it",
-      "example": "frame 0: one big hero face, cheeks puffed mid-gulp, a CLICK star at his ear; a secret door with a face swings open; see-through head with a tunnel from the chin to the ear; the door asleep, SHUT; a glass gulp pops the door open; air puffs slide to a smiling eardrum, CLICK; plane window, AIR gauge, FAST; the door strains; the eardrum caves in; the attendant's voice fades; one big gulp, POP, cheer; gum or yawn?; back to the frame-0 face",
-      "sources": [
-        "mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
-        "health.clevelandclinic.org/how-to-pop-your-ears/",
-        "popsci.com/science/why-do-ears-pop-on-plane/",
-        "webmd.com/a-to-z-guides/eustachian-tubes-what-to-know",
-        "med.stanford.edu/ohns/OHNS-healthcare/earinstitute/conditions-we-treat/eustachian-tube-dysfunction.html"
-      ],
-      "status": "published",
-      "slug": "ears-pop",
-      "slot": "morning",
-      "series": null,
-      "viral_check": 7,
-      "title": "Why Do Your Ears Pop? Swallow Right Now #shorts",
-      "url": "https://www.youtube.com/shorts/UH8244WCTKg",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-23",
-      "topic": "Why hitting your funny bone zaps your pinky (it is a nerve, the ulnar nerve, not a bone)",
-      "premise": "you bump your elbow and your PINKY zings; the funny bone is a big nerve that runs through a groove on the inside of your elbow under only a thin layer of skin; a bump squeezes it against the bone; that nerve carries feeling from your pinky and half your ring finger, so your brain feels the hit out there; harmless, gone in minutes",
-      "example": "frame 0: a big doodle arm, the elbow slamming a cheeky table corner, BONK!, the pinky gold with a shocked face and zaps; a big hand, ZING!; a smiling bone crossed out, NOT A BONE; see-through arm, a gold wire shoots shoulder to pinky, WIRE; close elbow, NERVE, a light runs along it; cross-section: the wire in a groove of the bone, JUST SKIN on top; a table corner drops, the wire squashes dizzy, SQUISH!; the pinky and half the ring finger light up and a light runs up the wire; hero thinks, a dashed path to his hand, OUCH! on the pinky; a second hand touches the bump inside the elbow, TRY IT; the wire peeks out from behind the bump with a sneaky face; a stopwatch, MIN, the pinky calms down; a door, a chair and a table corner with cheeky faces; the arm swings back down to the frame-0 picture",
-      "sources": [
-        "my.clevelandclinic.org/health/body/21664-ulnar-nerve",
-        "houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much",
-        "livescience.com/32215-what-is-the-funny-bone.html",
-        "vitalrecord.tamu.edu/hit-your-funny-bone"
-      ],
-      "status": "published",
-      "slug": "funny-bone-zap",
-      "slot": "evening",
-      "series": null,
-      "viral_check": 6,
-      "title": "Why Does Hitting Your Funny Bone Zap Your Pinky? #shorts",
-      "url": "https://www.youtube.com/shorts/owvYCKV-F2E",
-      "retention_test": true,
-      "opening": "object",
-      "test": "simple-first-second",
-      "voice": "ElevenLabs Mike Mills (take 2)"
-    },
-    {
-      "date": "2026-12-24",
-      "topic": "Why you can't lift your ring finger when your middle finger is folded (juncturae tendinum, shared extensor muscle)",
-      "premise": "fold your middle finger under and your pointer and pinky lift but your ring finger won't; little straps tie the ring finger's lifting cord to the middle and pinky cords, so the folded middle finger drags it down; one forearm muscle pulls all four cords, and the pointer and pinky have an extra muscle of their own, the ring finger has none",
-      "example": "frame 0: a giant hand standing on its fingertips on a wooden table, the middle finger folded under, the ring finger straining with a face and sweat, STUCK tag; the hero grins a thumbs-up (try it); the middle finger folds under, FOLD; pointer and pinky pop up with green checks; tight on the ring finger, red X on NOTHING; the hero arms crossed (not weak); a rope ties the ring finger to its neighbours; x-ray hand with four cords, gold straps grow from the ring cord (STRAPS); the middle folds and its cord turns orange, arrow down; the straps snap tight and drag the ring finger; the forearm: ONE pink muscle with a face pulls all four cords (1 MUSCLE); gold helper muscles pop on the pointer and pinky sides; an empty dashed spot, 0, for the ring finger; the hero squints (did yours move?); back to the frame-0 hand (loop)",
-      "sources": [
-        "wheelessonline.com/ortho/extensor_digitorum_communis (juncturae from the ring finger to the middle and little finger tendons; limit its independent extension)",
-        "pmc.ncbi.nlm.nih.gov/articles/PMC4461641 (one shared EDC muscle belly for four tendons; juncturae link tendon motion)",
-        "en.wikipedia.org/wiki/Juncturae_tendinum (middle-ring and ring-little bands)",
-        "en.wikipedia.org/wiki/Extensor_indicis_muscle and en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle (extra extensors of the index and little finger)",
-        "archive.imascientist.org.uk (the table test)"
-      ],
-      "status": "published",
-      "slug": "ring-finger-stuck",
-      "slot": "morning",
-      "series": null,
-      "viral_check": 7,
-      "opening": "object",
-      "test": "simple-first-second",
-      "title": "Why Can't You Lift Your Ring Finger? Try It #shorts",
-      "url": "https://www.youtube.com/shorts/EOA3Bb6y5OE",
-      "retention_test": true,
-      "voice": "ElevenLabs Mike Mills (take 1)"
-    },
-    {
-      "date": "2026-12-24",
-      "topic": "Why you see floaters drifting in your eyes (and why they slide away when you look at them)",
-      "premise": "look at a bright white screen or the sky and tiny squiggles and dots drift by; they are inside your eye: the clear jelly that fills it has tiny clumps that cast shadows on the back of the eye; when you try to look at one your eye moves, the jelly sloshes and the floater slides away; most people have them, usually harmless",
-      "example": "frame 0: one huge hero face, eyes wide and cross-eyed, grey squiggles drifting across it, FLOATING tag; the whole screen goes plain white with a STARE pill (your own floaters show up), one faint squiggle drifts on 'drift'; hero close, eyes creep toward a squiggle and it zips away on 'slides'; hero hold-on beside a little white screen that gets a red X; a giant side-view eyeball with the squiggle inside, IN HERE; the eyeball sits on a wooden snow-globe base with a face and shakes, specks swirl, JELLY; inside the jelly four little clumps with faces; a yellow beam goes in through the front, dark shadows land on the pink back wall, SHADOWS; hero's eyes dart and the squiggles swirl after them, then keep drifting; thumbs-up, MOST PEOPLE, green check on 'harmless'; white screen again, squiggles numbered 1 2 3; hero blinks hard, STILL THERE; back to the frame-0 face on 'Because...' (loop)",
-      "sources": [
-        "nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/floaters (strands of the gel-like vitreous stick together and cast shadows on the retina; they move as your eyes move so they seem to move away; keep drifting when the eyes stop; easiest on white paper or blue sky; most people have floaters)",
-        "mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346 (clumps of collagen fibers in the jelly-like vitreous cast tiny shadows on the retina; dart away when you look at them; plain bright background)",
-        "my.clevelandclinic.org/health/symptoms/14209-eye-floaters-myodesopias (almost always harmless; blinking won't make them go away)",
-        "upmc.com/healthbeat/eye-health/what-are-eye-floaters (most people have floaters; mostly harmless; move when your eyes move)"
-      ],
-      "status": "published",
-      "slug": "eye-floaters",
-      "slot": "evening",
-      "series": null,
-      "viral_check": 7,
-      "opening": "face",
-      "test": "simple-first-second",
-      "voice": "ElevenLabs Mike Mills (take 2)",
-      "title": "Why Do You See Floaters? Stare at This Screen #shorts",
-      "url": "https://www.youtube.com/shorts/sIcjQXaxFzE",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-25",
-      "topic": "Why you can't hum with your nose pinched",
-      "premise": "hum with your lips shut and pinch your nose: the hum dies; a hum's air leaves through your nose (feel it on a finger under your nose); with the lips shut the nose is the only way out, so pinching traps the air; your throat is a buzzer that runs on air: no air moving, no buzz; keep pinching and open your mouth: the sound comes right back",
-      "example": "frame 0: one huge hero face, fingers pinching his nose, cheeks puffed, a dazed music note that dies (X eyes) and drops on 'DIES'; thumbs-up 'Try it'; hero hums with eyes shut, notes float up, the hand clamps on 'gone' and the notes drop dead; very close, notes pour out of his nostrils, NOSE! tag; a finger under his nose, wind puffs, FEEL IT; a zipper zips his lips, EXIT sign by the nose; the hand clamps, cheeks balloon, TRAPPED; a buzzer with a face on his throat, air arrows rush up through it; arrows fade, buzzer sad, NO AIR, red X; still pinching, mouth pops open; notes burst out of the mouth, BACK!; hero squints, stopwatch '1 SEC?'; shrug 'Mine quit fast'; back to the frame-0 face on 'Because...' (loop)",
-      "sources": [
-        "studysmarter.co.uk/explanations/english/phonetics/nasal-sound/ (a nasal sound is made with a lowered velum, air flows through the nose; [m] is a nasal consonant; hum an [m] and hold your nose closed: the sound stops)",
-        "newt.phys.unsw.edu.au/jw/voice.html (UNSW Voice Acoustics: the energy to start and keep the vocal folds vibrating comes from the air flow through the larynx and the pressure difference across it; lowering the velum connects the nasal pathway)",
-        "grunge.com/1162247 (humming always pushes air through the nose; producing sound requires passing air through the vocal cords)"
-      ],
-      "status": "published",
-      "slug": "hum-nose-pinched",
-      "slot": "morning",
-      "series": null,
-      "viral_check": 6,
-      "follow_up_of": "CfLzZBK4kQw",
-      "opening": "face",
-      "test": "simple-first-second",
-      "voice": "ElevenLabs Mike Mills (take 2)",
-      "title": "Why Can't You Hum While Holding Your Nose? Try It #shorts",
-      "url": "https://www.youtube.com/shorts/f20cgSv0vVc",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-25",
-      "topic": "Why your shower curtain blows in at you (even with cold water; the spray's sideways whirl)",
-      "premise": "your shower curtain comes at you and sticks to your leg; it happens with cold water too, so it isn't hot air rising; best idea (a 2001 computer model): falling drops drag air down, it curls back and spins in a sideways whirl, the middle of the whirl has lower pressure so the room air pushes the curtain in; fix: weights or magnets at the bottom",
-      "example": "a grinning pink curtain bulges onto the doodle hero in the shower; the knob turns cold and it still comes; a steam cloud HOT AIR? gets a red X; a sideways whirl between the water and the curtain; ROOM AIR shoves it in; a computer and a calendar to day 14; weights and a magnet on the hem",
-      "status": "published",
-      "style": "brainy-goggles",
-      "run": "evening",
-      "sources": [
-        "scientificamerican.com/article/why-does-the-shower-curta/",
-        "npr.org/2006/11/04/6430581/arggh-why-does-the-shower-curtain-attack-me",
-        "popsci.com/why-do-shower-curtains-billow-inward-0/",
-        "discovermagazine.com/the-tornado-in-the-shower-14862"
-      ],
-      "title": "Why Does Your Shower Curtain Attack You? #shorts",
-      "url": "https://www.youtube.com/shorts/5AH61ECYQPw",
-      "retention_test": true,
-      "viral_check": 6
-    },
-    {
-      "date": "2026-12-26",
-      "topic": "Why licking your lips makes them drier (chapped lips)",
-      "premise": "lick your lips and blow on them: cold; the spit dries off fast and leaves the lips drier; spit is made to break down food so it irritates the lips; lips have no oil of their own; so you lick again, a loop",
-      "example": "frame 0: one huge hero face mid-lick over cracked pink lips, a red STOP sign slams in; extreme close: cracks spread on 'drier'; one lick, he blows, frost grows over his lips (COLD!); vapor wisps pull blue water drops out of the lips; three chomping spit drops eat a cracker, then chomp his lip edge; a smiling lip balm tube swipes, a sad spit drop gets a red X; he squints at you while a tally counter clicks; the tongue sneaks out again (loop)",
-      "status": "published",
-      "style": "brainy-goggles",
-      "run": "morning",
-      "sources": [
-        "my.clevelandclinic.org/health/diseases/22005-chapped-lips",
-        "health.clevelandclinic.org/how-to-get-rid-of-chapped-lips/",
-        "healthline.com/health/licking-lips",
-        "livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter",
-        "health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
-        "sites.utexas.edu/think-twice/2019/06/25/does-licking-your-lips-make-them-drier/"
-      ],
-      "viral_check": 6,
-      "title": "Why Does Licking Your Lips Make Them Drier? Try It #shorts",
-      "url": "https://www.youtube.com/shorts/T5_2Ia6xQu0",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-26",
-      "slug": "blind-spot",
-      "topic": "Why you have a blind spot in each eye (make a dot vanish; your brain draws over the hole)",
-      "premise": "shut your left eye, stare at the X, bring the phone closer: the red dot vanishes but the line under it stays whole; the spot where your eye's cable to the brain leaves has no seeing cells, so each eye has a hole and the brain paints over it; with both eyes open each eye covers the other's hole",
-      "example": "frame 0: a real test card, X left, a red dot with a face on a line, wobbling; it flickers on 'VANISH'; the hero's head rises behind the card and squeezes his left eye shut; the card comes closer, the dot sweats; on 'Gone' the dot poofs and the line glows whole (NO GAP); a pink brain with a pencil draws the gap shut; a giant eyeball, a black hole pops at its back; a spark runs along the cable from eye to brain; seeing cells with faces line up beside the gap, a 0 pops; the brain's paint roller paints the hole away; two overlapping view circles fill each other's holes; back to the frame-0 card (loop)",
-      "status": "published",
-      "style": "brainy-goggles",
-      "run": "evening",
-      "sources": [
-        "scientificamerican.com/article/mind-the-gap-2008-05/",
-        "physicslabs.colorado.edu/demos/optics/the-eye/the-eye/blind-spot/",
-        "isle.hanover.edu/Ch03Eye/Ch03BlindSpot.html"
-      ],
-      "viral_check": 7,
-      "title": "Find Your Blind Spot: Make This Dot Vanish #shorts",
-      "url": "https://www.youtube.com/shorts/dqtiZxQ-Kas",
-      "retention_test": true
-    },
-    {
-      "date": "2026-12-27",
-      "topic": "Why some people can't roll their tongue (it's not just one gene)",
-      "premise": "roll your tongue right now; can't? it's not just genes: identical twins differ, the one-gene scientist was later embarrassed, some people learn it by practice",
-      "example": "frame 0: one huge hero face with his tongue rolled into a tube, eyes on it, a burst on 'tongue'; tongue drops flat + shocked DNA twist on 'NOT'; identical twin heads, SAME pill, one rolls, one can't (sweat); 33 tiny twin pairs, 7 light up, 7 / 33 pill; chalkboard '1 GENE' + MYTH stamp; old 1940 page; facepalm + blush, 1965 pill; practicing at a mirror with a DAY counter; kid head rolls, then the grown-up; ROLLER? tag; back to the frame-0 face (loop)",
-      "sources": [
-        "pbs.org/newshour/science/genetic-myth-textbooks-get-wrong (Sturtevant 1940; Matlock 1952: 7 of 33 identical twin pairs differed; Sturtevant 1965 'I am embarrassed...')",
-        "en.wikipedia.org/wiki/Tongue_rolling (33 pairs, 21% discordant; can be learned by practice, more easily by children, but also by adults)",
-        "sciencefocus.com/the-human-body/tongue-rolling-genetics-myth (disproved in the 1950s by identical-twin studies; practice)"
-      ],
-      "status": "published",
-      "style": "brainy-goggles",
-      "slot": "morning",
-      "slug": "tongue-roll",
-      "run": "morning",
-      "title": "Can You Roll Your Tongue? It's Not Just Genes #shorts",
-      "url": "https://www.youtube.com/shorts/NIQlMtvw6uo",
-      "viral_check": 6,
-      "retention_test": true,
-      "test": "try-in-3s",
-      "opening": "face",
-      "voice": "ElevenLabs Mike Mills x2Mp3WLNhBEjiIBi4a4f",
-      "route": "github uploader"
-    },
-    {
-      "slug": "breath-hot-cold",
-      "topic": "Why your breath feels cold AND warm (blow vs haaa: the fast jet drags in room air)",
-      "status": "published",
-      "date": "2026-12-27",
-      "style": "brainy-goggles",
-      "example": "frame 0: one huge hero face, cheeks puffed, blowing cold puffs onto his own raised hand, frost sparkles; close-up frosty hand, COLD!; mouth wide, haaa, a warm cloud with a face rolls onto the hand; shocked hero + glowing warm puff, WARM!; a cool and a warm puff from one mouth, '=' SAME; sus hero vs a sly cool puff, '?'; three room-air buddies with hitchhiker thumbs, ROOM AIR; side view: a thin fast jet yanks them in; they ride the jet, WHEE!; buddies pile onto a big frosty hand, ROOM AIR, red X by a tiny warm puff; slow haaa cloud, buddies doze; buddies left behind, sad; thumbs-up + warm puff; soup bowl he blows on; snowy window, haaa on his hands; sus hero '?'; back to frame 0 (loop)",
-      "sources": [
-        "sciencefocus.com/science/why-does-blowing-hard-on-our-hands-cool-them-but-just-breathing-on-them-warm-them",
-        "thenakedscientists.com/get-naked/experiments/why-your-breath-sometimes-warm-and-sometimes-cold",
-        "cbsnews.com/pittsburgh/news/hot-and-cold-breath-hey-ray",
-        "sciencetimes.com/articles/62327"
-      ],
-      "title": "Why Is Your Breath Warm AND Cold? Try It #shorts",
-      "url": "https://www.youtube.com/shorts/zCWtekJCXwc",
-      "retention_test": true,
-      "viral_check": 5,
-      "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)"
-    },
-    {
-      "slug": "ears-rumble-muscles",
-      "topic": "Why you hear a rumble when you plug your ears (it's your arm muscles: a steady pull is many tiny tugs)",
-      "status": "published",
-      "date": "2026-12-28",
-      "style": "brainy-goggles",
-      "example": "frame 0: hero in bed at night, blanket to his chin, fists at his ears, zigzag rumble lines, shocked, RUMBLE?; a blood drop shakes its head, red X; zoom on his forearm, it glows, ARM!; a round window shows a pink muscle inside the arm, straining; the muscle fills the frame, sly, starts to jitter, SHAKING; one big pull on a rope, 1 PULL + red X; five tiny fibers tug their ropes in turn, TUG!; stopwatch 1 SEC + 20-30 TUGS; yellow buzz pulses run up the arm; back in bed, happy, BUZZ!; sepia portrait with a top hat and finger in ear, 1810; thought cloud with little wagons rattling over cobbles; sus hero '?'; back to frame 0 (loop)",
-      "sources": [
-        "W. H. Wollaston, Croonian Lecture, Phil. Trans. 100 (1810): jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107209/",
-        "en.wikipedia.org/wiki/Mechanomyogram",
-        "iflscience.com/health-and-medicine/whats-that-rumbling-noise-you-can-sometimes-hear-in-your-head/",
-        "scientificamerican.com/article/muscle-sounds/"
-      ],
-      "viral_check": 5,
-      "title": "Plug Your Ears: Why the Rumble? It's Your Arm #shorts",
-      "url": "https://www.youtube.com/shorts/soqB_KhPL9U",
-      "retention_test": true,
-      "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)"
-    },
-    {
-      "slug": "knee-kick-reflex",
-      "topic": "Why your leg kicks when the doctor taps your knee (the spinal cord shortcut; hook your fingers and the kick gets bigger)",
-      "status": "published",
-      "date": "2026-12-28",
-      "style": "brainy-goggles",
-      "sources": [
-        "docs.backyardbrains.com/Retired/Experiments/Musclekneejerk",
-        "my.clevelandclinic.org/health/diagnostics/deep-tendon-reflexes-dtrs",
-        "msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes"
-      ],
-      "viral_check": 6,
-      "title": "Why Does Your Knee Kick When Tapped? Try It #shorts",
-      "url": "https://www.youtube.com/shorts/_p6gYTB9ZI0",
-      "retention_test": true,
-      "example": "frame 0: one huge doodle leg (blue shorts, teal sneaker) mid-kick on a chair, a cute triangle reflex hammer just tapped, motion lines; close-up knee with a HERE target, tap + kick on 'kneecap'; hero head sus beside a sad ballot box, NO VOTE; route scene: a yellow envelope with a face runs from the knee along a nerve to a bone-block spine (BACK), the hero waits up top (HEAD?), U-turn, the spine yells KICK! and the leg kicks; stopwatches KICK 0.02 s vs the thinking hero 0.17 s; two hooked hands straining apart (PULL); the leg kicks BIGGER!; hero head BUSY, a striped gate on the nerve lifts and the envelope zooms through; hero face 'Did yours kick?' with the hammer; sus 'No?'; back to frame 0 (loop)",
-      "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)",
-      "seconds": 25.7,
-      "test": "try-in-3s",
-      "opening": "object"
-    },
-    {
-      "slug": "finger-sausage",
-      "topic": "Why you see a floating sausage between your fingers (each eye sees the fingers from a different spot; your brain stacks the two pictures)",
-      "status": "published",
-      "date": "2026-12-29",
-      "style": "brainy-goggles",
-      "premise": "hold your pointer fingers tip to tip, look past them at the wall: a little floating finger-sausage appears; close one eye and it's gone",
-      "viral_check": 6,
-      "test": "try-in-3s",
-      "title": "See the Floating Finger Sausage? Try It #shorts",
-      "url": "https://www.youtube.com/shorts/6zl8BhoC4Xk",
-      "retention_test": true,
-      "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)",
-      "seconds": 28.3,
-      "opening": "object",
-      "sources": [
-        "michaelbach.de/ot/sze-Frankfurter/",
-        "digfir-published.macmillanusa.com/pel3e/asset/ch05/c05_fig22.html",
-        "amagicclassroom.com/uploads/3/4/5/2/34528828/finger_sausage_illusion.pdf",
-        "scientificamerican.com/article/seeing-in-stereo"
-      ],
-      "example": "frame 0: two huge doodle pointer fingers, a pink sausage with a face floating between the tips, burst; hero head behind his hands, tips slide together (ALMOST), on 'past' the fingers blur and the sausage pops up; sausage floats, hero shuts one eye; puff, GONE! pill, empty gap, it pops back; two little cameras over the hero's eyes glare at each other; LEFT / RIGHT cards with blue and orange fingers in different spots; see-through blue and orange copies of the fingers slide APART; a pink brain stacks the two cards; the overlap of the two copies glows and becomes the sausage; hands move away, sausage shrinks (SMALLER, sad); back to frame 0 (loop)"
-    },
-    {
-      "slug": "two-noses",
-      "topic": "Why crossed fingers give you two noses (the Aristotle illusion: your brain still uses the uncrossed finger map)",
-      "status": "published",
-      "date": "2026-12-29",
-      "style": "brainy-goggles",
-      "premise": "cross your middle finger over your pointer and rub your nose tip with both tips: it feels like two noses; uncross and it's one",
-      "viral_check": 6,
-      "test": "try-in-3s",
-      "title": "Why Do You Feel Two Noses? Cross Your Fingers #shorts",
-      "url": "https://www.youtube.com/shorts/VwYwCrGO9nk",
-      "example": "frame 0: a huge crossed hand rising from the bottom, two noses with faces sitting on its fingertips; hero crosses his fingers and rubs his nose; his nose doubles, uncross: one; the two finger sides glow with little faces, 'strangers' looking away; a pencil and a mug each touch one side (2 THINGS); cross: one nose drops into the V; a pink brain counts 1 + 1 = 2 THINGS; the brain dreams of an uncrossed hand; hero laughs with two noses; eyes shut, a pen doubles; back to frame 0",
-      "sources": [
-        "Scientific American, 'Touching Illusions' (scientificamerican.com/article/touching-illusions-2008-05/): 'Cross your left middle finger over your left index finger... close your eyes and place the V formed by the fingers on your nose'; 'many people... report a distinct feeling of having two noses'; 'the only way the left side of your left middle finger will be stimulated simultaneously with the right side of your left index finger is when they are touching two objects. So the brain interprets the tactile experience as \"I must have two noses.\"'",
-        "Hanover College ISLE (Schwartz & Krantz), Aristotle illusion (isle.hanover.edu/Ch14Touch/Ch14Aristotle.html): 'you are touching the outsides of each finger. These sides face away from each other. Usually when they are touched, it is by two different objects'; uncrossed you feel one pen, crossed 'most of you will feel two touches'; it helps to close your eyes",
-        "Illusions Index, Aristotle's Illusion (illusionsindex.org/i/aristotle-s-illusion): cross your fingers and touch a small round object with the inside of the crossed fingers, 'you should feel as if your fingers are touching two objects'; 'The effect is more salient if you close your eyes'; the brain 'assumes' the usual situation; first recorded by Aristotle (384-322 BC)",
-        "Gustavus Adolphus College, Psychological Science blog, 'A Hands-Down Simple Illusion: The Aristotle Illusion' (2020): cross your middle finger over your pointer finger; 'Most people feel two'; 'you may also try crossing your fingers and reaching up to touch your nose'",
-        "Popular Science, head-trip Aristotle illusion (popsci.com/story/science/head-trip-aristotle-illusion): close your eyes and hold your nose or a pen between two crossed fingers; 'The resulting sensation feels like two separate objects'; the brain 'isn't used to the opposite sides of your fingers touching the same thing'",
-        "Indiana Public Media, A Moment of Science, 'Don't believe your fingers': middle finger over the index finger, tips reversed from their normal arrangement; 'Your fingertips may give you the impression that you have two noses'"
-      ],
-      "retention_test": true,
-      "voice": "ElevenLabs Mike Mills – Engaging Social Media (x2Mp3WLNhBEjiIBi4a4f), eleven_v4",
-      "opening": "object"
-    },
-    {
-      "slug": "ears-still-try",
-      "topic": "Why you can't wiggle your ears, but your ear muscles still try (leftover ear muscles twitch toward sounds you notice and work harder when you listen hard)",
-      "status": "published",
-      "date": "2026-12-30",
-      "style": "brainy-goggles",
-      "premise": "try to wiggle your ears: most can't, yet tiny muscles by the ear nearest a sound you notice twitch toward it, and the top one works harder when listening is hard; our animal family lost ear-turning about 25 million years ago but the wiring stayed",
-      "viral_check": 6,
-      "test": "try-in-3s",
-      "title": "Can't Wiggle Your Ears? They Still Try #shorts",
-      "url": "https://www.youtube.com/shorts/N1_EGiCqHXM",
-      "example": "frame 0: one giant ear with a face straining to wiggle (> < eyes, strain lines); ? on 'Can't'; its three muscles light up on 'TRY'; hero head, phone rings on the left, his left ear twitches; close on the ear: the back muscle glows, twitch marks; a dog's ears shoot up (BIG) vs a magnifier on his ear (TINY); old framed picture of a monkey-like critter turning its ears (LONG AGO); 25,000,000 YEARS counter, critter's ears shrink, hero shrugs; a cable from his ear plugged into a wall outlet (STILL ON); whisper speaker, top muscle glows, effort meter fills (HARDER); sensor stickers + monitor spike (GOTCHA); hero wiggles his ears (PARTY TRICK); back to the giant ear",
-      "sources": [
-        "eLife 2020, Strauss et al., Vestigial auriculomotor activity indicates the direction of auditory attention in humans (elifesciences.org/articles/54536) + digest elifesciences.org/digests/54536/perk-up-your-ears",
-        "Frontiers science news 31 Jan 2025 on Schröer et al., Frontiers in Neuroscience, doi 10.3389/fnins.2024.1462507 (frontiersin.org/news/2025/01/31/ear-muscle-wiggling-ears-activates-listening-frontiers-neuroscience)",
-        "EurekAlert news release 1071009",
-        "NPR transcript nx-s1-5277096 (Feb 2025)"
-      ],
-      "retention_test": true,
-      "opening": "object",
-      "seconds": 29.5,
-      "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f), take2",
-      "route": "github uploader"
-    }
-  ]
+ "about": "Brainy Goggles topic ledger. Read every entry before choosing; compare premise and example, not just the title. Add the entry right after selection. status: planned | review | published | rejected. 'review' counts as used.",
+ "topics": [
+  {
+   "date": "2026-12-10",
+   "topic": "Geminid meteor shower comes from asteroid 3200 Phaethon, not a comet",
+   "premise": "",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "These Shooting Stars Come From a Rock #shorts",
+   "url": "https://www.youtube.com/shorts/-s-gyA_RYg0"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "Why cold weather makes you need to pee",
+   "premise": "cold diuresis",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Cold Makes You Need to Pee #shorts",
+   "url": "https://www.youtube.com/shorts/VcImeVyQATA"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "Why you can see your breath in the cold",
+   "premise": "condensation, tiny cloud",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why You Can See Your Breath in the Cold #shorts",
+   "url": "https://www.youtube.com/shorts/WLFhFgVHaug"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "Why scientists are sending wood into space",
+   "premise": "wooden satellites burn up cleanly; LignoSat, ArboSat ISS test",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Are Scientists Sending Wood Into Space? #shorts",
+   "url": "https://www.youtube.com/shorts/rtF9kRaXsOs"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Why sunsets get later before the shortest day",
+   "premise": "earliest sunset ~2 weeks before the solstice; solar noon slips ~30 s/day in December from Earth's elliptical orbit and tilt",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Sunsets Are Already Getting Later #shorts",
+   "url": "https://www.youtube.com/shorts/ar6gMGW0jCo"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Why Venus is so bright",
+   "premise": "sulfuric acid clouds reflect ~75% of sunlight, closest planet; also hottest planet, ~475 C, hotter than Mercury",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Is Venus So Bright? #shorts",
+   "url": "https://www.youtube.com/shorts/lbnDsujajtY"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "Why cold water on your face slows your heart",
+   "premise": "the diving reflex: heart slows 10-25%, blood shifts to heart and brain, spleen releases red cells; seals 125 to 10 bpm",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Cold Water Slows Your Heart #shorts",
+   "url": "https://www.youtube.com/shorts/BfIolQ3Kt40"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "Why snowflakes have six sides",
+   "premise": "water molecules freeze into hexagonal rings; a flake starts on a dust speck, falls 10 min to over an hour, temperature and humidity shape its arms, ~a quintillion molecules, odds of two identical flakes virtually zero",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Why Do Snowflakes Have Six Sides? #shorts",
+   "url": "https://www.youtube.com/shorts/kKFRUv-_R64"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "Why ice floats",
+   "premise": "ice cube in a glass, molecule spacing and density, then a pond and the glass callback",
+   "example": "Ice cube in a glass; molecule spacing and density; pond, then glass callback",
+   "sources": [],
+   "status": "published",
+   "title": "Why Does Ice Float? The Clue Is Inside the Cube. #shorts",
+   "url": "https://www.youtube.com/shorts/quDC7th-6eI"
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "Why a spoon flips your face",
+   "premise": "distance-dependent reflection in the spoon's bowl, then the convex back",
+   "example": "Reflection in the spoon's bowl changes with distance; then the convex back",
+   "sources": [],
+   "status": "published",
+   "title": "Why Does a Spoon Flip Your Face? #shorts",
+   "url": "https://www.youtube.com/shorts/KyLZ2zAehyI"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Earth's quasi-moon Kamo'oalewa",
+   "premise": "orbits the Sun alongside Earth so it seems to circle us, companion for over a century, spins every ~28 min, may be a chunk of our Moon; China's Tianwen-2 touched down and sampled it Dec 5, 2026",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "Earth Has a Secret Second Moon? #shorts",
+   "url": "https://www.youtube.com/shorts/-tMahffkaHw"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Wisdom the Laysan albatross, world's oldest known wild bird",
+   "premise": "ringed on Midway in 1956 by Chandler Robbins, who found her again decades later and lived to 98; at least 75 now, millions of miles flown, back in Dec 2026 with a new mate",
+   "example": "",
+   "sources": [],
+   "status": "published",
+   "title": "This Bird Outlived the Man Who Tagged Her #shorts",
+   "url": "https://www.youtube.com/shorts/AivRdxgnQFY"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why metal feels colder than wood",
+   "premise": "Same temperature; your hand feels how fast heat leaves, and metal carries heat far better than wood",
+   "example": "Hand on an aluminum pan and a wooden board; thermometers agree; ice cube race, the pan melts it first; pan as a heat thief",
+   "sources": [
+    "Exploratorium Cold Metal",
+    "APS Getting warmer, getting colder",
+    "HyperPhysics conductivity table"
+   ],
+   "status": "review",
+   "title": "Why Does This Cold Pan Melt Ice Faster? #shorts (29 s recut; a 48 s first version is also private)",
+   "url": "https://www.youtube.com/shorts/STMKLGFTlXA (private, for review)",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why you can't tickle yourself",
+   "premise": "your brain predicts your own touch and turns the feeling down; a small delay makes it ticklier",
+   "example": "Feather on own ribs, then someone else's hand; tickling machine with a delay",
+   "sources": [],
+   "status": "review",
+   "title": "Why You Can’t Tickle Yourself",
+   "url": "",
+   "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why a chip bag is half empty",
+   "premise": "the puffy bag cushions the chips; nitrogen replaces much of the oxygen so oils go stale slower",
+   "example": "Flat bag and puffy bag get squashed; compare the weight on two labels",
+   "sources": [],
+   "status": "review",
+   "title": "Why Is Your Chip Bag Half Empty?",
+   "url": "",
+   "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why mosquitoes always pick you",
+   "premise": "breath trail, then skin smell; favorites tended to have more of certain skin chemicals",
+   "example": "Two friends in a backyard; scent test with two people's socks; served as dinner",
+   "sources": [],
+   "status": "review",
+   "title": "Why Do Mosquitoes Always Pick You?",
+   "url": "",
+   "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why your arm goes dead in bed",
+   "premise": "pressure on a nerve interrupts its signals; pins and needles as feeling returns",
+   "example": "Waking with a rubber arm; nerve as a wire being pressed",
+   "sources": [],
+   "status": "review",
+   "title": "Why Does Your Arm Go Dead in Bed?",
+   "url": "",
+   "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why you forget why you walked into a room",
+   "premise": "the brain keeps scenes, a doorway can act like a cut; studies disagree on how strong it is",
+   "example": "Kitchen and scissors, film strip, viewer memory test at the end",
+   "sources": [],
+   "status": "review",
+   "title": "Why Did You Walk Into This Room?",
+   "url": "",
+   "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Why fingers wrinkle in the shower",
+   "premise": "nerves signal, tiny blood vessels narrow, less volume under the skin so it folds; grip benefit is disputed",
+   "example": "Wrinkly fingertips in the shower; a sleeve with less arm in it; wet soap",
+   "sources": [],
+   "status": "review",
+   "title": "Why Do Fingers Wrinkle in the Shower?",
+   "url": "",
+   "note": "the user's own reel (made with Codex); the user uploads and schedules it himself"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "Why your voice sounds weird in recordings",
+   "premise": "you hear yourself through the air and through your skull bones; bone adds deep sound; a recording has only the air part, so it is closer to what others hear",
+   "example": "Deep HELLO (in your head) against thin hello (on video); plug-your-ears hello test; see-through head; phone without the bone part; Mom loves the thin one",
+   "sources": [
+    "University of Tokyo, Why does your own voice sound strange when you hear it played back?, u-tokyo.ac.jp/focus/en/features/z1304_00237.html: you hear yourself through air and bone; a recording is air sound only, which is what other people hear; you still hear yourself through bone with ears covered",
+    "Scientific American, scientificamerican.com/article/why-does-my-voice-sound-different: the head enhances deeper, lower vibrations; a recording drops the bone path",
+    "WHYY / physicist William Hartmann, whyy.org/segments/why-do-our-recorded-voices-sound-strange-to-us: boost in low frequencies that only you get when you listen to yourself",
+    "The Conversation in Popular Science, popsci.com/science/why-your-voice-sounds-weird-on-recordings: recorded voice can sound thinner and higher; we may sound more like the recording to others",
+    "Frontiers for Young Minds 2025, kids.frontiersin.org/articles/10.3389/frym.2025.1480846: only the air part is recorded; microphones and speakers also change it a little (so the script says 'closer to' and 'pretty much')",
+    "Royal Society Open Science 2023, pmc.ncbi.nlm.nih.gov/articles/PMC9929504: own voice travels through the skull; we hear it as lower",
+    "ETS Montreal, etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect: with ears plugged your voice sounds more booming"
+   ],
+   "status": "published",
+   "title": "Why Do You Sound So Weird in Videos? #shorts",
+   "url": "https://www.youtube.com/shorts/fRwFktzdllU",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "Why yawns spread (contagious yawning)",
+   "premise": "trying to hold a yawn in can make you want it more (one study, 36 adults); chimps and maybe dogs catch yawns; nobody knows for sure why",
+   "example": "The yawn is a sleepy lavender puff that hops from face to face on a couch at night; hero tries to hold it in; the word YAWN yawns",
+   "sources": [
+    "University of Nottingham press release, 31 Aug 2017, nottingham.ac.uk/news/pressreleases/2017/august/yawning-why-is-it-so-contagious-and-why-should-it-matter.aspx (study in Current Biology): 36 adults; 'our urge to yawn is increased if we are instructed to resist yawning'; chimpanzees and dogs do it too; suggests an automatic reflex in the brain's movement area (so the script says 'one idea')",
+    "TIME, time.com/4923855/resisting-urge-to-yawn: same study; people told to resist had fewer full yawns, more stifled yawns and stronger urges (so the script says 'want it more', not 'yawn more')",
+    "Robert Provine, Yawning, American Scientist 2005, americanscientist.org/sites/americanscientist.org/files/200510314450_646.pdf: 55% yawned while watching yawn videos; 30% of people who read about yawning for 5 minutes yawned, against 11% who read about hiccups",
+    "National Geographic, nationalgeographic.com/science/article/dogs-catch-yawns-from-humans: 21 of 29 dogs yawned after a person yawned; chimps catch yawns too",
+    "Scientific American, scientificamerican.com/blog/thoughtful-animal/searching-for-the-social-in-contagious-yawning: not every dog study found it (so the script says 'may'); the reason is still debated",
+    "University of Washington, faculty.washington.edu/chudler/yawnc.html: 'the reason why yawns are catching is unknown'"
+   ],
+   "status": "published",
+   "title": "Try Not to Yawn Before This Ends #shorts",
+   "url": "https://www.youtube.com/shorts/BBa2VtMZieo",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "What if your brain stopped filtering out boring signals",
+   "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
+   "example": "nose, socks, tongue, noise, eye-movement blur, the eye's own blood vessels, a friend's voice, a text; brain as a cleaner; callback to the nose",
+   "sources": [
+    "Live Science, Why don't you usually see your nose? (Michael Webster, Univ. of Nevada, Reno): livescience.com/health/why-dont-you-usually-see-your-nose - you can see your nose, you are just not aware of it; your eye's own blood vessels are cancelled out, 'like seeing the world through dead branches'",
+    "Indiana Public Media, A Moment of Science, Saccadic suppression: indianapublicmedia.org/amomentofscience/saccadic-suppression - vision is suppressed before and during fast eye movements, so the world looks steady",
+    "PBS, Why You Can't Smell Yourself (sensory adaptation, clothes on skin): pbs.org/video/why-you-cant-smell-yourself-r2pmcm"
+   ],
+   "status": "review",
+   "title": "Your Brain Just Stopped Ignoring Things #shorts",
+   "url": "https://www.youtube.com/shorts/hyApXDqtJRk",
+   "format_test": "it-just-stopped",
+   "note": "scheduled in YouTube: public at 9:00 PM IST 16 Dec. New 55-58 s format test, series \"It Just Stopped\"."
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "What if you could not blink",
+   "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
+   "example": "sting, tears that run, missed blinks, dust, wind, shampoo, night, dry cornea; blink counter 15,000 a day; car wash",
+   "sources": [
+    "Cleveland Clinic, Blinking: my.clevelandclinic.org/health/articles/blinking - 14 to 17 blinks a minute, about 13,440 to 16,320 a day awake",
+    "EyeWiki (American Academy of Ophthalmology), Exposure Keratopathy: eyewiki.aao.org/Exposure_Keratopathy - ulcers, infection and scarring when eyes can't close",
+    "StatPearls, Assessment of the Watery Eye: reflex tearing from corneal exposure",
+    "British Journal of Ophthalmology 2002, 10.1136/bjo.86.4.479: between blinks the tear film thins and may break up; a blink restores it"
+   ],
+   "status": "review",
+   "title": "Your Eyelids Just Quit. Now What? #shorts",
+   "url": "https://www.youtube.com/shorts/V6TjgO6RRAY",
+   "format_test": "it-just-stopped",
+   "note": "scheduled in YouTube: public at 10:30 PM IST 16 Dec. New 55-58 s format test, series \"It Just Stopped\"."
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "What if your mouth stopped making saliva",
+   "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse",
+   "example": "cracker dust, stuck food, no taste, stuck tongue, water loop, breath, 3 a.m. lips, teeth; six cups a day",
+   "sources": [
+    "Cleveland Clinic, Saliva: my.clevelandclinic.org/health/body/saliva - 0.5 to 1.5 liters (2 to 6.3 cups) a day; swallowing would be almost impossible without moisture",
+    "EUFIC, Saliva: eufic.org/en/healthy-living/article/saliva-more-than-just-water-in-your-mouth - taste needs food dissolved in saliva",
+    "NIH News in Health, Spit Happens: newsinhealth.nih.gov/2024/01/spit-happens - blocks germs, protects teeth, talking needs moisture",
+    "BDJ Team 2015 (Nature), dry mouth: trouble speaking, tasting, swallowing, progressing to tooth decay"
+   ],
+   "status": "review",
+   "title": "Your Spit Just Stopped. Big Problem. #shorts",
+   "url": "https://www.youtube.com/shorts/F1irviDS6M4",
+   "format_test": "it-just-stopped",
+   "note": "scheduled in YouTube: public at 12:00 AM IST 17 Dec. New 55-58 s format test, series \"It Just Stopped\"."
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "Why a song gets stuck in your head (earworms)",
+   "premise": "only a tiny piece of a song loops in your head; chewing gum can help",
+   "example": "a pink note that rides the hero's head; Wobbly Waffle, a made-up singing waffle; gum quiets the stage in his head; nine of ten people in theater seats; callback to the note",
+   "sources": [
+    "Cleveland Clinic (2025), health.clevelandclinic.org/songs-get-stuck-head: 'Most earworms are just a portion of a song running 15 to 30 seconds'; nearly 90% of people in one study get them at least once a week; chewing gum can reduce musical thoughts by interfering with verbal memory; hard to pinpoint exactly what starts one",
+    "Harvard Gazette (2021), news.harvard.edu/gazette/story/2021/12/harvard-scientist-on-why-that-song-is-stuck-in-your-head: a looped piece of music, 'usually about 20 seconds long'",
+    "University of Reading study (Beaman et al., 2015) via ScienceDaily, sciencedaily.com/releases/2015/04/150428082010.htm: three experiments; 'gum-chewing reduced the number of times the tune was consciously experienced'; chewing is like the silent inner voice; tapping helped less",
+    "The Conversation in ScienceAlert (2025), sciencealert.com/why-do-songs-get-stuck-in-your-head-a-psychologist-explains-earworms: Finnish study, more than 90% get earworms at least weekly; British researchers: gum uses the same muscles as the inner voice. Sources disagree on playing the whole song, so it is left out"
+   ],
+   "status": "published",
+   "retention_test": true,
+   "title": "Ugh, Why Is That Song Stuck in Your Head? #shorts",
+   "url": "https://www.youtube.com/shorts/T2bsWHyYAgg"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "What if you could not burp",
+   "premise": "series 'It Just Stopped': a normal thing stops working and it gets worse; gas wants out of your throat and can't, so it gurgles and leaves by the other door",
+   "example": "a burp dies behind a CLOSED sign; soda gas as green buddies banging on a grumpy throat gate; frog in the throat; BLORP in a quiet meeting, blames the chair; burger, balloon belly, flying button; BACK DOOR, elevator with six people; the dog moves out; one can fills three cans",
+   "sources": [
+    "Yale Medicine, R-CPD / No-Burp Syndrome: yalemedicine.org/conditions/retrograde-cricopharyngeus-dysfunction-r-cpdno-burp-syndrome - a muscle at the top of the food pipe 'does not open to allow air to exit'; 'loud gurgling noises from the neck and chest'; 'with each bite of food and sip of a beverage, some air also gets swallowed'; doctors and researchers don't know the cause",
+    "Cleveland Clinic, RCPD: health.clevelandclinic.org/rcpd-retrograde-cricopharyngeus-dysfunction - loud gurgling from chest and lower neck, swollen belly, farting a lot; exact cause unknown",
+    "Johns Hopkins Medicine (Jan 2025), No-Burp Syndrome: hopkinsmedicine.org/news/articles/2025/01/no-burp-syndrome-bringing-back-the-burp - patients embarrassed because other people could hear the noises",
+    "Harvard Health, Letting the air out: health.harvard.edu/staying-healthy/letting-the-air-out - the trapped gas leaves the other way, often a lot; eating fast makes you gulp more air",
+    "Live Science on a 199-person survey (Neurogastroenterology & Motility 2023): livescience.com/health/viruses-infections-disease/no-burp-syndrome-causes-causes-flatulence-awkward-gurgling - around 90% report gurgling or a lot of gas",
+    "University of Florida IFAS, FS379: ask.ifas.ufl.edu/publication/FS379 - most soft drinks hold 3 to 3.5 times their own volume of gas; a Coca-Cola letter quoted at hypertextbook.com/facts/2000/SeemaMeraj.shtml says 3.7 (so the script says 'about three cans')"
+   ],
+   "status": "published",
+   "title": "Your Burps Just Quit. Uh-Oh. #shorts",
+   "url": "https://www.youtube.com/shorts/Z0uZiCHRDFo",
+   "format_test": "it-just-stopped",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "Why one side of your nose is often blocked (the nasal cycle)",
+   "premise": "your nose often takes turns: one side swells a bit and lets less air through, the other opens, and they swap every few hours without you noticing",
+   "example": "frame 0: one huge nose, left nostril pulls in air, right one puffed shut; a racing wall clock; on 'OTHER' the swelling jumps sides (SWITCHED!); nose ping-pongs while the hero gasps; extreme close-up of one nostril puffing up; thin trickle (LESS AIR) and a wide-open side; hero on his phone, no idea; an air meter that stays full while the sides swap; night, hero on a pillow, the nose turned sideways and the LOW SIDE swells; callback sniff; LEFT? RIGHT?",
+   "sources": [
+    "Cleveland Clinic, Why Do I Sometimes Get Stuffy in One Nostril? (Oct 2023), health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril: 'every four to six hours, one side of the nose becomes more congested, and the other side decongests'; the turbinates 'swell and shrink alternately in each nostril'; 'you shouldn't even notice'; stuffiness in the nostril facing down on the pillow when you sleep on your side is common",
+    "Live Science, livescience.com/breathing-nose-sides: 'one nostril becomes congested and thus contributes less to airflow, while the other becomes decongested'; switches about every 2 hours (small 2016 PLOS One study); lying on your right side, gravity makes the lower (right) nostril more congested; 'No one is sure why the nasal cycle occurs'",
+    "UTMB Health, Little-known nose facts (2018), utmb.edu/mdnews/podcast/episode/little-known-nose-facts: 'your body knows to switch to the other nostril every few hours'; controlled by the autonomic nervous system; the body sends more blood to tissue in the nose to make it bigger",
+    "Hasegawa & Kern, The human nasal cycle, Mayo Clinic Proceedings 1977, pubmed.ncbi.nlm.nih.gov/609283/: 72% of 50 subjects had a clear nasal cycle (so the script says 'often' and 'may'); people are not usually aware of it 'because the total nasal resistance usually remains fairly constant'",
+    "The Conversation via ScienceAlert (Mar 2026), sciencealert.com/one-nostril-is-more-dominant-than-the-other-heres-why: switch 'as frequently as every two hours while we're awake', less often asleep; automatic; more blood flow to the nose's vessels on the blocked side; some people have no nasal cycle; when you lie down, blood pools in the nose tissue and the nostril nearest the pillow gets more",
+    "Timing differs between sources (2 h to 6 h), so the script says 'a few hours'"
+   ],
+   "status": "published",
+   "title": "Breathe In. One Side Is Blocked, Right? #shorts",
+   "url": "https://www.youtube.com/shorts/SXIrV7eSznU",
+   "retention_test": true,
+   "opening": "object"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "Why you jerk awake while falling asleep (hypnic jerk / sleep start)",
+   "premise": "you are almost asleep, feel like you fall, and your whole body jumps; most people get it, it is normally harmless, more likely when very tired, stressed or after coffee; the cause is not proven",
+   "example": "frame 0: the hero on his back in bed, sleepy, z's rising; the bed drops into the dark and he jolts with hands up on FALL; side view: the bed with a calm face never moved; head close-up: a BANG burst, then a white flash and sparkles; 10 little beds, 7 jump ('7 IN 10'); shrug; ONE IDEA: he goes floppy; he tumbles through a sky (the dream); SNAP back in bed; thumbs-up 'normal', droopy 'tired', facepalm 'stressed', a jittery coffee mug; 'ARM? LEG?' pills; eyes close again = frame 0 (loop)",
+   "sources": [
+    "sleepfoundation.org/parasomnias/hypnic-jerks",
+    "livescience.com/39225-why-people-twitch-falling-asleep.html",
+    "rnz.co.nz (hypnic jerk explainer)",
+    "time.com/5008693/sleep-start-hypnic-jerk/"
+   ],
+   "status": "published",
+   "slot": "evening",
+   "retention_test": true,
+   "title": "Why You Jerk Awake Just as You Fall Asleep #shorts",
+   "url": "https://www.youtube.com/shorts/MuLeC_67RgQ",
+   "viral_check": 7
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "Why onions make you cry (the onion sprays you)",
+   "premise": "cutting presses the onion's skin layers until they burst: tiny drops shoot out much faster than the knife moves and carry an eye-stinging chemical; a sharp knife and slow cuts make fewer drops",
+   "example": "frame 0: a big angry onion with a knife sunk in its top, a mist of drops already flying at the camera and growing; the hero's face as drops zip past; a race lane: a creeping knife vs a drop lapping it, 40× FASTER; cut-side half onion with its outer layer's cells squashing under the knife; the same knife on a straining water balloon; POP! the skin breaks and a spray jumps out; onion on the board, mist fountain up to the hero's face, 2 FT arrow; green drops drift into his eyes, STING!; crying waterfalls while the onion laughs; SHARP + SLOW knife glides down; DULL vs SHARP side by side (lots of fast drops vs a few slow ones); 'is your knife sharp?' with a '?'; the knife comes down again = frame 0 (loop)",
+   "sources": [
+    "news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
+    "arxiv.org/abs/2505.06016 (Wu et al., PNAS 2025 preprint)",
+    "physicsworld.com/a/the-physics-behind-why-cutting-onions-makes-us-cry/",
+    "loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+   ],
+   "status": "published",
+   "slot": "morning",
+   "viral_check": 7,
+   "title": "Why Onions Make You Cry: They Shoot You #shorts",
+   "url": "https://www.youtube.com/shorts/nU-fTXYhlMM",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "What if your snot stopped (series It Just Stopped)",
+   "premise": "one day with no snot: you can't smell (smells must soak into snot to reach your smell sensors), dust and germs fly straight in (snot is the sticky trap), the inside of your nose burns and itches when dry; your airways make over a quart of this slime a day and you swallow it without noticing",
+   "example": "frame 0: a big tissue at his nose (honk) comes away DRY; he sniffs a smiling rose: nothing, petals sucked off; inside the nose: smell puffs sink into a slime floor and wake a sensor, then bounce off a dry cracked floor (NO SMELL); TRY IT: sniff your sleeve; shaking a rug, dust bunnies slide WHEE through a dry nose vs stuck in slime (TRAP); snow wind, red glowing nose (OW), sandpaper buddy, slime makes it WET; bus sneeze, germs fly at the camera and up his nose vs caught in a slime NET; itchy night, clock to 3 am; quick guess, a quart jug fills (1 QUART+), gulp; smells he'd miss (rose, cookie, pizza, rain); 'Gross? Sure. Until the day...' and the tissue rises back = frame 0",
+   "sources": [
+    "opentext.uoregon.edu/neurobiology/chapter/olfactory-system/",
+    "scientificamerican.com/article/colds-bring-lots-of-snot-but-just-how-much",
+    "livescience.com/54745-why-do-i-have-so-much-snot.html",
+    "face.meei.harvard.edu/dry-nasal-passages",
+    "allergyasthmanetwork.org/news/your-nose-the-ultimate-air-cleaner/"
+   ],
+   "status": "published",
+   "slot": "evening",
+   "series": "it-just-stopped",
+   "viral_check": 6,
+   "title": "Why You Need Snot: Your Snot Just Stopped #shorts",
+   "url": "https://www.youtube.com/shorts/f25pbQwfRGc",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "Why your stomach growls (the cleaning wave)",
+   "premise": "growling is not only hunger: when you haven't eaten for a while your gut runs a squeezing cleaning wave that sweeps leftovers and germs along; gas and liquid squeezed through make the noise; it can come from the small intestine too and can happen after eating; eating stops the wave",
+   "example": "a growl in a silent library; the stomach grabs a broom; inside the gut a squeeze ring sweeps crumbs and germs, air bubbles go GLUG GLUG; a zoom lens shows the curly gut lower down growling; a sandwich bite makes the stomach drop the broom",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+    "https://time.com/3966643/stomach-growling/"
+   ],
+   "status": "published",
+   "slug": "stomach-growl",
+   "title": "Why Your Stomach Growls: It's Cleaning #shorts",
+   "url": "https://www.youtube.com/shorts/lL2c0Y1X93A",
+   "retention_test": true,
+   "viral_check": 6,
+   "route": "github uploader"
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "Why we hiccup (the throat door slams)",
+   "premise": "a hiccup is a big muscle under your lungs kicking by itself; you gulp air and a flap in your throat slams shut, which is the hic sound; you did it in the womb from about nine weeks; soda, a big meal or excitement can start it; most stop in minutes, the record is 68 years; nobody knows for sure why we have them",
+   "example": "frame 0: huge face mid-HIC, water jumps out of his glass; a little door in his throat slams; a baby doodle hiccups inside a round belly-bubble; the floor muscle under two lung balloons kicks; soda/meal/party icons; an old farmer with a calendar flipping to 68 YEARS",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+    "https://www.eurekalert.org/news-releases/563888",
+    "https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877",
+    "https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/hiccups"
+   ],
+   "status": "published",
+   "slug": "hiccup-door",
+   "retention_test": true,
+   "viral_check": 7,
+   "title": "Why Do We Hiccup? Your Throat Slams a Door #shorts",
+   "url": "https://www.youtube.com/shorts/POcW-uxmpE0",
+   "route": "github uploader"
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "Why you get brain freeze (pain at the wrong address)",
+   "premise": "something cold touches the roof of your mouth; tiny blood vessels tighten, then open fast; that sets off a pain signal in a nerve that also reaches the forehead, so the forehead hurts, not the mouth; best theory so far; pressing your tongue up there warms the spot",
+   "example": "a giant ice cream bite and an ice block round his head; inside a pink mouth cave; try it: push your tongue up; blood tubes with faces squeeze, then pop wide; an alarm with a wire to the forehead; a PAIN parcel at the wrong door; ice cream or slushie",
+   "sources": [
+    "https://www.hopkinsmedicine.org/health/articles-and-answers/wellbeing/how-to-ease-brain-freeze",
+    "https://my.clevelandclinic.org/health/diseases/21478-brain-freeze",
+    "https://www.eurekalert.org/news-releases/816505"
+   ],
+   "status": "published",
+   "slug": "brain-freeze",
+   "slot": "morning",
+   "retention_test": true,
+   "viral_check": 6,
+   "title": "Why Do You Get Brain Freeze? It's Your Mouth #shorts",
+   "url": "https://www.youtube.com/shorts/UCrhlaDqJck",
+   "route": "github uploader"
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "What if you lost your voice (series It Just Stopped)",
+   "premise": "your voice quits for a day; hand on your throat and say zzzz to feel the buzz; two tiny flaps in your throat buzz to make your voice; a cold or yelling can puff them up so they can't buzz; they buzz over a hundred times a second when you talk",
+   "example": "frame 0: huge yelling face with an EMPTY bubble, red X on 'quit'; backyard dog steals a sandwich and eats it staring at you; a hand on his throat, z's fly out; two cute flaps in a throat tube buzz, then puff up red; drive-through speaker can't hear; fish sandwich; breathing at the boss on the phone; germ and yell bolts puff the flaps; silent scream at a giant cute spider; 1 SEC stopwatch with 100+; morning cheer; phone with three contacts; yelling HI! all day back to frame 0",
+   "sources": [
+    "Cleveland Clinic, Losing Your Voice? What's Going On (Mar 2025), health.clevelandclinic.org/losing-your-voice-whats-going-on-in-your-body: laryngitis is 'when the tissue covering your vocal cords becomes inflamed or swollen' and can mean 'not have a voice at all'; causes include colds and 'Talking loudly, yelling or cheering'; it usually clears 'in a week or two'",
+    "University of Minnesota Lions Voice Clinic, Physiology, med.umn.edu/ent/patient-care/lions-voice-clinic/about-the-voice/how-it-works/physiology: 'The air makes the vocal folds vibrate'; men average about 115 Hz and women about 200 Hz in conversation",
+    "Weill Cornell Voice Center, Normal Voice Function, voice.weill.cornell.edu/voice-evaluation/normal-voice-function: two folds ('a pair of pliable shelves of tissue'); they 'vibrate in excess of 100 times per second during voicing'; 'Hoarseness is the result of irregularity of mucosal vibration'",
+    "The Voice Foundation, Understanding Voice Production, voicefoundation.org/health-science/voice-disorders/anatomy-physiology-of-voice-production/understanding-voice-production/: 110 cycles per second (men), 180-220 (women); swelling of the folds produces hoarseness",
+    "Essentials of Linguistics, 2.2 How Humans Produce Speech, open.maricopa.edu/essentialsoflinguistics/chapter/2-2-how-humans-produce-speech/: 'You can feel your larynx vibrate on \"ZZZZZ\" but not on \"SSSSS\"' with a hand on the front of the larynx",
+    "UNC, Some low-tech means of observing your articulators, users.castle.unc.edu/~moreton/Materials/Observing.html: 'Put your left hand on your throat ... [ssssssssss zzzzzzzz]'"
+   ],
+   "status": "published",
+   "slug": "voice-quit",
+   "slot": "evening",
+   "series": "it-just-stopped",
+   "viral_check": 7,
+   "note": "planned by the 21 Dec evening run, which stopped before making it (nothing uploaded); taken again by the 22 Dec evening run",
+   "title": "What If You Lost Your Voice for a Day? #shorts",
+   "url": "https://www.youtube.com/shorts/jSDu4IeOKiQ",
+   "route": "github uploader",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Why your knuckles crack (and why the same one won't crack again for about 20 minutes)",
+   "premise": "you crack a knuckle and try again: nothing; pulling the joint opens a gap in the slippery joint juice and gas comes out as a bubble with a pop; scientists filmed it in an MRI; the joint needs about 20 minutes to reset, but the knuckle next to it is ready",
+   "example": "frame 0: a giant hand with a knuckle mid-CRACK; the second try does nothing (a sad dud); a 20-minute timer; a see-through knuckle on the real hand: juice, gap, bubble POP; a scanner shot of a finger; the next knuckle 'loaded'; which knuckle first?",
+   "sources": [
+    "pmc.ncbi.nlm.nih.gov/articles/PMC4398549 (Kawchuk et al., PLoS ONE 2015)",
+    "ualberta.ca (Pull my finger, 2015)",
+    "cedars-sinai.org (Ask a Doc: Is knuckle cracking bad?)",
+    "discovermagazine.com (Why do knuckles crack, 2018)",
+    "health.harvard.edu (Knuckle cracking: annoying and harmful?)"
+   ],
+   "status": "published",
+   "slug": "knuckle-reload",
+   "slot": "morning",
+   "series": null,
+   "viral_check": 7,
+   "title": "Why Do Knuckles Crack? Now Try It Twice #shorts",
+   "url": "https://www.youtube.com/shorts/CfLzZBK4kQw",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Why your ears pop (swallow and hear a tiny click: the tube from the back of your nose to your ear opens)",
+   "premise": "swallow now and you may hear a click; a tiny tube from the back of your nose to your middle ear stays shut and pops open for a moment when you swallow, yawn or chew, letting air in or out so the pressure on both sides of your eardrum stays the same; on a plane the air pressure changes fast, the tube stays shut, the eardrum gets pushed and sounds go muffled until a big swallow pops it",
+   "example": "frame 0: one big hero face, cheeks puffed mid-gulp, a CLICK star at his ear; a secret door with a face swings open; see-through head with a tunnel from the chin to the ear; the door asleep, SHUT; a glass gulp pops the door open; air puffs slide to a smiling eardrum, CLICK; plane window, AIR gauge, FAST; the door strains; the eardrum caves in; the attendant's voice fades; one big gulp, POP, cheer; gum or yawn?; back to the frame-0 face",
+   "sources": [
+    "mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "health.clevelandclinic.org/how-to-pop-your-ears/",
+    "popsci.com/science/why-do-ears-pop-on-plane/",
+    "webmd.com/a-to-z-guides/eustachian-tubes-what-to-know",
+    "med.stanford.edu/ohns/OHNS-healthcare/earinstitute/conditions-we-treat/eustachian-tube-dysfunction.html"
+   ],
+   "status": "published",
+   "slug": "ears-pop",
+   "slot": "morning",
+   "series": null,
+   "viral_check": 7,
+   "title": "Why Do Your Ears Pop? Swallow Right Now #shorts",
+   "url": "https://www.youtube.com/shorts/UH8244WCTKg",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Why hitting your funny bone zaps your pinky (it is a nerve, the ulnar nerve, not a bone)",
+   "premise": "you bump your elbow and your PINKY zings; the funny bone is a big nerve that runs through a groove on the inside of your elbow under only a thin layer of skin; a bump squeezes it against the bone; that nerve carries feeling from your pinky and half your ring finger, so your brain feels the hit out there; harmless, gone in minutes",
+   "example": "frame 0: a big doodle arm, the elbow slamming a cheeky table corner, BONK!, the pinky gold with a shocked face and zaps; a big hand, ZING!; a smiling bone crossed out, NOT A BONE; see-through arm, a gold wire shoots shoulder to pinky, WIRE; close elbow, NERVE, a light runs along it; cross-section: the wire in a groove of the bone, JUST SKIN on top; a table corner drops, the wire squashes dizzy, SQUISH!; the pinky and half the ring finger light up and a light runs up the wire; hero thinks, a dashed path to his hand, OUCH! on the pinky; a second hand touches the bump inside the elbow, TRY IT; the wire peeks out from behind the bump with a sneaky face; a stopwatch, MIN, the pinky calms down; a door, a chair and a table corner with cheeky faces; the arm swings back down to the frame-0 picture",
+   "sources": [
+    "my.clevelandclinic.org/health/body/21664-ulnar-nerve",
+    "houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much",
+    "livescience.com/32215-what-is-the-funny-bone.html",
+    "vitalrecord.tamu.edu/hit-your-funny-bone"
+   ],
+   "status": "published",
+   "slug": "funny-bone-zap",
+   "slot": "evening",
+   "series": null,
+   "viral_check": 6,
+   "title": "Why Does Hitting Your Funny Bone Zap Your Pinky? #shorts",
+   "url": "https://www.youtube.com/shorts/owvYCKV-F2E",
+   "retention_test": true,
+   "opening": "object",
+   "test": "simple-first-second",
+   "voice": "ElevenLabs Mike Mills (take 2)"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Why you can't lift your ring finger when your middle finger is folded (juncturae tendinum, shared extensor muscle)",
+   "premise": "fold your middle finger under and your pointer and pinky lift but your ring finger won't; little straps tie the ring finger's lifting cord to the middle and pinky cords, so the folded middle finger drags it down; one forearm muscle pulls all four cords, and the pointer and pinky have an extra muscle of their own, the ring finger has none",
+   "example": "frame 0: a giant hand standing on its fingertips on a wooden table, the middle finger folded under, the ring finger straining with a face and sweat, STUCK tag; the hero grins a thumbs-up (try it); the middle finger folds under, FOLD; pointer and pinky pop up with green checks; tight on the ring finger, red X on NOTHING; the hero arms crossed (not weak); a rope ties the ring finger to its neighbours; x-ray hand with four cords, gold straps grow from the ring cord (STRAPS); the middle folds and its cord turns orange, arrow down; the straps snap tight and drag the ring finger; the forearm: ONE pink muscle with a face pulls all four cords (1 MUSCLE); gold helper muscles pop on the pointer and pinky sides; an empty dashed spot, 0, for the ring finger; the hero squints (did yours move?); back to the frame-0 hand (loop)",
+   "sources": [
+    "wheelessonline.com/ortho/extensor_digitorum_communis (juncturae from the ring finger to the middle and little finger tendons; limit its independent extension)",
+    "pmc.ncbi.nlm.nih.gov/articles/PMC4461641 (one shared EDC muscle belly for four tendons; juncturae link tendon motion)",
+    "en.wikipedia.org/wiki/Juncturae_tendinum (middle-ring and ring-little bands)",
+    "en.wikipedia.org/wiki/Extensor_indicis_muscle and en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle (extra extensors of the index and little finger)",
+    "archive.imascientist.org.uk (the table test)"
+   ],
+   "status": "published",
+   "slug": "ring-finger-stuck",
+   "slot": "morning",
+   "series": null,
+   "viral_check": 7,
+   "opening": "object",
+   "test": "simple-first-second",
+   "title": "Why Can't You Lift Your Ring Finger? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/EOA3Bb6y5OE",
+   "retention_test": true,
+   "voice": "ElevenLabs Mike Mills (take 1)"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Why you see floaters drifting in your eyes (and why they slide away when you look at them)",
+   "premise": "look at a bright white screen or the sky and tiny squiggles and dots drift by; they are inside your eye: the clear jelly that fills it has tiny clumps that cast shadows on the back of the eye; when you try to look at one your eye moves, the jelly sloshes and the floater slides away; most people have them, usually harmless",
+   "example": "frame 0: one huge hero face, eyes wide and cross-eyed, grey squiggles drifting across it, FLOATING tag; the whole screen goes plain white with a STARE pill (your own floaters show up), one faint squiggle drifts on 'drift'; hero close, eyes creep toward a squiggle and it zips away on 'slides'; hero hold-on beside a little white screen that gets a red X; a giant side-view eyeball with the squiggle inside, IN HERE; the eyeball sits on a wooden snow-globe base with a face and shakes, specks swirl, JELLY; inside the jelly four little clumps with faces; a yellow beam goes in through the front, dark shadows land on the pink back wall, SHADOWS; hero's eyes dart and the squiggles swirl after them, then keep drifting; thumbs-up, MOST PEOPLE, green check on 'harmless'; white screen again, squiggles numbered 1 2 3; hero blinks hard, STILL THERE; back to the frame-0 face on 'Because...' (loop)",
+   "sources": [
+    "nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/floaters (strands of the gel-like vitreous stick together and cast shadows on the retina; they move as your eyes move so they seem to move away; keep drifting when the eyes stop; easiest on white paper or blue sky; most people have floaters)",
+    "mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346 (clumps of collagen fibers in the jelly-like vitreous cast tiny shadows on the retina; dart away when you look at them; plain bright background)",
+    "my.clevelandclinic.org/health/symptoms/14209-eye-floaters-myodesopias (almost always harmless; blinking won't make them go away)",
+    "upmc.com/healthbeat/eye-health/what-are-eye-floaters (most people have floaters; mostly harmless; move when your eyes move)"
+   ],
+   "status": "published",
+   "slug": "eye-floaters",
+   "slot": "evening",
+   "series": null,
+   "viral_check": 7,
+   "opening": "face",
+   "test": "simple-first-second",
+   "voice": "ElevenLabs Mike Mills (take 2)",
+   "title": "Why Do You See Floaters? Stare at This Screen #shorts",
+   "url": "https://www.youtube.com/shorts/sIcjQXaxFzE",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Why you can't hum with your nose pinched",
+   "premise": "hum with your lips shut and pinch your nose: the hum dies; a hum's air leaves through your nose (feel it on a finger under your nose); with the lips shut the nose is the only way out, so pinching traps the air; your throat is a buzzer that runs on air: no air moving, no buzz; keep pinching and open your mouth: the sound comes right back",
+   "example": "frame 0: one huge hero face, fingers pinching his nose, cheeks puffed, a dazed music note that dies (X eyes) and drops on 'DIES'; thumbs-up 'Try it'; hero hums with eyes shut, notes float up, the hand clamps on 'gone' and the notes drop dead; very close, notes pour out of his nostrils, NOSE! tag; a finger under his nose, wind puffs, FEEL IT; a zipper zips his lips, EXIT sign by the nose; the hand clamps, cheeks balloon, TRAPPED; a buzzer with a face on his throat, air arrows rush up through it; arrows fade, buzzer sad, NO AIR, red X; still pinching, mouth pops open; notes burst out of the mouth, BACK!; hero squints, stopwatch '1 SEC?'; shrug 'Mine quit fast'; back to the frame-0 face on 'Because...' (loop)",
+   "sources": [
+    "studysmarter.co.uk/explanations/english/phonetics/nasal-sound/ (a nasal sound is made with a lowered velum, air flows through the nose; [m] is a nasal consonant; hum an [m] and hold your nose closed: the sound stops)",
+    "newt.phys.unsw.edu.au/jw/voice.html (UNSW Voice Acoustics: the energy to start and keep the vocal folds vibrating comes from the air flow through the larynx and the pressure difference across it; lowering the velum connects the nasal pathway)",
+    "grunge.com/1162247 (humming always pushes air through the nose; producing sound requires passing air through the vocal cords)"
+   ],
+   "status": "published",
+   "slug": "hum-nose-pinched",
+   "slot": "morning",
+   "series": null,
+   "viral_check": 6,
+   "follow_up_of": "CfLzZBK4kQw",
+   "opening": "face",
+   "test": "simple-first-second",
+   "voice": "ElevenLabs Mike Mills (take 2)",
+   "title": "Why Can't You Hum While Holding Your Nose? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/f20cgSv0vVc",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Why your shower curtain blows in at you (even with cold water; the spray's sideways whirl)",
+   "premise": "your shower curtain comes at you and sticks to your leg; it happens with cold water too, so it isn't hot air rising; best idea (a 2001 computer model): falling drops drag air down, it curls back and spins in a sideways whirl, the middle of the whirl has lower pressure so the room air pushes the curtain in; fix: weights or magnets at the bottom",
+   "example": "a grinning pink curtain bulges onto the doodle hero in the shower; the knob turns cold and it still comes; a steam cloud HOT AIR? gets a red X; a sideways whirl between the water and the curtain; ROOM AIR shoves it in; a computer and a calendar to day 14; weights and a magnet on the hem",
+   "status": "published",
+   "style": "brainy-goggles",
+   "run": "evening",
+   "sources": [
+    "scientificamerican.com/article/why-does-the-shower-curta/",
+    "npr.org/2006/11/04/6430581/arggh-why-does-the-shower-curtain-attack-me",
+    "popsci.com/why-do-shower-curtains-billow-inward-0/",
+    "discovermagazine.com/the-tornado-in-the-shower-14862"
+   ],
+   "title": "Why Does Your Shower Curtain Attack You? #shorts",
+   "url": "https://www.youtube.com/shorts/5AH61ECYQPw",
+   "retention_test": true,
+   "viral_check": 6
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "Why licking your lips makes them drier (chapped lips)",
+   "premise": "lick your lips and blow on them: cold; the spit dries off fast and leaves the lips drier; spit is made to break down food so it irritates the lips; lips have no oil of their own; so you lick again, a loop",
+   "example": "frame 0: one huge hero face mid-lick over cracked pink lips, a red STOP sign slams in; extreme close: cracks spread on 'drier'; one lick, he blows, frost grows over his lips (COLD!); vapor wisps pull blue water drops out of the lips; three chomping spit drops eat a cracker, then chomp his lip edge; a smiling lip balm tube swipes, a sad spit drop gets a red X; he squints at you while a tally counter clicks; the tongue sneaks out again (loop)",
+   "status": "published",
+   "style": "brainy-goggles",
+   "run": "morning",
+   "sources": [
+    "my.clevelandclinic.org/health/diseases/22005-chapped-lips",
+    "health.clevelandclinic.org/how-to-get-rid-of-chapped-lips/",
+    "healthline.com/health/licking-lips",
+    "livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter",
+    "health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "sites.utexas.edu/think-twice/2019/06/25/does-licking-your-lips-make-them-drier/"
+   ],
+   "viral_check": 6,
+   "title": "Why Does Licking Your Lips Make Them Drier? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/T5_2Ia6xQu0",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "blind-spot",
+   "topic": "Why you have a blind spot in each eye (make a dot vanish; your brain draws over the hole)",
+   "premise": "shut your left eye, stare at the X, bring the phone closer: the red dot vanishes but the line under it stays whole; the spot where your eye's cable to the brain leaves has no seeing cells, so each eye has a hole and the brain paints over it; with both eyes open each eye covers the other's hole",
+   "example": "frame 0: a real test card, X left, a red dot with a face on a line, wobbling; it flickers on 'VANISH'; the hero's head rises behind the card and squeezes his left eye shut; the card comes closer, the dot sweats; on 'Gone' the dot poofs and the line glows whole (NO GAP); a pink brain with a pencil draws the gap shut; a giant eyeball, a black hole pops at its back; a spark runs along the cable from eye to brain; seeing cells with faces line up beside the gap, a 0 pops; the brain's paint roller paints the hole away; two overlapping view circles fill each other's holes; back to the frame-0 card (loop)",
+   "status": "published",
+   "style": "brainy-goggles",
+   "run": "evening",
+   "sources": [
+    "scientificamerican.com/article/mind-the-gap-2008-05/",
+    "physicslabs.colorado.edu/demos/optics/the-eye/the-eye/blind-spot/",
+    "isle.hanover.edu/Ch03Eye/Ch03BlindSpot.html"
+   ],
+   "viral_check": 7,
+   "title": "Find Your Blind Spot: Make This Dot Vanish #shorts",
+   "url": "https://www.youtube.com/shorts/dqtiZxQ-Kas",
+   "retention_test": true
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Why some people can't roll their tongue (it's not just one gene)",
+   "premise": "roll your tongue right now; can't? it's not just genes: identical twins differ, the one-gene scientist was later embarrassed, some people learn it by practice",
+   "example": "frame 0: one huge hero face with his tongue rolled into a tube, eyes on it, a burst on 'tongue'; tongue drops flat + shocked DNA twist on 'NOT'; identical twin heads, SAME pill, one rolls, one can't (sweat); 33 tiny twin pairs, 7 light up, 7 / 33 pill; chalkboard '1 GENE' + MYTH stamp; old 1940 page; facepalm + blush, 1965 pill; practicing at a mirror with a DAY counter; kid head rolls, then the grown-up; ROLLER? tag; back to the frame-0 face (loop)",
+   "sources": [
+    "pbs.org/newshour/science/genetic-myth-textbooks-get-wrong (Sturtevant 1940; Matlock 1952: 7 of 33 identical twin pairs differed; Sturtevant 1965 'I am embarrassed...')",
+    "en.wikipedia.org/wiki/Tongue_rolling (33 pairs, 21% discordant; can be learned by practice, more easily by children, but also by adults)",
+    "sciencefocus.com/the-human-body/tongue-rolling-genetics-myth (disproved in the 1950s by identical-twin studies; practice)"
+   ],
+   "status": "published",
+   "style": "brainy-goggles",
+   "slot": "morning",
+   "slug": "tongue-roll",
+   "run": "morning",
+   "title": "Can You Roll Your Tongue? It's Not Just Genes #shorts",
+   "url": "https://www.youtube.com/shorts/NIQlMtvw6uo",
+   "viral_check": 6,
+   "retention_test": true,
+   "test": "try-in-3s",
+   "opening": "face",
+   "voice": "ElevenLabs Mike Mills x2Mp3WLNhBEjiIBi4a4f",
+   "route": "github uploader"
+  },
+  {
+   "slug": "breath-hot-cold",
+   "topic": "Why your breath feels cold AND warm (blow vs haaa: the fast jet drags in room air)",
+   "status": "published",
+   "date": "2026-12-27",
+   "style": "brainy-goggles",
+   "example": "frame 0: one huge hero face, cheeks puffed, blowing cold puffs onto his own raised hand, frost sparkles; close-up frosty hand, COLD!; mouth wide, haaa, a warm cloud with a face rolls onto the hand; shocked hero + glowing warm puff, WARM!; a cool and a warm puff from one mouth, '=' SAME; sus hero vs a sly cool puff, '?'; three room-air buddies with hitchhiker thumbs, ROOM AIR; side view: a thin fast jet yanks them in; they ride the jet, WHEE!; buddies pile onto a big frosty hand, ROOM AIR, red X by a tiny warm puff; slow haaa cloud, buddies doze; buddies left behind, sad; thumbs-up + warm puff; soup bowl he blows on; snowy window, haaa on his hands; sus hero '?'; back to frame 0 (loop)",
+   "sources": [
+    "sciencefocus.com/science/why-does-blowing-hard-on-our-hands-cool-them-but-just-breathing-on-them-warm-them",
+    "thenakedscientists.com/get-naked/experiments/why-your-breath-sometimes-warm-and-sometimes-cold",
+    "cbsnews.com/pittsburgh/news/hot-and-cold-breath-hey-ray",
+    "sciencetimes.com/articles/62327"
+   ],
+   "title": "Why Is Your Breath Warm AND Cold? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/zCWtekJCXwc",
+   "retention_test": true,
+   "viral_check": 5,
+   "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)"
+  },
+  {
+   "slug": "ears-rumble-muscles",
+   "topic": "Why you hear a rumble when you plug your ears (it's your arm muscles: a steady pull is many tiny tugs)",
+   "status": "published",
+   "date": "2026-12-28",
+   "style": "brainy-goggles",
+   "example": "frame 0: hero in bed at night, blanket to his chin, fists at his ears, zigzag rumble lines, shocked, RUMBLE?; a blood drop shakes its head, red X; zoom on his forearm, it glows, ARM!; a round window shows a pink muscle inside the arm, straining; the muscle fills the frame, sly, starts to jitter, SHAKING; one big pull on a rope, 1 PULL + red X; five tiny fibers tug their ropes in turn, TUG!; stopwatch 1 SEC + 20-30 TUGS; yellow buzz pulses run up the arm; back in bed, happy, BUZZ!; sepia portrait with a top hat and finger in ear, 1810; thought cloud with little wagons rattling over cobbles; sus hero '?'; back to frame 0 (loop)",
+   "sources": [
+    "W. H. Wollaston, Croonian Lecture, Phil. Trans. 100 (1810): jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107209/",
+    "en.wikipedia.org/wiki/Mechanomyogram",
+    "iflscience.com/health-and-medicine/whats-that-rumbling-noise-you-can-sometimes-hear-in-your-head/",
+    "scientificamerican.com/article/muscle-sounds/"
+   ],
+   "viral_check": 5,
+   "title": "Plug Your Ears: Why the Rumble? It's Your Arm #shorts",
+   "url": "https://www.youtube.com/shorts/soqB_KhPL9U",
+   "retention_test": true,
+   "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)"
+  },
+  {
+   "slug": "knee-kick-reflex",
+   "topic": "Why your leg kicks when the doctor taps your knee (the spinal cord shortcut; hook your fingers and the kick gets bigger)",
+   "status": "published",
+   "date": "2026-12-28",
+   "style": "brainy-goggles",
+   "sources": [
+    "docs.backyardbrains.com/Retired/Experiments/Musclekneejerk",
+    "my.clevelandclinic.org/health/diagnostics/deep-tendon-reflexes-dtrs",
+    "msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes"
+   ],
+   "viral_check": 6,
+   "title": "Why Does Your Knee Kick When Tapped? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/_p6gYTB9ZI0",
+   "retention_test": true,
+   "example": "frame 0: one huge doodle leg (blue shorts, teal sneaker) mid-kick on a chair, a cute triangle reflex hammer just tapped, motion lines; close-up knee with a HERE target, tap + kick on 'kneecap'; hero head sus beside a sad ballot box, NO VOTE; route scene: a yellow envelope with a face runs from the knee along a nerve to a bone-block spine (BACK), the hero waits up top (HEAD?), U-turn, the spine yells KICK! and the leg kicks; stopwatches KICK 0.02 s vs the thinking hero 0.17 s; two hooked hands straining apart (PULL); the leg kicks BIGGER!; hero head BUSY, a striped gate on the nerve lifts and the envelope zooms through; hero face 'Did yours kick?' with the hammer; sus 'No?'; back to frame 0 (loop)",
+   "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)",
+   "seconds": 25.7,
+   "test": "try-in-3s",
+   "opening": "object"
+  },
+  {
+   "slug": "finger-sausage",
+   "topic": "Why you see a floating sausage between your fingers (each eye sees the fingers from a different spot; your brain stacks the two pictures)",
+   "status": "published",
+   "date": "2026-12-29",
+   "style": "brainy-goggles",
+   "premise": "hold your pointer fingers tip to tip, look past them at the wall: a little floating finger-sausage appears; close one eye and it's gone",
+   "viral_check": 6,
+   "test": "try-in-3s",
+   "title": "See the Floating Finger Sausage? Try It #shorts",
+   "url": "https://www.youtube.com/shorts/6zl8BhoC4Xk",
+   "retention_test": true,
+   "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f)",
+   "seconds": 28.3,
+   "opening": "object",
+   "sources": [
+    "michaelbach.de/ot/sze-Frankfurter/",
+    "digfir-published.macmillanusa.com/pel3e/asset/ch05/c05_fig22.html",
+    "amagicclassroom.com/uploads/3/4/5/2/34528828/finger_sausage_illusion.pdf",
+    "scientificamerican.com/article/seeing-in-stereo"
+   ],
+   "example": "frame 0: two huge doodle pointer fingers, a pink sausage with a face floating between the tips, burst; hero head behind his hands, tips slide together (ALMOST), on 'past' the fingers blur and the sausage pops up; sausage floats, hero shuts one eye; puff, GONE! pill, empty gap, it pops back; two little cameras over the hero's eyes glare at each other; LEFT / RIGHT cards with blue and orange fingers in different spots; see-through blue and orange copies of the fingers slide APART; a pink brain stacks the two cards; the overlap of the two copies glows and becomes the sausage; hands move away, sausage shrinks (SMALLER, sad); back to frame 0 (loop)"
+  },
+  {
+   "slug": "two-noses",
+   "topic": "Why crossed fingers give you two noses (the Aristotle illusion: your brain still uses the uncrossed finger map)",
+   "status": "published",
+   "date": "2026-12-29",
+   "style": "brainy-goggles",
+   "premise": "cross your middle finger over your pointer and rub your nose tip with both tips: it feels like two noses; uncross and it's one",
+   "viral_check": 6,
+   "test": "try-in-3s",
+   "title": "Why Do You Feel Two Noses? Cross Your Fingers #shorts",
+   "url": "https://www.youtube.com/shorts/VwYwCrGO9nk",
+   "example": "frame 0: a huge crossed hand rising from the bottom, two noses with faces sitting on its fingertips; hero crosses his fingers and rubs his nose; his nose doubles, uncross: one; the two finger sides glow with little faces, 'strangers' looking away; a pencil and a mug each touch one side (2 THINGS); cross: one nose drops into the V; a pink brain counts 1 + 1 = 2 THINGS; the brain dreams of an uncrossed hand; hero laughs with two noses; eyes shut, a pen doubles; back to frame 0",
+   "sources": [
+    "Scientific American, 'Touching Illusions' (scientificamerican.com/article/touching-illusions-2008-05/): 'Cross your left middle finger over your left index finger... close your eyes and place the V formed by the fingers on your nose'; 'many people... report a distinct feeling of having two noses'; 'the only way the left side of your left middle finger will be stimulated simultaneously with the right side of your left index finger is when they are touching two objects. So the brain interprets the tactile experience as \"I must have two noses.\"'",
+    "Hanover College ISLE (Schwartz & Krantz), Aristotle illusion (isle.hanover.edu/Ch14Touch/Ch14Aristotle.html): 'you are touching the outsides of each finger. These sides face away from each other. Usually when they are touched, it is by two different objects'; uncrossed you feel one pen, crossed 'most of you will feel two touches'; it helps to close your eyes",
+    "Illusions Index, Aristotle's Illusion (illusionsindex.org/i/aristotle-s-illusion): cross your fingers and touch a small round object with the inside of the crossed fingers, 'you should feel as if your fingers are touching two objects'; 'The effect is more salient if you close your eyes'; the brain 'assumes' the usual situation; first recorded by Aristotle (384-322 BC)",
+    "Gustavus Adolphus College, Psychological Science blog, 'A Hands-Down Simple Illusion: The Aristotle Illusion' (2020): cross your middle finger over your pointer finger; 'Most people feel two'; 'you may also try crossing your fingers and reaching up to touch your nose'",
+    "Popular Science, head-trip Aristotle illusion (popsci.com/story/science/head-trip-aristotle-illusion): close your eyes and hold your nose or a pen between two crossed fingers; 'The resulting sensation feels like two separate objects'; the brain 'isn't used to the opposite sides of your fingers touching the same thing'",
+    "Indiana Public Media, A Moment of Science, 'Don't believe your fingers': middle finger over the index finger, tips reversed from their normal arrangement; 'Your fingertips may give you the impression that you have two noses'"
+   ],
+   "retention_test": true,
+   "voice": "ElevenLabs Mike Mills – Engaging Social Media (x2Mp3WLNhBEjiIBi4a4f), eleven_v4",
+   "opening": "object"
+  },
+  {
+   "slug": "ears-still-try",
+   "topic": "Why you can't wiggle your ears, but your ear muscles still try (leftover ear muscles twitch toward sounds you notice and work harder when you listen hard)",
+   "status": "published",
+   "date": "2026-12-30",
+   "style": "brainy-goggles",
+   "premise": "try to wiggle your ears: most can't, yet tiny muscles by the ear nearest a sound you notice twitch toward it, and the top one works harder when listening is hard; our animal family lost ear-turning about 25 million years ago but the wiring stayed",
+   "viral_check": 6,
+   "test": "try-in-3s",
+   "title": "Can't Wiggle Your Ears? They Still Try #shorts",
+   "url": "https://www.youtube.com/shorts/N1_EGiCqHXM",
+   "example": "frame 0: one giant ear with a face straining to wiggle (> < eyes, strain lines); ? on 'Can't'; its three muscles light up on 'TRY'; hero head, phone rings on the left, his left ear twitches; close on the ear: the back muscle glows, twitch marks; a dog's ears shoot up (BIG) vs a magnifier on his ear (TINY); old framed picture of a monkey-like critter turning its ears (LONG AGO); 25,000,000 YEARS counter, critter's ears shrink, hero shrugs; a cable from his ear plugged into a wall outlet (STILL ON); whisper speaker, top muscle glows, effort meter fills (HARDER); sensor stickers + monitor spike (GOTCHA); hero wiggles his ears (PARTY TRICK); back to the giant ear",
+   "sources": [
+    "eLife 2020, Strauss et al., Vestigial auriculomotor activity indicates the direction of auditory attention in humans (elifesciences.org/articles/54536) + digest elifesciences.org/digests/54536/perk-up-your-ears",
+    "Frontiers science news 31 Jan 2025 on Schröer et al., Frontiers in Neuroscience, doi 10.3389/fnins.2024.1462507 (frontiersin.org/news/2025/01/31/ear-muscle-wiggling-ears-activates-listening-frontiers-neuroscience)",
+    "EurekAlert news release 1071009",
+    "NPR transcript nx-s1-5277096 (Feb 2025)"
+   ],
+   "retention_test": true,
+   "opening": "object",
+   "seconds": 29.5,
+   "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f), take2",
+   "route": "github uploader"
+  },
+  {
+   "slug": "foot-flips-six",
+   "topic": "Why your foot flips when you draw a 6 (same-side hand and foot lock into the same direction)",
+   "status": "planned",
+   "date": "2026-12-30",
+   "style": "brainy-goggles",
+   "premise": "spin your right foot in circles and draw a 6 with your right hand: the foot flips direction by itself, because the same-side hand and foot like to move the same way and slip back to it",
+   "viral_check": 5,
+   "test": "try-in-3s"
+  }
+ ]
 }
