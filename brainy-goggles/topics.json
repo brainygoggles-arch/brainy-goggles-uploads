@@ -801,6 +801,16 @@
       "retention_test": true,
       "voice": "ElevenLabs Mike Mills – Engaging Social Media (x2Mp3WLNhBEjiIBi4a4f), eleven_v4",
       "opening": "object"
+    },
+    {
+      "slug": "ears-still-try",
+      "topic": "Why you can't wiggle your ears, but your ear muscles still try (leftover ear muscles twitch toward sounds you notice and work harder when you listen hard)",
+      "status": "planned",
+      "date": "2026-12-30",
+      "style": "brainy-goggles",
+      "premise": "try to wiggle your ears: most can't, yet tiny muscles by the ear nearest a sound you notice twitch toward it, and the top one works harder when listening is hard; our animal family lost ear-turning about 25 million years ago but the wiring stayed",
+      "viral_check": 6,
+      "test": "try-in-3s"
     }
   ]
 }

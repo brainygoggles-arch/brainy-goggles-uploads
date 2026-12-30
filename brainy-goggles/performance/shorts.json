@@ -1256,7 +1256,25 @@
         "source": "public count",
         "note": "above the day-1 middle"
       },
-      "final": null
+      "final": {
+        "read": "2026-12-30 (3.96 days), analytics 1-30 Dec",
+        "views": 2366,
+        "engaged": 1392,
+        "engaged_pct": 58.8,
+        "avg_pct": 95.8,
+        "likes": 27,
+        "comments": 0,
+        "shares": 2
+      },
+      "hold": {
+        "1s": 96,
+        "3s": 84,
+        "5s": 78,
+        "8s": 73,
+        "half": 66,
+        "end": 32
+      },
+      "biggest_drop": "19.8-22.3 s: the closing question beat ('Be honest. How many times did you just lick them? Dry lips just beg you to lick again.'); hold 48% -> 32%. Before that the steepest was the opening 0-3 s (100% -> 84%)"
     },
     {
       "id": "dqtiZxQ-Kas",
@@ -1416,7 +1434,14 @@
         "comments": 2,
         "note": "about the early middle (1,229); try-in-3s, object; public count, read 29 Dec 12:56 UTC"
       },
-      "day1": null,
+      "day1": {
+        "age_h": 22.9,
+        "views": 1350,
+        "likes": 7,
+        "comments": 2,
+        "source": "public count",
+        "note": "just above the day-1 middle (1,313); try-in-3s, object; read 30 Dec 00:57 UTC"
+      },
       "final": null
     },
     {
@@ -1430,7 +1455,13 @@
       "series": null,
       "script": "episodes/two-noses",
       "viral_check": 6,
-      "early": null,
+      "early": {
+        "age_h": 10.9,
+        "views": 1084,
+        "likes": 3,
+        "comments": 0,
+        "note": "under the early middle (1,222); try-in-3s, object; public count, read 30 Dec 00:57 UTC"
+      },
       "day1": null,
       "final": null
     }
