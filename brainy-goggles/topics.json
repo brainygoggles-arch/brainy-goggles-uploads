@@ -829,12 +829,27 @@
     {
       "slug": "foot-flips-six",
       "topic": "Why your foot flips when you draw a 6 (same-side hand and foot lock into the same direction)",
-      "status": "planned",
+      "status": "published",
       "date": "2026-12-30",
       "style": "brainy-goggles",
       "premise": "spin your right foot in circles and draw a 6 with your right hand: the foot flips direction by itself, because the same-side hand and foot like to move the same way and slip back to it",
       "viral_check": 5,
-      "test": "try-in-3s"
+      "test": "try-in-3s",
+      "title": "Why Your Foot Flips When You Draw a 6 #shorts",
+      "url": "https://www.youtube.com/shorts/Cmh-56Qospg",
+      "example": "frame 0: the hero's huge shocked face (head only), shaking, eyes dropping; a sly little foot pops up in a red reverse ring on 'DISOBEY'; a big cute foot circling clockwise in a green ring (RIGHT FOOT); a pointing hand traces a red 6 while the foot circles below; on 'FLIPPED' the foot's ring snaps red and reverses, burst; hero glares down while the foot whistles innocently; the hand and the foot slide in and lean together with hearts (BEST BUDDIES); both spin in matching green rings (SAME WAY); a big red 6 with its reverse ring, the foot looks up worried; the foot sweats, then its ring flips to match the 6 (COPYCAT); lab: hero straining, hand green one way, foot red the other (LAB TEST, OPPOSITE); stopwatch races, the foot snaps back to match (SLIPPED BACK); hero points, 'Did yours flip?'; back to the frame-0 face",
+      "sources": [
+        "Baldissera F, Cavallari P, Civaschi P, 'Preferential coupling between voluntary movements of ipsilateral limbs', Neuroscience Letters 34:95-100, 1982 (pubmed.ncbi.nlm.nih.gov/7162702): hand movements are 'immediately and naturally coupled with the same movements of the foot only if the extremities follow simultaneously the same direction'; for opposite directions 'great care and attention are required' and the association 'tends to reverse spontaneously to the easy pattern'",
+        "Baldissera F, Cavallari P, Marini G, Tassone G, 'Differential control of in-phase and anti-phase coupling of rhythmic movements of ipsilateral hand and foot', Experimental Brain Research 83:375-380, 1991 (link.springer.com/article/10.1007/BF00231161): 10 subjects; same-direction ('easy') coupling held up to 2.0-2.5 Hz; opposite-direction ('difficult') coupling broke down above 0.7-1.7 Hz 'because of an inevitable reversal to the in-phase movement', not fatigue",
+        "Upworthy, Annie Reneau, 6 Dec 2024 (upworthy.com/simple-trick-causes-foot-to-change-direction-ex1): the trick as usually done: sitting, right foot circling clockwise, draw a 6 with the right hand, the foot changes direction (popular write-up only; its 'left brain' explanation is not used)",
+        "Matthew Cobb, Why Evolution Is True, 2 Feb 2014 (whyevolutionistrue.com/2014/02/02/you-are-a-quadruped/): the trick works on many but 'effects can be variable', so the script asks 'Did yours flip?' instead of promising it",
+        "Geometry (no source needed): a 6 written the usual way starts at the top and curls down the left side and round, i.e. counterclockwise as you see it, the opposite of a clockwise foot circle"
+      ],
+      "retention_test": true,
+      "opening": "face",
+      "seconds": 26.5,
+      "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f), take1",
+      "route": "github uploader"
     }
   ]
 }

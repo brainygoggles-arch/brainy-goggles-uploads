@@ -1510,6 +1510,21 @@
       },
       "day1": null,
       "final": null
+    },
+    {
+      "id": "Cmh-56Qospg",
+      "slug": "foot-flips-six",
+      "title": "Why Your Foot Flips When You Draw a 6",
+      "published": "2026-12-30T14:00:33Z",
+      "seconds": 26.5,
+      "test": "try-in-3s",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/foot-flips-six",
+      "viral_check": 5,
+      "early": null,
+      "day1": null,
+      "final": null
     }
   ]
 }
