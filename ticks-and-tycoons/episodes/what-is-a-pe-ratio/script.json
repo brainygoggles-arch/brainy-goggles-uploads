@@ -1,0 +1,72 @@
+{
+  "title": "Is a $100 stock expensive? #shorts",
+  "topic": "What is the P/E ratio: a price compared with one year of profit, so a cheap price can still be expensive",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Corporate Finance Institute, Price Earnings Ratio, https://corporatefinanceinstitute.com/resources/valuation/price-earnings-ratio/: 'P/E = Stock Price Per Share / Earnings Per Share'; 'the price you must pay per unit of current earnings'; 'the P/E can be interpreted as the number of years it will take for the company to pay back the amount paid for each share' (if 'the current level of earnings remains constant'); 'investors have higher expectations for future earnings growth and are willing to pay more'; 'it shouldn't be the only one' / 'It means little just by itself' (lines 6-11)",
+    "Morningstar UK, 8 Things to Know about the P/E Ratio, https://morningstar.co.uk/uk/news/206806/8-things-to-know-about-the-p%2fe-ratio.aspx: 'if the share costs £10 and the earnings per share is £1, the P/E = 10/1 = 10'; 'P/E tells what the market is willing to pay for each monetary unit of the company's profits'; 'A P/E of 10 means it will take 10 years before the accumulated earnings per share match what was paid for the share'; a high P/E 'may indicate that the market expects great growth potential'; 'in isolation does not provide particularly useful information' (lines 5-11)",
+    "Kiplinger, Everything You Need to Know About P/E Ratios, https://www.kiplinger.com/article/investing/T052-C008-S003-everything-you-need-to-know-about-p-e-ratios.html: 'calculated by dividing a company's stock price by its earnings'; 'how much investors are willing to pay for each dollar of a company's profits'; 'P/Es are a measure of optimism (or pessimism) about a company's prospects' (lines 6-10)",
+    "Earnings = profit: Nasdaq, Understanding Earnings: A Beginner's Dictionary, https://www.nasdaq.com/articles/understanding-earnings-beginners-dictionary-2015-04-29 ('the profit left after expenses'), as in tt-0035 (line 6)",
+    "The gumball machines, their prices and profits, the made-up company and every chart are a hypothetical example. No real company is named. Nothing here says to buy or sell any stock"
+  ],
+  "lines": [
+    {
+      "text": "Is a hundred-dollar stock expensive?",
+      "key": "expensive",
+      "gap": 0.45
+    },
+    {
+      "text": "This gumball machine costs a hundred dollars, and makes ten a year.",
+      "key": "ten a year"
+    },
+    {
+      "text": "This one costs thirty, and makes one dollar a year.",
+      "key": "one dollar a year"
+    },
+    {
+      "text": "Guess: which one is really pricier?",
+      "key": "really pricier",
+      "gap": 0.5
+    },
+    {
+      "text": "Divide the price by one year of profit.",
+      "key": "one year of profit"
+    },
+    {
+      "text": "A hundred divided by ten: ten. Thirty divided by one: thirty!",
+      "key": "one: thirty!"
+    },
+    {
+      "text": "For a stock, that's its P/E: price divided by earnings, or profit.",
+      "key": "P/E"
+    },
+    {
+      "text": "It's the years of profit you pay for, if profit stays the same.",
+      "key": "years of profit"
+    },
+    {
+      "text": "So a cheap price can still be expensive.",
+      "key": "still be expensive"
+    },
+    {
+      "text": "A high P/E isn't bad. People may expect profit to grow.",
+      "key": "expect profit to grow"
+    },
+    {
+      "text": "Did you guess the thirty-dollar machine?",
+      "key": "thirty-dollar machine",
+      "gap": 0.45
+    }
+  ]
+}
