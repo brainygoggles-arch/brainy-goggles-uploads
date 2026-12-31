@@ -879,12 +879,22 @@
     {
       "slug": "phantom-buzz",
       "topic": "Why you feel your phone buzz when it didn't (phantom vibrations: clothes or a tiny muscle twitch, and a brain that guesses 'text')",
-      "status": "planned",
+      "status": "published",
       "date": "2026-12-31",
       "style": "brainy-goggles",
       "premise": "your phone buzzes in your pocket, you check, nothing; most phone owners feel this; it is probably your pants rubbing or a tiny muscle twitch, your skin mixes it up with the phone and your brain guesses 'a text'; turning off vibrate stopped it for most who tried",
       "viral_check": 6,
-      "retention_test": true
+      "retention_test": true,
+      "title": "Why You Feel Your Phone Buzz When It Didn't #shorts",
+      "url": "https://www.youtube.com/shorts/rbdNtyjdkVk",
+      "example": "frame 0: huge jeans pocket, a phone peeking out shaking with a wow face; on 'didn't' it goes sly with a red X; the hero checks: 0 NEW; ten phones, nine buzz, 9 IN 10; empty jeans with a face: PANTS!; a peek-window into the thigh where a tiny muscle twitches; muscle = phone sign over a confused hero; thought cloud with typing dots, then a green text bubble with a red 1; VIBRATE switch flips off; four phones, three go calm, 3 IN 4; hero points FAKE BUZZES?, then 'Oh, wait', loop to the buzzing pocket",
+      "sources": [
+        "Rothberg et al., Phantom vibration syndrome among medical staff: a cross sectional survey, BMJ 2010;341:c6914, bmj.com/content/341/bmj.c6914.long: 115 of 169 (68%) hospital staff had felt phantom vibrations; 13% daily; it 'may result from a misinterpretation of incoming sensory signals'; candidate sensations 'pressure from clothing, muscle contractions'; taking the device off vibrate stopped them for 27 of 36 who tried (75%)",
+        "PsyBlog (Jeremy Dean), 90% have experienced phantom vibration syndrome, spring.org.uk/2016/01/90-have-experienced-phantom-vibration-syndrome-have-you.php, on Rosenberg, Computers in Human Behavior 2015 (doi 10.1016/j.chb.2015.04.065): 90% of people with mobile phones say it has happened to them; you become trained to perceive the vibrations as an incoming call or text",
+        "CBS Minnesota (Jeff Wagner, 30 Oct 2023), Why do we feel phantom vibrations from our phones?, cbsnews.com/minnesota/news/why-do-we-feel-phantom-vibrations-from-our-phones: Drouin 'maybe your pant leg rubbed against you'; Prof. Paul Schrater (Univ. of Minnesota): a muscle spasm; skin sensors for buzzing 'don't localize things well', so it is 'easy to mistake the buzz of a muscle twitch as a phone vibration'; the brain uses importance and frequency to read unclear signals"
+      ],
+      "opening": "object",
+      "seconds": 27.2
     }
   ]
 }

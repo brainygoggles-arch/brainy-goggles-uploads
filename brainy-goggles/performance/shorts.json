@@ -1603,6 +1603,22 @@
       },
       "day1": null,
       "final": null
+    },
+    {
+      "id": "rbdNtyjdkVk",
+      "slug": "phantom-buzz",
+      "title": "Why You Feel Your Phone Buzz When It Didn't",
+      "published": "2026-12-31T14:00:28Z",
+      "seconds": 27.2,
+      "test": null,
+      "opening": "object",
+      "series": null,
+      "script": "episodes/phantom-buzz",
+      "viral_check": 6,
+      "note": "after the try-in-3s test; the 'do' is a guess, not a body test; object opening #2 of 3",
+      "early": null,
+      "day1": null,
+      "final": null
     }
   ]
 }
