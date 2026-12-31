@@ -854,12 +854,27 @@
     {
       "slug": "chair-stand",
       "topic": "Why you can't stand up from a chair without leaning forward (your weight must be over your feet: nose over toes)",
-      "status": "planned",
+      "status": "published",
       "date": "2026-12-31",
       "style": "brainy-goggles",
       "premise": "sit back with your feet out and arms crossed and try to stand without leaning forward: you can't, because your weight has to be over your feet before your legs can lift you; leaning (nose over toes) moves it there, so one finger on a friend's forehead keeps them seated",
       "viral_check": 5,
-      "test": null
+      "test": null,
+      "title": "Why You Can't Stand Up Without Leaning Forward #shorts",
+      "url": "https://www.youtube.com/shorts/7P22-LBWP5I",
+      "opening": "object",
+      "retention_test": true,
+      "example": "frame 0: a tall teal armchair with a sly grinning face on its seat holds the straining hero (sweat, strain lines, failing up-arrows); NO LEANING! tag on 'NO'; '?' on 'Can't', his leg kicks freely, LEGS OK; a friend's peach finger slides in and pins his forehead on 'trap', chair laughs; a glowing yellow balance dot with a face pops into his belly, BALANCE DOT; a red dashed line drops from the dot to the floor far behind his feet, red gap arrow to the feet; he pushes, red arrow down on 'gravity', the chair rocks back and plops; feet tuck, he leans, green line nose to toes, NOSE OVER TOES; the dot's green line lands on his feet, check, he springs up cheering; the finger blocks his lean, the dot's line stays behind, red X; he points 'Who are you trying it on?'; back to the frame-0 chair",
+      "sources": [
+        "Science Foundation Ireland, Primary Science 'Can you balance?' (sfi.ie/site-files/primary-science/media/pdfs/col/can_you_balance.pdf): 'Sit straight up on a chair... Can you get up without using your arms or leaning forwards?' 'When you are sitting your centre of gravity is over the chair. To stand up, you must move it over your feet; so it is impossible to stand up if you don't lean forwards.'",
+        "Giancoli, Physics: Principles with Applications 7th ed., question 9-12, answer on vaia.com: sitting upright, 'their center of mass is not over their point of support', 'gravity will apply torque about the feet, rotating them back into the chair'; 'Leaning forward causes the center of mass to be over their feet for standing up'",
+        "University Hospitals Plymouth NHS, leaflet 'Top tips to stand safely' (plymouthhospitals.nhs.uk/display-pil/pil-top-tips-to-stand-safely-8506, Aug 2025): 'Lean forwards (nose over toes)'",
+        "South Tees Hospitals NHS, 'Sit to stand from chair' (southtees.nhs.uk/resources/sit-to-stand-from-chair-combined/): 'bend forward to get your shoulders over your feet and lift your bottom off the chair'",
+        "Cade Museum, lesson plan 'The secret behind the center of gravity' (cademuseum.org, 2021): 'Gently place your thumb in the middle of your friend's forehead and ask them to stand up.' 'Your friend won't be able to stand up!'; 'If people can't adjust their center of gravity to compensate for movement, they either can't move or fall over'",
+        "Scientific American / Science Buddies, 'Balancing Challenges' (scientificamerican.com/article/balancing-challenges/): 'If our center of mass is directly above whatever supports us (our feet, a chair, etcetera) we feel balanced'; chair challenge with the back straight; the center of mass sits around the belly button (below it in children, above it in most adult men)",
+        "Physiopedia, Centre of Gravity (physio-pedia.com/Centre_of_Gravity): standing, the centre of gravity lies about in front of the second sacral vertebra, at the centre of the pelvis",
+        "Cacciatore et al., J Neurophysiol 2014 (pmc.ncbi.nlm.nih.gov/articles/PMC4122698): rising from a chair needs 'keeping the body's mass balanced above the base of support'; the trunk inclines forward to shift the weight"
+      ]
     }
   ]
 }
