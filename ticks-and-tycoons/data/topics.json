@@ -1014,6 +1014,25 @@
    "title": "What's that bar with a dot under a stock price? #shorts",
    "url": "https://www.youtube.com/shorts/ql-DzLps5xM",
    "qc": "APPROVED (31 Dec 2026 morning run): topic distinct 5/5 (no earlier lesson on the 52-week high/low; objective differs from support/resistance, round numbers, volatility and moving average) · clear objective 5/5 · accurate 5/5 (definition and 'shows the past, predicts nothing' / 'not necessarily a bargain' checked with Schwab, Benzinga and Morningstar before the voice; all numbers hypothetical and labelled) · original script 5/5 · chart examples correct 5/5 (52 weekly candles, low exactly $40, high exactly $90, last close $82 = dot at 84% of the bar; the build throws if not) · visuals explain the idea 5/5 · narration clear 5/5 (ElevenLabs Mike Mills eLearning, one take 34.27 s, all 99 words timed in order, pauses kept: 0.70 s after line 1, 0.55 s after the guess) · subtitles readable 5/5 · technically valid 5/5 (1080x1920, 34.57 s, 2.9 MB, AAC audio, -14.4 LUFS, voice about 22 dB over the music bed) · licensed assets only 5/5 (OFL fonts, code-drawn art, own music bed) · no advice/hype 5/5 · not repetitive 5/5 (new hook type before/after, new opening composition, new main device). Fixed in QA: caption keys that lit filler words ('with', 'the', 'a'); '?' marks colliding with the '$90' label, the 'Too pricey?' chip and the 'Other Co.' label (paths turned left, row B moved down, label right-aligned); temperature labels touching the snowflake/sun; 'Highest $90' chip touching the top candle (moved to the left start) and the top line crowding the chart label (view raised); labels under 44 px enlarged; 'Last 52 weeks' fading over the '52-week low' chip."
+  },
+  {
+   "id": "tt-0038",
+   "date": "2026-12-31",
+   "category": "how trades work",
+   "topic": "Can you buy part of one share? (fractional shares)",
+   "subtopic": "some brokers let you buy a piece of one share by the dollar amount; the piece moves by the same percent as a whole share",
+   "learning_objective": "Understand that some brokers let you buy a fractional share (a piece of one share) by choosing a dollar amount instead of a number of shares, that the piece goes up and down by the same percent as a whole share and can still lose value, and that not every broker or stock offers it and rules can differ.",
+   "core_explanation": "Like a gas pump: you ask for ten dollars of gas, not a whole tank, and the pump works out how much you get. $10 into a $500 share buys 1/50 of a share (0.02).",
+   "hook": "",
+   "example": "",
+   "chart_demo": "",
+   "visual_method": "",
+   "why_distinct": "",
+   "sources": [],
+   "status": "planned",
+   "title": "",
+   "url": "",
+   "qc": ""
   }
  ]
 }
