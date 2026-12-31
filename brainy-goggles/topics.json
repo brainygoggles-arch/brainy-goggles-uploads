@@ -875,6 +875,16 @@
         "Physiopedia, Centre of Gravity (physio-pedia.com/Centre_of_Gravity): standing, the centre of gravity lies about in front of the second sacral vertebra, at the centre of the pelvis",
         "Cacciatore et al., J Neurophysiol 2014 (pmc.ncbi.nlm.nih.gov/articles/PMC4122698): rising from a chair needs 'keeping the body's mass balanced above the base of support'; the trunk inclines forward to shift the weight"
       ]
+    },
+    {
+      "slug": "phantom-buzz",
+      "topic": "Why you feel your phone buzz when it didn't (phantom vibrations: clothes or a tiny muscle twitch, and a brain that guesses 'text')",
+      "status": "planned",
+      "date": "2026-12-31",
+      "style": "brainy-goggles",
+      "premise": "your phone buzzes in your pocket, you check, nothing; most phone owners feel this; it is probably your pants rubbing or a tiny muscle twitch, your skin mixes it up with the phone and your brain guesses 'a text'; turning off vibrate stopped it for most who tried",
+      "viral_check": 6,
+      "retention_test": true
     }
   ]
 }

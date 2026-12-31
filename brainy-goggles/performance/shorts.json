@@ -1394,7 +1394,25 @@
         "source": "public count",
         "note": "under the day-1 middle (1,560); read 28 Dec 12:57 UTC"
       },
-      "final": null
+      "final": {
+        "read": "2026-12-31 (3.95 days), analytics 27-31 Dec",
+        "views": 1437,
+        "engaged": 873,
+        "engaged_pct": 60.8,
+        "avg_pct": 79,
+        "likes": 19,
+        "comments": 0,
+        "shares": 0
+      },
+      "hold": {
+        "1s": 98,
+        "3s": 89,
+        "5s": 85,
+        "8s": 73,
+        "half": 55,
+        "end": 29
+      },
+      "biggest_drop": "6.0-9.0 s: right after the 'WARM!' payoff, the recap beats 'Same breath. Same lungs. So who cooled it down?' (short lines with no new surprise); hold 83% -> 70%"
     },
     {
       "id": "soqB_KhPL9U",
@@ -1554,7 +1572,14 @@
         "comments": 0,
         "note": "under the early middle (1,222); try-in-3s, face; public count, read 31 Dec 00:58 UTC"
       },
-      "day1": null,
+      "day1": {
+        "age_h": 22.9,
+        "views": 1079,
+        "likes": 8,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,317); barely moved since 11 h (1,064); try-in-3s, face; read 31 Dec 12:57 UTC"
+      },
       "final": null
     },
     {
@@ -1569,7 +1594,13 @@
       "script": "episodes/chair-stand",
       "viral_check": 5,
       "note": "after the try-in-3s test's 8 Shorts; same pattern (a test on your own body by 3 s), does not count",
-      "early": null,
+      "early": {
+        "age_h": 10.9,
+        "views": 988,
+        "likes": 17,
+        "comments": 0,
+        "note": "under the early middle (1,221); object opening, not in a test; public count, read 31 Dec 12:57 UTC"
+      },
       "day1": null,
       "final": null
     }

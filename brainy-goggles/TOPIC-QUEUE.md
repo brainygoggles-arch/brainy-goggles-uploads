@@ -133,7 +133,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: sit back, feet out, arms crossed, stand up without leaning: you can't. Cause: your weight has to be over your feet before your legs can push you up; sitting, it is behind them. Leaning brings it forward: "nose over toes". So one finger on a friend's forehead keeps them in the chair.
    Careful: say "most people"; no medical advice; no claim about strength. Sources: see episodes/chair-stand/script.json.
 
+25. [x] (2026-12-31) **Why you feel your phone buzz when it didn't.** (new topic, evening run 31 Dec: no [ ] topic left and no series topic queued; viral check 6/7: demand 1 ("Phantom Vibration Syndrome" 0.69M, "Síndrome de la vibración fantasma" 0.11M; "Why You Feel Your Phone Vibrate (When It Didn't)" 3.9k), felt on you 2 (a phone buzzing in your pocket by 1 s), "that's me" 1, search phrase 1 ("why do I feel my phone vibrate when it doesn't"), own angle 1 (blame your pants: clothes or a muscle twitch that your skin mixes up with the phone, plus the turn-off-vibrate fix); also checked: a clock freezes when you look at it 5/7 (demand 0: "The Stopped Clock Illusion" 0.93M, then 62k))
+   Surprise: up to nine in ten phone owners feel it (68% of 169 hospital staff, BMJ 2010; 90%, Rosenberg 2015). Probably clothes rubbing or a tiny muscle twitch; skin is bad at telling where a buzz comes from; the brain guesses "text". Off vibrate stopped it for 27 of 36 who tried (BMJ).
+   Careful: the real trigger is unknown ("candidate sensations"): say "probably"; harmless; no medical advice. Sources: see episodes/phantom-buzz/script.json.
+
 ## Ideas (not approved yet)
+- Checked 31 Dec 2026 (evening): phone buzz that didn't happen 6/7 (taken) · a clock freezes when you look at it 5/7 (best 0.93M, then 62k)
 - Checked 31 Dec 2026 (morning): stand up without leaning 5/7 (taken) · bend your wrist down and make a fist 5/7 (best same-topic 35k; close to the ring-finger cause)
 - Checked 30 Dec 2026 (evening): circle your foot and draw a 6, 5/7 again (taken; best 34k)
 - Checked 30 Dec 2026 (morning): ears still try 6/7 (taken) · pinch your elbow skin 4/7 (best 17k)
