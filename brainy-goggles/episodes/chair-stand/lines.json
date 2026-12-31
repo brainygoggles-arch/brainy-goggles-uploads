@@ -1,0 +1,70 @@
+{
+ "duration": 25.22,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Sit back. Now stand up. No leaning!",
+   "start": 0.23,
+   "end": 3.33
+  },
+  {
+   "i": 1,
+   "text": "Can't, right? Your legs work fine.",
+   "start": 3.35,
+   "end": 5.922
+  },
+  {
+   "i": 2,
+   "text": "And one finger can trap you there.",
+   "start": 5.942,
+   "end": 8.21
+  },
+  {
+   "i": 3,
+   "text": "Your body hides a balance dot. Right here.",
+   "start": 8.23,
+   "end": 11.25
+  },
+  {
+   "i": 4,
+   "text": "Sitting, it's behind your feet.",
+   "start": 11.27,
+   "end": 13.09
+  },
+  {
+   "i": 5,
+   "text": "Push up, and gravity tips you back.",
+   "start": 13.11,
+   "end": 15.49
+  },
+  {
+   "i": 6,
+   "text": "So you lean. Nose over toes!",
+   "start": 15.51,
+   "end": 18.05
+  },
+  {
+   "i": 7,
+   "text": "Now the dot is over your feet. Up!",
+   "start": 18.07,
+   "end": 20.61
+  },
+  {
+   "i": 8,
+   "text": "The finger just blocks your lean.",
+   "start": 20.63,
+   "end": 22.69
+  },
+  {
+   "i": 9,
+   "text": "Who are you trying it on? First, you.",
+   "start": 22.71,
+   "end": 25.29
+  }
+ ]
+}

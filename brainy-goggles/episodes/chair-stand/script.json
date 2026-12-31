@@ -1,0 +1,158 @@
+{
+ "title": "Why You Can't Stand Up Without Leaning Forward #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "test": null,
+ "test_note": "the try-in-3s test already has its 8 short Shorts (Tongue roll to Foot flips); this one follows the same house pattern (a test on your own body by 3 s) but does not count",
+ "viral_check": {
+  "score": 5,
+  "demand": [
+   [
+    "Спробуйте встати зі стільця без нахилу. У Вас не вийде",
+    26155
+   ],
+   [
+    "One Finger Can Keep You in Your Chair 😳 (Try It) #Shorts",
+    25102
+   ],
+   [
+    "¿Por qué no puedes levantarte de la silla sin inclinarte?",
+    24126
+   ],
+   [
+    "Cross Your Arms. You Can't Stand Up 🪑",
+    14274
+   ],
+   [
+    "¿Sabes por qué no puedes levantarte de la silla? Haz la prueba ahora",
+    11991
+   ]
+  ],
+  "parts": {
+   "demand": 0,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "can't stand up from a chair without leaning forward",
+  "note": "wordings 'why you can't stand up from a chair without leaning forward' and 'one finger on forehead can't stand up'; short, since 2025-06-30, by views; best same-topic 26k, so demand 0. Judged by titles only. Felt on you: the viewer is sitting right now and a real chair is on screen by 3 s. Our angle: the hospital cue 'nose over toes' and the finger trick explained by the same balance dot. Also checked: bend your wrist down and make a fist 5/7 (best same-topic 35k; the 16.7M 'Trick For 3x Wrist Strength' is a punching tip, not the same thing; its cause sits too close to the ring-finger Short)."
+ },
+ "opening": {
+  "style": "object",
+  "first_line": "Sit back. Now stand up. No leaning!",
+  "rejected": [
+   "This chair won't let you stand up.",
+   "Sit up straight. Arms crossed. Now stand. Can't?"
+  ],
+  "learned_from": "31 Dec check: Tongue roll's final (60.5 % engaged, 81.8 % viewed) lost most at its opening (0.3-2.7 s, 100 -> 89 %), and the last three face openings (Breath 1,296, Ears rumble 974 at day 1; Foot flips 1,064 at 11 h) are all under the middles, while Ears still try (object, try-in-3s) reached 2,160 at day 1. So: object opening (a big grinning chair holding the hero down), line 1 is a 7-word dare you can do while sitting, the strongest picture first"
+ },
+ "hook_chain": [
+  [
+   0.23,
+   0,
+   "can I stand up without leaning? (the big chair grins, the hero strains; NO LEANING! tag on 'NO' at 2.2 s)"
+  ],
+  [
+   3.35,
+   1,
+   "I can't, but my legs work, so why? ('?' on 'Can't', the leg kicks freely on 'legs' at 4.6 s)"
+  ],
+  [
+   5.94,
+   2,
+   "second surprise: a friend's finger slides in on 'finger' (6.3 s) and pins him on 'trap' (7.0 s): how can a finger beat legs?"
+  ],
+  [
+   8.23,
+   3,
+   "a glowing balance dot pops into his belly on 'dot' (9.6 s): what does it do?"
+  ],
+  [
+   11.27,
+   4,
+   "a red line drops from the dot and lands far behind his feet on 'behind' (12.0 s): so what?"
+  ],
+  [
+   13.11,
+   5,
+   "he pushes, a red arrow down on 'gravity', the chair rocks back on 'tips', plop on 'back' (14.8 s): how do you ever get up?"
+  ],
+  [
+   15.51,
+   6,
+   "feet tuck, he leans on 'lean' (15.8 s), a green line from nose to toes on 'toes' (17.2 s)"
+  ],
+  [
+   18.07,
+   7,
+   "the dot's line lands on his feet, check on 'feet' (19.4 s), he springs up cheering on 'Up!' (19.9 s)"
+  ],
+  [
+   20.63,
+   8,
+   "the finger stops his lean: the dot's line stays behind, red X on 'blocks' (21.6 s): that's the trick"
+  ],
+  [
+   22.71,
+   9,
+   "he points: who will you trap? then 'First, you.' cuts back to the frame-0 chair (24.0 s) -> loops into 'Sit back.'"
+  ]
+ ],
+ "sources": [
+  "Science Foundation Ireland, Primary Science 'Can you balance?' (sfi.ie/site-files/primary-science/media/pdfs/col/can_you_balance.pdf): 'Sit straight up on a chair... Can you get up without using your arms or leaning forwards?' 'When you are sitting your centre of gravity is over the chair. To stand up, you must move it over your feet; so it is impossible to stand up if you don't lean forwards.'",
+  "Giancoli, Physics: Principles with Applications 7th ed., question 9-12, answer on vaia.com: sitting upright, 'their center of mass is not over their point of support', 'gravity will apply torque about the feet, rotating them back into the chair'; 'Leaning forward causes the center of mass to be over their feet for standing up'",
+  "University Hospitals Plymouth NHS, leaflet 'Top tips to stand safely' (plymouthhospitals.nhs.uk/display-pil/pil-top-tips-to-stand-safely-8506, Aug 2025): 'Lean forwards (nose over toes)'",
+  "South Tees Hospitals NHS, 'Sit to stand from chair' (southtees.nhs.uk/resources/sit-to-stand-from-chair-combined/): 'bend forward to get your shoulders over your feet and lift your bottom off the chair'",
+  "Cade Museum, lesson plan 'The secret behind the center of gravity' (cademuseum.org, 2021): 'Gently place your thumb in the middle of your friend's forehead and ask them to stand up.' 'Your friend won't be able to stand up!'; 'If people can't adjust their center of gravity to compensate for movement, they either can't move or fall over'",
+  "Scientific American / Science Buddies, 'Balancing Challenges' (scientificamerican.com/article/balancing-challenges/): 'If our center of mass is directly above whatever supports us (our feet, a chair, etcetera) we feel balanced'; chair challenge with the back straight; the center of mass sits around the belly button (below it in children, above it in most adult men)",
+  "Physiopedia, Centre of Gravity (physio-pedia.com/Centre_of_Gravity): standing, the centre of gravity lies about in front of the second sacral vertebra, at the centre of the pelvis",
+  "Cacciatore et al., J Neurophysiol 2014 (pmc.ncbi.nlm.nih.gov/articles/PMC4122698): rising from a chair needs 'keeping the body's mass balanced above the base of support'; the trunk inclines forward to shift the weight"
+ ],
+ "lines": [
+  {
+   "text": "Sit back. Now stand up. No leaning!"
+  },
+  {
+   "text": "Can't, right? Your legs work fine."
+  },
+  {
+   "text": "And one finger can trap you there."
+  },
+  {
+   "text": "Your body hides a balance dot. Right here."
+  },
+  {
+   "text": "Sitting, it's behind your feet."
+  },
+  {
+   "text": "Push up, and gravity tips you back."
+  },
+  {
+   "text": "So you lean. Nose over toes!"
+  },
+  {
+   "text": "Now the dot is over your feet. Up!"
+  },
+  {
+   "text": "The finger just blocks your lean."
+  },
+  {
+   "text": "Who are you trying it on? First, you."
+  }
+ ],
+ "hook_chain_note": "checked with the real word times (take1): longest line 3.1 s (line 0) carries three beats (strain at 0 s, shake on 'stand' 1.3 s, tag on 'NO' 2.2 s); every other line is 3.0 s or less and opens a new picture",
+ "voice_take": "take1.mp3 (one take, 243 credits; open_check OK, no retake)"
+}
