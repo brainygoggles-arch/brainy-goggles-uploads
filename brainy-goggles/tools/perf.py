@@ -24,6 +24,7 @@ for t in T:
     print(f"\nTEST {t}: {len(al)} made, {len(fi)} of 8 with final numbers")
     for o in ('face', 'object'):
         x = [s for s in al if s.get('opening') == o]; y = [eng(s) for s in x if s.get('final')]; print(f'  {o}: {len(x)} made, engaged {mid(y)} % from {len(y)}')
+    print(f"  average % viewed: middle {mid([s['final']['avg_pct'] for s in fi if s['final'].get('avg_pct')])} from {len(fi)}")
     if len(fi) >= 8 and base:
         d = median([eng(s) for s in fi]) - median([eng(s) for s in base])
         print(f'  RESULT: {d:+.1f} points against the old Shorts ->', 'KEEP' if d >= 5 else 'DROP' if d <= -5 else 'no clear difference')

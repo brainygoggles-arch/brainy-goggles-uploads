@@ -3,8 +3,8 @@
 Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill's `brainy-goggles` style (its STYLE.md).
 
 - **Voice:** ElevenLabs "Mike Mills – Engaging Social Media", `x2Mp3WLNhBEjiIBi4a4f`.
-- **Length:** 22-32 seconds (60-85 spoken words) during the retention test below. The 60-second allowance returns only if the data supports it.
-  Exception since 17 Dec 2026 (Spit: 57 s, 88.4 % stayed): the series "It Just Stopped" may run 50-58 seconds (about 150-165 words), evening run only. Everything else keeps 22-32 s.
+- **Length:** 18-24 seconds (about 50-68 spoken words), from the user on 31 Dec 2026 (see "Rewatch fixes"). Was 22-32 s.
+  Exception since 17 Dec 2026 (Spit: 57 s, 88.4 % stayed): the series "It Just Stopped" may run 50-58 seconds (about 150-165 words), evening run only. Everything else keeps 18-24 s.
   The series runs at most every other evening (see "Viral fixes" B).
 - **Story (CCL):** open on a concrete everyday science puzzle → an escalating demonstration the viewer can follow → the cause →
   proof or a consequence → back to the opening image or idea for the payoff. Show what changes at each step.
@@ -17,6 +17,39 @@ Read `shared/NARRATION.md` too. Style, engine and steps stay those of the skill'
 - **References:** `brainy-goggles/references/` (spoon script + voice take for curiosity-to-reveal pacing; ice script for the visual payoff and callback). Learn from them, never reuse their topics.
 
 **Go-viral rules:** follow them in `shared/NARRATION.md` for every Short (feel, do, send, answer, follow up on winners).
+
+## Rewatch fixes (from the user, 31 Dec 2026; these win over everything else in this file, "Viral fixes" included)
+Why: in the 42 Shorts with final numbers, the three that broke out (Spit 28.1k, Knuckles 27.7k, Voice 13.4k) had 95-105 % average viewed
+(people watched to the end and went round again); the other 39 sit around 75 % and stop at 1,000-2,600 views. Engaged % (the first-second
+number) does not separate them: 54 % for the three, 56 % for the rest (correlation with views 0.02; average % viewed: 0.35).
+So the job of every Short is now: make people watch to the end AND want to see it again. Do R1-R5 in every run, morning and evening.
+
+### R1. Main goal: average % viewed 90 %+
+It is the number every run aims at and reports first (PERFORMANCE.md section 2). Engaged % stays the second number.
+
+### R2. One rewatch reason per Short (write it before the voice)
+Pick ONE and write it in script.json: `"rewatch": {"type": "...", "how": "one sentence: why someone goes back to second 0"}`.
+- **try-twice:** the viewer does it, then the Short makes them do it again and it changes (Knuckles: "now try it twice").
+- **hidden detail:** frame 0 or the first 3 s hold something that only makes sense after the reveal (a clue in plain sight, a prop that was
+  already doing it). Never say "watch again"; the reveal itself should make them want to.
+- **ear or eye payoff:** a sound or picture worth seeing or hearing again (Voice: the two hellos).
+- **seamless loop:** the last line stops mid-thought and line 1 finishes it, so the join is hard to notice.
+  Every Short still has the spoken loop of "Viral fixes" D; the seamless loop counts as the reason only when the join really is hard to spot.
+Check before the voice: if you cannot say in one sentence why someone would watch the first 3 seconds again, rewrite.
+
+### R3. Shorter: 18-24 seconds (about 50-68 spoken words)
+Cut the explanation first, never the payoff or the rewatch reason. One cause line, at most two. No closing-question beat on its own:
+fold the question into the loop line. The two 23-second Shorts so far (Lips, Nose takes turns) both reached 90 %+ viewed.
+
+### R4. Break the template
+- **Titles:** never "Try It" in the title. Do not use the same title pattern as either of the last 2 Shorts (patterns: "Why ...?",
+  "Can you ...?", a plain statement, "Your X just ...", "What if ...?", a number). Write it in script.json `"title_pattern"`. Keep the search phrase (F).
+- **Look:** a different first-scene type, setting and main prop from the last 2 Shorts (read their script.json and shots.js).
+- **Format:** at least 1 in 3 Shorts is not a "why" explainer: myth vs fact, "what would happen if", a one-number fact, or a challenge.
+  Log `"format"` in script.json and topics.json.
+
+### R5. Topic choice
+The viral check (A) stays as a filter (5 or more of 7). Between topics that pass, take the one with the strongest rewatch reason (R2).
 
 ## Viral fixes (from the user, 18 Dec 2026; these win over everything else in this file and over the order of TOPIC-QUEUE.md)
 Why: most Shorts stop at 1,000-1,700 views because they fail YouTube's first small test audience; the two that broke out (Spit, Voice)
@@ -71,7 +104,7 @@ The title keeps the curiosity hook AND includes the plain phrase from A.4, under
 in the first 10 seconds only if it sounds natural.
 
 ### G. Pace
-Two Shorts a day, at the two scheduled times, never more from these runs. If the channel already had 3 or more Shorts in the last 24 hours
+Two Shorts a day, at the two scheduled times, never more from these runs (cutting to one a day is the user's call; unchanged on 31 Dec). If the channel already had 3 or more Shorts in the last 24 hours
 (the user's own reels count), say so in the report.
 
 ## Step 0, every run: check old Shorts first (from the user, 16 Dec 2026)

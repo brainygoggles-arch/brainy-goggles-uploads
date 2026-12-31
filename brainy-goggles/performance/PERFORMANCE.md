@@ -29,8 +29,10 @@ Read what each checked Short actually says, with times, before judging it. Use t
 Then answer two questions: what are the words in the first 2 seconds, and what is being said at `biggest_drop`?
 
 ## 2. Learn (perf.py prints this)
-- **Main number: engaged % = engaged views / views.** It shows whether the first second works. Usual 52%, goal 60%.
-- **Second number: average % viewed.** Usual 66%, goal 80%. With `biggest_drop` it shows where the middle fails.
+- **Main number (from 31 Dec 2026, CHANNEL.md "Rewatch fixes"): average % viewed.** Usual about 75 %, goal 90 %+. Over 100 % means people
+  watched it again; the three Shorts that broke out had 95-105 %. With `biggest_drop` it shows where the middle fails.
+- **Second number: engaged % = engaged views / views.** It shows whether the first second works. Usual 56 %, goal 60 %. On its own it
+  does not predict views here (correlation 0.02 over 42 finals).
 - **Likes per 100 engaged views:** whether the story works for the people who stay. Usual 2.2.
 - "Stayed to watch" in the Studio app is a DIFFERENT number (higher). Never compare it with engaged %.
 
@@ -83,7 +85,13 @@ Write the action in the report (line 3). Use public counts at the early/day-1 ch
 | a topic scored 6-7 in the viral check but stayed at the wall | note it: demand alone is not enough; look at its first 3 s |
 | nothing new | say "no action" in one line |
 
-## 4. Current test: "Try it in the first 3 seconds" (started 27 Dec 2026)
+## 4. Current test: "Rewatch" (from the user, starts 1 Jan 2027)
+The next 8 short Shorts (18-24 s) follow CHANNEL.md "Rewatch fixes" R1-R5. Give each `"test": "rewatch"` and its `"rewatch_type"` in shorts.json.
+Compare their middle **average % viewed** (and views at day 1) with the 24 Shorts of "simple-first-second" and "try-in-3s": keep the change if the
+middle average % viewed is 10 or more points higher, drop it if 10 or more lower, otherwise "no clear difference". Series Shorts do not count.
+The length and the rewatch reason change together, so a win cannot say which of the two helped.
+
+## 4b. Previous test: "Try it in the first 3 seconds" (27-31 Dec 2026; 8 made, collecting final numbers)
 "Simple first second" ENDED on 27 Dec 2026 with 8 of 8 final numbers: middle engaged +1.6 points against the old Shorts = **no clear difference**
 (face 55.3 % from 4, object 53.4 % from 4: under 7 points, noise). Keep following "First second" above as the house style.
 New test, the next 8 short ones (22-32 s): line 1 or 2 gives the viewer a safe test on their OWN body that they can start by 3 s
@@ -109,6 +117,7 @@ Compare with the old Shorts (`"test": "baseline"`). If a topic truly cannot use 
 4. The test so far ("3 of 8, too early to say"). If there is nothing new, say so in one line.
 
 ## What we know (newest first; each line needs numbers)
+- 31 Dec 2026 (the user asked why views stay at 1-2k): over 42 finals, the 3 breakouts (Spit 28.1k, Knuckles 27.7k, Voice 13.4k) had 95.1 / 104.6 / 98.7 % average viewed and 54 % engaged; the other 39: middle 75 % viewed, 56 % engaged. Correlation with log views: average % viewed 0.35, engaged % 0.02. Shares 0-5 and comments mostly 0 on every Short. The user approved the "Rewatch fixes" in CHANNEL.md (a rewatch reason, 18-24 s, varied titles and looks).
 - 31 Dec 2026 (evening): new final: Breath (try-in-3s, face) 60.8 % engaged, 79 % viewed (1,437 views, read at 3.95 days; hold 89 % at 3 s, 73 % at 8 s, 29 % at the end; steepest drop 6.0-9.0 s, right after the 'WARM!' payoff, the recap beats 'Same breath. Same lungs. So who cooled it down?'). Chair (object) 988 at 11 h (early middle 1,220); Foot flips (face) 1,079 at 23 h, flat since 11 h (day-1 middle 1,313). Try-in-3s: 2 of 8 finals (face 60.6 %), too early. Action: after the first payoff, go straight to the next surprise with a new picture and no recap line (tonight's Phantom buzz: 'Nothing. Not one text.' cuts straight to the 9-in-10 phones); object opening #2 of 3.
 - 31 Dec 2026 (morning): new final: Tongue roll 60.5 % engaged, 81.8 % viewed (1,359 views, read at 3.96 days; hold 88 % at 3 s, 72 % at 8 s, 30 % at the end; steepest drop 0.3-2.7 s, the opening itself 'Roll your tongue. Can't? It's NOT just genes.'; next steepest 9.7-12.2 s, the number line 'seven of thirty-three pairs'). Foot flips (try-in-3s, face) 1,064 at 11 h (early middle 1,222); Ears still try (object) 2,160 at 23 h, 1.6x the day-1 middle (1,313), a second wave after 11 h. The last three face openings (Breath 1,296, Ears rumble 974 at day 1, Foot flips 1,064 at 11 h) are all under the middles. Action: no face opening for the next 3 Shorts; today's Chair is object #1 of 3 (a big grinning chair, line 1 a 7-word dare you can do while sitting). The try-in-3s test now has its 8 Shorts made; Chair follows the pattern but does not count.
 - 30 Dec 2026 (evening): new final: Blind spot 56.7 % engaged, 76.9 % viewed (1,362 views, read at 3.96 days; hold 93 % at 5 s, 85 % at 8 s, 24 % at the end; steepest drop 9.1-11.7 s, right after the 'Gone!' payoff when the cause began as plain lines 'Your brain just drew it in. That's because there's a hole in your eye.'). Ears still try (try-in-3s, object) 1,298 at 11 h (early middle 1,222); Two noses 1,094 at 23 h, flat since 11 h (day-1 middle 1,313). Action: biggest drop at an explanation line again, so tonight's cause rides on a picture joke (hand and foot as 'best buddies'), with no 'that's because' line; face opening after three object openings.
