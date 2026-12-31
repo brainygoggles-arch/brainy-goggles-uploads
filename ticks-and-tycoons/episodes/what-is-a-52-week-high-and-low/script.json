@@ -1,0 +1,70 @@
+{
+  "title": "What's that bar with a dot under a stock price? #shorts",
+  "topic": "What the 52-week high and low are: a stock's lowest and highest price of the last year, drawn as a bar with a dot for today; the dot's place shows the past and predicts nothing",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Charles Schwab, More Than Meets the Eye: How to Read Stock Quotes, https://www.schwab.com/learn/story/learn-how-to-read-stock-quotes: 52-week range = 'The highest and lowest price a stock traded at in the last year (52 weeks)', shown on the quote page next to 'Today's range'; 'past performance does not guarantee future results ... there's no actual predictive power in these technical stock price dynamics' (lines 3-7, 8)",
+    "Benzinga, What is a 52-Week High and Low?, https://www.benzinga.com/learn/equities/what-is-a-52-week-high-and-low: 'A 52-week high is the highest price a stock has reached over the past year, and a 52-week low is the lowest. Together they form the 52-week range'; 'Almost every brokerage shows a stock's 52-week range on its quote page'; 'The range tells you where a price has been, not where it's going'; 'A high price alone doesn't tell you whether a stock is overvalued'; 'a stock near its 52-week low isn't necessarily a bargain' (lines 1, 3-10)",
+    "Morningstar, glossary: Price $ 52-Week High, https://awgmain.morningstar.com/webhelp/glossary_definitions/stocks/Price_52_Week_High.html: 'The highest stock price for the company over the trailing 52 weeks'; it shows 'whether a stock is trading at the high or low end of its trading range over the past year' (lines 3-6)",
+    "The weather numbers, the made-up company, its prices and every chart are a hypothetical example. No real company is named. Nothing here says to buy or sell any stock"
+  ],
+  "lines": [
+    {
+      "text": "What's that little bar with a dot under a stock price?",
+      "key": "bar",
+      "gap": 0.45
+    },
+    {
+      "text": "Think of a year of weather: the coldest day, the hottest day.",
+      "key": "hottest day"
+    },
+    {
+      "text": "Today sits somewhere in between.",
+      "key": "in between"
+    },
+    {
+      "text": "A stock's bar works the same: its fifty-two week low and high.",
+      "key": "fifty-two week"
+    },
+    {
+      "text": "Fifty-two weeks is one year.",
+      "key": "one year"
+    },
+    {
+      "text": "Lowest price, highest price, and the dot is today.",
+      "key": "today"
+    },
+    {
+      "text": "Quick guess: the dot is near the top. Good sign, or bad?",
+      "key": "Good sign, or bad?",
+      "gap": 0.5
+    },
+    {
+      "text": "Neither! The bar is a map of the past, not the future.",
+      "key": "map of the past"
+    },
+    {
+      "text": "Near the top doesn't mean too pricey.",
+      "key": "too pricey"
+    },
+    {
+      "text": "Near the bottom doesn't mean a good deal.",
+      "key": "good deal"
+    },
+    {
+      "text": "Did you guess good, or bad?",
+      "key": "good, or bad?"
+    }
+  ]
+}
