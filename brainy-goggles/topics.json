@@ -850,6 +850,16 @@
       "seconds": 26.5,
       "voice": "ElevenLabs Mike Mills (x2Mp3WLNhBEjiIBi4a4f), take1",
       "route": "github uploader"
+    },
+    {
+      "slug": "chair-stand",
+      "topic": "Why you can't stand up from a chair without leaning forward (your weight must be over your feet: nose over toes)",
+      "status": "planned",
+      "date": "2026-12-31",
+      "style": "brainy-goggles",
+      "premise": "sit back with your feet out and arms crossed and try to stand without leaning forward: you can't, because your weight has to be over your feet before your legs can lift you; leaning (nose over toes) moves it there, so one finger on a friend's forehead keeps them seated",
+      "viral_check": 5,
+      "test": null
     }
   ]
 }

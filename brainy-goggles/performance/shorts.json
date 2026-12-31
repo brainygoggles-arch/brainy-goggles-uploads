@@ -1348,7 +1348,25 @@
         "source": "public count",
         "note": "under the day-1 middle (1,560); read 28 Dec 00:55 UTC"
       },
-      "final": null
+      "final": {
+        "read": "2026-12-31 (3.96 days), analytics 1-31 Dec",
+        "views": 1359,
+        "engaged": 822,
+        "engaged_pct": 60.5,
+        "avg_pct": 81.8,
+        "likes": 19,
+        "comments": 1,
+        "shares": 2
+      },
+      "hold": {
+        "1s": 96,
+        "3s": 88,
+        "5s": 82,
+        "8s": 72,
+        "half": 57,
+        "end": 30
+      },
+      "biggest_drop": "0.3-2.7 s: the opening itself ('Roll your tongue. Can't? It's NOT just genes.'); hold 100% -> 89%. Next steepest 9.7-12.2 s, the number line 'That happened in seven of thirty-three pairs.' into 'But schools still teach the one-gene story.'"
     },
     {
       "id": "zCWtekJCXwc",
@@ -1508,7 +1526,14 @@
         "comments": 2,
         "note": "try-in-3s, object; public count, read 30 Dec 12:57 UTC"
       },
-      "day1": null,
+      "day1": {
+        "age_h": 22.95,
+        "views": 2160,
+        "likes": 27,
+        "comments": 2,
+        "source": "public count",
+        "note": "well above the day-1 middle (1,313), 1.6x; second wave after 11 h (1,298); try-in-3s, object; read 31 Dec 00:58 UTC"
+      },
       "final": null
     },
     {
@@ -1522,7 +1547,13 @@
       "series": null,
       "script": "episodes/foot-flips-six",
       "viral_check": 5,
-      "early": null,
+      "early": {
+        "age_h": 10.95,
+        "views": 1064,
+        "likes": 8,
+        "comments": 0,
+        "note": "under the early middle (1,222); try-in-3s, face; public count, read 31 Dec 00:58 UTC"
+      },
       "day1": null,
       "final": null
     }

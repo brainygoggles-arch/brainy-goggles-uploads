@@ -129,7 +129,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: spin your right foot in circles, draw a 6 with your right hand: the foot flips direction by itself. Cause: the hand and foot on the same side couple easily in the same direction; opposite directions need great care and slip back to the easy pattern, inevitably once faster (Baldissera et al. 1982, 1991). A 6 is drawn the other way round.
    Careful: no claim that the other-side hand makes it easier (sources conflict); no "the left brain can't do two directions" (no study); not everyone flips every time: ask "did yours flip?". Sources: see episodes/foot-flips-six/script.json.
 
+24. [x] (2026-12-31) **Why you can't stand up from a chair without leaning forward.** (new topic, morning run 31 Dec: no [ ] topic left; viral check 5/7: demand 0 (best same-topic Shorts "Спробуйте встати зі стільця без нахилу" 26k, "One Finger Can Keep You in Your Chair" 25k, "¿Por qué no puedes levantarte de la silla sin inclinarte?" 24k, "Cross Your Arms. You Can't Stand Up" 14k), felt on you 2 (you are sitting right now; a real chair by 3 s), try-in-3s 1, search phrase 1 ("can't stand up from a chair without leaning forward"), own angle 1 ("nose over toes": the cue physical therapists use, and why one finger on your forehead keeps you down); also checked: bend your wrist down and make a fist 5/7 (best same-topic 35k; the 16.7M "3x wrist strength" is a punching tip, not the same thing; too close to the ring-finger Short's forearm-muscle cause))
+   Surprise: sit back, feet out, arms crossed, stand up without leaning: you can't. Cause: your weight has to be over your feet before your legs can push you up; sitting, it is behind them. Leaning brings it forward: "nose over toes". So one finger on a friend's forehead keeps them in the chair.
+   Careful: say "most people"; no medical advice; no claim about strength. Sources: see episodes/chair-stand/script.json.
+
 ## Ideas (not approved yet)
+- Checked 31 Dec 2026 (morning): stand up without leaning 5/7 (taken) · bend your wrist down and make a fist 5/7 (best same-topic 35k; close to the ring-finger cause)
 - Checked 30 Dec 2026 (evening): circle your foot and draw a 6, 5/7 again (taken; best 34k)
 - Checked 30 Dec 2026 (morning): ears still try 6/7 (taken) · pinch your elbow skin 4/7 (best 17k)
 - Checked 29 Dec 2026 (evening): crossed fingers, two noses 6/7 (taken) · circle your foot and draw a 6, 5/7 (best 34k) · nose runs in the cold 4/7
