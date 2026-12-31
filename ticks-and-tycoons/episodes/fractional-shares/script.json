@@ -1,0 +1,70 @@
+{
+  "title": "One share costs $100. You have $10. Stuck? #shorts",
+  "topic": "Fractional shares: some brokers (stock apps) let you buy a piece of one share by the dollar amount, like asking for ten dollars of gas; the piece goes up and down with the price; not every broker or stock offers it",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "SEC Office of Investor Education and Advocacy, Investor Bulletin: Fractional Share Investing - Buying a Slice Instead of the Whole Share (Nov. 9, 2020), https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/fractional-share-investing-buying-slice-instead-whole-share: 'A fractional share is when you own less than one full share of a stock or other security'; 'you can place orders to buy or sell fractional shares in either dollar amounts or share amounts'; '$1000 per share, but you only have $100 to invest ... .1 shares'; 'Not every brokerage firm offers fractional share investing'; 'Brokerage firms may also limit the types of stocks and ETFs available'; 'could potentially lose money on the investment'",
+    "FINRA, Investing in Fractional Shares (June 26, 2025), https://finra.org/investors/insights/investing-fractional-shares: 'A fractional share represents ownership of less than a full share of stock'; 'if a single share of a company trades at $1,000 and you invest $100, you'd receive 0.1 shares'; 'fractional share trading allows you to buy or sell specific dollar amounts rather than whole shares'; 'The availability of fractional share trading varies by brokerage firm'",
+    "Arithmetic, not a market fact: $10 / $100 = 0.1 share; 0.1 x $120 = $12; 0.1 x $90 = $9; $25 / $100 = 0.25 share (a quarter)",
+    "The gas price, the made-up company, its prices and every chart are a hypothetical example. No real company, broker or app is named. Nothing here says to buy or sell any stock"
+  ],
+  "lines": [
+    {
+      "text": "You have ten dollars. One share costs a hundred. Are you stuck?",
+      "key": "stuck",
+      "gap": 0.5
+    },
+    {
+      "text": "Quick guess: can you still buy some? Yes, or no?",
+      "key": "Yes",
+      "gap": 0.5
+    },
+    {
+      "text": "Think of a gas pump.",
+      "key": "gas pump"
+    },
+    {
+      "text": "You don't have to fill the whole tank.",
+      "key": "whole tank"
+    },
+    {
+      "text": "Ask for ten dollars, and the pump does the math.",
+      "key": "math"
+    },
+    {
+      "text": "So, yes! Some stock apps let you buy by the dollar, like gas.",
+      "key": "dollar"
+    },
+    {
+      "text": "It's called a fractional share: a piece of one share.",
+      "key": "fractional share"
+    },
+    {
+      "text": "Your ten dollars buys one tenth of a share.",
+      "key": "one tenth"
+    },
+    {
+      "text": "When the price goes up or down, your piece does too.",
+      "key": "your piece"
+    },
+    {
+      "text": "But not every app, or every stock, offers this.",
+      "key": "not every app"
+    },
+    {
+      "text": "Now you: twenty-five dollars, a hundred-dollar share. How much do you own?",
+      "key": "own"
+    }
+  ]
+}
