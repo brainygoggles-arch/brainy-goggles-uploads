@@ -1,0 +1,164 @@
+{
+ "title": "Why You Feel Your Phone Buzz When It Didn't #shorts",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "test": null,
+ "test_note": "after the try-in-3s test's 8 Shorts; no body test here: the 'do' is a guess (how many fake buzzes today?)",
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Phantom Vibration Syndrome",
+    688320
+   ],
+   [
+    "Síndrome de la vibración fantasma",
+    109478
+   ],
+   [
+    "What is Phantom Vibrations Syndrome 😱 #fact",
+    26658
+   ],
+   [
+    "Why You Feel Your Phone Vibrate (When It Didn't) #Shorts #DigitalDetox",
+    3877
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_on_you_3s": 2,
+   "thats_me_or_try_it": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why do I feel my phone vibrate when it doesn't",
+  "note": "wordings 'why do I feel my phone vibrate when it doesn't' and 'phantom vibration syndrome'; short, since 2025-06-30, by views; judged by titles only (no 1M+; two 100k+ = demand 1). Our angle: blame your pants (clothes or a muscle twitch your skin mixes up with the phone, a brain that guesses 'text') plus the off-vibrate fix with its study number. Also checked: a clock freezes when you look at it 5/7 (demand 0: 'The Stopped Clock Illusion' 931k, then 62k)."
+ },
+ "opening": {
+  "style": "object",
+  "first_line": "Your phone buzzed. Except it didn't.",
+  "rejected": [
+   "Your pants just texted you.",
+   "Feel that buzz? Your phone didn't do it."
+  ],
+  "learned_from": "31 Dec evening check: Breath's final (60.8 % engaged, 79 % viewed) lost most at 6-9 s, the recap beats right after its 'WARM!' payoff ('Same breath. Same lungs.'); Chair (object) 988 at 11 h and Foot flips (face) 1,079 at day 1 are under the middles. So: object opening #2 of 3 (no face openings), a big buzzing phone in a jeans pocket in frame 0, and straight from the 'nothing' payoff into the 9-in-10 number with a new picture, no recap line"
+ },
+ "hook_chain": [
+  [
+   0.08,
+   0,
+   "why is my phone buzzing? (huge jeans pocket, phone shaking with a wow face from frame 0; a real buzz sound at 0.0 s)"
+  ],
+  [
+   1.96,
+   0,
+   "it DIDN'T? (buzz stops, phone turns sly, red X on 'didn't')"
+  ],
+  [
+   2.78,
+   1,
+   "so what was it? (hero checks: '0 NEW' on 'Nothing' at 3.7 s, crossed-out text bubble on 'text' at 5.1 s)"
+  ],
+  [
+   6.06,
+   2,
+   "second surprise: it's almost everyone (ten phones, nine buzz from 'nine' at 6.4 s, 9 IN 10 tag on 'ten' at 6.9 s)"
+  ],
+  [
+   8.78,
+   3,
+   "then what buzzed? ('?' on 'buzzed' at 9.4 s) -> the joke answer: PANTS! (jeans wink and wiggle at 11.0 s)"
+  ],
+  [
+   11.58,
+   4,
+   "really, a muscle? (a peek-window opens into the thigh, a tiny muscle twitches on 'twitch' at 13.0 s)"
+  ],
+  [
+   13.78,
+   5,
+   "how can that fool me? (muscle = phone sign pops on 'mixes' at 14.2 s, '?' on 'phone' at 15.3 s)"
+  ],
+  [
+   15.74,
+   6,
+   "what does my brain think? (thought cloud with typing dots on 'brain' at 16.2 s; green text bubble + red 1 on 'text' at 17.8 s)"
+  ],
+  [
+   18.67,
+   7,
+   "can I stop it? (buzzing VIBRATE switch flips off on 'off' at 19.6 s)"
+  ],
+  [
+   20.75,
+   8,
+   "does that work? (four buzzing phones, three go calm with checks from 'three' at 22.0 s, 3 IN 4 on 'four' at 22.4 s)"
+  ],
+  [
+   23.1,
+   9,
+   "how many did I get today? (hero points at you, FAKE BUZZES? at 24.0 s) -> 'Oh, wait' (shocked, buzz at his hip, 25.5 s) -> loop: the frame-0 pocket buzzing on 'There's one' at 26.3 s"
+  ]
+ ],
+ "sources": [
+  "Rothberg et al., Phantom vibration syndrome among medical staff: a cross sectional survey, BMJ 2010;341:c6914, bmj.com/content/341/bmj.c6914.long: 115 of 169 (68%) hospital staff had felt phantom vibrations; 13% daily; it 'may result from a misinterpretation of incoming sensory signals'; candidate sensations 'pressure from clothing, muscle contractions'; taking the device off vibrate stopped them for 27 of 36 who tried (75%)",
+  "PsyBlog (Jeremy Dean), 90% have experienced phantom vibration syndrome, spring.org.uk/2016/01/90-have-experienced-phantom-vibration-syndrome-have-you.php, on Rosenberg, Computers in Human Behavior 2015 (doi 10.1016/j.chb.2015.04.065): 90% of people with mobile phones say it has happened to them; you become trained to perceive the vibrations as an incoming call or text",
+  "CBS Minnesota (Jeff Wagner, 30 Oct 2023), Why do we feel phantom vibrations from our phones?, cbsnews.com/minnesota/news/why-do-we-feel-phantom-vibrations-from-our-phones: Drouin 'maybe your pant leg rubbed against you'; Prof. Paul Schrater (Univ. of Minnesota): a muscle spasm; skin sensors for buzzing 'don't localize things well', so it is 'easy to mistake the buzz of a muscle twitch as a phone vibration'; the brain uses importance and frequency to read unclear signals"
+ ],
+ "lines": [
+  {
+   "text": "Your phone buzzed. Except it didn't."
+  },
+  {
+   "text": "You check. Nothing. Not one text."
+  },
+  {
+   "text": "Up to nine in ten phone owners get this.",
+   "caps": "up|to|9=nine|in|10=ten|phone|owners|get|this"
+  },
+  {
+   "text": "So what buzzed? Probably your pants."
+  },
+  {
+   "text": "Or one tiny muscle twitch."
+  },
+  {
+   "text": "Your skin mixes them up with your phone."
+  },
+  {
+   "text": "And your brain loves one guess. A text!"
+  },
+  {
+   "text": "Want it gone? Turn off vibrate."
+  },
+  {
+   "text": "In one study, that worked for three in four.",
+   "caps": "in|one|study|that|worked|for|3=three|in|4=four"
+  },
+  {
+   "text": "So, how many fake buzzes today? Oh, wait. There's one."
+  }
+ ],
+ "hook_chain_note": "checked with the real word times after the import: the longest stretch with nothing new pending is under 2 s (2.3-2.8 s, the end of line 1 into the hero's check)",
+ "loop": "last line 'Oh, wait. There's one.' + line 1 'Your phone buzzed. Except it didn't.' reads as one; the last 0.9 s is the frame-0 picture, outro 0.25 s",
+ "qa_fixes": [
+  "ten-phone '9 IN 10' shot: phones too small and their buzz lines drew over neighbours: bigger phones, buzz marks only at the row ends and drawn behind the phones, grid kept inside x 160-880",
+  "pants shot: the jeans' face was tiny: 1.6x bigger",
+  "muscle shot: 0.4 s of plain blue before the peek-window opened: it now opens from the cut",
+  "'mixes them up' and 'brain guess' shots: the caption sat on the hero's chin: hero, icons and thought cloud moved up",
+  "safe zone: the fourth phone in '3 IN 4' (the one that keeps buzzing) sat under the right-hand buttons, the side icons and the small hero in the vibrate shot touched the edges: all moved inside x 100-880",
+  "added a phone-vibrate sound (two low buzzes) to the mixer so the first 0.3 s has a real sound from the picture"
+ ]
+}
