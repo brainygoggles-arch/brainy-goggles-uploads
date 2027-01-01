@@ -1439,9 +1439,27 @@
         "source": "public count",
         "note": "under the day-1 middle (1,400); barely moved since 11 h (963); read 29 Dec 00:55 UTC"
       },
-      "final": null,
+      "final": {
+        "read": "2027-01-01 (4.45 days), analytics 27 Dec-1 Jan",
+        "views": 1076,
+        "engaged": 652,
+        "engaged_pct": 60.6,
+        "avg_pct": 71.9,
+        "likes": 21,
+        "comments": 0,
+        "shares": 0
+      },
       "script": "episodes/ears-rumble-muscles",
-      "final_note": "1 Jan 2027 (3.96 days): YouTube Analytics returned only 118 views (public count 974+), so the numbers are not in yet; final left empty, read again next run"
+      "final_note": "1 Jan 2027 (3.96 days): YouTube Analytics returned only 118 views (public count 974+), so the numbers are not in yet; final left empty, read again next run",
+      "hold": {
+        "1s": 99,
+        "3s": 94,
+        "5s": 89,
+        "8s": 72,
+        "half": 50,
+        "end": 25
+      },
+      "biggest_drop": "7.0-9.5 s: the cause starts ('And it's secretly shaking. A muscle doesn't pull just once.'); hold 78% -> 63%"
     },
     {
       "id": "_p6gYTB9ZI0",
@@ -1469,7 +1487,25 @@
         "source": "public count",
         "note": "under the day-1 middle (1,317); try-in-3s, object"
       },
-      "final": null
+      "final": {
+        "read": "2027-01-01 (3.95 days), analytics 27 Dec-1 Jan",
+        "views": 1215,
+        "engaged": 729,
+        "engaged_pct": 60.0,
+        "avg_pct": 89.25,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      "hold": {
+        "1s": 97,
+        "3s": 91,
+        "5s": 84,
+        "8s": 70,
+        "half": 56,
+        "end": 34
+      },
+      "biggest_drop": "4.2-6.7 s: the cause starts as plain lines ('Your brain didn't even get a vote. The message doesn't wait for your head.'); hold 88% -> 74%"
     },
     {
       "id": "6zl8BhoC4Xk",
@@ -1631,7 +1667,14 @@
         "comments": 0,
         "note": "under the early middle (1,220); object opening, not in a test; public count read 1 Jan 01:00 UTC (exactly 1,000 for this and Chair at the same read: possibly a held public count)"
       },
-      "day1": null,
+      "day1": {
+        "age_h": 22.9,
+        "views": 1027,
+        "likes": 19,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,308); 1,000 at 11 h, flat; read 1 Jan 12:55 UTC"
+      },
       "final": null
     },
     {
@@ -1647,7 +1690,13 @@
       "series": null,
       "script": "episodes/wrist-cord",
       "viral_check": 6,
-      "early": null,
+      "early": {
+        "age_h": 10.9,
+        "views": 3665,
+        "likes": 51,
+        "comments": 5,
+        "note": "3.0x the early middle (1,213); first Rewatch Short (try-twice challenge, 22 s); 5 comments, the most on any early check; public count, read 1 Jan 12:55 UTC"
+      },
       "day1": null,
       "final": null
     }

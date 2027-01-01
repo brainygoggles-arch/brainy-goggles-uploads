@@ -920,6 +920,19 @@
         "Johns Hopkins Medicine, Tommy John Surgery (UCL reconstruction) (hopkinsmedicine.org/health/treatment-tests-and-therapies/tommy-john-surgery-ulnar-collateral-ligament-reconstruction): 'A graft is typically taken from one of the following tendons: Palmaris longus tendon from the forearm, Hamstring tendon, Big toe extensor tendon'",
         "InsideHook, missing forearm muscle test (insidehook.com/wellness/missing-forearm-muscle-test, Oct 2021): 'It's possible to have the palmaris longus in both wrists, neither or just one'; the tendon appears 'raised and taut in the middle of your wrist'; used as a graft 'think Tommy John surgery in baseball'"
       ]
+    },
+    {
+      "slug": "floating-arm",
+      "topic": "The floating arm trick (Kohnstamm phenomenon): push out in a doorway, step out, your arms float up by themselves; block the rising arm and it waits",
+      "status": "planned",
+      "date": "2027-01-01",
+      "style": "brainy-goggles",
+      "format": "challenge",
+      "premise": "push the backs of your hands out against a door frame for about 30 seconds, step out: your arms float up without you; your shoulder muscle switches back on by itself; if something blocks it, it just waits and goes on up when the block is gone; about 3 in 4 people get it; scientists still argue where the push comes from",
+      "viral_check": 7,
+      "retention_test": true,
+      "test": "rewatch",
+      "rewatch_type": "seamless loop"
     }
   ]
 }
