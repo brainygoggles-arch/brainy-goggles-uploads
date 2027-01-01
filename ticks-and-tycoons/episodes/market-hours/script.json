@@ -1,0 +1,34 @@
+{
+  "title": "Is the stock market open on New Year's Day? #shorts",
+  "topic": "Regular trading hours: the big US stock markets keep opening hours (9:30 a.m. to 4 p.m. New York time on weekdays), are closed on weekends and holidays like New Year's Day, a daily chart skips days with no trading, and some trading apps offer quieter, jumpier extra hours",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": { "voice": "Mike Mills – eLearning & Training", "voice_id": "FGr8QGkaG37Ub1YI8tEG", "model_id": "eleven_v4" },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "NYSE, Holidays & Trading Hours, https://www.nyse.com/trade/hours-calendars (checked 1 Jan 2027): 2027 holiday table lists New Year's Day 'Friday, January 1'; 'Core Trading Session: 9:30 a.m. to 4:00 p.m. ET'",
+    "FINRA, Extended Hours Trading: Know the Facts, https://www.finra.org/investors/insights/extended-hours-trading (checked 1 Jan 2027): 'Regular trading hours for listed stocks ... are from 9:30 a.m. to 4:00 p.m. Eastern Time (ET) on business days'; 'Some firms might not offer extended hours trading at all'; 'Extended hours trading might be less liquid'; 'Extended hours trading might be more volatile'",
+    "Investor.gov (SEC), Extended-Hours Trading: Investor Bulletin, https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/extended-hours-trading-investor-bulletin (checked 1 Jan 2027): 'Regular trading hours for stocks traded on U.S. exchanges ... are from 9:30 a.m. to 4:00 p.m. Eastern Time'; 'less trading interest'; 'greater price fluctuations'; 'wider spreads'",
+    "FinanceFeeds, Stock Market Hours for New Year 2027, https://financefeeds.com/stock-market-hours-new-year-2027/ (checked 1 Jan 2027): NYSE and Nasdaq 'close on Friday, January 1, 2027, for New Year's Day'",
+    "Eastern Time is New York's time zone, so '9:30 to 4, New York time' restates 9:30 a.m. to 4:00 p.m. ET",
+    "Every chart, bar and price path in this video is a hypothetical example. No broker, app or company is named. Nothing here says to buy, sell or trade at any time of day"
+  ],
+  "lines": [
+    { "text": "It's New Year's Day. Is the stock market even open?", "key": "even open", "gap": 0.5 },
+    { "text": "Quick, guess: open or closed?", "key": "open or closed", "gap": 0.6 },
+    { "text": "A library has opening hours on its door.", "key": "opening hours" },
+    { "text": "The big US stock markets have them too.", "key": "stock markets" },
+    { "text": "Regular hours: nine thirty to four, New York time, on weekdays.", "key": "Regular hours" },
+    { "text": "Weekends and holidays, like today? Closed.", "key": "Closed", "gap": 0.4 },
+    { "text": "Each little bar on this chart is one day of trading.", "key": "one day" },
+    { "text": "No trading today, so no bar. The chart skips it.", "key": "skips it" },
+    { "text": "Some trading apps also offer extra hours.", "key": "extra hours" },
+    { "text": "But fewer people trade then, so prices can jump around more.", "key": "jump around" },
+    { "text": "The stock market keeps opening hours, just like a library.", "key": "just like a library" },
+    { "text": "So, did you think it was open today?", "key": "open today" }
+  ]
+}

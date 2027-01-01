@@ -1,0 +1,82 @@
+{
+ "duration": 38.03,
+ "voice": "am_michael",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "It's New Year's Day. Is the stock market even open?",
+   "start": 0.09,
+   "end": 3.79
+  },
+  {
+   "i": 1,
+   "text": "Quick, guess: open or closed?",
+   "start": 3.85,
+   "end": 6.43
+  },
+  {
+   "i": 2,
+   "text": "A library has opening hours on its door.",
+   "start": 6.637,
+   "end": 9.27
+  },
+  {
+   "i": 3,
+   "text": "The big US stock markets have them too.",
+   "start": 9.29,
+   "end": 11.75
+  },
+  {
+   "i": 4,
+   "text": "Regular hours: nine thirty to four, New York time, on weekdays.",
+   "start": 11.77,
+   "end": 15.83
+  },
+  {
+   "i": 5,
+   "text": "Weekends and holidays, like today? Closed.",
+   "start": 15.85,
+   "end": 19.07
+  },
+  {
+   "i": 6,
+   "text": "Each little bar on this chart is one day of trading.",
+   "start": 19.188,
+   "end": 22.07
+  },
+  {
+   "i": 7,
+   "text": "No trading today, so no bar. The chart skips it.",
+   "start": 22.09,
+   "end": 25.67
+  },
+  {
+   "i": 8,
+   "text": "Some trading apps also offer extra hours.",
+   "start": 25.69,
+   "end": 28.47
+  },
+  {
+   "i": 9,
+   "text": "But fewer people trade then, so prices can jump around more.",
+   "start": 28.49,
+   "end": 32.287
+  },
+  {
+   "i": 10,
+   "text": "The stock market keeps opening hours, just like a library.",
+   "start": 32.307,
+   "end": 35.67
+  },
+  {
+   "i": 11,
+   "text": "So, did you think it was open today?",
+   "start": 35.69,
+   "end": 37.87
+  }
+ ]
+}
