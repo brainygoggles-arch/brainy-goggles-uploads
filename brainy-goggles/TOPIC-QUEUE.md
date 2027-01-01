@@ -137,7 +137,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: up to nine in ten phone owners feel it (68% of 169 hospital staff, BMJ 2010; 90%, Rosenberg 2015). Probably clothes rubbing or a tiny muscle twitch; skin is bad at telling where a buzz comes from; the brain guesses "text". Off vibrate stopped it for 27 of 36 who tried (BMJ).
    Careful: the real trigger is unknown ("candidate sensations"): say "probably"; harmless; no medical advice. Sources: see episodes/phantom-buzz/script.json.
 
+26. [x] (2027-01-01) **Do you have this wrist cord? (some people are missing a muscle)** (new topic, morning run 1 Jan: no [ ] topic left; first "Rewatch" Short, format: challenge, not a "why" explainer; viral check 6/7: demand 1 ("¿sabías que a lo mejor te falta un músculo?" 1.06M, "Some People Are Missing This Muscle" 0.57M, "You Might Be Missing This Ancient Human Tendon" 0.35M, "You Might Be Missing a Tendon. Check Your Pinky" 0.28M), felt on you 2 (your own wrist, a cord pops up by 3 s), try-in-3s 1, search phrase 1 ("missing muscle in your wrist"), own angle 1 (check your OTHER wrist, it can differ; surgeons borrow it as a spare part, e.g. for baseball pitchers' elbows); also checked: a clock freezes when you look at it 5/7 (best 0.37M, then 62k) · can't breathe while swallowing 6/7 (0.78M, 0.43M; weak rewatch reason, near the ears-pop swallow test))
+   Surprise: touch your thumb to your pinky and bend your wrist a little: a cord pops up in the middle of your wrist, or it doesn't: about 1 in 7 people don't have that muscle, and some have it on one side only. It barely matters for grip; surgeons use it as a spare part.
+   Careful: the share missing varies a lot by population and study; say "about" and "many"; no medical advice. Sources: see episodes/wrist-cord/script.json.
+
 ## Ideas (not approved yet)
+- Checked 1 Jan 2027 (morning): wrist cord (palmaris longus) 6/7 (taken) · a clock freezes when you look at it 5/7 (best 0.37M "You Can Stop Time For 1 Second", then 62k) · can't breathe while swallowing 6/7 (0.78M, 0.43M; weak rewatch reason)
 - Checked 31 Dec 2026 (evening): phone buzz that didn't happen 6/7 (taken) · a clock freezes when you look at it 5/7 (best 0.93M, then 62k)
 - Checked 31 Dec 2026 (morning): stand up without leaning 5/7 (taken) · bend your wrist down and make a fist 5/7 (best same-topic 35k; close to the ring-finger cause)
 - Checked 30 Dec 2026 (evening): circle your foot and draw a 6, 5/7 again (taken; best 34k)

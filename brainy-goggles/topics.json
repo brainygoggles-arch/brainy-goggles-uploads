@@ -895,6 +895,17 @@
       ],
       "opening": "object",
       "seconds": 27.2
+    },
+    {
+      "slug": "wrist-cord",
+      "topic": "Do you have this wrist cord? (palmaris longus: some people are missing this forearm muscle, sometimes on one side only)",
+      "status": "planned",
+      "date": "2027-01-01",
+      "style": "brainy-goggles",
+      "format": "challenge",
+      "premise": "touch your thumb to your pinky and bend your wrist: a cord pops up, or it doesn't; many people are missing that muscle, sometimes on one side only; losing it barely changes your grip, so surgeons borrow it as a spare part",
+      "viral_check": 6,
+      "retention_test": true
     }
   ]
 }
