@@ -1440,7 +1440,8 @@
         "note": "under the day-1 middle (1,400); barely moved since 11 h (963); read 29 Dec 00:55 UTC"
       },
       "final": null,
-      "script": "episodes/ears-rumble-muscles"
+      "script": "episodes/ears-rumble-muscles",
+      "final_note": "1 Jan 2027 (3.96 days): YouTube Analytics returned only 118 views (public count 974+), so the numbers are not in yet; final left empty, read again next run"
     },
     {
       "id": "_p6gYTB9ZI0",
@@ -1601,7 +1602,14 @@
         "comments": 0,
         "note": "under the early middle (1,221); object opening, not in a test; public count, read 31 Dec 12:57 UTC"
       },
-      "day1": null,
+      "day1": {
+        "age_h": 23.0,
+        "views": 1000,
+        "likes": 17,
+        "comments": 0,
+        "source": "public count",
+        "note": "under the day-1 middle (1,313); 988 at 11 h, flat; read 1 Jan 01:00 UTC"
+      },
       "final": null
     },
     {
@@ -1616,7 +1624,13 @@
       "script": "episodes/phantom-buzz",
       "viral_check": 6,
       "note": "after the try-in-3s test; the 'do' is a guess, not a body test; object opening #2 of 3",
-      "early": null,
+      "early": {
+        "age_h": 11.1,
+        "views": 1000,
+        "likes": 20,
+        "comments": 0,
+        "note": "under the early middle (1,220); object opening, not in a test; public count read 1 Jan 01:00 UTC (exactly 1,000 for this and Chair at the same read: possibly a held public count)"
+      },
       "day1": null,
       "final": null
     }

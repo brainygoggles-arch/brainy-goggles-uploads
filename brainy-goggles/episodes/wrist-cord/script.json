@@ -1,0 +1,153 @@
+{
+ "title": "Are You Missing This Wrist Muscle? #shorts",
+ "title_pattern": "'Are you ...?' question (last two were 'Why You ...' statements)",
+ "format": "challenge",
+ "test": "rewatch",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.03,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "rewatch": {
+  "type": "try-twice",
+  "how": "'Now check your other wrist. It can be different!' and the loop line 'Check again' send the viewer back to second 0 to run the thumb-to-pinky test on the other hand, and the answer can change"
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "¿sabías que a lo mejor te falta un músculo?",
+    1060907
+   ],
+   [
+    "Some People Are Missing This Muscle 💪",
+    573891
+   ],
+   [
+    "You Might Be Missing This Ancient Human Tendon 😳💪",
+    351336
+   ],
+   [
+    "You Might Be Missing a Tendon. Check Your Pinky",
+    280979
+   ],
+   [
+    "1 in 5 People Are Missing This Muscle💪",
+    55752
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "missing muscle in your wrist",
+  "note": "wordings 'do you have this muscle in your wrist', 'palmaris longus test thumb pinky', 'are you missing this tendon wrist'; short, since 2025-07-01, by views; judged by titles only. One same-topic Short over 1M, three over 250k: demand 1. Our angle: check your OTHER wrist (it can differ) and the spare-part use (hand surgeons, Tommy John grafts for pitchers). Also checked: a clock freezes when you look at it 5/7 (best 'You Can Stop Time For 1 Second' 0.37M, then 62k) · can't breathe while swallowing 6/7 (0.78M, 0.43M; weaker rewatch reason and close to the ears-pop swallow test)"
+ },
+ "opening": {
+  "style": "object",
+  "first_line": "Thumb to pinky. Bend your wrist. See a cord?",
+  "rejected": [
+   "You might be missing a muscle. Right here.",
+   "One in six people don't have this cord."
+  ],
+  "learned_from": "1 Jan check: Chair (object) and Phantom buzz (object) both sit at about 1,000 public views (day 1 / 11 h), under the middles; face openings are still banned for this Short (3 of 3 after the 31 Dec morning action), so the object is a new kind of first scene: a huge forearm already showing the cord in frame 0, the viewer's own test in line 1"
+ },
+ "hook_chain": [
+  [
+   0.09,
+   0,
+   "do I have the cord? (the viewer tries it; burst at the pinky 0.5 s, bend arc 1.3 s, cut to the close cord 2.3 s)"
+  ],
+  [
+   3.89,
+   1,
+   "no cord?! am I missing a muscle? (hero pops in shocked at 5.3 s)"
+  ],
+  [
+   6.6,
+   2,
+   "how many people are missing it? (six arms pop in, 1 IN 6)"
+  ],
+  [
+   8.17,
+   3,
+   "what will my other wrist do? (right arm glows)"
+  ],
+  [
+   10.14,
+   4,
+   "different?! one side only? (YES / NO)"
+  ],
+  [
+   11.53,
+   5,
+   "then what's it even for? (hero shrugs; cut to the grip at 12.9 s)"
+  ],
+  [
+   14.65,
+   6,
+   "a spare part for what? (glove lifts the cord into a box)"
+  ],
+  [
+   17.29,
+   7,
+   "in a pitcher's elbow?! (baseball pops, cord lands at the elbow)"
+  ],
+  [
+   19.59,
+   8,
+   "one, two or zero: go again (1 / 2 / 0, then the frame-0 picture at 21.5 s)"
+  ]
+ ],
+ "sources": [
+  "Dimitriou et al., 'Palmaris Longus Muscle's Prevalence in Different Nations and Interesting Anatomical Variations: Review of the Literature', J Clin Med Res 2015 (pmc.ncbi.nlm.nih.gov/articles/PMC4596262/): 'PL muscle is absent in 15% of the global population' (traditional figure), range 1.5-63.9% across 32 studies; standard (Schaeffer's) test: 'opposes the thumb to the little finger and then flexes the wrist'; absence 'is not connected with a decrease in the grip or pinch strength'; 'the PL tendon is used as an alternative transplant for various reconstructive plastic and hand procedures'",
+  "Boltuch et al., J Wrist Surg 2020 (pmc.ncbi.nlm.nih.gov/articles/PMC7708024): meta-analyses report absence of 15.6-20.25%; Caucasians 14.9-26.3%; Schaeffer's test thumb to small finger in partial wrist flexion; 'a negative test was frequently incorrect' (so 'might be missing')",
+  "Cetin et al., Hand 2013 (pmc.ncbi.nlm.nih.gov/articles/PMC3652998): 'individuals may have either unilateral or bilateral absence'; 'grip strength of the hand was not affected in the case of absence of the palmaris longus'; 'commonly used as a tendon graft by plastic and hand surgeons'",
+  "Johns Hopkins Medicine, Tommy John Surgery (UCL reconstruction) (hopkinsmedicine.org/health/treatment-tests-and-therapies/tommy-john-surgery-ulnar-collateral-ligament-reconstruction): 'A graft is typically taken from one of the following tendons: Palmaris longus tendon from the forearm, Hamstring tendon, Big toe extensor tendon'",
+  "InsideHook, missing forearm muscle test (insidehook.com/wellness/missing-forearm-muscle-test, Oct 2021): 'It's possible to have the palmaris longus in both wrists, neither or just one'; the tendon appears 'raised and taut in the middle of your wrist'; used as a graft 'think Tommy John surgery in baseball'"
+ ],
+ "lines": [
+  {
+   "text": "Thumb to pinky. Bend your wrist. See a cord?"
+  },
+  {
+   "text": "No cord? You might be missing a muscle."
+  },
+  {
+   "text": "About one in six people are.",
+   "caps": "about|1=one|in|6=six|people|are"
+  },
+  {
+   "text": "Now check your other wrist."
+  },
+  {
+   "text": "It can be different!"
+  },
+  {
+   "text": "And you'd never notice. Your grip works fine without it."
+  },
+  {
+   "text": "So hand doctors borrow it. A spare part!"
+  },
+  {
+   "text": "Some baseball pitchers get it in their elbow."
+  },
+  {
+   "text": "Got one? Two? Zero? Check again."
+  }
+ ],
+ "hook_chain_note": "checked with the real word times after the import: the longest line is 3.1 s (line 5) and it has a cut at 12.9 s, so nothing sits flat for more than about 2.3 s",
+ "seconds": 22.17
+}
