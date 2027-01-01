@@ -1,0 +1,64 @@
+{
+ "duration": 22.78,
+ "voice": "Mike Mills \u2013 Engaging Social Media",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your arms float up. You're not doing it.",
+   "start": 0.14,
+   "end": 3.48
+  },
+  {
+   "i": 1,
+   "text": "Stand in a doorway. Push out. Hard.",
+   "start": 3.5,
+   "end": 6.24
+  },
+  {
+   "i": 2,
+   "text": "Block them? They just wait.",
+   "start": 6.316,
+   "end": 8.04
+  },
+  {
+   "i": 3,
+   "text": "Move the block, and up they go!",
+   "start": 8.06,
+   "end": 10.2
+  },
+  {
+   "i": 4,
+   "text": "There's a ghost in your shoulder.",
+   "start": 10.22,
+   "end": 12.36
+  },
+  {
+   "i": 5,
+   "text": "It keeps pushing after you stop.",
+   "start": 12.38,
+   "end": 14.52
+  },
+  {
+   "i": 6,
+   "text": "Scientists still argue where it hides.",
+   "start": 14.54,
+   "end": 16.92
+  },
+  {
+   "i": 7,
+   "text": "Three in four people feel it. Are you one?",
+   "start": 16.94,
+   "end": 19.56
+  },
+  {
+   "i": 8,
+   "text": "Thirty seconds? Step out. Let go.",
+   "start": 19.58,
+   "end": 22.8
+  }
+ ]
+}

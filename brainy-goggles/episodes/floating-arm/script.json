@@ -1,0 +1,153 @@
+{
+ "title": "Floating Arm Trick: Block It and It Waits #shorts",
+ "title_pattern": "plain statement with the search phrase first (last two: 'Are you ...?' question and a 'Why You ...' statement)",
+ "format": "challenge",
+ "test": "rewatch",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "rewatch": {
+  "type": "seamless loop",
+  "how": "the viewer starts pushing in a doorway at second 3; the last line 'Thirty seconds? Step out. Let go.' runs straight into line 1 'Your arms float up. You're not doing it.', so the second watch plays while the viewer's own arms are floating (a first watch is only about 17 s of pushing, so most people step out during the loop)"
+ },
+ "viral_check": {
+  "score": 7,
+  "demand": [
+   [
+    "How The Floating Arm Trick Works",
+    11332095
+   ],
+   [
+    "FLOATING HANDS TRICK… | Triple Charm #Shorts",
+    10465318
+   ],
+   [
+    "I'll Make Your Arm Float By Itself",
+    6363910
+   ],
+   [
+    "Can You Levitate Your Hands Without Controlling Them?.",
+    6155922
+   ],
+   [
+    "FLOATING ARM TRICK @zackdfilms",
+    3473227
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "floating arm trick",
+  "note": "wordings 'floating arm trick door frame' and 'why do my arms float up after pushing against the wall'; short, since 2025-07-01, by views; judged by titles only. Our angle, not in those titles: block the rising arm and it just waits, then goes on up when the block is gone (De Havas et al. 2015), plus the video itself as the push timer. Also checked: stand on one leg with your eyes closed 5/7 (best same-topic 0.27M, then 78k) · why tongue twisters are hard 6/7 (10.0M challenge skits; the cause is hard to show on a real object)"
+ },
+ "opening": {
+  "style": "face",
+  "first_line": "Your arms float up. You're not doing it.",
+  "rejected": [
+   "Push out in a doorway. Your arms will float.",
+   "Something in your shoulder lifts your arms."
+  ],
+  "learned_from": "1 Jan evening check: the new finals Knee kick (89 % viewed) and Ears rumble (72 %) both lost the most viewers the moment the cause began as plain lines (4.2-6.7 s, 7.0-9.5 s), so tonight's cause rides on a joke picture (a ghost in your shoulder) with no 'that's because' line; the 3-Short ban on face openings is over, so a big shocked hero face with his arms already up in frame 0; Wrist cord (short, try-it, loop) is 3.0x the early middle at 11 h, so keep it short with the viewer's own test"
+ },
+ "hook_chain": [
+  [
+   0.14,
+   0,
+   "why are his arms going up by themselves? (hover + float arrows from frame 0; close-up at 2.1 s, BY ITSELF?)"
+  ],
+  [
+   3.42,
+   1,
+   "will mine float? (the viewer starts pushing; close-up at 4.6 s, posts bow, PUSH!)"
+  ],
+  [
+   6.24,
+   2,
+   "a block on top: is it stuck now? (plank lands 6.5 s, WAIT 7.5 s)"
+  ],
+  [
+   7.98,
+   3,
+   "it waited! up it goes (plank slides off, he rises on 'up' 9.1 s)"
+  ],
+  [
+   10.14,
+   4,
+   "a ghost?! (pops out of his shoulder 10.6 s)"
+  ],
+  [
+   12.3,
+   5,
+   "what is still pushing? (the ghost pushes his fist up, STILL ON, STOP ignored)"
+  ],
+  [
+   14.46,
+   6,
+   "where is it hiding? (BRAIN? / MUSCLE?, the ghost zips and hides)"
+  ],
+  [
+   16.86,
+   7,
+   "am I one of the three? (3 IN 4 at 17.4 s; YOU? close-up at 18.6 s)"
+  ],
+  [
+   19.5,
+   8,
+   "step out now: do mine float? (stopwatch 30 s, he steps out 20.9 s, frame-0 picture at 21.9 s)"
+  ]
+ ],
+ "sources": [
+  "De Havas, Ghosh, Gomi, Haggard, 'Sensorimotor organization of a sustained involuntary movement', Frontiers in Behavioral Neuroscience 2015 (pmc.ncbi.nlm.nih.gov/articles/PMC4517064): people 'press outwards with the back of the hands against a doorframe for around 1 min' and the arm feels 'as if it is floating', moving 'of its own accord'; in the test they pushed at 70% of their maximum for 30 s; 'Obstruction prevented the rising EMG pattern'; 'once the obstruction was removed, the EMG signal resumed its former increase' and the arm 'reached the same position and EMG level as the unobstructed arm'; 'Both central and peripheral accounts have been proposed' and the findings 'support a hybrid central and peripheral account'",
+  "De Havas, Gomi, Haggard, 'Experimental investigations of control principles of involuntary movement: a comprehensive review of the Kohnstamm phenomenon', Experimental Brain Research 2017 (pmc.ncbi.nlm.nih.gov/articles/PMC5486926): push 'hard outwards against a fixed surface for about 30 s'; 'reported in about 75% of healthy participants'; 'accompanied by a feeling of lightness'; 'a hybrid model best explains' it and future work should find 'the location of the Kohnstamm generator' (so: scientists still argue where it comes from)",
+  "Wikipedia, Kohnstamm's phenomenon (en.wikipedia.org/wiki/Kohnstamm%27s_phenomenon): 'press the arms against a door frame or wall for about thirty seconds'; first described by German neurologist Oskar Kohnstamm in 1915",
+  "The Physiological Society, Physiology News (physoc.org/?p=87823): an article on the Kohnstamm phenomenon, the arms rising sideways after a long push (used only as a cross-check)"
+ ],
+ "lines": [
+  {
+   "text": "Your arms float up. You're not doing it."
+  },
+  {
+   "text": "Stand in a doorway. Push out. Hard."
+  },
+  {
+   "text": "Block them? They just wait."
+  },
+  {
+   "text": "Move the block, and up they go!"
+  },
+  {
+   "text": "There's a ghost in your shoulder."
+  },
+  {
+   "text": "It keeps pushing after you stop."
+  },
+  {
+   "text": "Scientists still argue where it hides."
+  },
+  {
+   "text": "Three in four people feel it. Are you one?",
+   "caps": "3=Three|in|4=four|people|feel|it|are|you|one"
+  },
+  {
+   "text": "Thirty seconds? Step out. Let go.",
+   "caps": "30=Thirty|seconds|step|out|let|go"
+  }
+ ],
+ "hook_chain_note": "checked with the real word times after the import: the longest shot is 2.44 s (the stopwatch shot, 19.50-21.94 s) and every shot has a move, tag or pop inside it, so nothing sits flat for more than about 2.4 s",
+ "seconds": 22.77
+}
