@@ -1,0 +1,76 @@
+{
+  "title": "Saved $100. Why does it grow faster each year? #shorts",
+  "topic": "Compound interest: interest on your money and on the interest it already earned, so each year's growth is a little bigger (like a snowball); the 10% is made up; it also works against you on debt",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "CFPB, How does compound interest work? (last reviewed Nov 20, 2026), https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683: 'Compound interest is when you earn interest on the money you've saved and on the interest you earn along the way'; worked example $1,000 at 5 percent once a year: '$1,050' after year one, '$1,102.50' after year two",
+    "Charles Schwab, What Is Compound Interest and How Does It Work? (Dec 16, 2026), https://www.schwab.com/learn/story/what-is-compound-interest-and-how-does-it-work: 'Compound interest ... is essentially interest on interest'; 'Simple interest accrues only on the initial amount of money deposited or invested'; 'These investments don't pay a fixed interest rate'",
+    "NASAA, Compound Interest, https://www.nasaa.org/investor-education/millennial-money-mission/compound-interest-2/: 'it is interest on top of the interest previously added to the principal'; 'for those who pay compound interest on loans, it can dig a deep hole that may be difficult to escape'",
+    "Fidelity, Compound interest (Oct 6, 2026), https://www.fidelity.com/learning-center/trading-investing/compound-interest: 'you earn interest on both your initial balance—called the principal—and the interest that's added to the balance over time'; 'interest charges on unpaid credit card balances can compound over time, which can make debt harder to pay back'; 'The assumed rate of return used in this example is not guaranteed'",
+    "Arithmetic, not a market fact: $100 x 10% = $10 -> $110; $110 x 10% = $11 -> $121; $121 x 10% = $12.10 -> $133.10; year four adds $13.31 (more than $12)",
+    "The 10% rate, the bank and every chart are a hypothetical example with a made-up rate. No real bank, product or company is named. Nothing here says to buy, sell, save or borrow anything"
+  ],
+  "lines": [
+    {
+      "text": "You save a hundred dollars. Why does it grow faster every year?",
+      "key": "faster",
+      "gap": 0.5
+    },
+    {
+      "text": "A snowball grabs more snow as it gets bigger.",
+      "key": "more snow"
+    },
+    {
+      "text": "Say your bank adds ten percent a year.",
+      "key": "ten percent"
+    },
+    {
+      "text": "That extra money is called interest.",
+      "key": "interest"
+    },
+    {
+      "text": "Year one: ten dollars. You have a hundred and ten.",
+      "key": "a hundred and ten"
+    },
+    {
+      "text": "Quick guess: how much gets added in year two?",
+      "key": "year two",
+      "gap": 0.6
+    },
+    {
+      "text": "Eleven dollars! Ten percent of a bigger pile.",
+      "key": "Eleven dollars"
+    },
+    {
+      "text": "Your interest earns interest too. That's compound interest.",
+      "key": "compound interest"
+    },
+    {
+      "text": "Year three: twelve dollars and ten cents.",
+      "key": "twelve dollars and ten cents"
+    },
+    {
+      "text": "Ten percent is a made-up number. Real rates change.",
+      "key": "made-up number"
+    },
+    {
+      "text": "And on money you owe, the snowball grows against you.",
+      "key": "money you owe"
+    },
+    {
+      "text": "Year four: more or less than twelve dollars?",
+      "key": "Year four"
+    }
+  ]
+}
