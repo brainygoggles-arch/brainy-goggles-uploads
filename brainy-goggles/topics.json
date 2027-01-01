@@ -899,13 +899,27 @@
     {
       "slug": "wrist-cord",
       "topic": "Do you have this wrist cord? (palmaris longus: some people are missing this forearm muscle, sometimes on one side only)",
-      "status": "planned",
+      "status": "published",
       "date": "2027-01-01",
       "style": "brainy-goggles",
       "format": "challenge",
       "premise": "touch your thumb to your pinky and bend your wrist: a cord pops up, or it doesn't; many people are missing that muscle, sometimes on one side only; losing it barely changes your grip, so surgeons borrow it as a spare part",
       "viral_check": 6,
-      "retention_test": true
+      "retention_test": true,
+      "title": "Are You Missing This Wrist Muscle? #shorts",
+      "url": "https://www.youtube.com/shorts/UM97khkMDdY",
+      "opening": "object",
+      "test": "rewatch",
+      "rewatch_type": "try-twice",
+      "seconds": 22.17,
+      "example": "frame 0: a huge peach forearm, thumb folded onto the pinky, a cute cord standing up in the middle of the wrist with a wow face; burst where thumb meets pinky, bend arc; close on the cord: CORD?; a second arm with a dashed empty place and '?', the hero pops in shocked, MISSING?; six arms in two rows, five cords smile, one empty glows, 1 IN 6; two arms side by side, the hero looks left then right as the right arm glows; YES / NO, hero shocked; hero shrugs in a mint room, then a cord-less hand squeezes a pink ball, GRIP OK; a blue glove lifts the cord character into a SPARE PART box; a bent throwing arm with a smiling baseball, the cord glows into the elbow, ELBOW; two wrists count 1, 2, 0; loop to the frame-0 forearm",
+      "sources": [
+        "Dimitriou et al., 'Palmaris Longus Muscle's Prevalence in Different Nations and Interesting Anatomical Variations: Review of the Literature', J Clin Med Res 2015 (pmc.ncbi.nlm.nih.gov/articles/PMC4596262/): 'PL muscle is absent in 15% of the global population' (traditional figure), range 1.5-63.9% across 32 studies; standard (Schaeffer's) test: 'opposes the thumb to the little finger and then flexes the wrist'; absence 'is not connected with a decrease in the grip or pinch strength'; 'the PL tendon is used as an alternative transplant for various reconstructive plastic and hand procedures'",
+        "Boltuch et al., J Wrist Surg 2020 (pmc.ncbi.nlm.nih.gov/articles/PMC7708024): meta-analyses report absence of 15.6-20.25%; Caucasians 14.9-26.3%; Schaeffer's test thumb to small finger in partial wrist flexion; 'a negative test was frequently incorrect' (so 'might be missing')",
+        "Cetin et al., Hand 2013 (pmc.ncbi.nlm.nih.gov/articles/PMC3652998): 'individuals may have either unilateral or bilateral absence'; 'grip strength of the hand was not affected in the case of absence of the palmaris longus'; 'commonly used as a tendon graft by plastic and hand surgeons'",
+        "Johns Hopkins Medicine, Tommy John Surgery (UCL reconstruction) (hopkinsmedicine.org/health/treatment-tests-and-therapies/tommy-john-surgery-ulnar-collateral-ligament-reconstruction): 'A graft is typically taken from one of the following tendons: Palmaris longus tendon from the forearm, Hamstring tendon, Big toe extensor tendon'",
+        "InsideHook, missing forearm muscle test (insidehook.com/wellness/missing-forearm-muscle-test, Oct 2021): 'It's possible to have the palmaris longus in both wrists, neither or just one'; the tendon appears 'raised and taut in the middle of your wrist'; used as a graft 'think Tommy John surgery in baseball'"
+      ]
     }
   ]
 }
