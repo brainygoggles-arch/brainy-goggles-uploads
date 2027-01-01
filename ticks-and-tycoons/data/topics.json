@@ -1100,9 +1100,9 @@
           "checked": "2027-01-01"
         }
       ],
-      "status": "produced",
+      "status": "published",
       "title": "Is the stock market open on New Year's Day? #shorts",
-      "url": "",
+      "url": "https://www.youtube.com/shorts/U9T8RGfbv8Q",
       "qc": "APPROVED (1 Jan 2027 evening): topic distinct 5 · clear objective 5 · accurate 5 (NYSE 2027 calendar, FINRA, investor.gov, FinanceFeeds; checked before the voice) · original script 5 · chart examples correct 5 (hypothetical, tagged) · visuals explain the idea 5 · narration clear 5 (ElevenLabs Mike Mills eLearning, one take 37.72 s, 105/105 words timed) · subtitles readable 5 · technically valid 5 (38.03 s, 1080x1920, 3.5 MB, audio -14.4 LUFS) · licensed assets only 5 · no advice/hype 5 · not repetitive 5. Fixed in QA: flying calendar page crossed the headline (now flies left); door plaque text too small (added a big readable hours card); plaque appeared blank while 'Regular hours' was said (grow moved into the pause); 'Closed' stamp overlapped the day chips (moved, chips re-spaced); '1 bar = 1 day', 'No bar' and 'Holiday' touched candles (moved); ghost slot labels lingered over Monday (faster fade); 'skipped' arc sat on the Monday candle and landed after the cut (more headroom, earlier); ring price trace crossed the centre label and people dots hit the legend (smaller ring, trace moved out, Noon label dropped); '4:00' touched the plaque edge (smaller)."
     }
   ]
