@@ -1699,6 +1699,23 @@
       },
       "day1": null,
       "final": null
+    },
+    {
+      "id": "o0liQntAPMg",
+      "slug": "floating-arm",
+      "title": "Floating Arm Trick: Block It and It Waits",
+      "published": "2027-01-01T13:58:44Z",
+      "seconds": 22.77,
+      "test": "rewatch",
+      "rewatch_type": "seamless loop",
+      "format": "challenge",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/floating-arm",
+      "viral_check": 7,
+      "early": null,
+      "day1": null,
+      "final": null
     }
   ]
 }

@@ -924,7 +924,7 @@
     {
       "slug": "floating-arm",
       "topic": "The floating arm trick (Kohnstamm phenomenon): push out in a doorway, step out, your arms float up by themselves; block the rising arm and it waits",
-      "status": "planned",
+      "status": "published",
       "date": "2027-01-01",
       "style": "brainy-goggles",
       "format": "challenge",
@@ -932,7 +932,18 @@
       "viral_check": 7,
       "retention_test": true,
       "test": "rewatch",
-      "rewatch_type": "seamless loop"
+      "rewatch_type": "seamless loop",
+      "title": "Floating Arm Trick: Block It and It Waits #shorts",
+      "url": "https://www.youtube.com/shorts/o0liQntAPMg",
+      "opening": "face",
+      "seconds": 22.77,
+      "example": "frame 0: the hero right in front of a wide doorway, arms up (cheer pose), shocked, hovering with float arrows, a tiny ghost peeking at his shoulder; close-up with arms up, BY ITSELF?; he stands in the door, hands on both posts; gritted teeth, the posts bow, PUSH!; a sly plank lands on his fists, WAIT; the plank slides off and he rises, UP!; a cute ghost pops out of his shoulder; the ghost pushes his fist up, STILL ON, a STOP sign is ignored; think pose with BRAIN? / MUSCLE?, the ghost zips and hides; four heroes in mini doorways, three float, 3 IN 4; big smiling face, YOU?; pushing in the door under a 30 s stopwatch, he steps out; loop to the frame-0 picture",
+      "sources": [
+        "De Havas, Ghosh, Gomi, Haggard, 'Sensorimotor organization of a sustained involuntary movement', Frontiers in Behavioral Neuroscience 2015 (pmc.ncbi.nlm.nih.gov/articles/PMC4517064): people 'press outwards with the back of the hands against a doorframe for around 1 min' and the arm feels 'as if it is floating', moving 'of its own accord'; in the test they pushed at 70% of their maximum for 30 s; 'Obstruction prevented the rising EMG pattern'; 'once the obstruction was removed, the EMG signal resumed its former increase' and the arm 'reached the same position and EMG level as the unobstructed arm'; 'Both central and peripheral accounts have been proposed' and the findings 'support a hybrid central and peripheral account'",
+        "De Havas, Gomi, Haggard, 'Experimental investigations of control principles of involuntary movement: a comprehensive review of the Kohnstamm phenomenon', Experimental Brain Research 2017 (pmc.ncbi.nlm.nih.gov/articles/PMC5486926): push 'hard outwards against a fixed surface for about 30 s'; 'reported in about 75% of healthy participants'; 'accompanied by a feeling of lightness'; 'a hybrid model best explains' it and future work should find 'the location of the Kohnstamm generator' (so: scientists still argue where it comes from)",
+        "Wikipedia, Kohnstamm's phenomenon (en.wikipedia.org/wiki/Kohnstamm%27s_phenomenon): 'press the arms against a door frame or wall for about thirty seconds'; first described by German neurologist Oskar Kohnstamm in 1915",
+        "The Physiological Society, Physiology News (physoc.org/?p=87823): an article on the Kohnstamm phenomenon, the arms rising sideways after a long push (used only as a cross-check)"
+      ]
     }
   ]
 }
