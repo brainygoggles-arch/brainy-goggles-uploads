@@ -944,6 +944,17 @@
         "Wikipedia, Kohnstamm's phenomenon (en.wikipedia.org/wiki/Kohnstamm%27s_phenomenon): 'press the arms against a door frame or wall for about thirty seconds'; first described by German neurologist Oskar Kohnstamm in 1915",
         "The Physiological Society, Physiology News (physoc.org/?p=87823): an article on the Kohnstamm phenomenon, the arms rising sideways after a long push (used only as a cross-check)"
       ]
+    },
+    {
+      "slug": "sun-sneeze",
+      "topic": "Why bright light makes some people sneeze (photic sneeze reflex): step into the sun, ACHOO; about 1 in 4 people; runs in families; it's the eyes, not the heat",
+      "status": "planned",
+      "date": "2027-01-02",
+      "style": "brainy-goggles",
+      "format": "why",
+      "premise": "stepping from dark into bright light makes some people sneeze; about one in four; it runs in families; Francis Bacon shut his eyes in the sun and didn't sneeze, so the light on the eyes sets it off; the cause is probably signals crossing to the sneeze nerve, not proven",
+      "viral_check": 6,
+      "test": "rewatch"
     }
   ]
 }
