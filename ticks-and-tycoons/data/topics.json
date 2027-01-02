@@ -1152,15 +1152,26 @@
       "topic": "How can someone sell a stock they don't own? (short selling)",
       "subtopic": "borrow shares, sell them now, buy them back later to return them; a rising price makes the buyback cost more, with no top",
       "learning_objective": "Understand that short selling means borrowing shares through a broker, selling them now and buying them back later to return them; if the price falls the buyback costs less, if it rises it costs more, and because a price has no ceiling the possible loss has no limit; borrowing has fees.",
-      "core_explanation": "",
-      "hook": "",
-      "example": "",
-      "chart_demo": "",
-      "visual_method": "",
+      "core_explanation": "Like borrowing a friend's new comic book, selling it for $10, and later having to buy one back to return it: short selling means borrowing shares, selling them now and buying them back later. If the price drops (to $6), buying back costs less; if it climbs ($20, $50), you still have to buy it back, and because a price has no top, the loss can keep growing.",
+      "hook": "Myth to bust (you can only sell what you own), asked as a beginner's question: 'How can you sell something you don't even own?' (frame 0: headline 'Sell something' / 'you don't own?'; the comic 'Comet Kid #1' with a swinging 'Not mine' tag already sliding across a shop counter toward a buyer; 'Sold!' chip on 'sell', pen circle on the tag, amber '?'), then 'Quick guess: which way do you want the price to go?' with a price tag bobbing on an up/down track and 'Up?' / 'Down?' chips; answered on line 6 ('Down!')",
+      "example": "Hypothetical: a friend lends you his new comic book; you sell it for $10 and must buy one back later; at $6 buying back costs less; at $20 or $50 you still have to buy it back (loss $40 at $50)",
+      "chart_demo": "A small hypothetical line from $10 down to $6; then a hypothetical candle chart starting near $10 with an amber 'You sold at $10' level: green candles climb to $20 and $50, an amber bracket from $10 to the price with 'Loss $40', then the camera stops following and the candles run out of the top of the panel while the loss chip counts up to $84",
+      "visual_method": "The two-step slip as the main device (a paper slip with rows '1 Sold for' and '2 Buy one back' that fills in: $10, then '$ ?', then $6, then $50): a comic book 'Comet Kid #1' with a swinging 'Not mine' tag sliding across a shop counter toward a buyer (hook); Friend and You with the comic floating along a dashed arc, a 'NEW' chip and a paper 'Borrowed' tag; You, Buyer, the comic sliding over and a $10 bill sliding back, slip row 1; the slip with row 2 '$ ?' in a dashed box, a 'Later' chip and a pen arrow carrying a comic back to the Friend; a price tag bobbing on a vertical up/down track with 'Up?' / 'Down?' chips and a big '?' (guess); a small hypothetical red line $10 to $6 with 'Down!' over the slip filling '$6', pen circle and 'Costs less'; the one wipe into a big serif 'Short / selling' with a pen underline; three step rows with number discs and share-certificate icons ('Borrow shares' + 'Borrowed' tag, 'Sell them now', 'Buy them back later' with 'later' circled); a hypothetical candle chart with an amber 'You sold at $10' level, green candles to $20 and $50 as the camera pulls back; the same chart held with a paper row '2 Buy back $50' and an amber bracket 'Loss $40'; the camera stops following, candles run out of the top, an arrow up, the one stamp 'No top', the loss chip counts to $84; the one fade into the teacher centred with 'Which way does a / short seller hope?' and 'Up' / 'Down' chips. No breaker switch, video player, drop ruler, timer, calendar, OPEN/CLOSED sign, hours plaque, 24-hour ring, snowball, pump counter, quote card, thermometer, bar with a dot, gumball machines, coins, eggs, baskets.",
       "why_distinct": "tt-0009 is about who buys when you sell shares you own; tt-0019 about trade size; tt-0026 about a falling market. None explains selling borrowed shares first and buying back later, or its open-ended loss.",
-      "sources": [],
-      "status": "planned",
-      "title": "",
+      "sources": [
+        {
+          "name": "Investor.gov (SEC): Investor Bulletin: An Introduction to Short Sales (Oct 29, 2015, updated Sep 9, 2026): a short sale 'generally involves the sale of a stock you do not own (or that you will borrow for delivery)'; 'Typically, when you sell short, your brokerage firm loans you the stock'; the seller later 'buys shares back on the open market to replace the borrowed shares'; if the price drops short sellers buy at the lower price and profit, if it rises they 'will incur a loss'; 'the possibility of unlimited losses, since a stock can theoretically keep rising indefinitely'; the broker charges interest on the loan",
+          "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-51",
+          "checked": "2027-01-02"
+        },
+        {
+          "name": "NPR: So What Is Short Selling? An Explainer (28 Jan 2021): 'The investor borrows shares of the company, normally from a broker'; if prices fall 'the investor buys those same shares back at a lower price'; 'Losses are theoretically infinite since there's no limit to how high a share price can go'",
+          "url": "https://www.npr.org/2021/01/28/961619848/so-what-is-short-selling-an-explainer",
+          "checked": "2027-01-02"
+        }
+      ],
+      "status": "produced",
+      "title": "How can you sell a stock you don't own? #shorts",
       "url": "",
       "qc": ""
     }

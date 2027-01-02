@@ -1,0 +1,73 @@
+{
+  "title": "How can you sell a stock you don't own? #shorts",
+  "topic": "Short selling: borrow shares, sell them now, buy them back later to return them. If the price falls, buying back costs less; if it rises, it costs more, and because a price has no top, the loss can keep growing",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), Investor Bulletin: An Introduction to Short Sales (Oct 29, 2015, updated Sep 9, 2026), https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-51 (checked 2 Jan 2027): a short sale 'generally involves the sale of a stock you do not own (or that you will borrow for delivery)'; 'Typically, when you sell short, your brokerage firm loans you the stock'; the seller later 'buys shares back on the open market to replace the borrowed shares'; 'If the price of the stock drops, short sellers buy the stock at the lower price and make a profit. If the price of the stock rises, short sellers will incur a loss'; short selling 'leaves an investor open to the possibility of unlimited losses, since a stock can theoretically keep rising indefinitely'; 'your brokerage firm will charge you interest on the loan'",
+    "NPR, So What Is Short Selling? An Explainer (28 Jan 2021), https://www.npr.org/2021/01/28/961619848/so-what-is-short-selling-an-explainer (checked 2 Jan 2027): 'The investor borrows shares of the company, normally from a broker'; 'If the share prices do indeed fall, then the investor buys those same shares back at a lower price'; 'Losses are theoretically infinite since there's no limit to how high a share price can go'",
+    "The comic book ($10 sold, $6 / $20 / $50 buyback) and every chart and price in this video are a hypothetical example. 'The loss can keep growing' is the plain-words form of the sources' 'unlimited (in theory)'. Nothing here says to short sell or to buy or sell anything"
+  ],
+  "lines": [
+    {
+      "text": "How can you sell something you don't even own?",
+      "key": "don't even own",
+      "gap": 0.45
+    },
+    {
+      "text": "Say a friend lends you his new comic book.",
+      "key": "lends"
+    },
+    {
+      "text": "You sell it for ten dollars.",
+      "key": "ten dollars"
+    },
+    {
+      "text": "Later, you must buy one back for him.",
+      "key": "buy one back"
+    },
+    {
+      "text": "Quick guess: which way do you want the price to go?",
+      "key": "Quick guess",
+      "gap": 0.6
+    },
+    {
+      "text": "Down! At six dollars, buying it back costs less.",
+      "key": "costs less"
+    },
+    {
+      "text": "This is called short selling.",
+      "key": "short selling"
+    },
+    {
+      "text": "You borrow shares, sell them now, and buy them back later.",
+      "key": "borrow shares"
+    },
+    {
+      "text": "But what if it goes up? Twenty dollars. Fifty.",
+      "key": "goes up"
+    },
+    {
+      "text": "You still have to buy it back.",
+      "key": "still"
+    },
+    {
+      "text": "A price has no top, so the loss can keep growing.",
+      "key": "no top"
+    },
+    {
+      "text": "So, which way does a short seller hope it goes?",
+      "key": "which way"
+    }
+  ]
+}

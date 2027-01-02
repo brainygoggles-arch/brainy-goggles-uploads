@@ -1,0 +1,82 @@
+{
+ "duration": 34.89,
+ "voice": "am_michael",
+ "timing": "given",
+ "audio": [
+  "take1.mp3"
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "How can you sell something you don't even own?",
+   "start": 0.17,
+   "end": 2.99
+  },
+  {
+   "i": 1,
+   "text": "Say a friend lends you his new comic book.",
+   "start": 3.13,
+   "end": 5.67
+  },
+  {
+   "i": 2,
+   "text": "You sell it for ten dollars.",
+   "start": 5.69,
+   "end": 7.51
+  },
+  {
+   "i": 3,
+   "text": "Later, you must buy one back for him.",
+   "start": 7.53,
+   "end": 10.07
+  },
+  {
+   "i": 4,
+   "text": "Quick guess: which way do you want the price to go?",
+   "start": 10.09,
+   "end": 12.87
+  },
+  {
+   "i": 5,
+   "text": "Down! At six dollars, buying it back costs less.",
+   "start": 12.89,
+   "end": 16.71
+  },
+  {
+   "i": 6,
+   "text": "This is called short selling.",
+   "start": 16.73,
+   "end": 18.79
+  },
+  {
+   "i": 7,
+   "text": "You borrow shares, sell them now, and buy them back later.",
+   "start": 18.81,
+   "end": 22.55
+  },
+  {
+   "i": 8,
+   "text": "But what if it goes up? Twenty dollars. Fifty.",
+   "start": 22.57,
+   "end": 26.15
+  },
+  {
+   "i": 9,
+   "text": "You still have to buy it back.",
+   "start": 26.17,
+   "end": 28.07
+  },
+  {
+   "i": 10,
+   "text": "A price has no top, so the loss can keep growing.",
+   "start": 28.09,
+   "end": 31.75
+  },
+  {
+   "i": 11,
+   "text": "So, which way does a short seller hope it goes?",
+   "start": 31.77,
+   "end": 34.67
+  }
+ ]
+}
