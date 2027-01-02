@@ -948,13 +948,26 @@
     {
       "slug": "sun-sneeze",
       "topic": "Why bright light makes some people sneeze (photic sneeze reflex): step into the sun, ACHOO; about 1 in 4 people; runs in families; it's the eyes, not the heat",
-      "status": "planned",
+      "status": "published",
       "date": "2027-01-02",
       "style": "brainy-goggles",
       "format": "why",
       "premise": "stepping from dark into bright light makes some people sneeze; about one in four; it runs in families; Francis Bacon shut his eyes in the sun and didn't sneeze, so the light on the eyes sets it off; the cause is probably signals crossing to the sneeze nerve, not proven",
       "viral_check": 6,
-      "test": "rewatch"
+      "test": "rewatch",
+      "title": "Why Does the Sun Make You Sneeze? #shorts",
+      "url": "https://www.youtube.com/shorts/_wu5fep-kqU",
+      "retention_test": true,
+      "rewatch_type": "hidden detail",
+      "opening": "face",
+      "seconds": 23.82,
+      "example": "frame 0: big face mid-ACHOO on a sunny hill, spray flying, mom (bow) and dad (mustache) behind him sneezing too; he steps from a dark room into a bright door, winds up, ACHOO!; four faces in the sun, the fourth sneezes, 1 IN 4; he points back at mom and dad, then they sneeze close on 'mom' and 'dad'; sepia room, the hero in a tall 1600s hat, 400 YEARS AGO; the hat man walks into the sun eyes shut, close on the shut eyes; a thermometer climbs (warm), NO SNEEZE! thumbs up; light beams into his eyes, eyes pop wide on EYES; think pose with ?; an eyeball character yells BRIGHT!, the nose next door hears it and wiggles; big smile YOU?; the glowing door; loop to the frame-0 picture",
+      "sources": [
+        "Scientific American, 'Looking at the Sun Can Trigger a Sneeze' (scientificamerican.com/article/looking-at-the-sun-can-trigger-a-sneeze/): 'informal surveys peg 10 to 35 percent of the population as photic sneezers'; 'A study in the 1960s showed that the trait is autosomal-dominant' and if one parent sneezes 'about half of his or her children will, too'; Aristotle 'surmised that the heat of the sun on the nose was probably responsible'; 'in the early 17th century' Bacon stepped into the sun with eyes closed: 'the heat was still there, but the sneeze was not'; 'Most experts now agree that crossed wires in the brain are probably responsible'",
+        "PBS NewsHour, 'Does the sun make you sneeze?' (pbs.org/newshour/science/does-the-sun-make-you-sneeze, 2017): 'An estimated 10 to 35 percent of the population has a photic sneeze reflex'; a sudden sneeze 'when a dark-adapted person ... is suddenly exposed to light'; 'autosomal dominant -- a person needs only one parent with the condition to inherit it'; 'The most prevalent theory postulates that neurological signals are crossed between the trigeminal nerve ... and the optic nerve'; 'large, in-depth studies on this or other theories are lacking'",
+        "Scientific American, 'Why does bright light cause some people to sneeze?' (scientificamerican.com/article/why-does-bright-light-cau/): 'estimated to occur in 18 to 35 percent of the population'; 'Its genetic nature has been known for at least the last 25 years'; 'Exactly how sunlight causes some people to sneeze remains unknown'",
+        "Neurologia 2006 review, 'Photic sneeze reflex or autosomal dominant compelling helio-ophthalmic outburst syndrome' (pubmed.ncbi.nlm.nih.gov/16525923/): 'This reflex appears when subjects are exposed suddenly to intense sunlight'"
+      ]
     }
   ]
 }

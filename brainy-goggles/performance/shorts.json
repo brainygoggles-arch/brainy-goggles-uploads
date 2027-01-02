@@ -1747,6 +1747,23 @@
       },
       "day1": null,
       "final": null
+    },
+    {
+      "id": "_wu5fep-kqU",
+      "slug": "sun-sneeze",
+      "title": "Why Does the Sun Make You Sneeze?",
+      "published": "2027-01-02T02:00:23Z",
+      "seconds": 23.82,
+      "test": "rewatch",
+      "rewatch_type": "hidden detail",
+      "format": "why",
+      "opening": "face",
+      "series": null,
+      "script": "episodes/sun-sneeze",
+      "viral_check": 6,
+      "early": null,
+      "day1": null,
+      "final": null
     }
   ]
 }
