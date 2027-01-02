@@ -968,6 +968,19 @@
         "Scientific American, 'Why does bright light cause some people to sneeze?' (scientificamerican.com/article/why-does-bright-light-cau/): 'estimated to occur in 18 to 35 percent of the population'; 'Its genetic nature has been known for at least the last 25 years'; 'Exactly how sunlight causes some people to sneeze remains unknown'",
         "Neurologia 2006 review, 'Photic sneeze reflex or autosomal dominant compelling helio-ophthalmic outburst syndrome' (pubmed.ncbi.nlm.nih.gov/16525923/): 'This reflex appears when subjects are exposed suddenly to intense sunlight'"
       ]
+    },
+    {
+      "slug": "finger-snap",
+      "topic": "What really makes the finger snap sound: your middle finger slamming your palm (a tiny clap), about 20x faster than a blink; lotion or rubber makes it go flat",
+      "status": "planned",
+      "date": "2027-01-02",
+      "style": "brainy-goggles",
+      "format": "myth vs fact",
+      "premise": "the snap pop is not the fingers rubbing: the middle finger hits the palm and makes weak shock waves like a clap; it takes about 7 ms; the thumb holds the finger back like a slingshot; too slippery (lotion) or too grippy (rubber) and the snap is slower and falls flat",
+      "viral_check": 6,
+      "test": "rewatch",
+      "rewatch_type": "try-twice",
+      "opening": "object"
     }
   ]
 }

@@ -149,7 +149,12 @@ Order for the non-series slots from now on: 6, then 4, then 5. **18 Dec evening:
    Surprise: step from a dark room into the sun: ACHOO. Only some people do it (about 1 in 4); if you do, one of your parents probably does too. It's the light hitting your EYES (Bacon's test), probably signals crossing over to the sneeze nerve. Never tell people to look at the sun.
    Careful: the cause is not proven ("probably", "one idea"); prevalence 18-35% ("about one in four"); no medical advice; no staring at the sun. Sources: see episodes/sun-sneeze/script.json.
 
+29. [x] (2027-01-02) **What really makes the finger snap sound.** (new topic, evening run 2 Jan: no [ ] topic left and no series topic queued; format: myth vs fact; viral check 6/7: demand 1 ("How To Snap Your Fingers Super Loud" 1.85M; the rest under 140k: "Why Is It Horrible To Be Born With Fingers That Can't Snap" 39k, "Snapping Is 20x Faster Than Blinking?" 14k), felt on you 2 (you snap by 1 s), try-it-now 1, search phrase 1 ("finger snap sound"), own angle 1 (the pop is your middle finger slamming your palm, a tiny clap; lotion or rubber makes it go flat: it needs just the right grip); also checked in the idea list: stand on one leg with your eyes closed 5/7 on 1 Jan · can't breathe while swallowing 6/7 on 1 Jan, weak rewatch)
+   Surprise: the sound is not your fingers rubbing: the middle finger hits your palm (weak shock waves, like a clap), about 7 thousandths of a second, about 20 times faster than a blink. Your thumb holds it back like a slingshot; slippery lotion or grippy rubber makes the snap slower and flat (a "Goldilocks" friction).
+   Careful: say "about 20 times"; the study used gloves and lotion, not wet fingers; no "fastest motion in the body" (velocity is below a pitcher's arm). Sources: see episodes/finger-snap/script.json.
+
 ## Ideas (not approved yet)
+- Checked 2 Jan 2027 (evening): finger snap sound 6/7 (taken; 1.85M "super loud" how-to, the rest under 140k)
 - Checked 2 Jan 2027 (morning): sun sneeze 6/7 (taken) · which thumb is on top when you clasp your hands 5/7 (best 21k) · a clock freezes when you look at it 4/7 (best 62k)
 - Checked 1 Jan 2027 (evening): floating arm trick 7/7 (taken) · stand on one leg, eyes closed 5/7 (best 0.27M, 78k) · tongue twisters 6/7 (10.0M skits; weak cause to show)
 - Checked 1 Jan 2027 (morning): wrist cord (palmaris longus) 6/7 (taken) · a clock freezes when you look at it 5/7 (best 0.37M "You Can Stop Time For 1 Second", then 62k) · can't breathe while swallowing 6/7 (0.78M, 0.43M; weak rewatch reason)
