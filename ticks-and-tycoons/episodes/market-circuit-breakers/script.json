@@ -1,0 +1,77 @@
+{
+  "title": "Can the whole stock market hit pause? #shorts",
+  "topic": "Market-wide circuit breakers: if the S&P 500 (one number made from 500 big US companies) falls 7% from the day before, trading on US stock markets can stop for 15 minutes; 13% can stop it again; 20% stops it for the rest of the day. Like the safety switch at home. A pause gives people time to think; prices can keep falling after it",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "elevenlabs": {
+    "voice": "Mike Mills – eLearning & Training",
+    "voice_id": "FGr8QGkaG37Ub1YI8tEG",
+    "model_id": "eleven_v4"
+  },
+  "lead": 0.1,
+  "outro": 0.45,
+  "gap": 0.3,
+  "music": "desk",
+  "fadeIn": false,
+  "sources": [
+    "Investor.gov (SEC), Glossary: Stock market circuit breakers, https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-market-circuit-breakers (checked 2 Jan 2027): 'measured by a single-day decrease in the S&P 500 Index'; '7% (Level 1), 13% (Level 2), and 20% (Level 3)'; 'calculated daily based on the prior day's closing price of the S&P 500 Index'; a Level 1 or 2 decline 'before 3:25 p.m. ET, will halt market-wide trading for 15 minutes', 'at or after' 3:25 p.m. it 'will not halt market-wide trading, unless there is a Level 3 halt'; Level 3 'at any time during the trading day, will halt market-wide trading until 4:00 a.m. ET or later on the following trading day'",
+    "FINRA, Guardrails for Market Volatility, https://www.finra.org/investors/insights/guardrails-market-volatility (checked 2 Jan 2027): decline 'measured by the decrease in the S&P 500 Index from its closing price the previous day' (7%, 13%, 20%); 'A Level 1 or Level 2 decline that occurs before 3:25 p.m. will halt trading in all listed stocks for 15 minutes'; Level 3 'will suspend trading in all listed stocks until at least 4:00 a.m. on the following trading day'",
+    "NPR, How Stock Market Circuit Breakers Work (9 Mar 2020), https://www.npr.org/2020/03/09/813682567/how-stock-market-circuit-breakers-work (checked 2 Jan 2027): NYSE President Stacey Cunningham: breakers are 'designed to slow trading down for a few minutes, to give investors the ability to understand what's happening'; a 20% drop 'triggers a halt for the rest of the trading day'",
+    "Nasdaq, Stock Market Circuit Breakers: What You Need to Know (8 Apr 2025), https://www.nasdaq.com/articles/stock-market-circuit-breakers-what-you-need-know (checked 2 Jan 2027): halts 'allow a moment for cooler heads to prevail'; Level 1 triggered on several days in March 2020 (so a pause did not stop later falls)",
+    "The S&P 500 is an index of about 500 large US companies (the narration says 'one number made from five hundred big US companies')",
+    "'Can stop' covers the 3:25 p.m. exception. Every chart and price path in this video is a hypothetical example; the 7%, 13%, 20% and 15-minute rules are real and sourced above. Nothing here says to buy or sell during or after a pause"
+  ],
+  "lines": [
+    {
+      "text": "Can the whole stock market just stop in the middle of the day?",
+      "key": "just stop",
+      "gap": 0.5
+    },
+    {
+      "text": "Quick guess: how big a drop?",
+      "key": "how big a drop",
+      "gap": 0.6
+    },
+    {
+      "text": "Plug in too many things, and click! The power goes off.",
+      "key": "click"
+    },
+    {
+      "text": "That switch at home is a circuit breaker.",
+      "key": "circuit breaker"
+    },
+    {
+      "text": "US stock markets have them too.",
+      "key": "have them too"
+    },
+    {
+      "text": "They watch one number made from five hundred big US companies.",
+      "key": "one number"
+    },
+    {
+      "text": "Seven percent down from yesterday? Trading can stop for fifteen minutes.",
+      "key": "fifteen minutes",
+      "gap": 0.35
+    },
+    {
+      "text": "Thirteen percent? It can stop again. Twenty? Done for the day.",
+      "key": "Done for the day"
+    },
+    {
+      "text": "The pause gives people time to think.",
+      "key": "time to think"
+    },
+    {
+      "text": "But prices can keep falling after it.",
+      "key": "keep falling"
+    },
+    {
+      "text": "Even the stock market has a pause button.",
+      "key": "pause button"
+    },
+    {
+      "text": "Would you have guessed seven percent?",
+      "key": "seven percent"
+    }
+  ]
+}
