@@ -1579,7 +1579,25 @@
         "source": "public count",
         "note": "try-in-3s, object; flat since 11 h (1,084); read 30 Dec 12:57 UTC"
       },
-      "final": null
+      "final": {
+        "age_d": 3.95,
+        "views": 1094,
+        "engaged": 617,
+        "avg_pct": 92.84,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "source": "YouTube Analytics, read 2 Jan 12:55 UTC"
+      },
+      "hold": {
+        "1s": 0.97,
+        "3s": 0.88,
+        "5s": 0.82,
+        "8s": 0.75,
+        "half": 0.6,
+        "end": 0.37
+      },
+      "biggest_drop": "0.3-2.6 s, the opening itself ('Cross your fingers. Rub your nose.' instruction on the frame-0 object)"
     },
     {
       "id": "N1_EGiCqHXM",
@@ -1723,7 +1741,16 @@
         "source": "public count",
         "note": "4.9x the day-1 middle (1,302); 3,665 at 11 h, still climbing; a winner if it holds 3x at 48 h; read 2 Jan 00:55 UTC"
       },
-      "final": null
+      "final": null,
+      "checks": [
+        {
+          "age_h": 35.0,
+          "views": 7024,
+          "likes": 68,
+          "comments": 10,
+          "note": "still about 5x the day-1 middle at 35 h; the 48 h winner check falls to tomorrow's morning run; read 2 Jan 12:55 UTC"
+        }
+      ]
     },
     {
       "id": "o0liQntAPMg",
@@ -1745,7 +1772,14 @@
         "comments": 1,
         "note": "under the early middle (1,220); face opening, seamless-loop Rewatch Short; public count, read 2 Jan 00:55 UTC"
       },
-      "day1": null,
+      "day1": {
+        "age_h": 23.0,
+        "views": 1126,
+        "likes": 7,
+        "comments": 1,
+        "source": "public count",
+        "note": "under the day-1 middle (about 1,300); face opening, seamless loop; read 2 Jan 12:55 UTC"
+      },
       "final": null
     },
     {
@@ -1760,6 +1794,29 @@
       "opening": "face",
       "series": null,
       "script": "episodes/sun-sneeze",
+      "viral_check": 6,
+      "early": {
+        "age_h": 10.9,
+        "views": 954,
+        "likes": 14,
+        "comments": 0,
+        "note": "under the early middle (about 1,220); face opening, hidden detail; public count, read 2 Jan 12:55 UTC"
+      },
+      "day1": null,
+      "final": null
+    },
+    {
+      "id": null,
+      "slug": "finger-snap",
+      "title": "What Really Makes the Finger Snap Sound? #shorts",
+      "published": null,
+      "seconds": 21.1,
+      "test": "rewatch",
+      "rewatch_type": "try-twice",
+      "format": "myth vs fact",
+      "opening": "object",
+      "series": null,
+      "script": "episodes/finger-snap",
       "viral_check": 6,
       "early": null,
       "day1": null,

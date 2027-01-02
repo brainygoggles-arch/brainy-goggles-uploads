@@ -1,0 +1,175 @@
+{
+ "title": "What Really Makes the Finger Snap Sound? #shorts",
+ "title_pattern": "'What ...?' question (not 'What if'; the last two were a plain statement 'Floating Arm Trick: Block It and It Waits' and 'Why Does the Sun Make You Sneeze?')",
+ "format": "myth vs fact",
+ "test": "rewatch",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 0.25,
+ "gap": 0.15,
+ "music": "bed",
+ "rewatch": {
+  "type": "try-twice",
+  "how": "the viewer snaps at line 1, and the loop line 'Snap again. Feel where it lands?' sends them back to second 0 to snap a second time and feel the smack on their own palm that the first frame already showed"
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "How To Snap Your Fingers Super Loud 😨",
+    1845592
+   ],
+   [
+    "English Rhyme - Snap your fingers",
+    138970
+   ],
+   [
+    "Why Is It Horrible To Be Born With Fingers That Can’t Snap #usa",
+    38960
+   ],
+   [
+    "How to Snap Your Fingers Much Louder! 🔥",
+    33546
+   ],
+   [
+    "Snapping Is 20x Faster Than Blinking?",
+    13786
+   ],
+   [
+    "How Does Snapping Make a Noise?",
+    4783
+   ]
+  ],
+  "parts": {
+   "demand": 1,
+   "felt_on_you_3s": 2,
+   "try_it_now": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "finger snap sound",
+  "note": "wordings 'why can't I snap my fingers' and 'finger snap science how does snapping work'; short, since 2025-07-02, by views; judged by titles only (unrelated music and meme hits left out). One same-topic Short over 1M (a how-to for a loud snap): demand 1. Our angle: the pop is the middle finger hitting the palm (a tiny clap), and lotion or rubber makes it fall flat: it needs just the right grip. Also in the idea list: stand on one leg with your eyes closed 5/7 (1 Jan), can't breathe while swallowing 6/7 (1 Jan, weak rewatch reason)"
+ },
+ "opening": {
+  "style": "object",
+  "first_line": "That snap? It's NOT your fingers.",
+  "rejected": [
+   "Snap your fingers. Where did that sound come from?",
+   "Your snap is secretly a tiny clap."
+  ],
+  "learned_from": "2 Jan evening check: the last two face openings (Floating arm 1,126 at 23 h, Sun sneeze 954 at 11 h) are both under the middles, while the object-opening try-twice Short (Wrist cord) has 7,024 at 35 h; Two noses' final shows its steepest drop in the opening (0.3-2.6 s). So: an object opening (a huge hand already mid-snap with a POP at the palm), line 1 six words, the strongest picture first, and a try-twice like Wrist cord"
+ },
+ "hook_chain": [
+  [
+   0.23,
+   0,
+   "not my fingers? then what? (frame 0 already shows the POP at the palm; the finger cocks back at 0.4 s and snaps again on 'NOT' at 1.5 s, '?' at 1.8 s)"
+  ],
+  [
+   2.54,
+   1,
+   "it hits my PALM? (close-up, trembling finger, SLAM at 3.6 s, PALM pill at 4.4 s)"
+  ],
+  [
+   5.17,
+   2,
+   "a clap in my hand? (hero grins, two little palms clap at 5.8 s)"
+  ],
+  [
+   6.39,
+   3,
+   "how fast?! (an eye blinks slowly while the hand snaps three times, 20x pill at 6.4 s)"
+  ],
+  [
+   8.61,
+   4,
+   "what is the thumb doing? (finger strains, sweat, the slingshot stretches; release at 10.2 s)"
+  ],
+  [
+   10.95,
+   5,
+   "what breaks it? (lotion squirt at 11.3 s, the finger slides off early at 12.3 s, grey puff)"
+  ],
+  [
+   14.03,
+   5,
+   "flat! (cut: hero facepalm, FLAT pill)"
+  ],
+  [
+   14.31,
+   6,
+   "rubber too?! (pink glove, STUCK pill at 15.4 s, slow peel at 16.1 s)"
+  ],
+  [
+   16.97,
+   6,
+   "flat again (cut: hero arms crossed, FLAT pill)"
+  ],
+  [
+   17.19,
+   7,
+   "so what's right? (two red X's, the bare hand snaps big at 18.2 s with a green check)"
+  ],
+  [
+   19.19,
+   8,
+   "snap again (hero points at you; cut at 19.9 s to the frame-0 hand with a glowing target; it snaps at the end = frame 0)"
+  ]
+ ],
+ "sources": [
+  "Acharya, Challita, Ilton, Bhamla, 'The ultrafast snap of a finger is mediated by skin friction', J. R. Soc. Interface 2021, doi 10.1098/rsif.2021.0672 (pmc.ncbi.nlm.nih.gov/articles/PMC8596009): the finger 'impacts the palm'; 'This impact generates weak shock waves (similar to a hand clap...) that results in the characteristic pop sound'; snap 't = 7.1 ± 3.4 ms'; 'nearly 20 times faster than the blink of an eye (t = 150 ms)'; a lubricant (moisturizer) cut friction 45x and the snap velocity was '4× lower'; latex rubber raised friction and cut angular velocity 'by 2.2×'",
+  "Georgia Tech Research news, 'Oh, Snap! Record-Breaking Motion at Our Fingertips' (research.gatech.edu/oh-snap-record-breaking-motion-our-fingertips): Bhamla: 'more than twenty times faster than the blink of an eye, which takes more than 150 milliseconds'; a 'Goldilocks zone of friction'; too much friction 'led to energy dissipation as the fingers took longer to slide past each other'",
+  "Science News, Emily Conover, 16 Nov 2021 (sciencenews.org/article/finger-snap-physics-new-high-speed-video-thanos): the middle finger is 'hitting the palm at high speed roughly seven milliseconds later'; with 'low-friction lubricant' snaps 'fell flat'; 'Too little friction means less pent-up energy and a slower snap. But too much friction impedes the finger's release'; 'high-friction rubber' also reduced speed",
+  "Cosmos Magazine, 'How do fingers snap?' (cosmosmagazine.com/science/physics/how-do-fingers-snap-physics-snapping): the researchers theorised 'your finger to hit your palm. This impact sends out shock waves that make the clicking sound'; metal thimbles slowed the fingers"
+ ],
+ "careful": "say 'about'/'twenty times' as the sources do; the study used lotion and rubber, not wet fingers; do not call it the fastest motion in the body (its velocity is below a pitcher's arm)",
+ "lines": [
+  {
+   "text": "That snap? It's NOT your fingers."
+  },
+  {
+   "text": "It's your middle finger slamming into your palm."
+  },
+  {
+   "text": "Like a tiny clap."
+  },
+  {
+   "text": "Twenty times faster than a blink.",
+   "caps": "20x=twenty|times|faster|than|a|blink"
+  },
+  {
+   "text": "Your thumb holds it back, like a slingshot."
+  },
+  {
+   "text": "Slippery lotion? It slips too soon. Flat."
+  },
+  {
+   "text": "Grippy rubber? It holds too long. Flat."
+  },
+  {
+   "text": "It needs just the right grip."
+  },
+  {
+   "text": "Snap again. Feel where it lands?"
+  }
+ ],
+ "hook_chain_note": "checked with the real word times after the import: the longest shot is line 5's first part (10.87-13.95 s, 3.1 s) and it has new events at 11.3 s (squirt) and 12.3 s (slip), so nothing sits flat for more than about 1.7 s",
+ "seconds": 21.1,
+ "qa_fixes": [
+  "first hand design read as a raised pointing finger (the thumb was too long): rebuilt the hand with a short thumb angled out and a longer middle finger, so it reads as a snap",
+  "clapping palms were tiny blobs: made them bigger with fingers",
+  "PALM pill floated by the fingertip: moved next to the palm where the finger lands",
+  "the two small 'failed' hands had arms down the frame that crossed the green check: shortened their wrists",
+  "safe zone: the close-up hands put the palm face and thumb under the side bands: moved and scaled the close shots; moved POP! and the 20x pill inside the box",
+  "blink shot: the eye stayed shut for a second: it now blinks slowly open-shut-open"
+ ]
+}
