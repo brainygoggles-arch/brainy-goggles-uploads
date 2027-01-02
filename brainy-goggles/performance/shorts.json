@@ -1533,7 +1533,25 @@
         "source": "public count",
         "note": "just above the day-1 middle (1,313); try-in-3s, object; read 30 Dec 00:57 UTC"
       },
-      "final": null
+      "final": {
+        "read": "2027-01-02 (3.95 days), analytics 28 Dec-2 Jan",
+        "views": 1524,
+        "engaged": 882,
+        "engaged_pct": 57.9,
+        "avg_pct": 85.98,
+        "likes": 7,
+        "comments": 2,
+        "shares": 0
+      },
+      "hold": {
+        "1s": 97,
+        "3s": 91,
+        "5s": 83,
+        "8s": 73,
+        "half": 57,
+        "end": 31
+      },
+      "biggest_drop": "3.9-6.7 s: the plain instruction lines ('Tips almost touching. Look past them. See it float?'); hold 89% -> 78%"
     },
     {
       "id": "VwYwCrGO9nk",
@@ -1697,7 +1715,14 @@
         "comments": 5,
         "note": "3.0x the early middle (1,213); first Rewatch Short (try-twice challenge, 22 s); 5 comments, the most on any early check; public count, read 1 Jan 12:55 UTC"
       },
-      "day1": null,
+      "day1": {
+        "age_h": 22.9,
+        "views": 6416,
+        "likes": 65,
+        "comments": 9,
+        "source": "public count",
+        "note": "4.9x the day-1 middle (1,302); 3,665 at 11 h, still climbing; a winner if it holds 3x at 48 h; read 2 Jan 00:55 UTC"
+      },
       "final": null
     },
     {
@@ -1713,7 +1738,13 @@
       "series": null,
       "script": "episodes/floating-arm",
       "viral_check": 7,
-      "early": null,
+      "early": {
+        "age_h": 10.9,
+        "views": 1015,
+        "likes": 8,
+        "comments": 1,
+        "note": "under the early middle (1,220); face opening, seamless-loop Rewatch Short; public count, read 2 Jan 00:55 UTC"
+      },
       "day1": null,
       "final": null
     }

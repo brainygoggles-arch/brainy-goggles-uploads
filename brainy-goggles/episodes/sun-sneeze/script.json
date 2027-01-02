@@ -1,0 +1,168 @@
+{
+ "title": "Why Does the Sun Make You Sneeze? #shorts",
+ "title_pattern": "'Why ...?' question (last two: 'Are you ...?' question and a plain statement)",
+ "format": "why",
+ "test": "rewatch",
+ "voice": "Mike Mills – Engaging Social Media",
+ "voice_provider": "ElevenLabs",
+ "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+ "voice_model": "eleven_v4",
+ "elevenlabs": {
+  "voice": "Mike Mills – Engaging Social Media",
+  "voice_id": "x2Mp3WLNhBEjiIBi4a4f",
+  "model_id": "eleven_v4"
+ },
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 0.12,
+ "gap": 0.15,
+ "music": "bed",
+ "rewatch": {
+  "type": "hidden detail",
+  "how": "frame 0 already holds a family photo on the wall behind the hero where mom and dad are mid-sneeze too; it only makes sense at line 3 ('your mom or dad probably does too'), and the last line 'Find out next time...' runs straight into 'you step into the sun. ACHOO!' (seamless loop)"
+ },
+ "viral_check": {
+  "score": 6,
+  "demand": [
+   [
+    "Why Bright Light Makes You Sneeze 🤧",
+    4908191
+   ],
+   [
+    "Na minha família, quem ESPIRRA na VIAGEM fica sem PARQUE AQUÁTICO 😱 #ciência #shorts",
+    1785785
+   ],
+   [
+    "Why do people sneeze at the sun?",
+    1488118
+   ],
+   [
+    "Why does looking at the sun make you sneeze? #shorts",
+    942248
+   ]
+  ],
+  "parts": {
+   "demand": 2,
+   "felt_on_you_3s": 1,
+   "that_s_me": 1,
+   "search_phrase": 1,
+   "own_angle": 1
+  },
+  "phrase": "why does the sun make you sneeze",
+  "note": "wording 'why does bright light make you sneeze'; short, since 2025-07-02, by views; judged by titles only. Felt 1: relatable but only about 1 in 4 people, shown on the hero (no test the viewer can do now). Own angle: Francis Bacon's eyes-shut test (the heat stays, the sneeze goes) and the family photo clue. Also checked: which thumb is on top when you clasp your hands 5/7 (demand 0: best 21k, 16k, 7.8k; hands again after the wrist and arm Shorts) · a clock freezes when you look at it 4/7 (best 62k, 6.9k; hard to feel on a phone screen)"
+ },
+ "opening": {
+  "style": "face",
+  "first_line": "You step into the sun. ACHOO!",
+  "rejected": [
+   "Do you sneeze when you see the sun?",
+   "Bright sun? You SNEEZE. Not everyone does."
+  ],
+  "learned_from": "2 Jan check: Finger sausage final 57.9 % engaged, 86.0 % viewed, steepest drop 3.9-6.7 s on plain instruction lines ('Tips almost touching. Look past them. See it float?'); so the result is line 1 (no instructions at all) and 4-7 s is a new surprise with a new picture (the family photo). Face opening: perf.py's next style; Floating arm (face) 1,015 at 11 h, Wrist cord (object) 6,416 at 23 h"
+ },
+ "hook_chain": [
+  [
+   0.0,
+   0,
+   "why is he sneezing at the sun? (frame 0: big face mid-ACHOO, mom and dad behind him sneeze too; cut to the dark door at 0.6 s, ACHOO! at 1.7 s)"
+  ],
+  [
+   3.0,
+   1,
+   "only one in four? am I one? (four heroes pop in, the fourth sneezes on 'four' at 3.8 s)"
+  ],
+  [
+   5.3,
+   2,
+   "my mom or dad? (hero points back at the two on the hill; cut at 6.3 s to them close, sneezing on 'mom' 6.6 s and 'dad' 7.1 s)"
+  ],
+  [
+   8.7,
+   3,
+   "what did he test? (a 1600s man in a tall hat; 400 YEARS AGO pill at 9.7 s)"
+  ],
+  [
+   11.4,
+   4,
+   "eyes shut in the sun: will he sneeze? (walks into the sun; cut to the shut eyes at 12.7 s)"
+  ],
+  [
+   14.0,
+   5,
+   "no sneeze?! why not? (thermometer climbs; cut to NO SNEEZE! at 14.8 s)"
+  ],
+  [
+   15.9,
+   6,
+   "so it's the eyes (beams into his eyes; eyes pop wide on 'EYES' 17.1 s)"
+  ],
+  [
+   17.9,
+   7,
+   "how does an eye make a sneeze? (? at 18.1 s; cut at 18.8 s: the eye yells BRIGHT 19.7 s, the nose next door jumps on 'hears' 20.9 s)"
+  ],
+  [
+   21.7,
+   8,
+   "am I one? (YOU? at 21.9 s; the glowing door at 22.6 s; frame-0 picture at 23.8 s, looping into line 1)"
+  ]
+ ],
+ "sources": [
+  "Scientific American, 'Looking at the Sun Can Trigger a Sneeze' (scientificamerican.com/article/looking-at-the-sun-can-trigger-a-sneeze/): 'informal surveys peg 10 to 35 percent of the population as photic sneezers'; 'A study in the 1960s showed that the trait is autosomal-dominant' and if one parent sneezes 'about half of his or her children will, too'; Aristotle 'surmised that the heat of the sun on the nose was probably responsible'; 'in the early 17th century' Bacon stepped into the sun with eyes closed: 'the heat was still there, but the sneeze was not'; 'Most experts now agree that crossed wires in the brain are probably responsible'",
+  "PBS NewsHour, 'Does the sun make you sneeze?' (pbs.org/newshour/science/does-the-sun-make-you-sneeze, 2017): 'An estimated 10 to 35 percent of the population has a photic sneeze reflex'; a sudden sneeze 'when a dark-adapted person ... is suddenly exposed to light'; 'autosomal dominant -- a person needs only one parent with the condition to inherit it'; 'The most prevalent theory postulates that neurological signals are crossed between the trigeminal nerve ... and the optic nerve'; 'large, in-depth studies on this or other theories are lacking'",
+  "Scientific American, 'Why does bright light cause some people to sneeze?' (scientificamerican.com/article/why-does-bright-light-cau/): 'estimated to occur in 18 to 35 percent of the population'; 'Its genetic nature has been known for at least the last 25 years'; 'Exactly how sunlight causes some people to sneeze remains unknown'",
+  "Neurologia 2006 review, 'Photic sneeze reflex or autosomal dominant compelling helio-ophthalmic outburst syndrome' (pubmed.ncbi.nlm.nih.gov/16525923/): 'This reflex appears when subjects are exposed suddenly to intense sunlight'"
+ ],
+ "fact_notes": "'About one in four' sits inside 10-35 % / 18-35 %. 'Four hundred years ago' = Bacon, early 1600s. 'Probably' on the parent line: autosomal dominant means a sneezer usually has a parent who sneezes (new cases exist). 'One idea' on the cause: the crossed-signal idea is the leading theory, not proven. Never tell anyone to look at the sun: the Short only shows stepping outside.",
+ "lines": [
+  {
+   "text": "You step into the sun. ACHOO!",
+   "caps": "you|step|into|the|sun|achoo"
+  },
+  {
+   "text": "About one in four people do this.",
+   "caps": "about|1=one|in|4=four|people|do|this"
+  },
+  {
+   "text": "If you do, your mom or dad probably does too."
+  },
+  {
+   "text": "A man tested it four hundred years ago.",
+   "caps": "a|man|tested|it|400=four|years|ago"
+  },
+  {
+   "text": "He walked into the sun, eyes shut."
+  },
+  {
+   "text": "Still warm. No sneeze!"
+  },
+  {
+   "text": "So it's the light in your EYES.",
+   "caps": "so|it's|the|light|in|your|eyes"
+  },
+  {
+   "text": "One idea: your eyes yell BRIGHT, and your nose hears it.",
+   "caps": "one|idea|your|eyes|yell|bright|and|your|nose|hears|it"
+  },
+  {
+   "text": "Are you one? Find out next time..."
+  }
+ ],
+ "hook_chain_note": "checked with the real word times after the import (take sped up 4 % with ffmpeg atempo, word times scaled): the longest stretch with no new picture or pop is 14.8-15.9 s (1.1 s) after 8 s, and no cut is more than 1.5 s apart in the first 8 s",
+ "seconds": 23.82,
+ "take": {
+  "file": "take1.mp3",
+  "note": "one ElevenLabs take (24.56 s) sped up 4 % with ffmpeg atempo=1.04 (pitch kept) to fit the 18-24 s rule; take1.words.txt holds the scaled times, take1_raw.words.txt the times ElevenLabs gave"
+ },
+ "qa_fixes": [
+  "frame 0 first had the hero in a sunny doorway, the same setting as Floating arm's frame 0 (R4): moved to an outdoor hill under the sun, and the hidden detail became mom and dad sneezing on the hill behind him (the wall photo was dropped)",
+  "the hero's head in frame 0 ran off the left edge (safe zone x 100): moved right and up",
+  "'1 in 4' grid of four faces overlapped bodies over heads: changed to one row of four",
+  "mom and dad in the close shot sat under the right-hand app buttons (x 880+): moved in",
+  "the hat in the eyes-shut close-up reached into the top red band: head moved down",
+  "light beams in the 'EYES' shot ended on the goggles and were hidden behind the head: drawn on top and aimed at the eyes",
+  "the eye and nose characters were small and far apart: made bigger, BRIGHT! tag moved above the eye",
+  "the loop frame showed for only 0.05 s at the end: it now starts 0.3 s after 'time' so the last frames match frame 0",
+  "the take ran 24.6 s (over the 18-24 s rule): sped up 4 % with ffmpeg atempo (pitch kept) and word times scaled, total 23.8 s"
+ ]
+}
