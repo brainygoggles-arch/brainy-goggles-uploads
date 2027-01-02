@@ -1173,7 +1173,7 @@
       "status": "produced",
       "title": "How can you sell a stock you don't own? #shorts",
       "url": "",
-      "qc": ""
+      "qc": "APPROVED (2 Jan 2027 evening): topic distinct 5 · clear objective 5 · accurate 5 (investor.gov SEC bulletin + NPR, checked before the voice; 'the loss can keep growing' = the sources' 'unlimited, in theory') · original script 5 · chart examples correct 5 (hypothetical, tagged) · visuals explain the idea 5 · narration clear 5 (ElevenLabs Mike Mills eLearning, one take 34.5 s, 105/105 words timed from the take; Whisper unavailable, so checked by word list, length and 12 lines) · subtitles readable 5 · technically valid 5 (34.89 s, 1080x1920, 3.4 MB, audio -14.3 LUFS) · licensed assets only 5 · no advice/hype 5 (no 'make money when stocks fall'; the risk side gets three lines) · not repetitive 5. Fixed in QA: 'COMET KID' title cut off on the comic cover (smaller type); the 'Not mine' / 'Borrowed' tag covered the cover art (hangs further right on a longer string); the pen circle round the tag touched the buyer (buyer moved right); friend missing for the first half second of line 2 and an empty lower half in line 4 (both now on screen from the cut); 'Borrowed' chip sat on the edge of the step row (moved inside); the '94' price tag overlapped the top axis label (camera cap raised); the loss chip crossed candles (moved down by the $10 level) and dipped from $40 to $39 while a candle formed (now never counts down); the 'no top' arrow crossed the last candles and then the 'Hypothetical example' tag (moved to the empty left side, shorter)."
     }
   ]
 }
