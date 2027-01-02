@@ -1140,9 +1140,9 @@
           "checked": "2027-01-02"
         }
       ],
-      "status": "produced",
+      "status": "published",
       "title": "Can the whole stock market hit pause? #shorts",
-      "url": "",
+      "url": "https://www.youtube.com/shorts/YfNd_xP-BEc",
       "qc": "APPROVED (2 Jan 2027 morning): topic distinct 5 · clear objective 5 · accurate 5 (investor.gov, FINRA, NPR, Nasdaq; checked before the voice; 'can stop' covers the 3:25 p.m. exception) · original script 5 · chart examples correct 5 (hypothetical, tagged) · visuals explain the idea 5 · narration clear 5 (ElevenLabs Mike Mills eLearning, one take 35.76 s, 105/105 words timed) · subtitles readable 5 · technically valid 5 (36.07 s, 1080x1920, 3.4 MB, audio -14.1 LUFS) · licensed assets only 5 · no advice/hype 5 · not repetitive 5. Fixed in QA: '1%?' and '7%?' chips overlapped (spread apart, ticks now point at their heights); 'Circuit breaker' label touched the subtitles (box moved up); '500 big US companies' touched the dot grid (grid moved up); chart switch ON/OFF labels too small (bigger); both '15 min' chips crossed the falling line (pauses widened, second chip moved above its level); 'Paused' stamp sat on the falling line (moved over the pause); a thin dark 'day over' band looked like a glitch (removed); the teacher bubble slid across the 'after the pause' header before the fade (move now starts at the cut); hook frame 0 showed a short line and empty space (line further along, player taller)."
     }
   ]
